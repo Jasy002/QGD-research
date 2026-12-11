@@ -32,7 +32,7 @@ Owner column is a placeholder until the authors assign people.
 | Q1-021 | Fix 5 quality-review issues (abstract, table refs, CI, numbering, baseline caveats) | Q1-020 | Each fix traceable in the changelog | [x] 2026-12-11: 2 issues fixed in template + rebuild, 3 verified already resolved; audit 73/73 (`results/Q1-021_MANUSCRIPT_FIXES.md`) |
 | Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [x] 2026-12-11: abstract rewritten to 247 words (QMI limit 250) with all required elements verified; intro rewrite remains part of Q1-020 editorial work (`results/Q1-022_ABSTRACT.md`) |
 | Q1-023 | Reference repair (recency, DOI format, missing DOIs) | - | >50% 2021-2026; all DOIs in `https://doi.org/` form | [~] 2026-12-11: DOI format fixed 23/23 (`.md` + `.docx`); recency 12/30 and 7 missing DOIs need author decisions (`results/Q1-023_REFERENCE_REPAIR.md`) |
-| Q1-024 | Verify 11 metadata-only references + Holm (1979) | - | 30/30 metadata-verified; 1 unverifiable item resolved or justified | [ ] |
+| Q1-024 | Verify 11 metadata-only references + Holm (1979) | - | 30/30 metadata-verified; 1 unverifiable item resolved or justified | [~] 2026-12-12: Crossref check - 23/23 DOIs resolve and match; Holm confirmed unregistered; published versions found for rydbergattr2025 + qrc2024 (`results/Q1-024_REFERENCE_METADATA.md`); full-text claim checks remain manual |
 | Q1-025 | Resolve 9 uncited reference entries | - | Every entry cited or removed | [x] 2026-12-11: all 30 references are cited - the "9 uncited" was a regex artifact (`results/Q1-025_REFERENCE_USAGE.md`) |
 | Q1-026 | Author declarations (7 items) | authors | Names, affiliations, e-mail, ORCID, contributions, competing interests, funding filled | [ ] |
 | Q1-027 | Title decision ("Ordering" vs "Ranking") + licence | authors | Both recorded in the manuscript | [ ] |
@@ -54,7 +54,7 @@ Owner column is a placeholder until the authors assign people.
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
 | Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [x] 2026-12-12: cover letter drafted with author placeholders; highlights drafted; graphical abstract specified (`results/Q1-040_COVER_LETTER_DRAFT.md`, `results/Q1-040_HIGHLIGHTS_AND_GRAPHICAL_ABSTRACT.md`) |
-| Q1-041 | Venue submission checklist | Q1-003 | All boxes pass | [ ] |
+| Q1-041 | Venue submission checklist | Q1-003 | All boxes pass | [~] 2026-12-12: QMI checklist assembled (31 items) - scientific boxes pass; author block, name-year style, declarations, licence, figure formats remain (`results/Q1-041_QMI_SUBMISSION_CHECKLIST.md`) |
 | Q1-042 | Submit | Q1-040..41 | Submission confirmation archived | [ ] |
 
 ## Phase 5 - DRQR theory paper (parallel)

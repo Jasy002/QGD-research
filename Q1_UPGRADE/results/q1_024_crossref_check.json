@@ -1,0 +1,467 @@
+{
+  "summary": {
+    "n": 30,
+    "with_doi": 23,
+    "doi_resolves": 23,
+    "title_ok": 15,
+    "title_mismatch": [
+      "ramakrishnan2015",
+      "nandi2023",
+      "bannwarth2019",
+      "clopper1934",
+      "henry2021qek",
+      "kautish2026",
+      "karton2012c8h8",
+      "karton2012w1f12"
+    ],
+    "doi_failed": [],
+    "no_doi": [
+      "holm1979",
+      "rydbergattr2025",
+      "qrc2024",
+      "thanasilp2024",
+      "bowles2024",
+      "shervashidze2011",
+      "pedregosa2011"
+    ],
+    "metadata_only_keys": [
+      "narayanan2019chemsci",
+      "curtiss2007g4mp2",
+      "bannwarth2019",
+      "vovk2005",
+      "papadopoulos2002",
+      "dunn2023",
+      "clopper1934",
+      "kautish2026",
+      "rogers2010",
+      "karton2012c8h8",
+      "karton2012w1f12"
+    ],
+    "not_verified_keys": [
+      "holm1979"
+    ]
+  },
+  "rows": [
+    {
+      "key": "ramakrishnan2015",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1021/acs.jctc.5b00099",
+      "expected_title": "Big Data Meets Quantum Chemistry Approximations",
+      "doi_resolves": true,
+      "crossref_title": "Big Data Meets Quantum Chemistry Approximations: The \u0394-Machine Learning Approach",
+      "crossref_year": 2015,
+      "title_similarity": 0.74,
+      "title_ok": false
+    },
+    {
+      "key": "ramakrishnan2014",
+      "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+      "doi": "10.1038/sdata.2014.22",
+      "expected_title": "Quantum chemistry structures and properties of 134 kilo molecules",
+      "doi_resolves": true,
+      "crossref_title": "Quantum chemistry structures and properties of 134 kilo molecules",
+      "crossref_year": 2014,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "narayanan2019chemsci",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1039/c9sc02834j",
+      "expected_title": "Accurate quantum chemical energies for 133",
+      "doi_resolves": true,
+      "crossref_title": "Accurate quantum chemical energies for 133\u2009000 organic molecules",
+      "crossref_year": 2019,
+      "title_similarity": 0.792,
+      "title_ok": true
+    },
+    {
+      "key": "curtiss2007g4mp2",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1063/1.2770701",
+      "expected_title": "Gaussian-4 theory using reduced order perturbation theory",
+      "doi_resolves": true,
+      "crossref_title": "Gaussian-4 theory using reduced order perturbation theory",
+      "crossref_year": 2007,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "nandi2023",
+      "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+      "doi": "10.1038/s41597-023-02690-2",
+      "expected_title": "MultiXC-QM9",
+      "doi_resolves": true,
+      "crossref_title": "MultiXC-QM9: Large dataset of molecular and reaction energies from multi-level quantum chemical methods",
+      "crossref_year": 2023,
+      "title_similarity": 0.193,
+      "title_ok": false
+    },
+    {
+      "key": "bannwarth2019",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1021/acs.jctc.8b01176",
+      "expected_title": "GFN2-xTB",
+      "doi_resolves": true,
+      "crossref_title": "GFN2-xTB\u2500An Accurate and Broadly Parametrized\nSelf-Consistent Tight-Binding Quantum Chemical Method with Multipole\nElectrostatics and Density-Dependent Dispersion Contributions",
+      "crossref_year": 2019,
+      "title_similarity": 0.087,
+      "title_ok": false
+    },
+    {
+      "key": "vovk2005",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1007/b106715",
+      "expected_title": "Algorithmic Learning in a Random World",
+      "doi_resolves": true,
+      "crossref_title": "Algorithmic Learning in a Random World",
+      "crossref_year": 2005,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "papadopoulos2002",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1007/3-540-36755-1_29",
+      "expected_title": "Inductive Confidence Machines for Regression",
+      "doi_resolves": true,
+      "crossref_title": "Inductive Confidence Machines for Regression",
+      "crossref_year": 2002,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "lei2018",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1080/01621459.2017.1307116",
+      "expected_title": "Distribution-Free Predictive Inference for Regression",
+      "doi_resolves": true,
+      "crossref_title": "Distribution-Free Predictive Inference for Regression",
+      "crossref_year": 2018,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "angelopoulos2023",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1561/2200000101",
+      "expected_title": "Conformal Prediction: A Gentle Introduction",
+      "doi_resolves": true,
+      "crossref_title": "Conformal Prediction: A Gentle Introduction",
+      "crossref_year": 2023,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "dunn2023",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1080/01621459.2022.2060112",
+      "expected_title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+      "doi_resolves": true,
+      "crossref_title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+      "crossref_year": 2023,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "clopper1934",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1093/biomet/26.4.404",
+      "expected_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS",
+      "doi_resolves": true,
+      "crossref_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+      "crossref_year": 1934,
+      "title_similarity": 0.667,
+      "title_ok": false
+    },
+    {
+      "key": "holm1979",
+      "status": "NOT VERIFIED",
+      "doi": null,
+      "expected_title": "A simple sequentially rejective multiple test procedure",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Correction: An Improved Sequentially Rejective Bonferroni Test Procedure",
+          "doi": "10.2307/2532027",
+          "year": 1987
+        },
+        {
+          "title": "An Improved Sequentially Rejective Bonferroni Test Procedure",
+          "doi": "10.2307/2531823",
+          "year": 1987
+        },
+        {
+          "title": "A sequentially rejective test procedure based on a modified Bonferroni inequality",
+          "doi": "10.1093/biomet/77.3.663",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "key": "henry2021qek",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1103/PhysRevA.104.032416",
+      "expected_title": "Quantum evolution kernel",
+      "doi_resolves": true,
+      "crossref_title": "Quantum evolution kernel: Machine learning on graphs with programmable arrays of qubits",
+      "crossref_year": 2021,
+      "title_similarity": 0.432,
+      "title_ok": false
+    },
+    {
+      "key": "albrecht2023",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1103/PhysRevA.107.042615",
+      "expected_title": "Quantum feature maps for graph machine learning on a neutral atom quantum processor",
+      "doi_resolves": true,
+      "crossref_title": "Quantum feature maps for graph machine learning on a neutral atom quantum processor",
+      "crossref_year": 2023,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "kautish2026",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1063/5.0336022",
+      "expected_title": "Quantum kernel-based delta",
+      "doi_resolves": true,
+      "crossref_title": "Quantum kernel-based delta (\u0394)-learning for correcting a semiempirical method in the prediction of reaction barrier heights",
+      "crossref_year": 2026,
+      "title_similarity": 0.349,
+      "title_ok": false
+    },
+    {
+      "key": "rydbergattr2025",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": null,
+      "expected_title": "Attributed-graphs kernel implementation using local detuning",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Attributed-graph kernel implementation using local detuning of a neutral-atom Rydberg Hamiltonian",
+          "doi": "10.1103/xybw-6sch",
+          "year": 2026
+        },
+        {
+          "title": "Detecting Health Care Frauds in attributed Graphs using interpretable or explainable methods",
+          "doi": "10.70675/9850d327zfa9bz4d0czbc34z5d1bc04f1be3",
+          "year": null
+        },
+        {
+          "title": "A Fast Kernel for Attributed Graphs",
+          "doi": "10.1137/1.9781611974348.55",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "key": "qrc2024",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": null,
+      "expected_title": "Robust quantum reservoir computing for molecular property prediction",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Robust Quantum Reservoir Learning for Molecular Property Prediction",
+          "doi": "10.1021/acs.jcim.5c00958.s001",
+          "year": null
+        },
+        {
+          "title": "Quantum-Enhanced Drug Discovery Using HybridAI and Quantum Computing for Molecular Property Prediction and Virtual Screening",
+          "doi": "10.5220/0014531300005061",
+          "year": 2025
+        },
+        {
+          "title": "Robust Quantum Reservoir Learning for Molecular Property Prediction",
+          "doi": "10.1021/acs.jcim.5c00958",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "key": "schuld2019",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1103/PhysRevLett.122.040504",
+      "expected_title": "Quantum Machine Learning in Feature Hilbert Spaces",
+      "doi_resolves": true,
+      "crossref_title": "Quantum Machine Learning in Feature Hilbert Spaces",
+      "crossref_year": 2019,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "havlicek2019",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1038/s41586-019-0980-2",
+      "expected_title": "Supervised learning with quantum-enhanced feature spaces",
+      "doi_resolves": true,
+      "crossref_title": "Supervised learning with quantum-enhanced feature spaces",
+      "crossref_year": 2019,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "huang2021power",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1038/s41467-021-22539-9",
+      "expected_title": "Power of data in quantum machine learning",
+      "doi_resolves": true,
+      "crossref_title": "Power of data in quantum machine learning",
+      "crossref_year": 2021,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "thanasilp2024",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": null,
+      "expected_title": "Exponential concentration",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Exponential and Information Inequalities",
+          "doi": "10.1007/978-3-540-48503-2_2",
+          "year": null
+        },
+        {
+          "title": "Exact Bounds on Exponential Concentration for Block-Product Quantum Fidelity Kernels",
+          "doi": "10.21203/rs.3.rs-10726261/v1",
+          "year": 2026
+        },
+        {
+          "title": "Exponential concentration and untrainability in quantum kernel methods",
+          "doi": "10.21203/rs.3.rs-2296310/v1",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "key": "bowles2024",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": null,
+      "expected_title": "Better than classical",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "We Are Better Than Better Than This",
+          "doi": "10.1002/wilm.10377",
+          "year": 2014
+        },
+        {
+          "title": "Better In Than Out",
+          "doi": "10.5040/9781350905870",
+          "year": 2007
+        },
+        {
+          "title": "Are machine learning methods for supervised classification truly better learners than classical linear discriminant analysis?",
+          "doi": "10.2139/ssrn.5413494",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "key": "shervashidze2011",
+      "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+      "doi": null,
+      "expected_title": "Weisfeiler-Lehman Graph Kernels",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Glocalized Weisfeiler-Lehman Graph Kernels: Global-Local Feature Maps of Graphs",
+          "doi": "10.1109/icdm.2017.42",
+          "year": 2017
+        },
+        {
+          "title": "Graph Kernels Exploiting Weisfeiler-Lehman Graph Isomorphism Test Extensions",
+          "doi": "10.1007/978-3-319-12640-1_12",
+          "year": 2014
+        },
+        {
+          "title": "Learning subtree pattern importance for Weisfeiler-Lehman based graph kernels",
+          "doi": "10.1007/s10994-021-05991-y",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "key": "rogers2010",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1021/ci100050t",
+      "expected_title": "Extended-Connectivity Fingerprints",
+      "doi_resolves": true,
+      "crossref_title": "Extended-Connectivity Fingerprints",
+      "crossref_year": 2010,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "pedregosa2011",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": null,
+      "expected_title": "Scikit-learn: Machine Learning in Python",
+      "no_doi": true,
+      "crossref_candidates": [
+        {
+          "title": "Getting Started with Scikit\u2010learn for Machine Learning",
+          "doi": "10.1002/9781119557500.ch5",
+          "year": 2019
+        },
+        {
+          "title": "Introduction to Scikit-Learn",
+          "doi": "10.1007/978-1-4842-5373-1_1",
+          "year": 2019
+        },
+        {
+          "title": "Introduction to Machine Learning with Scikit-learn",
+          "doi": "10.1007/978-1-4842-7921-2_5",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "key": "hirschfeld2020",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1021/acs.jcim.0c00502",
+      "expected_title": "Uncertainty Quantification Using Neural Networks for",
+      "doi_resolves": true,
+      "crossref_title": "Uncertainty Quantification Using Neural Networks for\nMolecular Property Prediction",
+      "crossref_year": 2020,
+      "title_similarity": 0.776,
+      "title_ok": true
+    },
+    {
+      "key": "pernot2022",
+      "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+      "doi": "10.1063/5.0084302",
+      "expected_title": "The long road to calibrated prediction uncertainty in computational chemistry",
+      "doi_resolves": true,
+      "crossref_title": "The long road to calibrated prediction uncertainty in computational chemistry",
+      "crossref_year": 2022,
+      "title_similarity": 1.0,
+      "title_ok": true
+    },
+    {
+      "key": "karton2012c8h8",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1080/00268976.2012.698316",
+      "expected_title": "Explicitly correlated benchmark calculations on C",
+      "doi_resolves": true,
+      "crossref_title": "Explicitly correlated benchmark calculations on C<sub>8</sub>H<sub>8</sub> isomer energy separations: how accurate are DFT, double-hybrid, and composite <i>ab initio</i> procedures?",
+      "crossref_year": 2012,
+      "title_similarity": 0.426,
+      "title_ok": false
+    },
+    {
+      "key": "karton2012w1f12",
+      "status": "METADATA VERIFIED; claim NOT full-text verified",
+      "doi": "10.1063/1.3697678",
+      "expected_title": "Explicitly correlated W",
+      "doi_resolves": true,
+      "crossref_title": "Explicitly correlated W<i>n</i> theory: W1-F12 and W2-F12",
+      "crossref_year": 2012,
+      "title_similarity": 0.575,
+      "title_ok": false
+    }
+  ]
+}
