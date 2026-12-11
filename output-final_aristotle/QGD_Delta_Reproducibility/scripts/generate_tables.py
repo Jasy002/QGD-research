@@ -133,7 +133,7 @@ notes5 = (f"Setups A and B answer different questions and must not be pooled. No
           f"Mean graph coverage of setup B: {b1['mean_graph_coverage']:.3f} (1,000 shots) and {b10['mean_graph_coverage']:.3f} (10,000 shots); nominal 137/144 ≈ 0.951. "
           f"The historical conference-abstract draft's single unseeded setup-A value ({FA['historical_unseeded_single_draw']}) lies inside the setup-A range; it cannot be regenerated "
           "because the original sampler seed used Python's salted str hash. Source: results/finite_shot/finite_shot_setupA.json, finite_shot_setupB.json.")
-write(t5, "table5_finite_shot", "Table 5. Finite-shot results (two separate experimental setups).", notes5)
+write(t5, "table5_finite_shot", "Table 5. Finite-shot results (setups A and B; setup C in Table 5c).", notes5)
 
 # ---------------- Table 6
 rows = []

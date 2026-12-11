@@ -356,8 +356,9 @@ incorrect certificate: +65 certificates (95% CI [39, 92]; more certificates in 6
 p = 2.2 × 10⁻⁶, Holm-adjusted p = 4.39 × 10⁻⁶; historical Monte-Carlo Holm p = 0.0005). Graph coverage was 0.934 for B0
 and 0.961 for QGD-Δ. The number of TEST molecules still requiring a reference calculation fell from 2,256 to 2,155 of
 2,749 and the pair-residual MAE from 3.39 to 2.72 kcal/mol, while the median bound rose from 10.56 to 11.49 kcal/mol.
-This is an improvement of the original pipeline in the frozen evaluation, conditional on one training subsample and one
-split (Sections 5 and 7).
+The bound scales with the fitted per-pair scale σ_e, whereas the Δ-correction raises |d̂_e| by more, so certificates
+increase although the median bound also rises. This is an improvement of the original pipeline in the frozen
+evaluation, conditional on one training subsample and one split (Sections 5 and 7).
 
 ### 4.2 Matched mean-field result and quantum-attribution controls
 
@@ -438,6 +439,11 @@ the six ridge values at the selected bandwidth (diagnostic only, never used for 
 deviation from resampling the 143 calibration graphs (53.4) was at least as large as the across-draw standard deviation
 (40.3). The variability is therefore not explained by hyper-parameter selection alone, and the size of the calibration
 set contributes at least as much variance as the training draw.
+
+Combining the two stored variance sources as if independent (draw variability from the 20 draws; the
+calibration-resampling distribution from its stored moments), the approximate joint distribution of QGD-Δ − B0 is
+centred near zero with about half of its mass at or below zero under validation-loss selection. This is a sensitivity
+approximation, not a nested inference (limitation 12).
 
 ## 6. Finite-shot analysis
 
@@ -747,7 +753,7 @@ Caveats (disclosed): (i) the fingerprint kernel B4 under-covers on this split (g
 
 Source: results/stage2/stage2_supplementary.json (instability_Q), re-derived from analysis/STAGE2/results/s2_summary.json.
 
-**Table 5. Finite-shot results (two separate experimental setups).**
+**Table 5. Finite-shot results (setups A and B; setup C in Table 5c).**
 
 | Setup   | Protocol                                             |   Shots per time point |   Seeded realisations | Certificates mean ± SD   | Range   | Wrong certificates (pooled rate)   | Realisations below B0 (287)   |
 |:--------|:-----------------------------------------------------|-----------------------:|----------------------:|:-------------------------|:--------|:-----------------------------------|:------------------------------|

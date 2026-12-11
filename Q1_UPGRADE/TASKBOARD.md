@@ -47,7 +47,7 @@ Owner column is a placeholder until the authors assign people.
 | Q1-031 | Statistical line-by-line review | Q1-011 | Every p-value/CI/multiplicity claim audited | [x] 2026-12-11: all checked numbers match stored evidence; one internal inconsistency found (equivalence-margin wording, M-2) |
 | Q1-032 | Claim-evidence scan | Q1-022 | No claim above its `CLAIM_EVIDENCE_MATRIX.md` class | [ ] |
 | Q1-033 | Title clearance + similarity check | Q1-027 | Clear record committed | [ ] |
-| Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [ ] |
+| Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [~] 2026-12-11: fixed M-4 (median-bound explanation), R-2 (joint-sensitivity disclosure, qualitative), m-4 (Table 5 caption); R-1 positioning and full R-2 nested inference remain open (`results/Q1-030_031_RED_TEAM.md`) |
 
 ## Phase 4 - Submission
 

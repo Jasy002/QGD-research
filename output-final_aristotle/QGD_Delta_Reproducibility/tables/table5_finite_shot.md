@@ -1,4 +1,4 @@
-**Table 5. Finite-shot results (two separate experimental setups).**
+**Table 5. Finite-shot results (setups A and B; setup C in Table 5c).**
 
 | Setup   | Protocol                                             |   Shots per time point |   Seeded realisations | Certificates mean ± SD   | Range   | Wrong certificates (pooled rate)   | Realisations below B0 (287)   |
 |:--------|:-----------------------------------------------------|-----------------------:|----------------------:|:-------------------------|:--------|:-----------------------------------|:------------------------------|
