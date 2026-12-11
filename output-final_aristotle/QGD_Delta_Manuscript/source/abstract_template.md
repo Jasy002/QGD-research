@@ -10,11 +10,12 @@
 Word count: <!-- ABSTRACT_WORDS -->. If a venue imposes a shorter limit, shorten the method description first; do not
 remove the attribution, draw-dependence, finite-shot, reversal or baseline qualifications.
 
-**Structure check (brief §4).** Problem: first two sentences. Methodological approach: "In QGD-Δ … graph-calibrated
-bound." Dataset/evaluation scale: "On a held-out QM9 test split of 181 formula groups and 1,534 isomer pairs …".
-Primary result: 287 (2 incorrect) → 352 (0 incorrect), +65 [39, 92]. Matched-control result: mean-field 358, −6
-[−26, 14]. Statistical evidence: exact sign-flip Holm p = 4.39 × 10⁻⁶; p = 0.622; r = 0.85. Major qualifications:
-classical baselines, training-draw dependence, finite shots, B3LYP/TZP reversal. Conclusion: last sentence. Every
+**Structure check (brief §4).** Problem: first two sentences. Methodological approach: "QGD-Δ represents … calibrated
+bound." Dataset/evaluation scale: "On a held-out QM9 split (181 formula groups, 1,534 pairs …". Primary result: 287
+(2 incorrect) → 352 (0 incorrect), +65 [39, 92]. Matched-control result: mean-field 358, −6 [−26, 14]. Statistical
+evidence: exact sign-flip Holm p = 4.39 × 10⁻⁶; p = 0.622; r = 0.85. Major qualifications: classical baselines,
+training-draw dependence, coverage-gate invalidation of the decision-aligned comparison, finite shots, B3LYP/TZP
+reversal. Conclusion: last sentence. Every
 number is listed with its source in 04_FINAL_CLAIM_EVIDENCE_MAP.md (evidence registry).
 
 ## 2. Status of the submitted title and abstract

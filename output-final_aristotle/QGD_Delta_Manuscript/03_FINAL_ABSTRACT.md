@@ -6,37 +6,31 @@
 **Quantum Graph-Dynamics Δ-Learning for Certified Isomer Energy Ordering: A Matched-Control Empirical Evaluation**
 *(working title — see §2)*
 
-In hybrid quantum–classical screening, an expensive reference calculation is needed only for molecules whose energies
-could change a downstream decision. We study one such decision, the energy ordering of two isomers, and ask whether a
-quantum-derived molecular representation lets a fixed certification procedure settle more orderings without the
-reference calculation, and whether any gain can be attributed to its quantum interaction component. In QGD-Δ, each
-molecule is represented by measurement statistics of simulated interacting dynamics on its heavy-atom graph (one qubit
-per heavy atom); a kernel Δ-model trained on these per-molecule features predicts the GFN2-xTB error relative to an
-electronic G4(MP2) reference, and pair corrections are differences of per-molecule predictions. The predictions enter an
-unchanged split-conformal certification procedure (B0) that certifies a pair only when its corrected gap exceeds a
-graph-calibrated bound. On a held-out QM9 test split of 181 formula groups and 1,534 isomer pairs, with all quantum
-features computed by exact classical simulation and no quantum hardware, B0 certified 287 pairs (2 incorrect) and QGD-Δ
-352 (0 incorrect): +65 certificates (95% graph-cluster bootstrap CI [39, 92]; exact sign-flip test, Holm-adjusted
-p = 4.39 × 10⁻⁶). The gain was not attributable to the quantum component: a mean-field approximation of the same
-Hamiltonian certified 358 pairs (QGD-Δ − mean-field −6, 95% CI [−26, 14], p = 0.622), and the two models' per-molecule
-predictions correlated at r = 0.85. Classical learners certified more pairs (Weisfeiler–Lehman kernel 523, fingerprint
-kernel 505, gradient boosting 615); the fingerprint kernel under-covered on this split and gradient boosting used about
-4.3 times more training data. Over 20 repeated training draws QGD-Δ certified 257.5 ± 40.3 pairs under validation-loss
-model selection (above B0 in 5 of 20) and 382.9 ± 25.8 under a decision-aligned selection rule; that rule also raised
-the mean-field control to 377.9 ± 58.6 with mean graph coverage 0.922, below the 0.95 validity gate, so the
-decision-aligned comparison is not valid. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups
-studied, and with B3LYP/TZP as the low-cost level the gain over B0 reversed (−24). QGD-Δ improved the original
-certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution,
-and classical baselines certified more pairs on this task.
+In hybrid quantum–classical screening, a reference calculation is needed only when a molecule's energy could change a
+downstream decision. We study two-isomer ordering and ask whether a quantum-derived representation lets a fixed
+certification procedure settle more orderings, and whether any gain is attributable to its quantum interaction
+component. QGD-Δ represents each molecule by statistics of simulated interacting dynamics on its heavy-atom graph; a
+kernel Δ-model predicts the GFN2-xTB error relative to G4(MP2); pair corrections enter an unchanged split-conformal
+certification procedure (B0) certifying a pair only when its corrected gap exceeds a calibrated bound. On a held-out
+QM9 split (181 formula groups, 1,534 pairs; classically simulated, no quantum hardware), B0 certified 287 pairs (2
+incorrect) and QGD-Δ 352 (0 incorrect): +65 (95% graph-cluster CI [39, 92]; exact sign-flip Holm p = 4.39 × 10⁻⁶).
+The gain was not attributable to the quantum component: mean-field certified 358 (QGD-Δ − MF = −6 [−26, 14],
+p = 0.622; r = 0.85), and classical learners certified more (WL 523, fingerprint 505, gradient boosting 615 (4.3× more
+data); fingerprint kernel under-covered). Across 20 draws QGD-Δ certified 257.5 ± 40.3 under validation-loss
+selection (5/20 above B0) and 382.9 ± 25.8 under decision-aligned selection, which raised mean-field to 377.9 ± 58.6
+at coverage 0.922 (< 0.95 gate), invalidating it. At 1,000 shots it fell below B0 in all three finite-shot setups; at
+B3LYP/TZP it reversed (−24). QGD-Δ improved the pipeline in one frozen evaluation, but shows no quantum-specific
+contribution; classical baselines certified more pairs.
 
-Word count: 375. If a venue imposes a shorter limit, shorten the method description first; do not
+Word count: 247. If a venue imposes a shorter limit, shorten the method description first; do not
 remove the attribution, draw-dependence, finite-shot, reversal or baseline qualifications.
 
-**Structure check (brief §4).** Problem: first two sentences. Methodological approach: "In QGD-Δ … graph-calibrated
-bound." Dataset/evaluation scale: "On a held-out QM9 test split of 181 formula groups and 1,534 isomer pairs …".
-Primary result: 287 (2 incorrect) → 352 (0 incorrect), +65 [39, 92]. Matched-control result: mean-field 358, −6
-[−26, 14]. Statistical evidence: exact sign-flip Holm p = 4.39 × 10⁻⁶; p = 0.622; r = 0.85. Major qualifications:
-classical baselines, training-draw dependence, finite shots, B3LYP/TZP reversal. Conclusion: last sentence. Every
+**Structure check (brief §4).** Problem: first two sentences. Methodological approach: "QGD-Δ represents … calibrated
+bound." Dataset/evaluation scale: "On a held-out QM9 split (181 formula groups, 1,534 pairs …". Primary result: 287
+(2 incorrect) → 352 (0 incorrect), +65 [39, 92]. Matched-control result: mean-field 358, −6 [−26, 14]. Statistical
+evidence: exact sign-flip Holm p = 4.39 × 10⁻⁶; p = 0.622; r = 0.85. Major qualifications: classical baselines,
+training-draw dependence, coverage-gate invalidation of the decision-aligned comparison, finite shots, B3LYP/TZP
+reversal. Conclusion: last sentence. Every
 number is listed with its source in 04_FINAL_CLAIM_EVIDENCE_MAP.md (evidence registry).
 
 ## 2. Status of the submitted title and abstract

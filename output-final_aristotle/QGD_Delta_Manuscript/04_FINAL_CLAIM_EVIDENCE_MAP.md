@@ -256,7 +256,7 @@ Every occurrence of advantage, superior, better, proves, demonstrates, novel, ro
 
 | Term | Verdict | Justification | Sentence (truncated) |
 |---|---|---|---|
-| quantum-specific | qualified | negated or qualified in the same sentence | QGD-Δ improved the original certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution, and classical baselines certified more pairs on this task. |
+| quantum-specific | qualified | negated or qualified in the same sentence | QGD-Δ improved the pipeline in one frozen evaluation, but shows no quantum-specific contribution; classical baselines certified more pairs. |
 | quantum-specific | reviewed | limitation/heading: 'No quantum-specific attribution' | Its contributions are: 1. a decision-level evaluation of a quantum-derived graph-dynamics representation inside an unchanged split-conformal certification procedure for isomer energy ordering, with correctness defined re |
 | advantage | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |
 | superiority | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |

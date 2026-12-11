@@ -30,7 +30,7 @@ Owner column is a placeholder until the authors assign people.
 |---|---|---|---|---|
 | Q1-020 | Consolidate variants into one manuscript | Q1-002 | One canonical `.md` + `.docx`; others superseded | [~] 2026-12-11: canonical declared (`MANUSCRIPTS.md`); coverage analysis shows merged DOCX drafts cover only ~24% of A - true merge is editorial work (`results/Q1-020_MANUSCRIPT_CONSOLIDATION.md`) |
 | Q1-021 | Fix 5 quality-review issues (abstract, table refs, CI, numbering, baseline caveats) | Q1-020 | Each fix traceable in the changelog | [x] 2026-12-11: 2 issues fixed in template + rebuild, 3 verified already resolved; audit 73/73 (`results/Q1-021_MANUSCRIPT_FIXES.md`) |
-| Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [ ] |
+| Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [x] 2026-12-11: abstract rewritten to 247 words (QMI limit 250) with all required elements verified; intro rewrite remains part of Q1-020 editorial work (`results/Q1-022_ABSTRACT.md`) |
 | Q1-023 | Reference repair (recency, DOI format, missing DOIs) | - | >50% 2021-2026; all DOIs in `https://doi.org/` form | [~] 2026-12-11: DOI format fixed 23/23 (`.md` + `.docx`); recency 12/30 and 7 missing DOIs need author decisions (`results/Q1-023_REFERENCE_REPAIR.md`) |
 | Q1-024 | Verify 11 metadata-only references + Holm (1979) | - | 30/30 metadata-verified; 1 unverifiable item resolved or justified | [ ] |
 | Q1-025 | Resolve 9 uncited reference entries | - | Every entry cited or removed | [ ] |

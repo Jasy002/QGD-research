@@ -373,7 +373,7 @@
    "term": "quantum-specific",
    "verdict": "qualified",
    "justification": "negated or qualified in the same sentence",
-   "sentence": "QGD-Δ improved the original certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution, and classical baselines certified more pairs on this task."
+   "sentence": "QGD-Δ improved the pipeline in one frozen evaluation, but shows no quantum-specific contribution; classical baselines certified more pairs."
   },
   {
    "term": "quantum-specific",
