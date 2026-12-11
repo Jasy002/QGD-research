@@ -1,0 +1,4 @@
+# Preserve file bytes exactly: no end-of-line conversion on checkout or commit.
+# The reproducibility package verifies SHA-256 checksums of data and result files,
+# so any CRLF/LF conversion would break its data manifest on a fresh clone.
+* -text
