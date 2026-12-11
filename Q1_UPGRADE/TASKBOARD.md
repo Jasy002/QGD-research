@@ -19,7 +19,7 @@ Owner column is a placeholder until the authors assign people.
 | Q1-011 | Nested draw x split sensitivity for Q1-B0 = +65 | Q1-010 | p-value and CI reported under joint resampling; calibration-bootstrap reconciled | [~] 2026-12-11: exact p reconfirmed; both resplits reconciled; joint interval approximated (`results/Q1-011_JOINT_SENSITIVITY.md`) |
 | Q1-012 | Mean-field equivalence framing | - | Either a pre-specified margin + equivalence test, or the final "no discernible difference" wording is locked | [~] 2026-12-11: memo committed (`results/Q1-012_EQUIVALENCE_MEMO.md`); author decision required, non-equivalence wording recommended |
 | Q1-013 | Coverage audit (B4 0.906; PD-CV MF 0.9218) | - | Sensitivity table quantifying each effect | [x] 2026-12-11: 6/6 graph coverages reproduced exactly; both effects quantified (`results/Q1-013_COVERAGE_AUDIT.md`) |
-| Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [ ] |
+| Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [x] 2026-12-12: B3 at 8,000 molecules = 501 (0 wrong, coverage 0.956) vs 615 at 34,610; B0 re-derived = 287 validates the path (`results/Q1-014_B3_DATA_MATCHED.md`) |
 | Q1-015 | Self-contained reproduction package | Q1-010 | Clean-checkout run reproduces the headline numbers (352/287/+65/p-values) | [~] 2026-12-11: .gitattributes byte fix + missing preds caches tracked; manifest 23/26 in fresh clone; 3 files >100 MiB still missing (`results/Q1-015_SELF_CONTAINED_PACKAGE.md`) |
 | Q1-016 | Zenodo DOI + data-availability statement | Q1-015 | DOI registered and cited in the manuscript | [ ] |
 | Q1-017 | Independent re-execution log of the full pipeline | data access | Every step runs from raw data; log committed | [ ] |
@@ -53,7 +53,7 @@ Owner column is a placeholder until the authors assign people.
 
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
-| Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [~] 2026-12-12: cover letter drafted with author placeholders (`results/Q1-040_COVER_LETTER_DRAFT.md`); highlights and graphical abstract remain |
+| Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [x] 2026-12-12: cover letter drafted with author placeholders; highlights drafted; graphical abstract specified (`results/Q1-040_COVER_LETTER_DRAFT.md`, `results/Q1-040_HIGHLIGHTS_AND_GRAPHICAL_ABSTRACT.md`) |
 | Q1-041 | Venue submission checklist | Q1-003 | All boxes pass | [ ] |
 | Q1-042 | Submit | Q1-040..41 | Submission confirmation archived | [ ] |
 

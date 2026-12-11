@@ -1,0 +1,23 @@
+{
+  "B0_check": {
+    "n_cert": 287,
+    "n_wrong": 2,
+    "graph_coverage": 0.9337016574585635,
+    "n_graphs": 181
+  },
+  "B3_sub8k": {
+    "n_cert": 501,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "n_graphs": 181
+  },
+  "elapsed_s": 933.0,
+  "n_train": 8000,
+  "comparisons": {
+    "B0_stored": 287,
+    "Q1_stored": 352,
+    "B3_full_34610_stored": 615,
+    "MF_stored": 358,
+    "WL_stored": 523
+  }
+}
