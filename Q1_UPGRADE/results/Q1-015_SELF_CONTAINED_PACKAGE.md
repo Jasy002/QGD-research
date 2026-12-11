@@ -47,3 +47,26 @@ documented target.
 The package is materially closer to self-contained, and the byte-integrity problem is fixed at the repository
 level. It is not yet runnable end-to-end from a fresh clone: one decision is needed - LFS, release assets, or
 regeneration for the three large files.
+
+## Update 2026-12-12 - clean-checkout reproduction run
+
+A fresh clone at HEAD (`f44de8b`) was made, the locally available `analysis/QML/data/features_ideal.npz` was
+copied in (it cannot be pushed: > 100 MiB), and the package's own commands were run:
+
+| Command | Result |
+|---|---|
+| `make_data_manifest.py --verify` | **24 OK, 2 MISSING** (only the Stage-2 caches `features_s2.npz`, `exactP_edge.npy`) |
+| `reproduce_main_result.py` | **193 / 193 checks ALL PASS**; B0 (287, 2), Q1 (352, 0), B5MF (358, 0), B5WL (523, 0), B4 (505, 1), B3 (615, 0); Q1−B0 diff 65, CI [39, 92], exact p 2.1954587318174498e-06, Holm 4.3909174636348996e-06 |
+| `pytest tests` | **40 passed, 2 failed** (see below) |
+
+The headline numbers reproduce exactly from a clean checkout. Environment caveat: Python 3.15 with newer
+package versions than the pins (see above).
+
+### The two pytest failures
+
+1. `test_data_checksums` - expected in this clone: it fails only because the two Stage-2 cache files are not
+   in the repository (same > 100 MiB limit).
+2. `test_main_results_all_checks_pass` - **a genuine package defect**: the test asserts
+   `M["n_checks"] >= 200`, but the committed `main_results.json` has exactly **193** checks (all passing).
+   The threshold and the artifact disagree, independent of the clone. Decision needed: either the test is
+   stale or checks were lost from the pipeline - it must not be silently loosened.
