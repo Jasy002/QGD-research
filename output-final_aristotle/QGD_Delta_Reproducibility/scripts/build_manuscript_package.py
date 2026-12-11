@@ -269,7 +269,7 @@ def build_reference_audit(refs, order, cites):
              "|---|---|---|---|---|---|---|---|"]
     for i, k in enumerate(order):
         r = refs[k]
-        ids = "; ".join(x for x in ((f"doi:{r['doi']}" if r.get("doi") else ""), (f"arXiv:{r['arxiv']}" if r.get("arxiv") else "")) if x) or "—"
+        ids = "; ".join(x for x in ((f"https://doi.org/{r['doi']}" if r.get("doi") else ""), (f"arXiv:{r['arxiv']}" if r.get("arxiv") else "")) if x) or "—"
         ft = r.get("fulltext_source") or "—"
         lines.append(f"| {i + 1} | `{k}` | {bfd.reference_entry(r)} | {r['status']} | {ids} | {ft} | {r.get('claim', '').strip()} | "
                      f"{'; '.join(cites.get(k, []))} |")

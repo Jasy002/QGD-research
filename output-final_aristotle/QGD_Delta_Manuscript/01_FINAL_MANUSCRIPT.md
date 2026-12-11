@@ -638,35 +638,35 @@ complete analysis code are in the reproducibility package. A software licence ha
 
 ## 13. References
 
-1. Bannwarth C., Ehlert S., Grimme S. GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions. *Journal of Chemical Theory and Computation* **15**, 1652–1671 (2019). doi:10.1021/acs.jctc.8b01176.
-2. Vovk V., Gammerman A., Shafer G. Algorithmic Learning in a Random World. *Springer* (2005). doi:10.1007/b106715.
-3. Papadopoulos H., Proedrou K., Vovk V., Gammerman A. Inductive Confidence Machines for Regression. *Lecture Notes in Computer Science*, 345–356 (2002). doi:10.1007/3-540-36755-1_29.
-4. Lei J., G’Sell M., Rinaldo A., Tibshirani R., Wasserman L. Distribution-Free Predictive Inference for Regression. *Journal of the American Statistical Association* **113**, 1094–1111 (2018). doi:10.1080/01621459.2017.1307116. arXiv:1604.04173.
-5. Angelopoulos A., Bates S. Conformal Prediction: A Gentle Introduction. *Foundations and Trends® in Machine Learning* **16**, 494–591 (2023). doi:10.1561/2200000101. arXiv:2107.07511.
-6. Ramakrishnan R., Dral P., Rupp M., von Lilienfeld O. Big Data Meets Quantum Chemistry Approximations: The Δ-Machine Learning Approach. *Journal of Chemical Theory and Computation* **11**, 2087–2096 (2015). doi:10.1021/acs.jctc.5b00099. arXiv:1503.04987.
-7. Henry L., Thabet S., Dalyac C., Henriet L. Quantum evolution kernel: Machine learning on graphs with programmable arrays of qubits. *Physical Review A* **104**, 032416 (2021). doi:10.1103/PhysRevA.104.032416. arXiv:2107.03247.
-8. Albrecht B., Dalyac C., Leclerc L., Ortiz-Gutiérrez L., Thabet S., D'Arcangelo M. et al. Quantum feature maps for graph machine learning on a neutral atom quantum processor. *Physical Review A* **107**, 042615 (2023). doi:10.1103/PhysRevA.107.042615. arXiv:2211.16337.
-9. Huang H., Broughton M., Mohseni M., Babbush R., Boixo S., Neven H. et al. Power of data in quantum machine learning. *Nature Communications* **12**, 2631 (2021). doi:10.1038/s41467-021-22539-9. arXiv:2011.01938.
+1. Bannwarth C., Ehlert S., Grimme S. GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions. *Journal of Chemical Theory and Computation* **15**, 1652–1671 (2019). https://doi.org/10.1021/acs.jctc.8b01176.
+2. Vovk V., Gammerman A., Shafer G. Algorithmic Learning in a Random World. *Springer* (2005). https://doi.org/10.1007/b106715.
+3. Papadopoulos H., Proedrou K., Vovk V., Gammerman A. Inductive Confidence Machines for Regression. *Lecture Notes in Computer Science*, 345–356 (2002). https://doi.org/10.1007/3-540-36755-1_29.
+4. Lei J., G’Sell M., Rinaldo A., Tibshirani R., Wasserman L. Distribution-Free Predictive Inference for Regression. *Journal of the American Statistical Association* **113**, 1094–1111 (2018). https://doi.org/10.1080/01621459.2017.1307116. arXiv:1604.04173.
+5. Angelopoulos A., Bates S. Conformal Prediction: A Gentle Introduction. *Foundations and Trends® in Machine Learning* **16**, 494–591 (2023). https://doi.org/10.1561/2200000101. arXiv:2107.07511.
+6. Ramakrishnan R., Dral P., Rupp M., von Lilienfeld O. Big Data Meets Quantum Chemistry Approximations: The Δ-Machine Learning Approach. *Journal of Chemical Theory and Computation* **11**, 2087–2096 (2015). https://doi.org/10.1021/acs.jctc.5b00099. arXiv:1503.04987.
+7. Henry L., Thabet S., Dalyac C., Henriet L. Quantum evolution kernel: Machine learning on graphs with programmable arrays of qubits. *Physical Review A* **104**, 032416 (2021). https://doi.org/10.1103/PhysRevA.104.032416. arXiv:2107.03247.
+8. Albrecht B., Dalyac C., Leclerc L., Ortiz-Gutiérrez L., Thabet S., D'Arcangelo M. et al. Quantum feature maps for graph machine learning on a neutral atom quantum processor. *Physical Review A* **107**, 042615 (2023). https://doi.org/10.1103/PhysRevA.107.042615. arXiv:2211.16337.
+9. Huang H., Broughton M., Mohseni M., Babbush R., Boixo S., Neven H. et al. Power of data in quantum machine learning. *Nature Communications* **12**, 2631 (2021). https://doi.org/10.1038/s41467-021-22539-9. arXiv:2011.01938.
 10. Thanasilp S., Wang S., Cerezo M., Holmes Z. Exponential concentration in quantum kernel methods. Preprint (2022). arXiv:2208.11060.
 11. Bowles J., Ahmed S., Schuld M. Better than classical? The subtle art of benchmarking quantum machine learning models. Preprint (2024). arXiv:2403.07059.
-12. Ramakrishnan R., Dral P., Rupp M., von Lilienfeld O. Quantum chemistry structures and properties of 134 kilo molecules. *Scientific Data* **1**, 140022 (2014). doi:10.1038/sdata.2014.22.
-13. Narayanan B., Redfern P., Assary R., Curtiss L. Accurate quantum chemical energies for 133 000 organic molecules. *Chemical Science* **10**, 7449–7455 (2019). doi:10.1039/c9sc02834j.
-14. Curtiss L., Redfern P., Raghavachari K. Gaussian-4 theory using reduced order perturbation theory. *The Journal of Chemical Physics* **127**, 124105 (2007). doi:10.1063/1.2770701.
-15. Nandi S., Vegge T., Bhowmik A. MultiXC-QM9: Large dataset of molecular and reaction energies from multi-level quantum chemical methods. *Scientific Data* **10**, 783 (2023). doi:10.1038/s41597-023-02690-2.
-16. Hirschfeld L., Swanson K., Yang K., Barzilay R., Coley C. Uncertainty Quantification Using Neural Networks for Molecular Property Prediction. *Journal of Chemical Information and Modeling* **60**, 3770–3780 (2020). doi:10.1021/acs.jcim.0c00502. arXiv:2005.10036.
-17. Pernot P. The long road to calibrated prediction uncertainty in computational chemistry. *The Journal of Chemical Physics* **156**, 114109 (2022). doi:10.1063/5.0084302. arXiv:2201.01511.
-18. Dunn R., Wasserman L., Ramdas A. Distribution-Free Prediction Sets for Two-Layer Hierarchical Models. *Journal of the American Statistical Association* **118**, 2491–2502 (2022). doi:10.1080/01621459.2022.2060112.
+12. Ramakrishnan R., Dral P., Rupp M., von Lilienfeld O. Quantum chemistry structures and properties of 134 kilo molecules. *Scientific Data* **1**, 140022 (2014). https://doi.org/10.1038/sdata.2014.22.
+13. Narayanan B., Redfern P., Assary R., Curtiss L. Accurate quantum chemical energies for 133 000 organic molecules. *Chemical Science* **10**, 7449–7455 (2019). https://doi.org/10.1039/c9sc02834j.
+14. Curtiss L., Redfern P., Raghavachari K. Gaussian-4 theory using reduced order perturbation theory. *The Journal of Chemical Physics* **127**, 124105 (2007). https://doi.org/10.1063/1.2770701.
+15. Nandi S., Vegge T., Bhowmik A. MultiXC-QM9: Large dataset of molecular and reaction energies from multi-level quantum chemical methods. *Scientific Data* **10**, 783 (2023). https://doi.org/10.1038/s41597-023-02690-2.
+16. Hirschfeld L., Swanson K., Yang K., Barzilay R., Coley C. Uncertainty Quantification Using Neural Networks for Molecular Property Prediction. *Journal of Chemical Information and Modeling* **60**, 3770–3780 (2020). https://doi.org/10.1021/acs.jcim.0c00502. arXiv:2005.10036.
+17. Pernot P. The long road to calibrated prediction uncertainty in computational chemistry. *The Journal of Chemical Physics* **156**, 114109 (2022). https://doi.org/10.1063/5.0084302. arXiv:2201.01511.
+18. Dunn R., Wasserman L., Ramdas A. Distribution-Free Prediction Sets for Two-Layer Hierarchical Models. *Journal of the American Statistical Association* **118**, 2491–2502 (2022). https://doi.org/10.1080/01621459.2022.2060112.
 19. Djellabi M., Hecker M., Acheche S. Attributed-graphs kernel implementation using local detuning of neutral-atoms Rydberg Hamiltonian. Preprint (2025). arXiv:2509.09421.
 20. Beaulieu D., Kornjaca M., Krunic Z., Stivaktakis M., Ehmer T., Wang S. et al. Robust Quantum Reservoir Computing for Molecular Property Prediction. Preprint (2024). arXiv:2412.06758.
-21. Schuld M., Killoran N. Quantum Machine Learning in Feature Hilbert Spaces. *Physical Review Letters* **122**, 040504 (2019). doi:10.1103/PhysRevLett.122.040504. arXiv:1803.07128.
-22. Havlíček V., Córcoles A., Temme K., Harrow A., Kandala A., Chow J. et al. Supervised learning with quantum-enhanced feature spaces. *Nature* **567**, 209–212 (2019). doi:10.1038/s41586-019-0980-2. arXiv:1804.11326.
-23. Kautish A., Sivakumar A., Prasad V. Quantum kernel-based delta (Δ)-learning for correcting a semiempirical method in the prediction of reaction barrier heights. *The Journal of Chemical Physics* **165**, 034110 (2026). doi:10.1063/5.0336022.
-24. Karton A., Martin J. Explicitly correlated benchmark calculations on C8H8 isomer energy separations: how accurate are DFT, double-hybrid, and composite ab initio procedures? *Molecular Physics* **110**, 2477–2491 (2012). doi:10.1080/00268976.2012.698316.
-25. Karton A., Martin J. Explicitly correlated Wn theory: W1-F12 and W2-F12. *The Journal of Chemical Physics* **136**, 124114 (2012). doi:10.1063/1.3697678.
+21. Schuld M., Killoran N. Quantum Machine Learning in Feature Hilbert Spaces. *Physical Review Letters* **122**, 040504 (2019). https://doi.org/10.1103/PhysRevLett.122.040504. arXiv:1803.07128.
+22. Havlíček V., Córcoles A., Temme K., Harrow A., Kandala A., Chow J. et al. Supervised learning with quantum-enhanced feature spaces. *Nature* **567**, 209–212 (2019). https://doi.org/10.1038/s41586-019-0980-2. arXiv:1804.11326.
+23. Kautish A., Sivakumar A., Prasad V. Quantum kernel-based delta (Δ)-learning for correcting a semiempirical method in the prediction of reaction barrier heights. *The Journal of Chemical Physics* **165**, 034110 (2026). https://doi.org/10.1063/5.0336022.
+24. Karton A., Martin J. Explicitly correlated benchmark calculations on C8H8 isomer energy separations: how accurate are DFT, double-hybrid, and composite ab initio procedures? *Molecular Physics* **110**, 2477–2491 (2012). https://doi.org/10.1080/00268976.2012.698316.
+25. Karton A., Martin J. Explicitly correlated Wn theory: W1-F12 and W2-F12. *The Journal of Chemical Physics* **136**, 124114 (2012). https://doi.org/10.1063/1.3697678.
 26. Shervashidze N., Schweitzer P., van Leeuwen E., Mehlhorn K., Borgwardt K. Weisfeiler-Lehman Graph Kernels. *Journal of Machine Learning Research* **12**, 2539–2561 (2011).
-27. Rogers D., Hahn M. Extended-Connectivity Fingerprints. *Journal of Chemical Information and Modeling* **50**, 742–754 (2010). doi:10.1021/ci100050t.
+27. Rogers D., Hahn M. Extended-Connectivity Fingerprints. *Journal of Chemical Information and Modeling* **50**, 742–754 (2010). https://doi.org/10.1021/ci100050t.
 28. Pedregosa F., Varoquaux G., Gramfort A., Michel V., Thirion B., Grisel O. et al. Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research* **12**, 2825–2830 (2011). arXiv:1201.0490.
-29. Clopper C., Pearson E. The use of confidence or fiducial limits illustrated in the case of the binomial. *Biometrika* **26**, 404–413 (1934). doi:10.1093/biomet/26.4.404.
+29. Clopper C., Pearson E. The use of confidence or fiducial limits illustrated in the case of the binomial. *Biometrika* **26**, 404–413 (1934). https://doi.org/10.1093/biomet/26.4.404.
 30. Holm S. A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics* **6**, 65–70 (1979). [Bibliographic details not registry-verifiable (no DOI); to be checked by the authors.]
 
 *The verification level of each reference (full text of an openly available version, metadata only, or not

@@ -86,7 +86,7 @@ def reference_entry(r):
     else:
         s += f" Preprint ({m.get('year')})."
     if r.get("doi"):
-        s += f" doi:{r['doi']}."
+        s += f" https://doi.org/{r['doi']}."
     if r.get("arxiv"):
         s += f" arXiv:{r['arxiv']}."
     if r["status"].startswith("NOT VERIFIED"):
