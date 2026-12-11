@@ -28,7 +28,7 @@ Owner column is a placeholder until the authors assign people.
 
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
-| Q1-020 | Consolidate variants into one manuscript | Q1-002 | One canonical `.md` + `.docx`; others superseded | [ ] |
+| Q1-020 | Consolidate variants into one manuscript | Q1-002 | One canonical `.md` + `.docx`; others superseded | [~] 2026-12-11: canonical declared (`MANUSCRIPTS.md`); coverage analysis shows merged DOCX drafts cover only ~24% of A - true merge is editorial work (`results/Q1-020_MANUSCRIPT_CONSOLIDATION.md`) |
 | Q1-021 | Fix 5 quality-review issues (abstract, table refs, CI, numbering, baseline caveats) | Q1-020 | Each fix traceable in the changelog | [ ] |
 | Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [ ] |
 | Q1-023 | Reference repair (recency, DOI format, missing DOIs) | - | >50% 2021-2026; all DOIs in `https://doi.org/` form | [ ] |

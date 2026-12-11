@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "A_original": 184,
+    "A_updated_2026-11-12": 186,
+    "B_QGD_Delta_Final": 141,
+    "CONS_review_draft": 152,
+    "CORR_review_draft": 153,
+    "CAND_final_candidate": 162,
+    "MD_01_FINAL": 514
+  },
+  "coverage_matrix": {
+    "A_original": {
+      "A_original": 1.0,
+      "A_updated_2026-11-12": 0.989,
+      "B_QGD_Delta_Final": 0.179,
+      "CONS_review_draft": 0.245,
+      "CORR_review_draft": 0.245,
+      "CAND_final_candidate": 0.217,
+      "MD_01_FINAL": 0.125
+    },
+    "A_updated_2026-11-12": {
+      "A_original": 0.978,
+      "A_updated_2026-11-12": 1.0,
+      "B_QGD_Delta_Final": 0.177,
+      "CONS_review_draft": 0.237,
+      "CORR_review_draft": 0.237,
+      "CAND_final_candidate": 0.21,
+      "MD_01_FINAL": 0.129
+    },
+    "B_QGD_Delta_Final": {
+      "A_original": 0.234,
+      "A_updated_2026-11-12": 0.234,
+      "B_QGD_Delta_Final": 1.0,
+      "CONS_review_draft": 0.809,
+      "CORR_review_draft": 0.78,
+      "CAND_final_candidate": 0.603,
+      "MD_01_FINAL": 0.085
+    },
+    "CONS_review_draft": {
+      "A_original": 0.296,
+      "A_updated_2026-11-12": 0.289,
+      "B_QGD_Delta_Final": 0.75,
+      "CONS_review_draft": 1.0,
+      "CORR_review_draft": 0.974,
+      "CAND_final_candidate": 0.776,
+      "MD_01_FINAL": 0.039
+    },
+    "CORR_review_draft": {
+      "A_original": 0.294,
+      "A_updated_2026-11-12": 0.288,
+      "B_QGD_Delta_Final": 0.719,
+      "CONS_review_draft": 0.967,
+      "CORR_review_draft": 1.0,
+      "CAND_final_candidate": 0.804,
+      "MD_01_FINAL": 0.039
+    },
+    "CAND_final_candidate": {
+      "A_original": 0.247,
+      "A_updated_2026-11-12": 0.241,
+      "B_QGD_Delta_Final": 0.525,
+      "CONS_review_draft": 0.728,
+      "CORR_review_draft": 0.759,
+      "CAND_final_candidate": 1.0,
+      "MD_01_FINAL": 0.031
+    },
+    "MD_01_FINAL": {
+      "A_original": 0.045,
+      "A_updated_2026-11-12": 0.047,
+      "B_QGD_Delta_Final": 0.023,
+      "CONS_review_draft": 0.012,
+      "CORR_review_draft": 0.012,
+      "CAND_final_candidate": 0.01,
+      "MD_01_FINAL": 1.0
+    }
+  },
+  "missing_from_merged": {
+    "A_only": 122,
+    "B_only": 10
+  }
+}
