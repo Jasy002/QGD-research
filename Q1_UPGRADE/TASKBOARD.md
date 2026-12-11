@@ -22,7 +22,7 @@ Owner column is a placeholder until the authors assign people.
 | Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [x] 2026-12-12: B3 at 8,000 molecules = 501 (0 wrong, coverage 0.956) vs 615 at 34,610; B0 re-derived = 287 validates the path (`results/Q1-014_B3_DATA_MATCHED.md`) |
 | Q1-015 | Self-contained reproduction package | Q1-010 | Clean-checkout run reproduces the headline numbers (352/287/+65/p-values) | [~] 2026-12-12: clean checkout at HEAD reproduces 193/193 checks and the exact headline numbers (features_ideal supplied locally); 2 pytest failures documented, 1 is a genuine test/artifact mismatch (`results/Q1-015_SELF_CONTAINED_PACKAGE.md`) |
 | Q1-016 | Zenodo DOI + data-availability statement | Q1-015 | DOI registered and cited in the manuscript | [ ] |
-| Q1-017 | Independent re-execution log of the full pipeline | data access | Every step runs from raw data; log committed | [ ] |
+| Q1-017 | Independent re-execution log of the full pipeline | data access | Every step runs from raw data; log committed | [~] 2026-12-12: launched in the background in a clean clone with the exact pinned environment (Python 3.11.9, numpy 2.4.6, scipy 1.17.1, pandas 3.0.6, sklearn 1.9.1, rdkit 2026.03.6); adapted runner `Q1_UPGRADE/scripts/run_pipeline_q1_017.sh` (only change: cd into `output-final_aristotle/analysis/QML`); result to be recorded when it finishes |
 
 ## Phase 2 - Manuscript
 
