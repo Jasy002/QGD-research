@@ -1,0 +1,221 @@
+{
+  "main_results_file": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\QGD_Delta_Reproducibility\\results\\main_results\\main_results.json",
+  "rows": [
+    {
+      "file": "a2_cert_B0.npz",
+      "model": "B0",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 287,
+      "cert_recomputed": 287,
+      "cert_mismatches": 0,
+      "wrong_stored": 2,
+      "wrong_recomputed": 2,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9921773142112125,
+      "cov_recomputed_mean": 0.9921773142112125,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 287,
+        "n_wrong": 2
+      }
+    },
+    {
+      "file": "a2_cert_B3.npz",
+      "model": "B3",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 615,
+      "cert_recomputed": 615,
+      "cert_mismatches": 0,
+      "wrong_stored": 0,
+      "wrong_recomputed": 0,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9941329856584094,
+      "cov_recomputed_mean": 0.9941329856584094,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 615,
+        "n_wrong": 0
+      }
+    },
+    {
+      "file": "a2_cert_B4.npz",
+      "model": "B4",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 505,
+      "cert_recomputed": 505,
+      "cert_mismatches": 0,
+      "wrong_stored": 1,
+      "wrong_recomputed": 1,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9869621903520208,
+      "cov_recomputed_mean": 0.9869621903520208,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 505,
+        "n_wrong": 1
+      }
+    },
+    {
+      "file": "a2_cert_B5MF.npz",
+      "model": "B5MF",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 358,
+      "cert_recomputed": 358,
+      "cert_mismatches": 0,
+      "wrong_stored": 0,
+      "wrong_recomputed": 0,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9908735332464146,
+      "cov_recomputed_mean": 0.9908735332464146,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 358,
+        "n_wrong": 0
+      }
+    },
+    {
+      "file": "a2_cert_B5WL.npz",
+      "model": "B5WL",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 523,
+      "cert_recomputed": 523,
+      "cert_mismatches": 0,
+      "wrong_stored": 0,
+      "wrong_recomputed": 0,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9947848761408083,
+      "cov_recomputed_mean": 0.9947848761408083,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 523,
+        "n_wrong": 0
+      }
+    },
+    {
+      "file": "a2_cert_CTRL_randfeat.npz",
+      "model": "CTRL_randfeat",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 208,
+      "cert_recomputed": 208,
+      "cert_mismatches": 0,
+      "wrong_stored": 2,
+      "wrong_recomputed": 2,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9934810951760105,
+      "cov_recomputed_mean": 0.9934810951760105,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 208,
+        "n_wrong": 2
+      }
+    },
+    {
+      "file": "a2_cert_CTRL_shuffled.npz",
+      "model": "CTRL_shuffled",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 200,
+      "cert_recomputed": 200,
+      "cert_mismatches": 0,
+      "wrong_stored": 3,
+      "wrong_recomputed": 3,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9928292046936115,
+      "cov_recomputed_mean": 0.9928292046936115,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 200,
+        "n_wrong": 3
+      }
+    },
+    {
+      "file": "a2_cert_Q1.npz",
+      "model": "Q1",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 352,
+      "cert_recomputed": 352,
+      "cert_mismatches": 0,
+      "wrong_stored": 0,
+      "wrong_recomputed": 0,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9934810951760105,
+      "cov_recomputed_mean": 0.9934810951760105,
+      "cov_mismatches": 0,
+      "reported": {
+        "n_cert": 352,
+        "n_wrong": 0
+      }
+    },
+    {
+      "file": "a2_cert_Q1_analog.npz",
+      "model": "Q1_analog",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 307,
+      "cert_recomputed": 307,
+      "cert_mismatches": 0,
+      "wrong_stored": 0,
+      "wrong_recomputed": 0,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9889178617992177,
+      "cov_recomputed_mean": 0.9889178617992177,
+      "cov_mismatches": 0,
+      "reported": null
+    },
+    {
+      "file": "a2_cert_Q1_shots100.npz",
+      "model": "Q1_shots100",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 228,
+      "cert_recomputed": 228,
+      "cert_mismatches": 0,
+      "wrong_stored": 1,
+      "wrong_recomputed": 1,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9882659713168188,
+      "cov_recomputed_mean": 0.9882659713168188,
+      "cov_mismatches": 0,
+      "reported": null
+    },
+    {
+      "file": "a2_cert_Q1_shots1000.npz",
+      "model": "Q1_shots1000",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 246,
+      "cert_recomputed": 246,
+      "cert_mismatches": 0,
+      "wrong_stored": 1,
+      "wrong_recomputed": 1,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9980443285528031,
+      "cov_recomputed_mean": 0.9980443285528031,
+      "cov_mismatches": 0,
+      "reported": null
+    },
+    {
+      "file": "a2_cert_Q1_shots10000.npz",
+      "model": "Q1_shots10000",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "cert_stored": 321,
+      "cert_recomputed": 321,
+      "cert_mismatches": 0,
+      "wrong_stored": 1,
+      "wrong_recomputed": 1,
+      "wrong_mismatches": 0,
+      "cov_stored_mean": 0.9921773142112125,
+      "cov_recomputed_mean": 0.9921773142112125,
+      "cov_mismatches": 0,
+      "reported": null
+    }
+  ]
+}

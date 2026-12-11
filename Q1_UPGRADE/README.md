@@ -35,4 +35,10 @@ The gap diagnosis, taken from the repository's own reports:
 
 ## Status
 
-Planning complete. Execution not started. No gate in `GATES.md` is currently marked PASS.
+Execution started 2026-12-11:
+
+- **Q1-010 PASS** - certification rule recomputed from stored per-edge inputs: 12 files, 0 mismatches
+  (`results/Q1-010_CERT_RECOMPUTE.md`). Gate G3 now passes.
+- **Q1-001** - decision memo committed (`DECISION_MEMO.md`); Paper A recommended, author sign-off pending.
+- **Q1-002** - canonical manuscript nominated (`QGD_Delta_Manuscript/01_FINAL_MANUSCRIPT.md`); superseded notices
+  deferred to Q1-020.
