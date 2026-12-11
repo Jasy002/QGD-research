@@ -23,4 +23,4 @@ Verification: `01_FINAL_MANUSCRIPT.md` has 23 `https://doi.org/` occurrences and
 | Metadata-only references | 11 / 30 | Manual full-text check of the cited statement |
 | Holm (1979) | JSTOR stable ID only; Crossref 404 | Bibliographic verification or explicit justification |
 | Beaulieu et al. author list | Missing Anh Pham per arXiv:2412.06758 | Author decision |
-| Uncited entries | 9 never cited: [3, 4, 5, 16, 17, 21, 22, 24, 25] (reconfirmed in the canonical manuscript) | Cite or remove each - tracked as Q1-025 |
+| Uncited entries | CORRECTED 2026-12-11: none - all 30 entries are cited when grouped citations are parsed (`Q1-025_REFERENCE_USAGE.md`); the earlier "9 uncited" finding was a regex artifact | Nothing to do |

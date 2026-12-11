@@ -33,10 +33,10 @@ Owner column is a placeholder until the authors assign people.
 | Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [x] 2026-12-11: abstract rewritten to 247 words (QMI limit 250) with all required elements verified; intro rewrite remains part of Q1-020 editorial work (`results/Q1-022_ABSTRACT.md`) |
 | Q1-023 | Reference repair (recency, DOI format, missing DOIs) | - | >50% 2021-2026; all DOIs in `https://doi.org/` form | [~] 2026-12-11: DOI format fixed 23/23 (`.md` + `.docx`); recency 12/30 and 7 missing DOIs need author decisions (`results/Q1-023_REFERENCE_REPAIR.md`) |
 | Q1-024 | Verify 11 metadata-only references + Holm (1979) | - | 30/30 metadata-verified; 1 unverifiable item resolved or justified | [ ] |
-| Q1-025 | Resolve 9 uncited reference entries | - | Every entry cited or removed | [ ] |
+| Q1-025 | Resolve 9 uncited reference entries | - | Every entry cited or removed | [x] 2026-12-11: all 30 references are cited - the "9 uncited" was a regex artifact (`results/Q1-025_REFERENCE_USAGE.md`) |
 | Q1-026 | Author declarations (7 items) | authors | Names, affiliations, e-mail, ORCID, contributions, competing interests, funding filled | [ ] |
 | Q1-027 | Title decision ("Ordering" vs "Ranking") + licence | authors | Both recorded in the manuscript | [ ] |
-| Q1-028 | Figures/tables: one numbering scheme, captions, alt text | Q1-020 | No dangling references | [ ] |
+| Q1-028 | Figures/tables: one numbering scheme, captions, alt text | Q1-020 | No dangling references | [x] 2026-12-11: verified 16 captions = 16 referenced items, 0 dangling (`Q1_UPGRADE/results/Q1-021_MANUSCRIPT_FIXES.md`); alt text remains with Q1-029 |
 | Q1-029 | DOCX -> PDF visual check | converter | Page-level check signed off | [ ] |
 
 ## Phase 3 - Red team
