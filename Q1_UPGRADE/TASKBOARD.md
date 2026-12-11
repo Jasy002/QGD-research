@@ -16,8 +16,8 @@ Owner column is a placeholder until the authors assign people.
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
 | Q1-010 | Recompute `cert` indicators from `dhat`/`bound`/threshold | - | Recomputed indicators match the stored `.npz` exactly (or discrepancies are explained) | [x] 2026-12-11: 12 files, 0 mismatches (`results/Q1-010_CERT_RECOMPUTE.md`) |
-| Q1-011 | Nested draw x split sensitivity for Q1-B0 = +65 | Q1-010 | p-value and CI reported under joint resampling; calibration-bootstrap reconciled | [ ] |
-| Q1-012 | Mean-field equivalence framing | - | Either a pre-specified margin + equivalence test, or the final "no discernible difference" wording is locked | [ ] |
+| Q1-011 | Nested draw x split sensitivity for Q1-B0 = +65 | Q1-010 | p-value and CI reported under joint resampling; calibration-bootstrap reconciled | [~] 2026-12-11: exact p reconfirmed; both resplits reconciled; joint interval approximated (`results/Q1-011_JOINT_SENSITIVITY.md`) |
+| Q1-012 | Mean-field equivalence framing | - | Either a pre-specified margin + equivalence test, or the final "no discernible difference" wording is locked | [~] 2026-12-11: memo committed (`results/Q1-012_EQUIVALENCE_MEMO.md`); author decision required, non-equivalence wording recommended |
 | Q1-013 | Coverage audit (B4 0.906; PD-CV MF 0.9218) | - | Sensitivity table quantifying each effect | [ ] |
 | Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [ ] |
 | Q1-015 | Self-contained reproduction package | Q1-010 | Clean-checkout run reproduces the headline numbers (352/287/+65/p-values) | [ ] |

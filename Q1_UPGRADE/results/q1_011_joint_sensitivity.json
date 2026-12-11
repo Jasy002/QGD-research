@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "task": "Q1-011",
+  "exact_signflip": {
+    "Q1-B0": {
+      "diff": 65,
+      "graphs_nonzero": 90,
+      "far_count": 2717846268715525110624,
+      "total": "1237940039285380274899124224",
+      "p_exact": 2.1954587318174498e-06,
+      "stored_p_exact": 2.1954587318174498e-06,
+      "stored_p_holm_exact": 4.3909174636348996e-06,
+      "match_stored": true
+    },
+    "Q1-B5MF": {
+      "diff": -6,
+      "graphs_nonzero": 61,
+      "far_count": 1435181684666666204,
+      "total": "2305843009213693952",
+      "p_exact": 0.6224108401708023,
+      "stored_p_exact": 0.6224108401708023,
+      "match_stored": true
+    }
+  },
+  "resplit_reconciliation": {
+    "calibration_resampling_with_replacement": {
+      "script": "analysis/STAGE1_AUDIT/scripts/a3_statistics.py",
+      "estimand": "CAL graphs bootstrapped with replacement, TEST set fixed, q recomputed per model",
+      "n_reps": 2000,
+      "Q1-B0": {
+        "mean": 92.8965,
+        "sd": 75.59614929181248,
+        "q025": -25.0,
+        "q975": 244.24999999999864,
+        "frac_le_0": 0.1405
+      }
+    },
+    "cal_test_repartition": {
+      "script": "analysis/STAGE1_AUDIT/scripts/a3b_resplit.py",
+      "estimand": "324 non-TRAIN graphs re-partitioned 143 CAL / 181 evaluation, 200 reps",
+      "n_reps": 200,
+      "Q1-B0": {
+        "mean": 125.2,
+        "sd": 59.0366835111865,
+        "q025": 16.750000000000007,
+        "q975": 229.17500000000004,
+        "frac_positive": 0.985,
+        "frac_negative": 0.01
+      }
+    },
+    "why_they_differ": "Different estimands: the calibration bootstrap holds the TEST set fixed and resamples CAL graphs with replacement (measures calibration-sample uncertainty); the repartition redraws the CAL/TEST allocation entirely, so the evaluation set - and hence the counts being differenced - changes in every replicate (measures split-allocation variability). The repartition means are not comparable to the frozen 352-287 point estimate."
+  },
+  "joint_sensitivity_approx": {
+    "assumptions": [
+      "draw and calibration-split effects are independent",
+      "calibration-resampling distribution approximated as normal from its stored mean and sd",
+      "draw deviation measured against the frozen Q1 count (352); B0 fixed at 287"
+    ],
+    "calibration_component": {
+      "mean": 92.8965,
+      "sd": 75.59614929181248
+    },
+    "scenarios": {
+      "7_subsample_redraws_frozen_grid": {
+        "draw_mean_diff": -24.571428571428555,
+        "draw_sd": 71.14505638214821,
+        "joint_mean": 3.476501195272743,
+        "joint_sd": 100.09410999212926,
+        "joint_q025": -199.4293417653321,
+        "joint_q975": 192.703940595062,
+        "joint_frac_le_0": 0.47567,
+        "normal_frac_le_0": 0.48614655765898146
+      },
+      "20_draws_MSE_CV": {
+        "draw_mean_diff": -29.5,
+        "draw_sd": 40.311288741492746,
+        "joint_mean": -1.398843804727257,
+        "joint_sd": 85.14880010598115,
+        "joint_q025": -169.19496820343477,
+        "joint_q975": 164.52095482488195,
+        "joint_frac_le_0": 0.504075,
+        "normal_frac_le_0": 0.506553635877468
+      },
+      "20_draws_PD_CV": {
+        "draw_mean_diff": 95.89999999999998,
+        "draw_sd": 25.79657259976094,
+        "joint_mean": 123.91374119527275,
+        "joint_sd": 79.60253249841337,
+        "joint_q025": -32.10549525151331,
+        "joint_q975": 280.3411094050469,
+        "joint_frac_le_0": 0.059485,
+        "normal_frac_le_0": 0.059775655813359585
+      },
+      "calibration_only_reference": {
+        "draw_mean_diff": 0.0,
+        "draw_sd": 0.0,
+        "joint_mean": 92.94467119527275,
+        "joint_sd": 75.48770608755834,
+        "joint_q025": -54.86387007806598,
+        "joint_q975": 241.20506381018367,
+        "joint_frac_le_0": 0.108115,
+        "normal_frac_le_0": 0.10911304007574801,
+        "stored_empirical_frac_le_0": 0.1405
+      }
+    }
+  }
+}
