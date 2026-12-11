@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "task": "Q1-013",
+  "models": {
+    "B0": {
+      "n_graphs": 181,
+      "n_covered": 169,
+      "graph_coverage_recomputed": 0.9337016574585635,
+      "graph_coverage_stored": 0.9337016574585635,
+      "match": true,
+      "cp95": [
+        0.8870544415089602,
+        0.9652761887380827
+      ],
+      "cp95_upper_lt_0_95": false,
+      "edge_coverage": 0.9921773142112125
+    },
+    "Q1": {
+      "n_graphs": 181,
+      "n_covered": 174,
+      "graph_coverage_recomputed": 0.9613259668508287,
+      "graph_coverage_stored": 0.9613259668508287,
+      "match": true,
+      "cp95": [
+        0.9219427654606738,
+        0.9843119815522545
+      ],
+      "cp95_upper_lt_0_95": false,
+      "edge_coverage": 0.9934810951760105
+    },
+    "B5MF": {
+      "n_graphs": 181,
+      "n_covered": 168,
+      "graph_coverage_recomputed": 0.9281767955801105,
+      "graph_coverage_stored": 0.9281767955801105,
+      "match": true,
+      "cp95": [
+        0.8803116535862208,
+        0.9612050376678083
+      ],
+      "cp95_upper_lt_0_95": false,
+      "edge_coverage": 0.9908735332464146
+    },
+    "B5WL": {
+      "n_graphs": 181,
+      "n_covered": 174,
+      "graph_coverage_recomputed": 0.9613259668508287,
+      "graph_coverage_stored": 0.9613259668508287,
+      "match": true,
+      "cp95": [
+        0.9219427654606738,
+        0.9843119815522545
+      ],
+      "cp95_upper_lt_0_95": false,
+      "edge_coverage": 0.9947848761408083
+    },
+    "B4": {
+      "n_graphs": 181,
+      "n_covered": 164,
+      "graph_coverage_recomputed": 0.9060773480662984,
+      "graph_coverage_stored": 0.9060773480662984,
+      "match": true,
+      "cp95": [
+        0.8538812208645716,
+        0.9443304443523369
+      ],
+      "cp95_upper_lt_0_95": true,
+      "edge_coverage": 0.9869621903520208
+    },
+    "B3": {
+      "n_graphs": 181,
+      "n_covered": 173,
+      "graph_coverage_recomputed": 0.9558011049723757,
+      "graph_coverage_stored": 0.9558011049723757,
+      "match": true,
+      "cp95": [
+        0.9147705694320077,
+        0.9807276789677649
+      ],
+      "cp95_upper_lt_0_95": false,
+      "edge_coverage": 0.9941329856584094
+    }
+  },
+  "stage2_stored": {
+    "Q.MSE": {
+      "mean": 257.5,
+      "sd": 40.311288741492746,
+      "mean_graph_coverage": 0.9591160220994475,
+      "validity_gate_recorded": true
+    },
+    "Q.PD": {
+      "mean": 382.9,
+      "sd": 25.79657259976094,
+      "mean_graph_coverage": 0.9464088397790056,
+      "validity_gate_recorded": true
+    },
+    "MF.MSE": {
+      "mean": 275.3,
+      "sd": 75.39167900476747,
+      "mean_graph_coverage": 0.9430939226519337,
+      "validity_gate_recorded": true
+    },
+    "MF.PD": {
+      "mean": 377.95,
+      "sd": 58.64745249548804,
+      "mean_graph_coverage": 0.9218232044198895,
+      "validity_gate_recorded": false
+    }
+  },
+  "sensitivity": [
+    {
+      "item": "B4 fingerprint under-coverage",
+      "evidence": "graph coverage 0.906, CP95 upper 0.944 < 0.95",
+      "consequence": "B4 comparison (505 vs Q1 352, Holm p = 2.07e-20) is not valid at nominal coverage; it must be qualified or excluded.",
+      "survives_without": "Yes - the conclusion 'classical learners certify more' survives via B5WL (523, coverage 0.961) and B3 (615, coverage 0.956)."
+    },
+    {
+      "item": "Decision-aligned (PD-CV) mean-field coverage gate",
+      "evidence": "MF PD mean graph coverage 0.9218 < 0.95 (Q PD 0.9464); validity_gate_recorded = False",
+      "consequence": "The PD-CV comparison Q (382.9) vs MF (377.95) is invalid; the 20/20-above-B0 statement for Q holds but cannot be attributed to QGD-Delta.",
+      "survives_without": "No - the decision-aligned comparison must be dropped or reported as invalid."
+    },
+    {
+      "item": "Q1 frozen graph coverage",
+      "evidence": "0.961, CP95 [0.922, 0.984]",
+      "consequence": "Q1 coverage is consistent with the 0.95 target; the certification layer is valid on this split.",
+      "survives_without": "n/a"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ Owner column is a placeholder until the authors assign people.
 |---|---|---|---|---|
 | Q1-001 | Choose target paper (A QGD-Delta, B DRQR, C proposal) | - | One-page decision memo committed | [~] memo committed (Paper A recommended); author sign-off pending |
 | Q1-002 | Nominate canonical manuscript file | Q1-001 | All other variants carry a superseded notice | [~] canonical nominated (`QGD_Delta_Manuscript/01_FINAL_MANUSCRIPT.md`); superseded notices deferred to Q1-020 |
-| Q1-003 | Venue shortlist + requirements matrix | Q1-001 | `VENUE_STRATEGY.md` filled with 3 venues | [ ] |
+| Q1-003 | Venue shortlist + requirements matrix | Q1-001 | `VENUE_STRATEGY.md` filled with 3 venues | [~] 2026-12-11: QMI (primary) / Digital Discovery / MLST shortlisted; matrix filled for QMI + DD, MLST page 404 |
 
 ## Phase 1 - Evidence hardening
 
@@ -18,7 +18,7 @@ Owner column is a placeholder until the authors assign people.
 | Q1-010 | Recompute `cert` indicators from `dhat`/`bound`/threshold | - | Recomputed indicators match the stored `.npz` exactly (or discrepancies are explained) | [x] 2026-12-11: 12 files, 0 mismatches (`results/Q1-010_CERT_RECOMPUTE.md`) |
 | Q1-011 | Nested draw x split sensitivity for Q1-B0 = +65 | Q1-010 | p-value and CI reported under joint resampling; calibration-bootstrap reconciled | [~] 2026-12-11: exact p reconfirmed; both resplits reconciled; joint interval approximated (`results/Q1-011_JOINT_SENSITIVITY.md`) |
 | Q1-012 | Mean-field equivalence framing | - | Either a pre-specified margin + equivalence test, or the final "no discernible difference" wording is locked | [~] 2026-12-11: memo committed (`results/Q1-012_EQUIVALENCE_MEMO.md`); author decision required, non-equivalence wording recommended |
-| Q1-013 | Coverage audit (B4 0.906; PD-CV MF 0.9218) | - | Sensitivity table quantifying each effect | [ ] |
+| Q1-013 | Coverage audit (B4 0.906; PD-CV MF 0.9218) | - | Sensitivity table quantifying each effect | [x] 2026-12-11: 6/6 graph coverages reproduced exactly; both effects quantified (`results/Q1-013_COVERAGE_AUDIT.md`) |
 | Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [ ] |
 | Q1-015 | Self-contained reproduction package | Q1-010 | Clean-checkout run reproduces the headline numbers (352/287/+65/p-values) | [ ] |
 | Q1-016 | Zenodo DOI + data-availability statement | Q1-015 | DOI registered and cited in the manuscript | [ ] |
