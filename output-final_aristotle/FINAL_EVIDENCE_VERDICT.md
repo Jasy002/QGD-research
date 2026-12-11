@@ -86,7 +86,7 @@ Holm adjustment was applied over the five pre-specified comparators (B0, B3, B4,
 ## 5. Mean-field comparison: correct interpretation
 
 - Q1 certified 352 pairs; B5-MF certified 358; difference = −6; exact sign-flip p = 0.6224108401708023.
-- No prespecified equivalence margin is defined anywhere in the project documentation.
+- No prespecified equivalence margin is defined for this frozen mean-field comparison (a δ = 15-certificate margin exists only for the Stage-2 contrasts, manuscript §3.14).
 - Therefore the result is **"no statistically discernible difference under the exact sign-flip test"**, not demonstrated equivalence.
 - The earlier, corrupted verdict's recommendation to avoid the word "equivalence" is retained and correct.
 

@@ -43,8 +43,8 @@ Owner column is a placeholder until the authors assign people.
 
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
-| Q1-030 | Reviewer simulation, extend `REVIEWER_ATTACK.md` | Q1-020 | New issues logged with severity | [ ] |
-| Q1-031 | Statistical line-by-line review | Q1-011 | Every p-value/CI/multiplicity claim audited | [ ] |
+| Q1-030 | Reviewer simulation, extend `REVIEWER_ATTACK.md` | Q1-020 | New issues logged with severity | [x] 2026-12-11: full-manuscript hostile review - 4 R, 9 M, 5 m issues (`results/Q1-030_031_RED_TEAM.md`) |
+| Q1-031 | Statistical line-by-line review | Q1-011 | Every p-value/CI/multiplicity claim audited | [x] 2026-12-11: all checked numbers match stored evidence; one internal inconsistency found (equivalence-margin wording, M-2) |
 | Q1-032 | Claim-evidence scan | Q1-022 | No claim above its `CLAIM_EVIDENCE_MATRIX.md` class | [ ] |
 | Q1-033 | Title clearance + similarity check | Q1-027 | Clear record committed | [ ] |
 | Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [ ] |

@@ -7,8 +7,8 @@
 
 ## The issue
 
-A non-significant difference is not evidence of equivalence. No equivalence margin is defined anywhere in
-the project, so the only defensible current wording is:
+A non-significant difference is not evidence of equivalence. No equivalence margin is defined for the **frozen**
+Q1 − MF comparison, so the only defensible current wording is:
 
 > "No statistically discernible difference under the exact sign-flip test (p = 0.622); equivalence was not
 > established."
