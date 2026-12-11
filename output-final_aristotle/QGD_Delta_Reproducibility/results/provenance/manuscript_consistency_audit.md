@@ -42,8 +42,8 @@
 | Figure 4 referenced in the text | yes |  |
 | Figure 5 file exists | yes | ../QGD_Delta_Reproducibility/figures/fig5_finite_shot_three_setups.png |
 | Figure 5 referenced in the text | yes |  |
-| figure script exists: generate_manuscript_supplement.py | yes |  |
 | figure script exists: generate_figures.py | yes |  |
+| figure script exists: generate_manuscript_supplement.py | yes |  |
 | removed values absent (392, six-draw list, 0.002 kcal/mol, 228/321/307) | yes | [] |
 | finite-shot value 242.9 always reported with its setup label | yes | [] |
 | finite-shot value 19.15 always reported with its setup label | yes | [] |
@@ -86,6 +86,8 @@
 | quantum-specific | reviewed | limitation/heading: 'No quantum-specific attribution' | Its contributions are: 1. a decision-level evaluation of a quantum-derived graph-dynamics representation inside an unchanged split-conformal certification procedure for isomer energy ordering, with correctness defined relative to an electronic G4(MP2) reference; 2. a matched classical control — a mean-field approximation of the same Hamiltonian with identical features, kernel, training data and de |
 | advantage | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |
 | superiority | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |
+| advantage | qualified | negated or qualified in the same sentence | The generalizable lesson is that a quantum representation of molecular graphs should be evaluated at the decision level against product-state and data-matched classical controls before any advantage is attributed to its quantum part; this study provides a worked template and a concrete instance in which that attribution fails. |
+| generalizable | qualified | negated or qualified in the same sentence | The generalizable lesson is that a quantum representation of molecular graphs should be evaluated at the decision level against product-state and data-matched classical controls before any advantage is attributed to its quantum part; this study provides a worked template and a concrete instance in which that attribution fails. |
 | quantum-specific | qualified | negated or qualified in the same sentence | The pre-specified Stage-2 decision rule returned status E (evidence insufficient for a quantum-specific contribution). |
 | quantum-specific | qualified | negated or qualified in the same sentence | **The decision-aligned result is a property of the model-selection rule**, applied identically to all representations; it is not evidence of a quantum-specific improvement. |
 | Robustness | reviewed | section name 'Robustness and secondary analyses' required by the brief; no robustness claim | Robustness and secondary analyses ### 7.1 Reference-method dependence: secondary low-cost levels Table 6 (panel A) applies the same representations, training subsample, grid and split to the secondary levels, with the Δ-model fitted to each level's error target. |

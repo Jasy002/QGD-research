@@ -45,15 +45,15 @@ Owner column is a placeholder until the authors assign people.
 |---|---|---|---|---|
 | Q1-030 | Reviewer simulation, extend `REVIEWER_ATTACK.md` | Q1-020 | New issues logged with severity | [x] 2026-12-11: full-manuscript hostile review - 4 R, 9 M, 5 m issues (`results/Q1-030_031_RED_TEAM.md`) |
 | Q1-031 | Statistical line-by-line review | Q1-011 | Every p-value/CI/multiplicity claim audited | [x] 2026-12-11: all checked numbers match stored evidence; one internal inconsistency found (equivalence-margin wording, M-2) |
-| Q1-032 | Claim-evidence scan | Q1-022 | No claim above its `CLAIM_EVIDENCE_MATRIX.md` class | [ ] |
-| Q1-033 | Title clearance + similarity check | Q1-027 | Clear record committed | [ ] |
-| Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [~] 2026-12-11: fixed M-4 (median-bound explanation), R-2 (joint-sensitivity disclosure, qualitative), m-4 (Table 5 caption); R-1 positioning and full R-2 nested inference remain open (`results/Q1-030_031_RED_TEAM.md`) |
+| Q1-032 | Claim-evidence scan | Q1-022 | No claim above its `CLAIM_EVIDENCE_MATRIX.md` class | [x] 2026-12-12: scan of all strong-claim vocabulary - no claim exceeds its evidence class (`results/Q1-032_033_CLAIM_AND_TITLE.md`) |
+| Q1-033 | Title clearance + similarity check | Q1-027 | Clear record committed | [x] 2026-12-12: both title variants return 0 records in OpenAlex; no Crossref/arXiv collision; external similarity check remains a submission-time service (`results/Q1-032_033_CLAIM_AND_TITLE.md`) |
+| Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [~] 2026-12-12: R-1 positioning strengthened in §2; M-4/R-2(qualitative)/m-4 fixed; full R-2 nested inference still needs a Stage-2 rerun (Q1-017) |
 
 ## Phase 4 - Submission
 
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
-| Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [ ] |
+| Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [~] 2026-12-12: cover letter drafted with author placeholders (`results/Q1-040_COVER_LETTER_DRAFT.md`); highlights and graphical abstract remain |
 | Q1-041 | Venue submission checklist | Q1-003 | All boxes pass | [ ] |
 | Q1-042 | Submit | Q1-040..41 | Submission confirmation archived | [ ] |
 

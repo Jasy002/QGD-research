@@ -252,7 +252,7 @@ Rows: 132; discrepancies: 0.
 
 ## 5. Claim-discipline scan (brief §18)
 
-Every occurrence of advantage, superior, better, proves, demonstrates, novel, robust, generalizes, scalable, efficient and quantum-specific (and their inflections) in the manuscript text and tables, as found by `scripts/manuscript_consistency_audit.py`. *qualified* = negated or qualified in the same sentence; *reviewed* = checked individually, justification given. Counts: {'qualified': 18, 'reviewed': 8, 'UNREVIEWED': 0}.
+Every occurrence of advantage, superior, better, proves, demonstrates, novel, robust, generalizes, scalable, efficient and quantum-specific (and their inflections) in the manuscript text and tables, as found by `scripts/manuscript_consistency_audit.py`. *qualified* = negated or qualified in the same sentence; *reviewed* = checked individually, justification given. Counts: {'qualified': 20, 'reviewed': 8, 'UNREVIEWED': 0}.
 
 | Term | Verdict | Justification | Sentence (truncated) |
 |---|---|---|---|
@@ -260,6 +260,8 @@ Every occurrence of advantage, superior, better, proves, demonstrates, novel, ro
 | quantum-specific | reviewed | limitation/heading: 'No quantum-specific attribution' | Its contributions are: 1. a decision-level evaluation of a quantum-derived graph-dynamics representation inside an unchanged split-conformal certification procedure for isomer energy ordering, with correctness defined re |
 | advantage | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |
 | superiority | qualified | negated or qualified in the same sentence | The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2. |
+| advantage | qualified | negated or qualified in the same sentence | The generalizable lesson is that a quantum representation of molecular graphs should be evaluated at the decision level against product-state and data-matched classical controls before any advantage is attributed to its  |
+| generalizable | qualified | negated or qualified in the same sentence | The generalizable lesson is that a quantum representation of molecular graphs should be evaluated at the decision level against product-state and data-matched classical controls before any advantage is attributed to its  |
 | quantum-specific | qualified | negated or qualified in the same sentence | The pre-specified Stage-2 decision rule returned status E (evidence insufficient for a quantum-specific contribution). |
 | quantum-specific | qualified | negated or qualified in the same sentence | **The decision-aligned result is a property of the model-selection rule**, applied identically to all representations; it is not evidence of a quantum-specific improvement. |
 | Robustness | reviewed | section name 'Robustness and secondary analyses' required by the brief; no robustness claim | Robustness and secondary analyses ### 7.1 Reference-method dependence: secondary low-cost levels Table 6 (panel A) applies the same representations, training subsample, grid and split to the secondary levels, with the Δ- |

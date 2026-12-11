@@ -114,7 +114,10 @@ semiempirical method has also been reported [23].
 ridge Δ-model and an existing conformal certification layer. The contribution claimed here is limited to the evaluation
 design — the decision-level endpoint, the matched mean-field and interaction-off controls passed through an identical
 pipeline, and the separation of pipeline improvement from quantum attribution — and not to the feature map, the learner
-or the certification procedure. The literature comparison rests on the references listed; no systematic review was
+or the certification procedure. The generalizable lesson is that a quantum representation of molecular graphs should be
+evaluated at the decision level against product-state and data-matched classical controls before any advantage is
+attributed to its quantum part; this study provides a worked template and a concrete instance in which that attribution
+fails. The literature comparison rests on the references listed; no systematic review was
 performed, and the verification level of each reference (full text of an openly available version, metadata only, or
 not verifiable) is recorded in 07_FINAL_REFERENCE_AUDIT.md.
 
