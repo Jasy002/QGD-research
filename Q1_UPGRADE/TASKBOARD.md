@@ -1,0 +1,66 @@
+# Q1 upgrade - taskboard
+
+Status key: `[ ]` open, `[~]` in progress, `[x]` done, `[!]` blocked.
+Owner column is a placeholder until the authors assign people.
+
+## Phase 0 - Decide
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-001 | Choose target paper (A QGD-Delta, B DRQR, C proposal) | - | One-page decision memo committed | [ ] |
+| Q1-002 | Nominate canonical manuscript file | Q1-001 | All other variants carry a superseded notice | [ ] |
+| Q1-003 | Venue shortlist + requirements matrix | Q1-001 | `VENUE_STRATEGY.md` filled with 3 venues | [ ] |
+
+## Phase 1 - Evidence hardening
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-010 | Recompute `cert` indicators from `dhat`/`bound`/threshold | - | Recomputed indicators match the stored `.npz` exactly (or discrepancies are explained) | [ ] |
+| Q1-011 | Nested draw x split sensitivity for Q1-B0 = +65 | Q1-010 | p-value and CI reported under joint resampling; calibration-bootstrap reconciled | [ ] |
+| Q1-012 | Mean-field equivalence framing | - | Either a pre-specified margin + equivalence test, or the final "no discernible difference" wording is locked | [ ] |
+| Q1-013 | Coverage audit (B4 0.906; PD-CV MF 0.9218) | - | Sensitivity table quantifying each effect | [ ] |
+| Q1-014 | Data-matched gradient-boosting baseline | data access | B3 re-run at 8,000 molecules, or limitation explicitly accepted | [ ] |
+| Q1-015 | Self-contained reproduction package | Q1-010 | Clean-checkout run reproduces the headline numbers (352/287/+65/p-values) | [ ] |
+| Q1-016 | Zenodo DOI + data-availability statement | Q1-015 | DOI registered and cited in the manuscript | [ ] |
+| Q1-017 | Independent re-execution log of the full pipeline | data access | Every step runs from raw data; log committed | [ ] |
+
+## Phase 2 - Manuscript
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-020 | Consolidate variants into one manuscript | Q1-002 | One canonical `.md` + `.docx`; others superseded | [ ] |
+| Q1-021 | Fix 5 quality-review issues (abstract, table refs, CI, numbering, baseline caveats) | Q1-020 | Each fix traceable in the changelog | [ ] |
+| Q1-022 | Rewrite abstract/intro around the contribution | Q1-021 | No claim above its evidence class | [ ] |
+| Q1-023 | Reference repair (recency, DOI format, missing DOIs) | - | >50% 2021-2026; all DOIs in `https://doi.org/` form | [ ] |
+| Q1-024 | Verify 11 metadata-only references + Holm (1979) | - | 30/30 metadata-verified; 1 unverifiable item resolved or justified | [ ] |
+| Q1-025 | Resolve 9 uncited reference entries | - | Every entry cited or removed | [ ] |
+| Q1-026 | Author declarations (7 items) | authors | Names, affiliations, e-mail, ORCID, contributions, competing interests, funding filled | [ ] |
+| Q1-027 | Title decision ("Ordering" vs "Ranking") + licence | authors | Both recorded in the manuscript | [ ] |
+| Q1-028 | Figures/tables: one numbering scheme, captions, alt text | Q1-020 | No dangling references | [ ] |
+| Q1-029 | DOCX -> PDF visual check | converter | Page-level check signed off | [ ] |
+
+## Phase 3 - Red team
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-030 | Reviewer simulation, extend `REVIEWER_ATTACK.md` | Q1-020 | New issues logged with severity | [ ] |
+| Q1-031 | Statistical line-by-line review | Q1-011 | Every p-value/CI/multiplicity claim audited | [ ] |
+| Q1-032 | Claim-evidence scan | Q1-022 | No claim above its `CLAIM_EVIDENCE_MATRIX.md` class | [ ] |
+| Q1-033 | Title clearance + similarity check | Q1-027 | Clear record committed | [ ] |
+| Q1-034 | Fix rejection-level red-team issues | Q1-030..33 | None remaining | [ ] |
+
+## Phase 4 - Submission
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-040 | Cover letter + highlights + graphical abstract | Q1-034 | Drafted | [ ] |
+| Q1-041 | Venue submission checklist | Q1-003 | All boxes pass | [ ] |
+| Q1-042 | Submit | Q1-040..41 | Submission confirmation archived | [ ] |
+
+## Phase 5 - DRQR theory paper (parallel)
+
+| ID | Task | Depends on | Done when | Status |
+|---|---|---|---|---|
+| Q1-050 | Algorithm-level lower bound or explicit upper-bound-only scope | - | Stated in the paper and `THEOREM_MAP.md` | [ ] |
+| Q1-051 | Position vs LUCB/racing/best-arm literature | - | Related-work section with fair comparisons | [ ] |
+| Q1-052 | Decide on experiments (or formal-only submission) | - | Decision recorded | [ ] |
