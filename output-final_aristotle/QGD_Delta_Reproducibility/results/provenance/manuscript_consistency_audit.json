@@ -5,7 +5,7 @@
   {
    "check": "registry: 0 discrepancies",
    "ok": true,
-   "detail": "134 rows"
+   "detail": "132 rows"
   },
   {
    "check": "registry → manuscript: every reported registry number occurs in the manuscript or its tables",

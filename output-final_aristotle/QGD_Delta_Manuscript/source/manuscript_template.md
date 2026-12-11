@@ -24,8 +24,9 @@ Hamiltonian certified 358 pairs (QGD-Δ − mean-field −6, 95% CI [−26, 14],
 predictions correlated at r = 0.85. Classical learners certified more pairs (Weisfeiler–Lehman kernel 523, fingerprint
 kernel 505, gradient boosting 615); the fingerprint kernel under-covered on this split and gradient boosting used about
 4.3 times more training data. Over 20 repeated training draws QGD-Δ certified 257.5 ± 40.3 pairs under validation-loss
-model selection (above B0 in 5 of 20) and 382.9 ± 25.8 under a decision-aligned selection rule that raised the matched
-controls similarly. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups
+model selection (above B0 in 5 of 20) and 382.9 ± 25.8 under a decision-aligned selection rule; that rule also raised
+the mean-field control to 377.9 ± 58.6 with mean graph coverage 0.922, below the 0.95 validity gate, so the
+decision-aligned comparison is not valid. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups
 studied, and with B3LYP/TZP as the low-cost level the gain over B0 reversed (−24). QGD-Δ improved the original
 certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution,
 and classical baselines certified more pairs on this task.
@@ -486,7 +487,11 @@ reference; dependence on the choice of reference method was not assessed on the 
 Over 200 CAL/TEST re-splits with the frozen models, QGD-Δ certified 380 ± 37, B0 255 ± 53 and MF 338 ± 37 (QGD-Δ − MF
 mean +41.7, 2.5–97.5% range [−35.1, 110.1]); this analysis is post hoc and conditional on the frozen training subsample,
 on which QGD-Δ had its most favourable count, and it is not reproduced across training draws (Section 5). A
-calibration-graph bootstrap gave QGD-Δ − B0 +93 [−25, 244] and QGD-Δ − MF −2 [−118, 115]. On external set X1 (40
+calibration-graph bootstrap gave QGD-Δ − B0 +93 [−25, 244] and QGD-Δ − MF −2 [−118, 115]. These intervals measure
+different uncertainty sources from the graph-cluster bootstrap of Section 4.1 ([39, 92], which resamples formula graphs
+within the frozen TEST set): the calibration-graph bootstrap resamples CAL graphs with replacement and propagates
+calibration-sample uncertainty, while the 200 CAL/TEST re-splits above propagate split-allocation uncertainty; none of
+them invalidates or replaces the others. On external set X1 (40
 graphs, 79 pairs, 10–14 heavy atoms), QGD-Δ certified 3 pairs and B0 4 (MF 17 with 2 incorrect and coverage 0.75; WL 8;
 fingerprint 7; gradient boosting 11), too few for a conclusion. On X2, a single C8H8 graph with W1-F12 reference, QGD-Δ
 certified 211 (1 incorrect) and B0 180 (2 incorrect), with MF 403 (8 incorrect), WL 552, fingerprint 535 and gradient

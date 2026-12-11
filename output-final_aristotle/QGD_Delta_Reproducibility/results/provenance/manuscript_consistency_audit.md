@@ -4,7 +4,7 @@
 
 | Check | Pass | Detail |
 |---|---|---|
-| registry: 0 discrepancies | yes | 134 rows |
+| registry: 0 discrepancies | yes | 132 rows |
 | registry → manuscript: every reported registry number occurs in the manuscript or its tables | yes | [] |
 | no untraceable numbers in the manuscript text | yes | [] |
 | 03 contains the manuscript abstract verbatim | yes |  |

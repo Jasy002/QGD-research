@@ -22,13 +22,14 @@ Hamiltonian certified 358 pairs (QGD-Δ − mean-field −6, 95% CI [−26, 14],
 predictions correlated at r = 0.85. Classical learners certified more pairs (Weisfeiler–Lehman kernel 523, fingerprint
 kernel 505, gradient boosting 615); the fingerprint kernel under-covered on this split and gradient boosting used about
 4.3 times more training data. Over 20 repeated training draws QGD-Δ certified 257.5 ± 40.3 pairs under validation-loss
-model selection (above B0 in 5 of 20) and 382.9 ± 25.8 under a decision-aligned selection rule that raised the matched
-controls similarly. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups
+model selection (above B0 in 5 of 20) and 382.9 ± 25.8 under a decision-aligned selection rule; that rule also raised
+the mean-field control to 377.9 ± 58.6 with mean graph coverage 0.922, below the 0.95 validity gate, so the
+decision-aligned comparison is not valid. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups
 studied, and with B3LYP/TZP as the low-cost level the gain over B0 reversed (−24). QGD-Δ improved the original
 certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution,
 and classical baselines certified more pairs on this task.
 
-Word count: 353. If a venue imposes a shorter limit, shorten the method description first; do not
+Word count: 375. If a venue imposes a shorter limit, shorten the method description first; do not
 remove the attribution, draw-dependence, finite-shot, reversal or baseline qualifications.
 
 **Structure check (brief §4).** Problem: first two sentences. Methodological approach: "In QGD-Δ … graph-calibrated

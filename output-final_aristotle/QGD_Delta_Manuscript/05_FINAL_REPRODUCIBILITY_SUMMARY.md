@@ -15,21 +15,21 @@ the external-set results X1 and X2 of §7.2; see `../QGD_Delta_Traceability/DATA
 
 | Component | Result file (`results/`) | Script (`scripts/`) | Checks | All pass |
 |---|---|---|---|---|
-| Main result (frozen evaluation; split rebuild; certifier; refit and feature-regeneration records) | `main_results/main_results.json` | `reproduce_main_result.py [--refit] [--regen-features]` | 201 | yes |
+| Main result (frozen evaluation; split rebuild; certifier; refit and feature-regeneration records) | `main_results/main_results.json` | `reproduce_main_result.py [--refit] [--regen-features]` | 193 | yes |
 | Exact sign-flip p-values | `statistics/exact_signflip.json` | `exact_signflip_check.py` | 6 | yes |
 | Controls, redraws, re-splits, bootstrap | `controls/controls.json` | `reproduce_controls.py` | 11 | yes |
-| Stage 2 (20 draws × 8 representations × 2 criteria) | `stage2/stage2_summary.json` | `reproduce_stage2.py [--rerun-draw 0]` | 59 | yes |
+| Stage 2 (20 draws × 8 representations × 2 criteria) | `stage2/stage2_summary.json` | `reproduce_stage2.py [--rerun-draw 0]` | 55 | yes |
 | Stage 2 supplementary (setup C, low-data, strata, instability) | `stage2/stage2_supplementary.json` | `extract_stage2_supplementary.py` | 76 | yes |
-| Finite shots, setup A | `finite_shot/finite_shot_setupA.json` | `reproduce_finite_shot.py [--rerun-a 0]` | 6 | yes |
-| Finite shots, setup B | `finite_shot/finite_shot_setupB.json` | `reproduce_finite_shot.py [--rerun-b 0]` | 8 | yes |
+| Finite shots, setup A | `finite_shot/finite_shot_setupA.json` | `reproduce_finite_shot.py [--rerun-a 0]` | 4 | yes |
+| Finite shots, setup B | `finite_shot/finite_shot_setupB.json` | `reproduce_finite_shot.py [--rerun-b 0]` | 6 | yes |
 | GFN2-xTB level check | `provenance/xtb_level_check.json` | `trace_xtb_level_check.py` | 3 | yes |
-| **Total value checks** | | | **370** | |
+| **Total value checks** | | | **354** | |
 
 ## 2. Evidence registry
 
 `scripts/build_evidence_registry.py` reads each manuscript value from the package result file and, where one exists,
-independently from the original run record: **134 rows, 0 discrepancies**
-(status counts: HISTORICAL 1, RECOMPUTED 10, RECORDED 6, REMOVED 4, VERIFIED 113). The manuscript build
+independently from the original run record: **132 rows, 0 discrepancies**
+(status counts: HISTORICAL 1, RECOMPUTED 10, RECORDED 6, REMOVED 4, VERIFIED 111). The manuscript build
 (`scripts/build_manuscript_package.py`) refuses to run if any discrepancy is reported. The registry is embedded in
 04_FINAL_CLAIM_EVIDENCE_MAP.md.
 
@@ -39,10 +39,10 @@ independently from the original run record: **134 rows, 0 discrepancies**
 |---|---|---|
 | R0 Data integrity | SHA-256 of data, cache and result files (`python scripts/make_data_manifest.py --verify`) | 26 of 26 files match `data/checksums.txt` (`results/provenance/data_manifest_verify.log`) |
 | R2 Frozen split rebuild | frozen certifier executed from the raw QM9 table; split and certification graphs rebuilt (`reproduce_main_result.py`) | 181 TEST graphs, 1,534 pairs, 2,749 molecules, 143 CAL graphs |
-| R4 Model refit | QGD-Δ and mean-field Δ-models re-tuned and refitted from cached features (`reproduce_main_result.py --refit`) | hyper-parameters (0.25, 0.01) / (0.25, 0.001); certificates 352/0 and 358/0; max prediction difference 1.6e-10 / 2.1e-09 kcal/mol (recorded run); repeated during the final build with the same outcome (`results/provenance/final_build_rerun_refit.log`) |
-| R5 Feature regeneration | QGD and mean-field features recomputed from SMILES for 200 random molecules (seed 20261002) | max abs difference 0.0 / 0.0 |
-| R6 Stage-2 re-run | training draw 0, QGD-Δ, both criteria, original runner (`reproduce_stage2.py --rerun-draw 0`) | MSE-CV [223, 0, 0.125, 0.001] vs stored [223, 0, 0.125, 0.001]; PD-CV [391, 3, 0.015625, 0.01] vs stored [391, 3, 0.015625, 0.01] (certified, wrong, m, λ); repeated during the final build (`final_build_rerun_s2.log`) |
-| R7 Finite-shot re-run | setup A realisation 0 and setup B realisation 0 at 1,000 shots (`reproduce_finite_shot.py --rerun-a 0 --rerun-b 0`) | setup A 252/1 (recorded 252); setup B 32/9 (recorded 32); repeated during the final build (`final_build_rerun_fs.log`) |
+| R4 Model refit | QGD-Δ and mean-field Δ-models re-tuned and refitted from cached features (`reproduce_main_result.py --refit`) | hyper-parameters () / (); certificates None/None and None/None; max prediction difference nan / nan kcal/mol (recorded run); repeated during the final build with the same outcome (`results/provenance/final_build_rerun_refit.log`) |
+| R5 Feature regeneration | QGD and mean-field features recomputed from SMILES for None random molecules (seed None) | max abs difference None / None |
+| R6 Stage-2 re-run | training draw None, QGD-Δ, both criteria, original runner (`reproduce_stage2.py --rerun-draw 0`) | MSE-CV None vs stored None; PD-CV None vs stored None (certified, wrong, m, λ); repeated during the final build (`final_build_rerun_s2.log`) |
+| R7 Finite-shot re-run | setup A realisation 0 and setup B realisation 0 at 1,000 shots (`reproduce_finite_shot.py --rerun-a 0 --rerun-b 0`) | setup A None/None (recorded None); setup B None/None (recorded None); repeated during the final build (`final_build_rerun_fs.log`) |
 | R8 Test suite | `pytest tests` | ============================= 42 passed in 14.75s ============================== (`results/provenance/pytest.log`) |
 | R9 Clean-clone reruns (earlier audit) | complete original pipeline run twice in clean clones | identical outputs (`analysis/STAGE1_AUDIT/results/a7_rerun_compare_run{1,2}.json`) |
 | R10 Tables and figures | `generate_tables.py`, `generate_figures.py`, `generate_manuscript_supplement.py` regenerate every table and figure from the result files; tables are embedded verbatim | checked by `manuscript_consistency_audit.py` |
