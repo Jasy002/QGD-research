@@ -1,0 +1,24 @@
+{
+ "cost": {
+  "break_even_graphs_vs_2B": 368010.0,
+  "break_even_graphs_vs_all": 245340.0,
+  "calibration_reference_evaluations": {
+   "qm9_cal_graph_molecules": 2191,
+   "qm9_train_molecules_for_correction": 34610,
+   "total": 36801
+  },
+  "net_saving_vs_2B": 0.03217809293,
+  "net_saving_vs_all": 0.04754034542,
+  "overhead_in_reference_units": 0.009916476523,
+  "reference_lower_bound_s_X1": 607.1798127,
+  "reference_lower_bound_s_min": 224.212975,
+  "x1_calibrate_and_certify_s": 0.030988799,
+  "x1_features_all_sets_s": 0.040387089,
+  "x1_fingerprints_s": 0.01450666,
+  "x1_graph_build_s": 0.00792318,
+  "x1_molecules": 191,
+  "x1_total_overhead_s": 6.021084358,
+  "x1_xtb_plus_descriptors_s": 5.929994771
+ },
+ "total_wall_clock_s": 25.37433373
+}

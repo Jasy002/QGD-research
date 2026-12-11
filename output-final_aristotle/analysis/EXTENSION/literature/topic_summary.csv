@@ -1,0 +1,57 @@
+query,source,ok,hits
+conformal prediction,arxiv,True,10
+conformal prediction,openalex,True,10
+split conformal prediction,arxiv,True,10
+split conformal prediction,openalex,True,10
+group-conditional conformal prediction,arxiv,True,10
+group-conditional conformal prediction,openalex,True,10
+conditional conformal prediction,arxiv,True,10
+conditional conformal prediction,openalex,True,10
+covariate shift conformal prediction,arxiv,True,10
+covariate shift conformal prediction,openalex,True,10
+weighted conformal prediction,arxiv,True,10
+weighted conformal prediction,openalex,True,10
+distributionally robust conformal prediction,arxiv,True,8
+distributionally robust conformal prediction,openalex,True,10
+conformal risk control,arxiv,True,10
+conformal risk control,openalex,True,10
+selective prediction abstention,arxiv,True,10
+selective prediction abstention,openalex,True,10
+selective classification,arxiv,True,10
+selective classification,openalex,True,10
+learning to defer,arxiv,True,10
+learning to defer,openalex,True,10
+cost-sensitive prediction abstain,arxiv,True,3
+cost-sensitive prediction abstain,openalex,True,10
+molecular uncertainty quantification,arxiv,True,10
+molecular uncertainty quantification,openalex,True,10
+molecular energy prediction uncertainty,arxiv,True,10
+molecular energy prediction uncertainty,openalex,True,10
+molecular ranking uncertainty,arxiv,True,10
+molecular ranking uncertainty,openalex,True,10
+isomer ranking energy,arxiv,True,6
+isomer ranking energy,openalex,True,10
+quantum chemistry error estimation,arxiv,True,10
+quantum chemistry error estimation,openalex,True,10
+multi-fidelity molecular modelling,arxiv,True,10
+multi-fidelity molecular modelling,openalex,True,10
+reference method uncertainty quantum chemistry benchmark,arxiv,True,2
+reference method uncertainty quantum chemistry benchmark,openalex,True,10
+graph-structured uncertainty conformal,arxiv,True,10
+graph-structured uncertainty conformal,openalex,True,10
+simultaneous prediction intervals conformal,arxiv,True,10
+simultaneous prediction intervals conformal,openalex,True,10
+multiple comparisons simultaneous confidence,arxiv,True,10
+multiple comparisons simultaneous confidence,openalex,True,10
+familywise error graph structured hypotheses,arxiv,True,5
+familywise error graph structured hypotheses,openalex,True,10
+molecular screening computational budget,arxiv,True,5
+molecular screening computational budget,openalex,True,10
+conformal prediction pairwise differences ordering certification,arxiv,True,0
+conformal prediction pairwise differences ordering certification,openalex,True,10
+hierarchical conformal prediction groups max score,arxiv,True,0
+hierarchical conformal prediction groups max score,openalex,False,0
+conformal prediction isomer energy,arxiv,True,7
+conformal prediction isomer energy,openalex,False,0
+conformal prediction semiempirical quantum chemistry,arxiv,True,0
+conformal prediction semiempirical quantum chemistry,openalex,False,0

@@ -1,0 +1,1046 @@
+{
+ "date": "2026-09-29",
+ "log": [
+  {
+   "q": "ti:\"quantum kernel\" AND abs:molecular",
+   "total": 1,
+   "retrieved": 1,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:QM9",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:energy AND abs:molecular",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:conformal",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum\" AND abs:\"conformal prediction\" AND abs:molecular",
+   "total": 1,
+   "retrieved": 1,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+   "total": 17,
+   "retrieved": 17,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:rank",
+   "total": 19,
+   "retrieved": 19,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"pairwise\"",
+   "total": 6,
+   "retrieved": 6,
+   "ok": true
+  },
+  {
+   "q": "abs:\"geometric difference\" AND abs:\"quantum kernel\"",
+   "total": 3,
+   "retrieved": 3,
+   "ok": true
+  },
+  {
+   "q": "ti:\"power of data in quantum machine learning\"",
+   "total": 1,
+   "retrieved": 1,
+   "ok": true
+  },
+  {
+   "q": "abs:\"exponential concentration\" AND abs:\"quantum kernel\"",
+   "total": 16,
+   "retrieved": 16,
+   "ok": true
+  },
+  {
+   "q": "ti:\"better than classical\" AND abs:\"quantum machine learning\"",
+   "total": 1,
+   "retrieved": 1,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"delta\"",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum machine learning\" AND abs:isomer",
+   "total": 4,
+   "retrieved": 4,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"active learning\" AND abs:chemistry",
+   "total": 2,
+   "retrieved": 2,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"uncertainty\"",
+   "total": 6,
+   "retrieved": 6,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum\" AND abs:\"certification\" AND abs:\"molecular\" AND abs:\"kernel\"",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"graph\" AND abs:molecular",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"projected quantum kernel\"",
+   "total": 25,
+   "retrieved": 25,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"regression\" AND abs:chemistry",
+   "total": 2,
+   "retrieved": 2,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum support vector regression\" AND abs:molecular",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum machine learning\" AND abs:\"error correction\" AND abs:DFT",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"dequantization\"",
+   "total": 6,
+   "retrieved": 6,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"shot noise\" AND abs:regression",
+   "total": 0,
+   "retrieved": 0,
+   "ok": true
+  },
+  {
+   "q": "abs:\"quantum kernel\" AND abs:\"bandwidth\"",
+   "total": 11,
+   "retrieved": 11,
+   "ok": true
+  }
+ ],
+ "records": {
+  "http://arxiv.org/abs/2608.19304v1": {
+   "id": "http://arxiv.org/abs/2608.19304v1",
+   "title": "Quantum Kernel Estimation for the Discovery of Early Lung Cancer Detection",
+   "published": "2026-08-19",
+   "abstract": "Lung cancer screening with low-dose chest computed tomography reduces mortality, but its impact is limited by uptake, adherence, and management challenges. Blood-based cell-free DNA (cfDNA) biomarkers offer a complementary approach, although early detection remains difficult because of lung cancer heterogeneity and high-dimensional, nonlinear molecular signals. We evaluated quantum-classical hybrid machine learning for lung cancer detection using DNA fragmentomics and DNA methylation. After feature selection, models were trained using 20- and 40-feature subsets. Features were encoded into quantum Hilbert space using angle and dense-angle feature maps with multiple entanglement strategies. Fidelity-based quantum kernels were computed with exact statevector simulation and integrated with precomputed-kernel SVM and kernel-PCA logistic regression and compared with an SVM model trained on the original features. This framework enabled systematic evaluation of how encoding and entanglement design affect classification. Across repeated held-out evaluations, quantum-kernel models achieved competitive performance on both datasets. For fragmentomics, several 20-feature configurations improved AUC relative to a classical SVM baseline, suggesting effective capture of nonlinear cfDNA fragmentation structure. For methylation, the classical SVM achieved the highest AUC, although selected quantum models remained competitive and improved specificity in some cases. Increasing features from 20 to 40 did not consistently improve performance and often increased variability. Overall, these results support quantum kernel methods as a promising approach for cfDNA-based lung cancer detection.",
+   "queries": [
+    "ti:\"quantum kernel\" AND abs:molecular"
+   ]
+  },
+  "http://arxiv.org/abs/2007.09593v1": {
+   "id": "http://arxiv.org/abs/2007.09593v1",
+   "title": "On the role of gradients for machine learning of molecular energies and forces",
+   "published": "2020-07-19",
+   "abstract": "The accuracy of any machine learning potential can only be as good as the data used in the fitting process. The most efficient model therefore selects the training data that will yield the highest accuracy compared to the cost of obtaining the training data. We investigate the convergence of prediction errors of quantum machine learning models for organic molecules trained on energy and force labels, two common data types in molecular simulations. When training and predicting on different geometries corresponding to the same single molecule, we find that the inclusion of atomic forces in the training data increases the accuracy of the predicted energies and forces 7-fold, compared to models trained on energy only. Surprisingly, for models trained on sets of organic molecules of varying size and composition in non-equilibrium conformations, inclusion of forces in the training does not improve the predicted energies of unseen molecules in new conformations. Predicted forces, however, also improve about 7-fold. For the systems studied, we find that force labels and energy labels contribute equally per label to the convergence of the prediction errors. Choosing to include derivatives such as atomic forces in the training set or not should thus depend on, not only on the computational cost of acquiring the force labels for training, but also on the application domain, the property of interest, and the desirable size of the machine learning model. Based on our observations we describe key considerations for the creation of datasets for potential energy surfaces of molecules which maximize the efficiency of the resulting machine learning models.",
+   "queries": [
+    "abs:\"quantum\" AND abs:\"conformal prediction\" AND abs:molecular"
+   ]
+  },
+  "http://arxiv.org/abs/2206.01573v3": {
+   "id": "http://arxiv.org/abs/2206.01573v3",
+   "title": "Error mitigation for quantum kernel based machine learning methods on IonQ and IBM quantum computers",
+   "published": "2022-06-03",
+   "abstract": "Kernel methods are the basis of most classical machine learning algorithms such as Gaussian Process (GP) and Support Vector Machine (SVM). Computing kernels using noisy intermediate scale quantum (NISQ) devices has attracted considerable attention due to recent progress in the design of NISQ devices. However noise and errors on current NISQ devices can negatively affect the predicted kernels. In this paper we utilize two quantum kernel machine learning (ML) algorithms to predict the labels of a Breast Cancer dataset on two different NISQ devices: quantum kernel Gaussian Process (qkGP) and quantum kernel Support Vector Machine (qkSVM). We estimate the quantum kernels on the 11 qubit IonQ and the 5 qubit IBMQ Belem quantum devices. Our results demonstrate that the predictive performances of the error mitigated quantum kernel machine learning algorithms improve significantly compared to their non-error mitigated counterparts. On both NISQ devices the predictive performances became comparable to those of noiseless quantum simulators and their classical counterparts",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2407.15961v2": {
+   "id": "http://arxiv.org/abs/2407.15961v2",
+   "title": "Benchmarking of quantum fidelity kernels for Gaussian process regression",
+   "published": "2024-07-22",
+   "abstract": "Quantum computing algorithms have been shown to produce performant quantum kernels for machine-learning classification problems. Here, we examine the performance of quantum kernels for regression problems of practical interest. For an unbiased benchmarking of quantum kernels, it is necessary to construct the most optimal functional form of the classical kernels and the most optimal quantum kernels for each given data set. We develop an algorithm that uses an analog of the Bayesian information criterion to optimize the sequence of quantum gates used to estimate quantum kernels for Gaussian process models. The algorithm increases the complexity of the quantum circuits incrementally, while improving the performance of the resulting kernels, and is shown to yield much higher model accuracy with fewer quantum gates than a fixed quantum circuit ansatz. We demonstrate that quantum kernels thus obtained can be used to build accurate models of global potential energy surfaces (PES) for polyatomic molecules. The average interpolation error of the six-dimensional PES obtained with a random distribution of 2000 energy points is 16 cm$^{-1}$ for H$_3$O$^+$, 15 cm$^{-1}$ for H$_2$CO and 88 cm$^{-1}$ for HNO$_2$. We show that a compositional optimization of classical kernels for Gaussian process regression converges to the same errors. This indicates that quantum kernels can achieve the same, though not better, expressivity as classical kernels for regression problems.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2202.10601v1": {
+   "id": "http://arxiv.org/abs/2202.10601v1",
+   "title": "Quantum Gaussian process model of potential energy surface for a polyatomic molecule",
+   "published": "2022-02-22",
+   "abstract": "With gates of a quantum computer designed to encode multi-dimensional vectors, projections of quantum computer states onto specific qubit states can produce kernels of reproducing kernel Hilbert spaces. We show that quantum kernels obtained with a fixed ansatz implementable on current quantum computers can be used for accurate regression models of global potential energy surfaces (PES) for polyatomic molecules. To obtain accurate regression models, we apply Bayesian optimization to maximize marginal likelihood by varying the parameters of the quantum gates. This yields Gaussian process models with quantum kernels. We illustrate the effect of qubit entanglement in the quantum kernels and explore the generalization performance of quantum Gaussian processes by extrapolating global six-dimensional PES in the energy domain.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2607.01080v1": {
+   "id": "http://arxiv.org/abs/2607.01080v1",
+   "title": "Balancing Expressivity and Learnability in Quantum Kernel Bandit Optimization",
+   "published": "2026-07-01",
+   "abstract": "We investigate Gaussian process (GP) bandit optimization with quantum kernels, assuming the mean reward function lies in the reproducing kernel Hilbert space (RKHS) induced by the quantum kernel. This setting is motivated by NISQ-era tasks such as quantum control, state preparation and variational quantum algorithms. While quantum kernels can offer a `quantum advantage' via domain-specific inductive biases, na\u00efvely using full, high-dimensional kernels increases model complexity and information gain, leading to higher cumulative regret and poor learnability. To address this, we propose projected quantum kernels and classical kernel approximation techniques that reduce feature dimensionality while preserving key quantum properties. Using these approximate kernels, we develop misspecified GP bandit algorithms and derive regret bounds that characterize the trade-off between approximation error and information gain. The regret bounds provide principled guidance for selecting the optimal model complexity. Empirically, our methods outperform full quantum kernels in sample efficiency, while substantially reducing computational overhead, enabling scalable GP optimization for quantum-native applications.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2304.12923v1": {
+   "id": "http://arxiv.org/abs/2304.12923v1",
+   "title": "Quantum Gaussian Process Regression for Bayesian Optimization",
+   "published": "2023-04-25",
+   "abstract": "Gaussian process regression is a well-established Bayesian machine learning method. We propose a new approach to Gaussian process regression using quantum kernels based on parameterized quantum circuits. By employing a hardware-efficient feature map and careful regularization of the Gram matrix, we demonstrate that the variance information of the resulting quantum Gaussian process can be preserved. We also show that quantum Gaussian processes can be used as a surrogate model for Bayesian optimization, a task that critically relies on the variance of the surrogate model. To demonstrate the performance of this quantum Bayesian optimization algorithm, we apply it to the hyperparameter optimization of a machine learning model which performs regression on a real-world dataset. We benchmark the quantum Bayesian optimization against its classical counterpart and show that quantum version can match its performance.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2601.11775v1": {
+   "id": "http://arxiv.org/abs/2601.11775v1",
+   "title": "Quantum Kernel Machine Learning for Autonomous Materials Science",
+   "published": "2026-01-16",
+   "abstract": "Autonomous materials science, where active learning is used to navigate large compositional phase space, has emerged as a powerful vehicle to rapidly explore new materials. A crucial aspect of autonomous materials science is exploring new materials using as little data as possible. Gaussian process-based active learning allows effective charting of multi-dimensional parameter space with a limited number of training data, and thus is a common algorithmic choice for autonomous materials science. An integral part of the autonomous workflow is the application of kernel functions for quantifying similarities among measured data points. A recent theoretical breakthrough has shown that quantum kernel models can achieve similar performance with less training data than classical models. This signals the possible advantage of applying quantum kernel machine learning to autonomous materials discovery. In this work, we compare quantum and classical kernels for their utility in sequential phase space navigation for autonomous materials science. Specifically, we compute a quantum kernel and several classical kernels for x-ray diffraction patterns taken from an Fe-Ga-Pd ternary composition spread library. We conduct our study on both IonQ's Aria trapped ion quantum computer hardware and the corresponding classical noisy simulator. We experimentally verify that a quantum kernel model can outperform some classical kernel models. The results highlight the potential of quantum kernel machine learning methods for accelerating materials discovery and suggest complex x-ray diffraction data is a candidate for robust quantum kernel model advantage.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2512.20437v1": {
+   "id": "http://arxiv.org/abs/2512.20437v1",
+   "title": "Quantum Bayesian Optimization for the Automatic Tuning of Lorenz-96 as a Surrogate Climate Model",
+   "published": "2025-12-23",
+   "abstract": "In this work, we propose a hybrid quantum-inspired heuristic for automatically tuning the Lorenz-96 model -- a simple proxy to describe atmospheric dynamics, yet exhibiting chaotic behavior. Building on the history matching framework by Lguensat et al. (2023), we fully automate the tuning process with a new convergence criterion and propose replacing classical Gaussian process emulators with quantum counterparts. We benchmark three quantum kernel architectures, distinguished by their quantum feature map circuits. A dimensionality argument implies, in principle, an increased expressivity of the quantum kernels over their classical competitors. For each kernel type, we perform an extensive hyperparameter optimization of our tuning algorithm. We confirm the validity of a quantum-inspired approach based on statevector simulation by numerically demonstrating the superiority of two studied quantum kernels over the canonical classical RBF kernel. Finally, we discuss the pathway towards real quantum hardware, mainly driven by a transition to shot-based simulations and evaluating quantum kernels via randomized measurements, which can mitigate the effect of gate errors. The very low qubit requirements and moderate circuit depths, together with a minimal number of trainable circuit parameters, make our method particularly NISQ-friendly.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2412.00504v1": {
+   "id": "http://arxiv.org/abs/2412.00504v1",
+   "title": "Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$_{11}$",
+   "published": "2024-11-30",
+   "abstract": "Active learning (AL) has been widely applied in chemistry and materials science. In this work we propose a quantum active learning (QAL) method for automatic structural determination of doped nanoparticles, where quantum machine learning (QML) models for regression are used iteratively to indicate new structures to be calculated by DFT or DFTB and this new data acquisition is used to retrain the QML models. The QAL method is implemented in the Quantum Machine Learning Software/Agent for Material Design and Discovery (QMLMaterial), whose aim is using an artificial agent (defined by QML regression algorithms) that chooses the next doped configuration to be calculated that has a higher probability of finding the optimum structure. The QAL uses a quantum Gaussian process with a fidelity quantum kernel as well as the projected quantum kernel and different quantum circuits. For comparison, classical AL was used with a classical Gaussian process with different classical kernels. The presented QAL method was applied in the structural determination of doped Si$_{11}$ with 4 Al (4Al@Si$_{11}$) and the results indicate the QAL method is able to find the optimum 4Al@Si$_{11}$ structure. The aim of this work is to present the QAL method -- formulated in a noise-free quantum computing framework -- for automatic structural determination of doped nanoparticles and materials defects.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"quantum kernel\" AND abs:\"active learning\" AND abs:chemistry",
+    "abs:\"projected quantum kernel\"",
+    "abs:\"quantum kernel\" AND abs:\"regression\" AND abs:chemistry"
+   ]
+  },
+  "http://arxiv.org/abs/2211.01134v2": {
+   "id": "http://arxiv.org/abs/2211.01134v2",
+   "title": "Faster variational quantum algorithms with quantum kernel-based surrogate models",
+   "published": "2022-11-02",
+   "abstract": "We present a new optimization method for small-to-intermediate scale variational algorithms on noisy near-term quantum processors which uses a Gaussian process surrogate model equipped with a classically-evaluated quantum kernel. Variational algorithms are typically optimized using gradient-based approaches however these are difficult to implement on current noisy devices, requiring large numbers of objective function evaluations. Our scheme shifts this computational burden onto the classical optimizer component of these hybrid algorithms, greatly reducing the number of queries to the quantum processor. We focus on the variational quantum eigensolver (VQE) algorithm and demonstrate numerically that such surrogate models are particularly well suited to the algorithm's objective function. Next, we apply these models to both noiseless and noisy VQE simulations and show that they exhibit better performance than widely-used classical kernels in terms of final accuracy and convergence speed. Compared to the typically-used stochastic gradient-descent approach for VQAs, our quantum kernel-based approach is found to consistently achieve significantly higher accuracy while requiring less than an order of magnitude fewer quantum circuit evaluations. We analyse the performance of the quantum kernel-based models in terms of the kernels' induced feature spaces and explicitly construct their feature maps. Finally, we describe a scheme for approximating the best-performing quantum kernel using a classically-efficient tensor network representation of its input state and so provide a pathway for scaling these methods to larger systems.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2605.00099v1": {
+   "id": "http://arxiv.org/abs/2605.00099v1",
+   "title": "Provable and scalable quantum Gaussian processes for quantum learning",
+   "published": "2026-04-30",
+   "abstract": "Despite rapid recent advances in quantum machine learning, the field is in many ways stuck. Existing approaches can exhibit serious limitations, and we still lack learning frameworks that are simple, interpretable, scalable, and naturally suited to quantum data. To address this, here we introduce quantum Gaussian processes, a Bayesian framework for learning from quantum systems through priors over unknown quantum transformations. We show that, under suitable conditions, unitary quantum stochastic processes define Gaussian processes, thereby enabling regression, classification, and Bayesian optimization directly on quantum data. The key ingredient in this framework is sufficient knowledge of a quantum process's structure and symmetries to define an informative prior through its corresponding quantum kernel, effectively injecting a strong, physics-informed inductive bias into the learning model. We then prove that matchgate, or free-fermionic, evolutions give rise to provable and scalable quantum Gaussian processes, providing the first family in our framework where the unknown unitary acts non-trivially on all qubits. Finally, we demonstrate accurate long-range extrapolation, phase-diagram learning in many-body systems, and sample-efficient Bayesian optimization in a quantum sensing task. Our results identify quantum Gaussian processes as a promising route toward simpler and more structured forms of quantum learning.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\""
+   ]
+  },
+  "http://arxiv.org/abs/2609.09407v1": {
+   "id": "http://arxiv.org/abs/2609.09407v1",
+   "title": "Balancing Expressivity and Overfitting in Quantum Gaussian Process Regression",
+   "published": "2026-09-08",
+   "abstract": "Active learning is a paradigm of machine learning that can be utilized to model expensive black-box functions by training a surrogate model from actively queried training points. The performance of this framework depends heavily on the choice of the surrogate model. When the surrogate is Gaussian Process Regression (GPR), its performance is largely determined by the expressivity of the underlying kernel. In this work, we investigate the peculiarities of using a quantum kernel to change the computational dynamics of active learning with GPR, focusing on the sensitivity to regularization by hyperparameter tuning. While generic, unstructured kernels suffer from exponential concentration at large scale, we empirically demonstrate that even at small scale overfitting can collapse GPR performance. Kernel regularization can be used to counteract this effect, but due to the smoothness of the quantum fidelity kernel, regularization must be carefully chosen to balance expressivity and overfitting. Our qualitative results transfer to the practical application of restricted quantum kernels designed to avoid exponential concentration and also present the kinds of noise that may be valuable to kernel training in near-term quantum devices.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2606.28833v3": {
+   "id": "http://arxiv.org/abs/2606.28833v3",
+   "title": "Active Quantum Kernel Acquisition for Gaussian Process Regression",
+   "published": "2026-06-27",
+   "abstract": "Quantum kernel estimation on near-term hardware is shot-budgeted: every entry of the kernel Gram matrix is a Bernoulli expectation that must be sampled with a finite number of circuit executions. Recent work on quantum kernel classification has shown that allocating shots non-uniformly across kernel entries, weighted by their downstream task sensitivity, can reduce the shot budget required to reach a target accuracy. We extend this idea to Gaussian process (GP) regression, a setting whose downstream quantities (full-spectrum posterior variance, log-determinant, marginal likelihood) couple to kernel error more tightly than the sign-only outputs of classification. We derive three closed-form pair-level sensitivities predictive coupling $|\u03b1_i\u03b1_j|$, leave-one-out residual, and marginal-likelihood gradient and plug them into a Neyman-style minimum-variance allocation rule. To prevent catastrophic over-concentration when the warm-up sensitivity estimate is itself noisy, we add a high uniform coverage floor justified by a Frobenius lower bound on the missing-entry perturbation. On four UCI benchmarks and two synthetic RBF + Bernoulli controlled studies, the resulting allocator delivers $10$--$21\\%$ test-RMSE improvement over uniform allocation across the moderate-budget regime. The gain transfers (i) to genuine ZZ and Pauli-Z quantum kernels on quantum-natural data ($-13$--$15\\%$ at low budget, $p<0.05$ paired) and (ii) to four downstream tasks (Bayesian quadrature, heteroscedastic regression, hyperparameter learning, multi-output Cokriging). On UCI features embedded into a ZZ kernel the gain disappears, consistent with the exponential-concentration regime where shot allocation has nothing to exploit.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2408.12007v1": {
+   "id": "http://arxiv.org/abs/2408.12007v1",
+   "title": "QuaCK-TSF: Quantum-Classical Kernelized Time Series Forecasting",
+   "published": "2024-08-21",
+   "abstract": "Forecasting in probabilistic time series is a complex endeavor that extends beyond predicting future values to also quantifying the uncertainty inherent in these predictions. Gaussian process regression stands out as a Bayesian machine learning technique adept at addressing this multifaceted challenge. This paper introduces a novel approach that blends the robustness of this Bayesian technique with the nuanced insights provided by the kernel perspective on quantum models, aimed at advancing quantum kernelized probabilistic forecasting. We incorporate a quantum feature map inspired by Ising interactions and demonstrate its effectiveness in capturing the temporal dependencies critical for precise forecasting. The optimization of our model's hyperparameters circumvents the need for computationally intensive gradient descent by employing gradient-free Bayesian optimization. Comparative benchmarks against established classical kernel models are provided, affirming that our quantum-enhanced approach achieves competitive performance.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2109.03786v3": {
+   "id": "http://arxiv.org/abs/2109.03786v3",
+   "title": "Quantum-enhanced neural networks in the neural tangent kernel framework",
+   "published": "2021-09-08",
+   "abstract": "Recently, quantum neural networks or quantum-classical neural networks (qcNN) have been actively studied, as a possible alternative to the conventional classical neural network (cNN), but their practical and theoretically-guaranteed performance is still to be investigated. In contrast, cNNs and especially deep cNNs, have acquired several solid theoretical basis; one of those basis is the neural tangent kernel (NTK) theory, which can successfully explain the mechanism of various desirable properties of cNNs, particularly the global convergence in the training process. In this paper, we study a class of qcNN composed of a quantum data-encoder followed by a cNN. The quantum part is randomly initialized according to unitary 2-designs, which is an effective feature extraction process for quantum states, and the classical part is also randomly initialized according to Gaussian distributions; then, in the NTK regime where the number of nodes of the cNN becomes infinitely large, the output of the entire qcNN becomes a nonlinear function of the so-called projected quantum kernel. That is, the NTK theory is used to construct an effective quantum kernel, which is in general nontrivial to design. Moreover, NTK defined for the qcNN is identical to the covariance matrix of a Gaussian process, which allows us to analytically study the learning process. These properties are investigated in thorough numerical experiments; particularly, we demonstrate that the qcNN shows a clear advantage over fully classical NNs and qNNs for the problem of learning the quantum data-generating process.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2407.18731v1": {
+   "id": "http://arxiv.org/abs/2407.18731v1",
+   "title": "Exploring Quantum Active Learning for Materials Design and Discovery",
+   "published": "2024-07-26",
+   "abstract": "The meeting of artificial intelligence (AI) and quantum computing is already a reality; quantum machine learning (QML) promises the design of better regression models. In this work, we extend our previous studies of materials discovery using classical active learning (AL), which showed remarkable economy of data, to explore the use of quantum algorithms within the AL framework (QAL) as implemented in the MLChem4D and QMLMaterials codes. The proposed QAL uses quantum support vector regressor (QSVR) or a quantum Gaussian process regressor (QGPR) with various quantum kernels and different feature maps. Data sets include perovskite properties (piezoelectric coefficient, band gap, energy storage) and the structure optimization of a doped nanoparticle (3Al@Si11) chosen to compare with classical AL results. Our results revealed that the QAL method improved the searches in most cases, but not all, seemingly correlated with the roughness of the data. QAL has the potential of finding optimum solutions, within chemical space, in materials science and elsewhere in chemistry.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"quantum kernel\" AND abs:\"active learning\" AND abs:chemistry",
+    "abs:\"quantum kernel\" AND abs:\"regression\" AND abs:chemistry"
+   ]
+  },
+  "http://arxiv.org/abs/2605.24252v1": {
+   "id": "http://arxiv.org/abs/2605.24252v1",
+   "title": "Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale",
+   "published": "2026-05-22",
+   "abstract": "Multi-output time-series forecasting in energy systems is challenging because of nonlinear dynamics, multi-scale seasonality, and strong dependencies across correlated series. In this work, we investigate two hybrid quantum-classical frameworks for multi-stream time-series forecasting on a real Smart Meter dataset comprising 103 household electricity consumption time-series, with experiments executed on the $ibm\\_marrakesh$ superconducting quantum processor. The first model, Kernelized Quantum Reservoir Computing with Repeated Measurement (KQRC-RM), combines coupled quantum reservoirs, ancilla-assisted repeated measurement, and kernelized readouts to model temporal dynamics and cross-stream correlations jointly. For a 3-stream time-series input and output, the KQRC-RM model using 114 qubits achieves an MAE of 0.0811 on MPS simulator (36.92\\% improvement over its classical analog) whereas performance degrades to an MAE of 0.1524 on hardware. The second, a Projected Quantum Kernel Gaussian Process (QGP), replaces fidelity-based kernels with projected kernels constructed from local reduced-state statistics. Using a topology-aware 100-qubit QGP model to predict 100 multi-output time-series values, we observe 49\\% of time-series outputs achieve high-accuracy predictions (MAE $<0.15$), with an average MAE of $0.082$ for this low-error group. The medium-error regime (MAE $0.15$-$0.35$) has an average MAE of $0.229$, while the high-error regime (MAE $>0.35$) has an average MAE of $0.664$. Overall, this reduces the average MAE relative to the classical GP baseline by 62.01\\% on MPS simulator and 40.37\\% on hardware. Together, these results demonstrate the feasibility of hybrid quantum machine learning for multi-input, multi-output time-series forecasting at the 100+ qubit scale on NISQ devices.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2605.30952v2": {
+   "id": "http://arxiv.org/abs/2605.30952v2",
+   "title": "Spectral Anatomy of Quantum Gaussian Process Kernels",
+   "published": "2026-05-29",
+   "abstract": "Two recent results have reshaped quantum Gaussian processes (QGPs). On the one hand, \\citet{lowe2025assessing} rule out the exponential speedups claimed by HHL-based QGP regression in the typical, well-conditioned regime; on the other, an independent line of work shows that highly expressive quantum kernels suffer posterior pathologies that break Bayesian optimization. We show that these seemingly unrelated phenomena are governed by the same quantity: the normalized spectral entropy $S(K)/\\log n$ of the kernel Gram matrix. We prove a Cauchy--Schwarz tail bound on Nystr\u00f6m approximation error, a finite-sample variance-contraction identity in terms of Bach's degrees of freedom $d_\u03c3(K)$, and a characterization of the \\emph{target-dependent} optimal entropy via the intrinsic dimension of the target in the kernel eigenbasis. Empirically, the diagnostic is kernel-agnostic: hardware-efficient, matchgate, IQP \\emph{and} RBF/Mat\u00e9rn/RFF/deep-kernel families all collapse onto identical $S/\\log n$ curves on dequantization, ECE, and variance-contraction panels. The NLL sweet spot lives at high entropy for smooth targets and at low entropy for band-limited quantum-data targets. The diagnostic transfers from simulator to IBM Heron hardware with median absolute error $3.2\\%$ and mean $5.2\\%$ in $S/\\log n$ across $24$ configurations at $n_q = 4$, with matchgate and IQP within $5\\%$ mean and a single HE configuration returning a $30\\%$ outlier that drops to $0.5\\%$ on rerun (attributed to calibration drift); the same diagnostic transfers to a second Heron backend (mean error $2.7\\%$) and to a $n_q = 6$ scale-up on the original backend (mean error $1.7\\%$). No error mitigation is applied throughout.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"Gaussian process\"",
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2401.05647v6": {
+   "id": "http://arxiv.org/abs/2401.05647v6",
+   "title": "Quantum Kernel Machine Learning With Continuous Variables",
+   "published": "2024-01-11",
+   "abstract": "The popular qubit framework has dominated recent work on quantum kernel machine learning, with results characterising expressivity, learnability and generalisation. As yet, there is no comparative framework to understand these concepts for continuous variable (CV) quantum computing platforms. In this paper we represent CV quantum kernels as closed form functions and use this representation to provide several important theoretical insights. We derive a general closed form solution for all CV quantum kernels and show every such kernel can be expressed as the product of a Gaussian and an algebraic function of the parameters of the feature map. Furthermore, in the multi-mode case, we present quantification of a quantum-classical separation for all quantum kernels via a hierarchical notion of the ``stellar rank\" of the quantum kernel feature map. We then prove kernels defined by feature maps of infinite stellar rank, such as GKP-state encodings, can be approximated arbitrarily well by kernels defined by feature maps of finite stellar rank. Finally, we simulate learning with a single-mode displaced Fock state encoding and show that (i) accuracy on our specific task (an annular data set) increases with stellar rank, (ii) for underfit models, accuracy can be improved by increasing a bandwidth hyperparameter, and (iii) for noisy data that is overfit, decreasing the bandwidth will improve generalisation but does so at the cost of effective stellar rank.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank",
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2112.08449v1": {
+   "id": "http://arxiv.org/abs/2112.08449v1",
+   "title": "Kernel Matrix Completion for Offline Quantum-Enhanced Machine Learning",
+   "published": "2021-12-15",
+   "abstract": "Enhancing classical machine learning (ML) algorithms through quantum kernels is a rapidly growing research topic in quantum machine learning (QML). A key challenge in using kernels -- both classical and quantum -- is that ML workflows involve acquiring new observations, for which new kernel values need to be calculated. Transferring data back-and-forth between where the new observations are generated & a quantum computer incurs a time delay; this delay may exceed the timescales relevant for using the QML algorithm in the first place. In this work, we show quantum kernel matrices can be extended to incorporate new data using a classical (chordal-graph-based) matrix completion algorithm. The minimal sample complexity needed for perfect completion is dependent on matrix rank. We empirically show that (a) quantum kernel matrices can be completed using this algorithm when the minimal sample complexity is met, (b) the error of the completion degrades gracefully in the presence of finite-sampling noise, and (c) the rank of quantum kernel matrices depends weakly on the expressibility of the quantum feature map generating the kernel. Further, on a real-world, industrially-relevant data set, the completion error behaves gracefully even when the minimal sample complexity is not reached.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2505.00037v1": {
+   "id": "http://arxiv.org/abs/2505.00037v1",
+   "title": "Can a Quantum Support Vector Machine algorithm be utilized to identify Key Biomarkers from Multi-Omics data of COVID19 patients?",
+   "published": "2025-04-29",
+   "abstract": "Identifying key biomarkers for COVID-19 from high-dimensional multi-omics data is critical for advancing both diagnostic and pathogenesis research. In this study, we evaluated the applicability of the Quantum Support Vector Machine (QSVM) algorithm for biomarker-based classification of COVID-19. Proteomic and metabolomic biomarkers from two independent datasets were ranked by importance using ridge regression and grouped accordingly. The top- and bottom-ranked biomarker sets were then used to train and evaluate both classical SVM (CSVM) and QSVM models, serving as predictive and negative control inputs, respectively. The QSVM was implemented with multiple quantum kernels, including amplitude encoding, angle encoding, the ZZ feature map, and the projected quantum kernel. Across various experimental settings, QSVM consistently achieved classification performance that was comparable to or exceeded that of CSVM, while reflecting the importance rankings by ridge regression. Although the experiments were conducted in numerical simulation, our findings highlight the potential of QSVM as a promising approach for multi-omics data analysis in biomedical research.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2609.04652v1": {
+   "id": "http://arxiv.org/abs/2609.04652v1",
+   "title": "Qmes: Quantum Meta-Learning for Encoding Selection in Quantum Kernel Methods",
+   "published": "2026-09-04",
+   "abstract": "Selecting an effective encoding quantum circuit is a key challenge in quantum kernel methods because different feature maps can lead to different performance. Conventional methods require constructing and evaluating every circuit for each new dataset, making it computationally expensive. We present Qmes, an open-source Python package that automatically recommends circuits through meta-learning. Qmes characterizes a dataset using classical complexity measures and queries a pre-trained model to recommend circuits without quantum evaluation at inference time. The package provides modular components for meta-feature extraction, quantum-kernel evaluation, recommender training, model selection, and user-defined circuit extension. We validate Qmes on 105 classification and 86 regression benchmark datasets. Qmes reduces the mean recommendation regret by 2.2x and 4.2x for classification and regression, respectively, compared to a non-adaptive baseline, with statistical significance confirmed via a paired Wilcoxon signed-rank test ($p < 10^{-4}$). Qmes thus enables efficient and practical encoding-circuit selection for quantum kernel methods.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2606.16191v1": {
+   "id": "http://arxiv.org/abs/2606.16191v1",
+   "title": "Scalable Malware Family Classification Using Quantum Kernel Based Machine Learning",
+   "published": "2026-06-15",
+   "abstract": "The classification of malware families is a key challenge in cybersecurity, which enables threat attribution, analysis of attack operations, and the formulation of effective defense strategies. Emerging malware samples are becoming increasingly structurally similar and obfuscated, making accurate multiclass classification challenging for traditional machine learning models, especially when deployed at scale. In this research, we propose a scalable Quantum Kernel-based Machine Learning (QKML) framework for malware family classification that addresses both accuracy and efficiency constraints. The proposed framework extracts structural features from executable files and uses a supervised Linear Discriminant Analysis (LDA) projection to generate a compact, class-aware representation well suited for quantum processing. The nonlinear relationships among malware families are captured using a fidelity-based quantum kernel built from parameterized quantum circuits. We use the Nystr\u00f6m approximation method to obtain a low-rank approximation of the quantum kernel, which enables effective multiclass classification via ridge regression and enables learning from all available training samples without incurring the quadratic computational cost of kernel matrix construction. The proposed model achieves strong classification performance, with 80.88% accuracy, outperforming classical machine learning baselines under identical feature and data splits, according to experimental evaluation on a large-scale malware dataset that includes 18,836 samples across 23 malware families. These findings suggest that scalable quantum-kernel-based machine learning can offer measurable performance advantages for real-world malware family classification tasks.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2604.24597v1": {
+   "id": "http://arxiv.org/abs/2604.24597v1",
+   "title": "Quantum Kernel Advantage over Classical Collapse in Medical Foundation Model Embeddings",
+   "published": "2026-04-27",
+   "abstract": "We provide evidence of quantum kernel advantage under noiseless simulation in binary insurance classification on MIMIC-CXR chest radiographs using quantum support vector machines (QSVM) with frozen embeddings from three medical foundation models (MedSigLIP-448, RAD-DINO, ViT-patch32). We propose a two-tier fair comparison framework in which both classifiers receive identical PCA-q features. At Tier 1 (untuned QSVM vs. untuned linear SVM, C = 1 both sides), QSVM wins minority-class F1 in all 18 tested configurations (17 at p < 0.001, 1 at p < 0.01). The classical linear kernel collapses to majority-class prediction on 90-100% of seeds at every qubit count, while QSVM maintains non-trivial recall. At q = 11 (MedSigLIP-448 plateau center), QSVM achieves mean F1 = 0.343 vs. classical F1 = 0.050 (F1 gain = +0.293, p < 0.001) without hyperparameter tuning. Under Tier 2 (untuned QSVM vs. C-tuned RBF SVM), QSVM wins all seven tested configurations (mean gain +0.068, max +0.112). Eigenspectrum analysis reveals quantum kernel effective rank reaches 69.80 at q = 11, far exceeding linear kernel rank, while classical collapse remains C-invariant. A full qubit sweep reveals architecture-dependent concentration onset across models. Code: https://github.com/sebasmos/qml-medimage",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2209.11144v3": {
+   "id": "http://arxiv.org/abs/2209.11144v3",
+   "title": "Automatic and effective discovery of quantum kernels",
+   "published": "2022-09-22",
+   "abstract": "Quantum computing can empower machine learning models by enabling kernel machines to leverage quantum kernels for representing similarity measures between data. Quantum kernels are able to capture relationships in the data that are not efficiently computable on classical devices. However, there is no straightforward method to engineer the optimal quantum kernel for each specific use case. We present an approach to this problem, which employs optimization techniques, similar to those used in neural architecture search and AutoML, to automatically find an optimal kernel in a heuristic manner. To this purpose we define an algorithm for constructing a quantum circuit implementing the similarity measure as a combinatorial object, which is evaluated based on a cost function and then iteratively modified using a meta-heuristic optimization technique. The cost function can encode many criteria ensuring favorable statistical properties of the candidate solution, such as the rank of the Dynamical Lie Algebra. Importantly, our approach is independent of the optimization technique employed. The results obtained by testing our approach on a high-energy physics problem demonstrate that, in the best-case scenario, we can either match or improve testing accuracy with respect to the manual design approach, showing the potential of our technique to deliver superior results with reduced effort.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2204.12192v1": {
+   "id": "http://arxiv.org/abs/2204.12192v1",
+   "title": "Noisy Quantum Kernel Machines",
+   "published": "2022-04-26",
+   "abstract": "In the noisy intermediate-scale quantum era, an important goal is the conception of implementable algorithms that exploit the rich dynamics of quantum systems and the high dimensionality of the underlying Hilbert spaces to perform tasks while prescinding from noise-proof physical systems. An emerging class of quantum learning machines is that based on the paradigm of quantum kernels. Here, we study how dissipation and decoherence affect their performance. We address this issue by investigating the expressivity and the generalization capacity of these models within the framework of kernel theory. We introduce and study the effective kernel rank, a figure of merit that quantifies the number of independent features a noisy quantum kernel is able to extract from input data. Moreover, we derive an upper bound on the generalization error of the model that involves the average purity of the encoded states. Thereby we show that decoherence and dissipation can be seen as an implicit regularization for the quantum kernel machines. As an illustrative example, we report exact finite-size simulations of machines based on chains of driven-dissipative quantum spins to perform a classification task, where the input data are encoded into the driving fields and the quantum physical system is fixed. We determine how the performance of noisy kernel machines scales with the number of nodes (chain sites) as a function of decoherence and examine the effect of imperfect measurements.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2307.02091v3": {
+   "id": "http://arxiv.org/abs/2307.02091v3",
+   "title": "Quantum support vector machines for classification and regression on a trapped-ion quantum computer",
+   "published": "2023-07-05",
+   "abstract": "Quantum machine learning is a rapidly growing field at the intersection of quantum computing and machine learning. In this work, we examine our quantum machine learning models, which are based on quantum support vector classification (QSVC) and quantum support vector regression (QSVR). We investigate these models using a quantum-circuit simulator, both with and without noise, as well as the IonQ Harmony quantum processor. For the QSVC tasks, we use a dataset containing fraudulent credit card transactions and image datasets (the MNIST and the Fashion-MNIST datasets); for the QSVR tasks, we use a financial dataset and a materials dataset. For the classification tasks, the performance of our QSVC models using 4 qubits of the trapped-ion quantum computer was comparable to that obtained from noiseless quantum-circuit simulations. The result is consistent with the analysis of our device-noise simulations with varying qubit-gate error rates. For the regression tasks, applying a low-rank approximation to the noisy quantum kernel, in combination with hyperparameter tuning in \u03b5-SVR, improved the performance of the QSVR models on the near-term quantum device. The alignment, as measured by the Frobenius inner product between the noiseless and noisy quantum kernels, can serve as an indicator of the relative prediction performance on noisy quantum devices in comparison with their ideal counterparts. Our results suggest that the quantum kernel, as described by our shallow quantum circuit, can be effectively used for both QSVC and QSVR tasks, indicating its resistance to noise and its adaptability to various datasets.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2608.24631v1": {
+   "id": "http://arxiv.org/abs/2608.24631v1",
+   "title": "When Similarity Is Interaction-Driven: Quantum Kernels for Regime-Sensitive Learning",
+   "published": "2026-08-25",
+   "abstract": "Similarity in many decision systems is governed not by distance alone but by interactions among variables. In fraud and anomaly detection, small local perturbations can cross interaction-sensitive decision boundaries while leaving ambient distance almost unchanged. Motivated by this setting, we introduce a thin-slab interaction model and an interaction-driven quantum kernel constructed from entangled Pauli-string feature maps. The feature map explicitly encodes sparse high-order block interactions. We show that the resulting fidelity kernel is positive semidefinite, admits an exact block-factorized formulation, and induces a geometry sensitive to changes in interaction regime. Across balanced and imbalanced synthetic experiments spanning third-, fourth-, sixth-, and eighth-order interactions, the proposed kernel consistently outperforms linear, radial basis function, Laplacian, and polynomial kernels, as well as an engineered-interaction linear baseline supplied with the planted block products. On real fraud-detection benchmarks, it achieves the highest mean accuracy and F1 on Credit Card Fraud Detection and ranks second on IEEE-CIS Fraud Detection. These findings show that quantum-kernel performance depends on alignment between feature-map geometry and the underlying predictive structure, rather than on Hilbert-space dimension alone. Because the prescribed block-factorized kernel can also be evaluated exactly on a classical computer, the results establish predictive and representational value rather than computational quantum speedup.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2608.18155v1": {
+   "id": "http://arxiv.org/abs/2608.18155v1",
+   "title": "How Quantum Is the Advantage? A Fair, Calibration- and Noise-Aware Benchmark and Attribution Audit of Quantum Machine Learning for Network Intrusion Detection",
+   "published": "2026-08-13",
+   "abstract": "Quantum machine learning (QML) for network intrusion detection (NIDS) is routinely reported to reach near-perfect accuracy, yet the most rigorous studies find that well-tuned classical models remain competitive, and that apparent quantum gains may be artefacts of classical dimensionality reduction and implicit regularisation rather than genuine quantum effects. We ask not whether a quantum model can post a high accuracy, but how quantum the advantage really is. We present a unified, reproducible QML-IDS benchmark evaluating hybrid variational quantum circuits and quantum-kernel SVMs against five honestly-tuned classical baselines across four standard NIDS datasets (NSL-KDD, UNSW-NB15, CICIDS2017, NF-ToN-IoT-v2) under one leakage-controlled protocol, with an equal-budget feature view, imbalance- and calibration-aware metrics with significance testing, and a simulated NISQ noise sweep. We introduce a quantum-attribution audit (parameter-matched classical controls, a random-feature kernel, and a regularisation sweep) that quantifies how much of any gain is genuinely attributable to the quantum component. Tuned classical models (Random Forest, XGBoost) match or exceed the quantum models on aggregate detection on every dataset, and the audit attributes this to classical preprocessing and regularisation rather than quantum effects. Two advantages survive false-discovery-rate correction: the quantum-kernel SVM out-ranks its direct classical surrogate (a random-feature kernel) on AUPRC and ROC-AUC, and a small four-qubit hybrid out-detects the best classical baseline at the 1% false-positive operating point on the distribution-shifted NSL-KDD task (p = 0.005, BH q = 0.030). Code, seeds, and splits are released; our contribution stands whether quantum wins, ties, or loses.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2502.08225v1": {
+   "id": "http://arxiv.org/abs/2502.08225v1",
+   "title": "Quantum-Efficient Kernel Target Alignment",
+   "published": "2025-02-12",
+   "abstract": "In recent years, quantum computers have emerged as promising candidates for implementing kernels. Quantum Embedding Kernels embed data points into quantum states and calculate their inner product in a high-dimensional Hilbert Space by computing the overlap between the resulting quantum states. Variational Quantum Circuits (VQCs) are typically used for this end, with Kernel Target Alignment (KTA) as cost function. The optimized kernels can then be deployed in Support Vector Machines (SVMs) for classification tasks. However, both classical and quantum SVMs scale poorly with increasing dataset sizes. This issue is exacerbated in quantum kernel methods, as each inner product requires a quantum circuit execution. In this paper, we investigate KTA-trained quantum embedding kernels and employ a low-rank matrix approximation, the Nystr\u00f6m method, to reduce the quantum circuit executions needed to construct the Kernel Matrix. We empirically evaluate the performance of our approach across various datasets, focusing on the accuracy of the resulting SVM and the reduction in quantum circuit executions. Additionally, we examine and compare the robustness of our model under different noise types, particularly coherent and depolarizing noise.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2210.02355v2": {
+   "id": "http://arxiv.org/abs/2210.02355v2",
+   "title": "A kernel-based quantum random forest for improved classification",
+   "published": "2022-10-05",
+   "abstract": "The emergence of Quantum Machine Learning (QML) to enhance traditional classical learning methods has seen various limitations to its realisation. There is therefore an imperative to develop quantum models with unique model hypotheses to attain expressional and computational advantage. In this work we extend the linear quantum support vector machine (QSVM) with kernel function computed through quantum kernel estimation (QKE), to form a decision tree classifier constructed from a decision directed acyclic graph of QSVM nodes - the ensemble of which we term the quantum random forest (QRF). To limit overfitting, we further extend the model to employ a low-rank Nystr\u00f6m approximation to the kernel matrix. We provide generalisation error bounds on the model and theoretical guarantees to limit errors due to finite sampling on the Nystr\u00f6m-QKE strategy. In doing so, we show that we can achieve lower sampling complexity when compared to QKE. We numerically illustrate the effect of varying model hyperparameters and finally demonstrate that the QRF is able obtain superior performance over QSVMs, while also requiring fewer kernel estimations.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2605.14672v2": {
+   "id": "http://arxiv.org/abs/2605.14672v2",
+   "title": "AQKA: Active Quantum Kernel Acquisition Under a Shot Budget",
+   "published": "2026-05-14",
+   "abstract": "Estimating an $N \\times N$ quantum kernel from circuit fidelities requires $\u0398(N^2 S)$ measurement shots, the dominant bottleneck for deployment on near-term hardware. Existing budget-saving methods (Nystr\u00f6m-QKE, ShoFaR, kernel-target alignment) sub-sample \\emph{which} entries to measure but allocate shots \\emph{uniformly} within their chosen subset, ignoring how much each entry drives the downstream classifier. We close this gap with two contributions. \\textbf{First, a complete regime decomposition} for shot-budgeted quantum kernel learning: a principled menu of when each allocator wins. Our method, \\emph{AQKA}, dominates the budget-limited regime ($B \\lesssim 16 n_{\\mathrm{pairs}}$) on sparse-sensitivity KRR, with the gap \\emph{growing} from $+8$ to $+25$ pts over uniform as $N$ scales $225{\\to}1000$ and reaching $+26$--$32$ pts on an \\texttt{ibm\\_pittsburgh} (156-qubit Heron) hardware kernel; Nystr\u00f6m-QKE wins at saturating budgets on planted-sparse via low-rank reconstruction; ShoFaR is competitive only at extreme low budgets. \\textbf{Second, a closed-form pair-level acquisition theory}: $s_{ij}^{\\star} \\propto |g_{ij}|\\sqrt{K_{ij}(1-K_{ij})}$ with explicit gradient $g_{ij}$ for KRR (Lemma~1, $|\u03b2_i\u03b1_j+\u03b2_j\u03b1_i|\\sqrt{K_{ij}(1-K_{ij})}$) and SVM via the envelope theorem ($|\u03b7_i^*\u03b7_j^*|\\sqrt{K_{ij}(1-K_{ij})}$); a \\emph{corrected} sparsity-aware Cauchy--Schwarz rate $\u03c1\\le 2m/N$ matching empirics (vs.\\ the naive $m^2/N^2$); an explicit-constant plug-in regret bound (Theorem~2); and a tighter SVM ceiling $\u03c1^{\\mathrm{SVM}} \\le m_{\\mathrm{sv}}^2/N^2$. We close with the first multi-seed live online adaptive shot allocation on quantum hardware: $+17.0 \\pm 4.8$ pts at $N{=}20$ on \\texttt{ibm\\_aachen} ($3.5\u03c3$, 5 seeds), with the advantage holding at $N{=}30$ at higher budget on \\texttt{ibm\\_berlin} ($+14.0 \\pm 8.5$ pts, 5 seeds).",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2609.02781v1": {
+   "id": "http://arxiv.org/abs/2609.02781v1",
+   "title": "Conditional validity of quantum event classifiers under collider systematics and quantum estimation uncertainty",
+   "published": "2026-09-02",
+   "abstract": "Claims about a deployed quantum machine-learning classifier can fail when target data shift or when finite-shot quantum evaluation randomizes the model itself. We develop an information-conditional, fail-closed auditing framework that returns supported, refuted or unresolved verdicts with anytime-valid per-claim error control under a declared sampling protocol. On a Higgs-to-tau-tau collider benchmark, stable classifier metrics do not guarantee valid signal-strength inference: at the studied finite-template statistics, the fixed-template profile can lose coverage, even in shift-free controls, when its templates are estimated independently and template-statistical uncertainty is not modeled explicitly. Across 30 frozen finite-shot quantum-kernel deployments, every realized Gram matrix is propagated through refitting, calibration and threshold selection; in the primary raw pipeline these perturbations leave ranking nearly unchanged yet move thresholded target metrics by about 0.02, flipping ideal-anchored claims, and the diagonal-loading sensitivity decomposes differently. Matched classical controls remove apparent quantum-specific nominal-performance and sensing effects. We claim no quantum advantage.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank",
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2602.16097v2": {
+   "id": "http://arxiv.org/abs/2602.16097v2",
+   "title": "Local and Multi-Scale Strategies to Mitigate Exponential Concentration in Quantum Kernels",
+   "published": "2026-02-18",
+   "abstract": "Fidelity-based quantum kernels provide a direct interface between quantum feature maps and classical kernel methods, but they can exhibit exponential concentration: with increasing system size or circuit expressivity, the Gram matrix approaches the identity and suppresses informative similarity structure. We present an empirical study of two mitigation strategies implemented in Qiskit: (i) local (patch-wise) kernels that aggregate subsystem similarities, and (ii) multi-scale kernels that mix local and global similarity across patch granularities. We benchmark baseline, local, and multi-scale kernels under matched preprocessing, splits, and SVM protocols on several tabular datasets, sweeping the feature dimension $d\\in\\{4,6,\\dots,20\\}$. We report concentration diagnostics based on off-diagonal kernel statistics, spectral richness via effective rank, and centered alignment with labels. Across datasets, local and multi-scale constructions consistently mitigate concentration and yield richer kernel spectra relative to the global fidelity baseline, while the impact on classification accuracy depends on the dataset and dimension.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank",
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2609.20258v1": {
+   "id": "http://arxiv.org/abs/2609.20258v1",
+   "title": "A Protocol-Guided LLM Agent for Quantum Program Synthesis and Execution",
+   "published": "2026-07-28",
+   "abstract": "This study evaluates a protocol-guided large language model (LLM) agent workflow for quantum program synthesis and execution. A versioned YAML protocol specifies interface and quantum-semantic requirements while leaving circuit design to the model. The workflow combines Qiskit circuit generation, evaluator-guided repair, and quantum processing unit (QPU) deployment. A matched ablation evaluates four LLM endpoints using the variational quantum eigensolver (VQE) for H$_2$, the quantum approximate optimization algorithm (QAOA) for MaxCut, and Fashion-MNIST quantum-kernel classification. Across 240 trials, protocol guidance increased evaluator completion from 80.0\\% to 99.2\\%, reduced mean repairs from 2.56 to 0.75, and reduced mean agent time from 55.70 to 30.58~s. Provider-reported token use decreased for three of four endpoints. Completed VQE trials meeting chemical accuracy increased from 16/40 to 29/40, while valid QAOA approximation ratios remained comparable. Semantic review identified rank-one fidelity kernels, reinforcing the distinction between evaluator completion and semantic validity. A 210-run IBM QPU study evaluated the combined generation-and-selection pipelines and confirmed deployment feasibility. The results support protocol guidance as a software-reliability layer that must be complemented by quantum-semantic validation.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2607.05307v1": {
+   "id": "http://arxiv.org/abs/2607.05307v1",
+   "title": "Quantum Spectral Anomaly Detection",
+   "published": "2026-07-06",
+   "abstract": "A core task in quantum anomaly detection is to compute an anomaly score that quantifies how strongly a test quantum state deviates from a given quantum dataset assumed to be normal. Classically, principal component analysis (PCA) for centered data computes the anomaly score by evaluating the test sample relative to the subspace spanned by the selected leading eigenvectors. However, for quantum data that lack a standard centering, explicitly recovering principal eigenvectors, constructing full Gram matrices, or loading quantum-random-access-memory-style data can be more costly than estimating the anomaly score itself. To avoid these costs, we propose Quantum Spectral Anomaly Detection (QSPADE), which computes PCA-like anomaly scores directly from the spectrum of the average state of the normal dataset. By replacing hard PCA rank selection with a smooth, temperature-controlled spectral threshold, QSPADE makes near-threshold spectral components contribute partially to the anomaly score. This makes the score vary continuously rather than jump when a borderline component is included or excluded, and makes it less sensitive to noise or arbitrary hard cutoffs near the threshold. In the zero-temperature limit, QSPADE recovers the hard-projector PCA score. The proposed measurement-based quantum detector can be calibrated with a sample complexity independent of the data dimension. Numerical simulations show that QSPADE behaves like kernel-PCA on encoded classical data and detects changes across a transverse-field Ising transition without predefined order parameters. Consequently, QSPADE gives an efficient framework for both quantum-kernel anomaly detection on encoded classical data and the monitoring of quantum-native systems where diagnostic observables are unknown.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2608.30802v1": {
+   "id": "http://arxiv.org/abs/2608.30802v1",
+   "title": "Chiral Color Ice: Exact Local Handedness Constraints and M\u00f6bius Zero Modes in Frustrated Magnets",
+   "published": "2026-08-31",
+   "abstract": "Local constraints govern the low-energy physics of frustrated matter, but familiar ice-type rules constrain flux-like quantities and are insensitive to handedness. Here we show that handedness itself can be imposed as an exact local quantum constraint without selecting an axis in spin space. We construct positive-semidefinite, SU(2)-invariant parent Hamiltonians whose complete zero-energy space on a tetrahedron has a prescribed chirality sign, rather than selecting a particular chiral wave function. For spin-1/2 the local term is a rank-one projector onto a chiral tetrahedral singlet, while for arbitrary spin it factorizes as $B^\\dagger B$ through a singlet-annihilation operator, with a completely characterized kernel given by the span of the globally rotated chiral color-ice states. For coherent states, the same zero-energy condition becomes an $S$-independent nonlinear constraint in which three spin directions determine the fourth through a M\u00f6bius transformation; compositions of these maps define constraint holonomies on extended lattices. Connecting the same local constraint in different ways produces qualitatively different collective regimes: corner-sharing lattices retain exponentially large quantum ground-state kernels, with rigorous lower bounds exceeding conventional ice benchmarks; edge-sharing lattices support subdimensional plane or line zero modes; while triangular constructions suppress nonuniform coherent deformations and contain the complete Anderson tower of tetrahedral magnetic order at exactly zero energy. Two inequivalent triangular coverings further show that harmonic zero-mode counting does not determine the size of the quantum kernel. These results establish a tractable setting in which local handedness, nonlinear constraint geometry, and quantum degeneracy can be disentangled and related directly to the connectivity of the constraint network.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:rank"
+   ]
+  },
+  "http://arxiv.org/abs/2604.18837v1": {
+   "id": "http://arxiv.org/abs/2604.18837v1",
+   "title": "Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation",
+   "published": "2026-04-20",
+   "abstract": "Quantum kernel methods have been proposed as a promising approach for leveraging near-term quantum computers for supervised learning, yet rigorous benchmarks against strong classical baselines remain scarce. We present a comprehensive empirical study of quantum kernel support vector machines (QSVMs) across nine binary classification datasets, four quantum feature maps, three classical kernels, and multiple noise models, totalling 970 experiments with strict nested cross-validation. Our analysis spans four phases: (i) statistical significance testing, revealing that none of 29 pairwise quantum-classical comparisons reach significance at $\u03b1= 0.05$; (ii) learning curve analysis over six training fractions, showing steeper quantum slopes on six of eight datasets that nonetheless fail to close the gap to the best classical baseline; (iii) hardware validation on IBM ibm_fez (Heron r2), demonstrating kernel fidelity $r \\geq 0.976$ across six experiments; and (iv) seed sensitivity analysis confirming reproducibility (mean CV 1.4%). A Kruskal-Wallis factorial analysis reveals that dataset choice dominates performance variance ($\\varepsilon^2 = 0.73$), while kernel type accounts for only 9%. Spectral analysis offers a mechanistic explanation: current quantum feature maps produce eigenspectra that are either too flat or too concentrated, missing the intermediate profile of the best classical kernel, the radial basis function (RBF). Quantum kernel training (QKT) via kernel-target alignment yields the single competitive result -- balanced accuracy 0.968 on breast cancer -- but with ~2,000x computational overhead. Our findings provide actionable guidelines for quantum kernel research. The complete benchmark suite is publicly available to facilitate reproduction and extension.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\""
+   ]
+  },
+  "http://arxiv.org/abs/2305.17707v1": {
+   "id": "http://arxiv.org/abs/2305.17707v1",
+   "title": "Quantum-Classical Multiple Kernel Learning",
+   "published": "2023-05-28",
+   "abstract": "As quantum computers become increasingly practical, so does the prospect of using quantum computation to improve upon traditional algorithms. Kernel methods in machine learning is one area where such improvements could be realized in the near future. Paired with kernel methods like support-vector machines, small and noisy quantum computers can evaluate classically-hard quantum kernels that capture unique notions of similarity in data. Taking inspiration from techniques in classical machine learning, this work investigates simulated quantum kernels in the context of multiple kernel learning (MKL). We consider pairwise combinations of several classical-classical, quantum-quantum, and quantum-classical kernels in an empirical investigation of their classification performance with support-vector machines. We also introduce a novel approach, which we call QCC-net (quantum-classical-convex neural network), for optimizing the weights of base kernels together with any kernel parameters. We show this approach to be effective for enhancing various performance metrics in an MKL setting. Looking at data with an increasing number of features (up to 13 dimensions), we find parameter training to be important for successfully weighting kernels in some combinations. Using the optimal kernel weights as indicators of relative utility, we find growing contributions from trainable quantum kernels in quantum-classical kernel combinations as the number of features increases. We observe the opposite trend for combinations containing simpler, non-parametric quantum kernels.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\""
+   ]
+  },
+  "http://arxiv.org/abs/2503.05465v3": {
+   "id": "http://arxiv.org/abs/2503.05465v3",
+   "title": "Compare Similarities Between DNA Sequences Using Permutation-Invariant Quantum Kernel",
+   "published": "2025-03-07",
+   "abstract": "Computing the similarity between two DNA sequences is of vital importance in bioscience, yet it can be computationally expensive on classical hardware. For example, the edit distance with move operations (EDM), a DNA similarity measure of interest in biology, is proven to be NP-Complete to compute exactly on classical hardware. Recently, applied quantum algorithms have been anticipated to offer potential advantages over classical approaches. In this paper, we propose a novel variational quantum kernel model served as a surrogate model for estimating similarity between DNA sequences defined by EDM. Since the EDM metric exhibits a pairwise permutation-insensitive property, we incorporate a permutation-invariant structure into the variational quantum kernel to approximate this symmetry. Furthermore, to encode the four nucleotide bases as quantum states, we introduce a theoretically motivated encoding scheme based on symmetric informationally complete positive operator-valued measure (SIC-POVM) states. This encoding ensures mutual equivalence among bases, as each pair of symbols is mapped to quantum states that are equidistant on the Bloch sphere. We experimentally show that, equipped with the permutation-invariant circuit design and mutual-equivalence encoding, the proposed quantum kernel model achieves strong performance in approximating the similarity defined by EDM. Compared with classical kernel learning methods, our quantum approach achieves significantly higher accuracy while using substantially fewer trainable parameters.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\""
+   ]
+  },
+  "http://arxiv.org/abs/2607.20168v1": {
+   "id": "http://arxiv.org/abs/2607.20168v1",
+   "title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "published": "2026-07-22",
+   "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($\u0394$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($\u03c1=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\"",
+    "abs:\"geometric difference\" AND abs:\"quantum kernel\"",
+    "abs:\"projected quantum kernel\"",
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2508.13054v1": {
+   "id": "http://arxiv.org/abs/2508.13054v1",
+   "title": "Quantum Relational Knowledge Distillation",
+   "published": "2025-08-18",
+   "abstract": "Knowledge distillation (KD) is a widely adopted technique for compressing large models into smaller, more efficient student models that can be deployed on devices with limited computational resources. Among various KD methods, Relational Knowledge Distillation (RKD) improves student performance by aligning relational structures in the feature space, such as pairwise distances and angles. In this work, we propose Quantum Relational Knowledge Distillation (QRKD), which extends RKD by incorporating quantum relational information. Specifically, we map classical features into a Hilbert space, interpret them as quantum states, and compute quantum kernel values to capture richer inter-sample relationships. These quantum-informed relations are then used to guide the distillation process. We evaluate QRKD on both vision and language tasks, including CNNs on MNIST and CIFAR-10, and GPT-2 on WikiText-2, Penn Treebank, and IMDB. Across all benchmarks, QRKD consistently improves student model performance compared to classical RKD. Importantly, both teacher and student models remain classical and deployable on standard hardware, with quantum computation required only during training. This work presents the first demonstration of quantum-enhanced knowledge distillation in a fully classical deployment setting.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\""
+   ]
+  },
+  "http://arxiv.org/abs/2608.02041v1": {
+   "id": "http://arxiv.org/abs/2608.02041v1",
+   "title": "Towards Tensor-Network SAT-Solvers for Quantum-Classical Workflows",
+   "published": "2026-08-03",
+   "abstract": "Integrated HPC/QC systems aim to combine classical high-performance computing with quantum processors, but cannot be reduced to mechanisms for dispatching quantum kernels. An integrated architecture must support aspects such as observability, which cannot be implemented using QPUs alone, as well as fallback execution and cost-aware decisions on whether to replace quantum tasks with classical surrogates. Such mechanisms must be approximate or benefit from problem structure to soften the inescapable exponential classical worst-case complexity. In this work, we study tensor-network ground-state search, as such a surrogate, for optimisation problems. This combines key quantum primitives with advanced classical simulation. It provides initial empirical indicators for surrogate selection criteria, and exposes end-to-end toolchain effects that may be missed when transformation steps are studied in isolation. We compare a native polynomial unconstrained optimisation to-higher-order-Ising and a quadratised quadratic unconstrained binary optimization to-quadratic-Ising formulation for Max-3-SAT. Both are encoded as matrix product operator and optimised using density matrix renormalisation group approaches, with simulated annealing (SA) as classical performance baseline. Our results show that quadratisation is not a neutral transformation step: auxiliary variables and pairwise couplings substantially degrade solution quality relative to the native higher-order representation, while SA matches or outperforms DMRG across all tested instances. Since the optima of Boolean satisfiability (SAT)-derived problems are classical product states, DMRGs advantages dont materialise here. These findings suggest that surrogate selection in HPC/QC runtimes must be encoding- and instance-aware and provide empirical groundwork for informed decisions on fallback strategies and architecture co-design.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"pairwise\""
+   ]
+  },
+  "http://arxiv.org/abs/2310.11891v3": {
+   "id": "http://arxiv.org/abs/2310.11891v3",
+   "title": "A Hyperparameter Study for Quantum Kernel Methods",
+   "published": "2023-10-18",
+   "abstract": "Quantum kernel methods are a promising method in quantum machine learning thanks to the guarantees connected to them. Their accessibility for analytic considerations also opens up the possibility of prescreening datasets based on their potential for a quantum advantage. To do so, earlier works developed the geometric difference, which can be understood as a closeness measure between two kernel-based machine learning approaches, most importantly between a quantum kernel and a classical kernel. This metric links the quantum and classical model complexities, and it was developed to bound generalization error. Therefore, it raises the question of how this metric behaves in an empirical setting. In this work, we investigate the effects of hyperparameter choice on the model performance and the generalization gap between classical and quantum kernels. The importance of hyperparameters is well known also for classical machine learning. Of special interest are hyperparameters associated with the quantum Hamiltonian evolution feature map, as well as the number of qubits to trace out before computing a projected quantum kernel. We conduct a thorough investigation of the hyperparameters across 11 datasets and we identify certain aspects that can be exploited. Analyzing the effects of certain hyperparameter settings on the empirical performance, as measured by cross validation accuracy, and generalization ability, as measured by geometric difference described above, brings us one step closer to understanding the potential of quantum kernel methods on classical datasets.",
+   "queries": [
+    "abs:\"geometric difference\" AND abs:\"quantum kernel\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2407.02553v1": {
+   "id": "http://arxiv.org/abs/2407.02553v1",
+   "title": "Large-scale quantum reservoir learning with an analog quantum computer",
+   "published": "2024-07-02",
+   "abstract": "Quantum machine learning has gained considerable attention as quantum technology advances, presenting a promising approach for efficiently learning complex data patterns. Despite this promise, most contemporary quantum methods require significant resources for variational parameter optimization and face issues with vanishing gradients, leading to experiments that are either limited in scale or lack potential for quantum advantage. To address this, we develop a general-purpose, gradient-free, and scalable quantum reservoir learning algorithm that harnesses the quantum dynamics of neutral-atom analog quantum computers to process data. We experimentally implement the algorithm, achieving competitive performance across various categories of machine learning tasks, including binary and multi-class classification, as well as timeseries prediction. Effective and improving learning is observed with increasing system sizes of up to 108 qubits, demonstrating the largest quantum machine learning experiment to date. We further observe comparative quantum kernel advantage in learning tasks by constructing synthetic datasets based on the geometric differences between generated quantum and classical data kernels. Our findings demonstrate the potential of utilizing classically intractable quantum correlations for effective machine learning. We expect these results to stimulate further extensions to different quantum hardware and machine learning paradigms, including early fault-tolerant hardware and generative machine learning tasks.",
+   "queries": [
+    "abs:\"geometric difference\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2011.01938v2": {
+   "id": "http://arxiv.org/abs/2011.01938v2",
+   "title": "Power of data in quantum machine learning",
+   "published": "2020-11-03",
+   "abstract": "The use of quantum computing for machine learning is among the most exciting prospective applications of quantum technologies. However, machine learning tasks where data is provided can be considerably different than commonly studied computational tasks. In this work, we show that some problems that are classically hard to compute can be easily predicted by classical machines learning from data. Using rigorous prediction error bounds as a foundation, we develop a methodology for assessing potential quantum advantage in learning tasks. The bounds are tight asymptotically and empirically predictive for a wide range of learning models. These constructions explain numerical results showing that with the help of data, classical machine learning models can be competitive with quantum models even if they are tailored to quantum problems. We then propose a projected quantum model that provides a simple and rigorous quantum speed-up for a learning problem in the fault-tolerant regime. For near-term implementations, we demonstrate a significant prediction advantage over some classical models on engineered data sets designed to demonstrate a maximal quantum advantage in one of the largest numerical tests for gate-based quantum machine learning to date, up to 30 qubits.",
+   "queries": [
+    "ti:\"power of data in quantum machine learning\""
+   ]
+  },
+  "http://arxiv.org/abs/2605.31449v1": {
+   "id": "http://arxiv.org/abs/2605.31449v1",
+   "title": "Support Vector Machine with a Scalable Quantum Kernel",
+   "published": "2026-05-29",
+   "abstract": "Quantum support vector machines are classification algorithms that rely on quantum-generated kernels. The fidelity quantum kernel commonly used in quantum support vector machines suffers from exponential concentration as system size increases, preventing an efficient scaling beyond fewqubit systems. We introduce the Hamming quantum kernel, a classical post-processing method that is based on the same measurement outcomes as the fidelity quantum kernel. However, it avoids the exponential concentration problem by using the full measurement statistics rather than a single fidelity value. We evaluate the approach on both classical data (MNIST) and synthetic data generated from quantum circuits, using systems ranging from 2 to 27 qubits. Throughout the simulations, the Hamming quantum kernel outperforms the fidelity quantum kernel whenever 15 or more qubits are used. Furthermore, for synthetic quantum data, our method consistently outperforms the classical Gaussian kernel. This demonstrates that the Hamming quantum kernel improves the expressivity and robustness at larger qubit scales without requiring any additional quantum ressources.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2501.07433v4": {
+   "id": "http://arxiv.org/abs/2501.07433v4",
+   "title": "Equivalence between exponential concentration in quantum machine learning kernels and barren plateaus in variational algorithms",
+   "published": "2025-01-13",
+   "abstract": "We formalize a rigorous connection between barren plateaus (BP) in variational quantum algorithms and exponential concentration of quantum kernels for machine learning. Our results imply that recently proposed strategies to build BP-free quantum circuits can be utilized to construct useful quantum kernels for machine learning. This is illustrated by a numerical example employing a provably BP-free quantum neural network to construct kernel matrices for classification datasets of increasing dimensionality without exponential concentration.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2412.00783v1": {
+   "id": "http://arxiv.org/abs/2412.00783v1",
+   "title": "Quantum kernel learning Model constructed with small data",
+   "published": "2024-12-01",
+   "abstract": "We aim to use quantum machine learning to detect various anomalies in image inspection by using small size data. Assuming the possibility that the expressive power of the quantum kernel space is superior to that of the classical kernel space, we are studying a quantum machine learning model. Through trials of image inspection processes not only for factory products but also for products including agricultural products, the importance of trials on real data is recognized. In this study, training was carried out on SVMs embedded with various quantum kernels on a small number of agricultural product image data sets collected in the company. The quantum kernels prepared in this study consisted of a smaller number of rotating gates and control gates. The F1 scores for each quantum kernel showed a significant effect of using CNOT gates. After confirming the results with a quantum simulator, the usefulness of the quantum kernels was confirmed on a quantum computer. Learning with SVMs embedded with specific quantum kernels showed significantly higher values of the AUC compared to classical kernels. The reason for the lack of learning in quantum kernels is considered to be due to kernel concentration or exponential concentration similar to the Baren plateau. The reason why the F1 score does not increase as the number of features increases is suggested to be due to exponential concentration, while at the same time it is possible that only certain features have discriminative ability. Furthermore, it is suggested that controlled Toffoli gate may be a promising quantum kernel component.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2503.17020v2": {
+   "id": "http://arxiv.org/abs/2503.17020v2",
+   "title": "Benign Overfitting with Quantum Kernels",
+   "published": "2025-03-21",
+   "abstract": "Kernel methods compare inputs through feature maps. Quantum kernels follow the same principle: input data are encoded into quantum states, which define quantum feature representations in Hilbert spaces. Kernel values are then obtained by estimating inner products between these states using suitable quantum circuit measurements. As a result, quantum kernels may be intractable to compute classically while remaining efficiently computable on quantum hardware, potentially leading to a quantum advantage. However, designing effective quantum kernels remains a major challenge. Many quantum kernels, such as the fidelity kernel, suffer from exponential concentration. This results in near-identity kernel matrices that fail to capture meaningful data correlations and lead to overfitting and poor generalization. In this paper, we propose a novel strategy for constructing quantum kernels that achieve good generalization performance, drawing inspiration from benign overfitting in classical machine learning. We introduce the concept of Local-Global quantum kernels, which combine two components: a local quantum kernel based on measurements of small subsystems, and a global quantum kernel derived from full-system measurements. To support the effectiveness of the proposed construction, we show theoretically and empirically that Local-Global quantum kernels exhibit benign overfitting.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2208.11060v2": {
+   "id": "http://arxiv.org/abs/2208.11060v2",
+   "title": "Exponential concentration in quantum kernel methods",
+   "published": "2022-08-23",
+   "abstract": "Kernel methods in Quantum Machine Learning (QML) have recently gained significant attention as a potential candidate for achieving a quantum advantage in data analysis. Among other attractive properties, when training a kernel-based model one is guaranteed to find the optimal model's parameters due to the convexity of the training landscape. However, this is based on the assumption that the quantum kernel can be efficiently obtained from quantum hardware. In this work we study the performance of quantum kernel models from the perspective of the resources needed to accurately estimate kernel values. We show that, under certain conditions, values of quantum kernels over different input data can be exponentially concentrated (in the number of qubits) towards some fixed value. Thus on training with a polynomial number of measurements, one ends up with a trivial model where the predictions on unseen inputs are independent of the input data. We identify four sources that can lead to concentration including: expressivity of data embedding, global measurements, entanglement and noise. For each source, an associated concentration bound of quantum kernels is analytically derived. Lastly, we show that when dealing with classical data, training a parametrized data embedding with a kernel alignment method is also susceptible to exponential concentration. Our results are verified through numerical simulations for several QML tasks. Altogether, we provide guidelines indicating that certain features should be avoided to ensure the efficient evaluation of quantum kernels and so the performance of quantum kernel methods.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2509.14337v1": {
+   "id": "http://arxiv.org/abs/2509.14337v1",
+   "title": "Quantum advantage without exponential concentration: Trainable kernels for symmetry-structured data",
+   "published": "2025-09-17",
+   "abstract": "Quantum kernel methods promise enhanced expressivity for learning structured data, but their usefulness has been limited by kernel concentration and barren plateaus. Both effects are mathematically equivalent and suppress trainability. We analytically prove that covariant quantum kernels tailored to datasets with group symmetries avoid exponential concentration, ensuring stable variance and guaranteed trainability independent of system size. Our results extend beyond prior two-coset constructions to arbitrary coset families, broadening the scope of problems where quantum kernels can achieve advantage. We further derive explicit bounds under coherent noise models - including unitary errors in fiducial state preparation, imperfect unitary representations, and perturbations in group element selection - and show through numerical simulations that the kernel variance remains finite and robust, even under substantial noise. These findings establish a family of quantum learning models that are simultaneously trainable, resilient to coherent noise, and linked to classically hard problems, positioning group-symmetric quantum kernels as a promising foundation for near-term and scalable quantum machine learning.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2401.04642v2": {
+   "id": "http://arxiv.org/abs/2401.04642v2",
+   "title": "Neural quantum kernels: training quantum kernels with quantum neural networks",
+   "published": "2024-01-09",
+   "abstract": "Quantum and classical machine learning have been naturally connected through kernel methods, which have also served as proof-of-concept for quantum advantage. Quantum embeddings encode classical data into quantum feature states, enabling the construction of embedding quantum kernels (EQKs) by measuring vector similarities and projected quantum kernels (PQKs) through projections of these states. However, in both approaches, the model is influenced by the choice of the embedding. In this work, we propose using the training of a quantum neural network (QNN) to construct neural quantum kernels: both neural EQKs and neural PQKs, which are problem-inspired kernels. Unlike previous methods in the literature, our approach requires the kernel matrix to be constructed only once. We present several strategies for constructing neural quantum kernels and propose a scalable method to train an $n$-qubit data re-uploading quantum neural network (QNN). We provide numerical evidence of the performance of these models under noisy conditions. Additionally, we demonstrate how neural quantum kernels can alleviate exponential concentration and enhance generalization capabilities compared to problem-agnostic kernels, positioning them as a scalable and robust solution for quantum machine learning applications.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2503.05602v3": {
+   "id": "http://arxiv.org/abs/2503.05602v3",
+   "title": "On the similarity of bandwidth-tuned quantum kernels and classical kernels",
+   "published": "2025-03-07",
+   "abstract": "Quantum kernels (QK) are widely used in quantum machine learning applications; yet, their potential to surpass classical machine learning methods on classical datasets remains uncertain. This limitation can be attributed to the exponential concentration phenomenon, which can impair generalization. A common strategy to alleviate this is bandwidth tuning, which involves rescaling data points in the quantum model to improve generalization. In this work, we numerically demonstrate that optimal bandwidth tuning results in QKs that closely resemble radial basis function (RBF) kernels, leading to a lack of quantum advantage over classical methods. Moreover, we reveal that the size of optimal bandwidth tuning parameters further simplifies QKs, causing them to behave like polynomial kernels, corresponding to a low-order Taylor approximation of a RBF kernel. We thoroughly investigate this for fidelity quantum kernels and projected quantum kernels using various data encoding circuits across several classification datasets. We provide numerical evidence and derive a simple analytical model that elucidates how bandwidth tuning influences key quantities in classification tasks. Overall, our findings shed light on the mechanisms that render QK methods classically tractable.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\"",
+    "abs:\"projected quantum kernel\"",
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2508.10819v2": {
+   "id": "http://arxiv.org/abs/2508.10819v2",
+   "title": "Concentration-Free Quantum Kernel Learning in the Rydberg Blockade",
+   "published": "2025-08-14",
+   "abstract": "Quantum kernel methods (QKMs) offer an appealing framework for machine learning on near-term quantum computers. However, QKMs generically suffer from exponential concentration, requiring an exponential number of measurements to resolve kernel values, with the exception of trivial (i.e., classically simulable) kernels. Here we propose a QKM that is free of exponential concentration, yet remains hard to simulate classically. Our QKM utilizes the weak ergodicity-breaking many-body dynamics in the Rydberg blockade of coherently driven neutral atom arrays. We demonstrate the fundamental properties of our QKM by analytically solving an approximate toy model of its underpinning quantum dynamics, as well as by extensive numerical simulations on randomly generated datasets. We further show that the proposed kernel exhibits effective learning on real data. The proposed QKM can be implemented in current neutral atom quantum computers. Along the way, we uncover novel physical insights into the thermalization of weak ergodicity-breaking systems through the non-stabilizerness of the underlying Rydberg-blockaded dynamics, which directly governs the classical simulability of the proposed kernel.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2605.17587v1": {
+   "id": "http://arxiv.org/abs/2605.17587v1",
+   "title": "Large-Scale Quantum Kernels for Hyperspectral Data Classification",
+   "published": "2026-05-17",
+   "abstract": "Quantum kernel methods have emerged as a promising approach for leveraging high-dimensional feature spaces in machine learning, particularly in domains where classical kernel methods face scalability limitations. In this work, we present the first large-scale study of fidelity-quantum-kernel support vector machines for hyperspectral data classification without requiring heavy prior feature selection or dimensionality reduction. By simulating quantum kernels using tensor network contraction techniques and GPU acceleration, we overcome the computational bottlenecks traditionally associated with quantum models, achieving quadratic scaling O(n^2) in the number of qubits. Our approach enables the evaluation of quantum kernels on hyperspectral data with hundreds of spectral bands, aligning quantum feature spaces with real-world remote sensing applications. We provide an in-depth analysis of kernel bandwidth optimization, demonstrating its crucial role in mitigating exponential concentration effects and ensuring the model's ability to generalize. Experimental results on binary classification (Indian Pines and Methane Detection) and multiclass classification (Indian Pines) demonstrate that quantum kernels achieve competitive performance compared to a broad range of state-of-the-art classical baselines. As illustrative cases, on four 50-band splits selected from Indian Pines, the quantum model achieved a 78.0 pm6.2% accuracy for a binary classification task compared to 72.0 pm5.0% for the standard radial basis function (RBF) kernel. For a four-class classification task, the quantum kernel reached 83.3 pm3.1% accuracy, outperforming several state-of-the-art baselines. On five 75-band splits selected from the Methane Detection dataset, the quantum approach yielded 58.5\\pm5.0% accuracy versus 55.1\\pm2.5% for the classical counterpart...",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\"",
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2604.07896v1": {
+   "id": "http://arxiv.org/abs/2604.07896v1",
+   "title": "Non-variational supervised quantum kernel methods: a review",
+   "published": "2026-04-09",
+   "abstract": "Quantum kernel methods (QKMs) have emerged as a prominent framework for supervised quantum machine learning. Unlike variational quantum algorithms, which rely on gradient-based optimisation and may suffer from issues such as barren plateaus, non-variational QKMs employ fixed quantum feature maps, with model selection performed classically via convex optimisation and cross-validation. This separation of quantum feature embedding from classical training ensures stable optimisation while leveraging quantum circuits to encode data in high-dimensional Hilbert spaces. In this review, we provide a thorough analysis of non-variational supervised QKMs, covering their foundations in classical kernel theory, constructions of fidelity and projected quantum kernels, and methods for their estimation in practice. We examine frameworks for assessing quantum advantage, including generalisation bounds and necessary conditions for separation from classical models, and analyse key challenges such as exponential concentration, dequantisation via tensor-network methods, and the spectral properties of kernel integral operators. We further discuss structured problem classes that may enable advantage, and synthesise insights from comparative and hardware studies. Overall, this review aims to clarify the regimes in which QKMs may offer genuine advantages, and to delineate the conceptual, methodological, and technical obstacles that must be overcome for practical quantum-enhanced learning.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\"",
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2412.07915v1": {
+   "id": "http://arxiv.org/abs/2412.07915v1",
+   "title": "Mitigating exponential concentration in covariant quantum kernels for subspace and real-world data",
+   "published": "2024-12-10",
+   "abstract": "Fidelity quantum kernels have shown promise in classification tasks, particularly when a group structure in the data can be identified and exploited through a covariant feature map. In fact, there exist classification problems on which covariant kernels provide a provable advantage, thus establishing a separation between quantum and classical learners. However, their practical application poses two challenges: on one side, the group structure may be unknown and approximate in real-world data, and on the other side, scaling to the `utility' regime (above 100 qubits) is affected by exponential concentration. In this work, we address said challenges by applying fidelity kernels to real-world data with unknown structure, related to the scheduling of a fleet of electric vehicles, and to synthetic data generated from the union of subspaces, which is then close to many relevant real-world datasets. Furthermore, we propose a novel error mitigation strategy specifically tailored for fidelity kernels, called Bit Flip Tolerance (BFT), to alleviate the exponential concentration in our utility-scale experiments. Our multiclass classification reaches accuracies comparable to classical SVCs up to 156 qubits, thus constituting the largest experimental demonstration of quantum machine learning on IBM devices to date. For the real-world data experiments, the effect of the proposed BFT becomes manifest on 40+ qubits, where mitigated accuracies reach 80%, in line with classical, compared to 33% without BFT. Through the union-of-subspace synthetic dataset with 156 qubits, we demonstrate a mitigated accuracy of 80%, compared to 83% of classical models, and 37% of unmitigated quantum, using a test set of limited size.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2507.03689v4": {
+   "id": "http://arxiv.org/abs/2507.03689v4",
+   "title": "A Resource Efficient Quantum Kernel",
+   "published": "2025-07-04",
+   "abstract": "Quantum processors may enhance machine learning by mapping high-dimensional data onto quantum systems for processing. Conventional feature maps, for encoding data onto a quantum circuit are currently impractical, as the number of entangling gates scales quadratically with the dimension of the dataset and the number of qubits. In this work, we introduce a quantum feature map designed to handle high-dimensional data with a significantly reduced number of qubits and entangling operations. Our approach preserves essential data characteristics while promoting computational efficiency, as evidenced by extensive experiments on benchmark datasets that demonstrate a marked improvement in both accuracy and resource utilization when using our feature map as a kernel for characterization, as compared to state-of-the-art quantum feature maps. Our noisy simulation results, combined with lower resource requirements, highlight our map's ability to function within the constraints of noisy intermediate-scale quantum devices. Through numerical simulations and small-scale implementation on a superconducting circuit quantum computing platform, we demonstrate that our scheme performs on par or better than a set of classical algorithms for classification. While quantum kernels are typically stymied by exponential concentration, our approach is affected with a slower rate with respect to both the number of qubits and features, which allows practical applications to remain within reach. Our findings herald a promising avenue for the practical implementation of quantum machine learning algorithms on near future quantum computing platforms.",
+   "queries": [
+    "abs:\"exponential concentration\" AND abs:\"quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2403.07059v2": {
+   "id": "http://arxiv.org/abs/2403.07059v2",
+   "title": "Better than classical? The subtle art of benchmarking quantum machine learning models",
+   "published": "2024-03-11",
+   "abstract": "Benchmarking models via classical simulations is one of the main ways to judge ideas in quantum machine learning before noise-free hardware is available. However, the huge impact of the experimental design on the results, the small scales within reach today, as well as narratives influenced by the commercialisation of quantum technologies make it difficult to gain robust insights. To facilitate better decision-making we develop an open-source package based on the PennyLane software framework and use it to conduct a large-scale study that systematically tests 12 popular quantum machine learning models on 6 binary classification tasks used to create 160 individual datasets. We find that overall, out-of-the-box classical machine learning models outperform the quantum classifiers. Moreover, removing entanglement from a quantum model often results in as good or better performance, suggesting that \"quantumness\" may not be the crucial ingredient for the small learning tasks considered here. Our benchmarks also unlock investigations beyond simplistic leaderboard comparisons, and we identify five important questions for quantum model design that follow from our results.",
+   "queries": [
+    "ti:\"better than classical\" AND abs:\"quantum machine learning\""
+   ]
+  },
+  "http://arxiv.org/abs/2405.05961v5": {
+   "id": "http://arxiv.org/abs/2405.05961v5",
+   "title": "Quantum mechanical dataset of 836k neutral closed shell molecules with upto 5 heavy atoms from CNOFSiPSClBr",
+   "published": "2024-05-09",
+   "abstract": "We introduce the Vector-QM24 (VQM24) dataset comprehensively covering all possible neutral closed-shell small organic and inorganic molecules with up to five heavy (\\textit{p}-block) atoms: C, N, O, F, Si, P, S, Cl, Br. All valid stoichiometries, Lewis-rule-consistent graphs, and stable conformers (identified via GFN2-xTB) were enumerated combinatorially, yielding 577k conformational isomers spanning 258k constitutional isomers and 5,599 unique stoichiometries. DFT ($\u03c9$B97X-D3/cc-pVDZ) optimizations were performed for all, and diffusion quantum Monte Carlo (DMC@PBE0(ccECP/cc-pVQZ)) energies are provided for 10,793 lowest-energy conformers with up to 4 heavy atoms. VQM24 includes structures, vibrational modes, rotational constants, thermodynamic properties (Gibbs free energies, enthalpies, ZPVEs, entropies, heat capacities), and electronic properties such as atomization, electron interaction, exchange-correlation, dispersion energies, multipole moments (dipole to hexadecapole), alchemical potentials, Mulliken charges, and wavefunctions. Machine learning models of atomization energies on this dataset reveal significantly higher complexity than QM9, with none achieving chemical accuracy. VQM24 offers a rigorous, high-fidelity benchmark for evaluating quantum machine learning models.",
+   "queries": [
+    "abs:\"quantum machine learning\" AND abs:isomer"
+   ]
+  },
+  "http://arxiv.org/abs/1808.02799v2": {
+   "id": "http://arxiv.org/abs/1808.02799v2",
+   "title": "Boosting quantum machine learning models with multi-level combination technique: Pople diagrams revisited",
+   "published": "2018-08-08",
+   "abstract": "Inspired by Pople diagrams popular in quantum chemistry, we introduce a hierarchical scheme, based on the multi-level combination (C) technique, to combine various levels of approximations made when calculating molecular energies within quantum chemistry. When combined with quantum machine learning (QML) models, the resulting CQML model is a generalized unified recursive kernel ridge regression which exploits correlations implicitly encoded in training data comprised of multiple levels in multiple dimensions. Here, we have investigated up to three dimensions: Chemical space, basis set, and electron correlation treatment. Numerical results have been obtained for atomization energies of a set of $\\sim$7'000 organic molecules with up to 7 atoms (not counting hydrogens) containing CHONFClS, as well as for $\\sim$6'000 constitutional isomers of C$_7$H$_{10}$O$_2$. CQML learning curves for atomization energies suggest a dramatic reduction in necessary training samples calculated with the most accurate and costly method. In order to generate milli-second estimates of CCSD(T)/cc-pvdz atomization energies with prediction errors reaching chemical accuracy ($\\sim$1 kcal/mol), the CQML model requires only $\\sim$100 training instances at CCSD(T)/cc-pvdz level, rather than thousands within conventional QML, while more training molecules are required at lower levels. Our results suggest a possibly favourable trade-off between various hierarchical approximations whose computational cost scales differently with electron number.",
+   "queries": [
+    "abs:\"quantum machine learning\" AND abs:isomer"
+   ]
+  },
+  "http://arxiv.org/abs/2102.02806v5": {
+   "id": "http://arxiv.org/abs/2102.02806v5",
+   "title": "Machine learning based energy-free structure predictions of molecules (closed and open-shell), transition states, and solids",
+   "published": "2021-02-04",
+   "abstract": "The computational prediction of atomistic structure is a long-standing problem in physics, chemistry, materials, and biology. Within conventional force-field or {\\em ab initio} calculations, structure is determined through energy minimization, which is either approximate or computationally demanding. Alas, the accuracy-cost trade-off prohibits the generation of synthetic big data records with meaningful energy based conformational search and structure relaxation output. Exploiting implicit correlations among relaxed structures, our kernel ridge regression model, dubbed Graph-To-Structure (G2S), generalizes across chemical compound space, enabling direct predictions of relaxed structures for out-of-sample compounds, and effectively bypassing the energy optimization task. After training on constitutional and compositional isomers (no conformers) G2S infers atomic coordinates relying solely on stoichiometry and bond-network information as input (Our numerical evidence includes closed and open shell molecules, transition states, and solids). For all data considered, G2S learning curves reach mean absolute interatomic distance prediction errors of less than 0.2 \u00c5 for less than eight thousand training structures -- on par or better than popular empirical methods. Applicability test of G2S include meaningful structures of molecules for which standard methods require manual intervention, improved initial guesses for subsequent conventional {\\em ab initio} based relaxation, and input for structural based representations commonly used in quantum machine learning models, (bridging the gap between graph and structure based models).",
+   "queries": [
+    "abs:\"quantum machine learning\" AND abs:isomer"
+   ]
+  },
+  "http://arxiv.org/abs/2205.02623v3": {
+   "id": "http://arxiv.org/abs/2205.02623v3",
+   "title": "Geometry Relaxation and Transition State Search throughout Chemical Compound Space with Quantum Machine Learning",
+   "published": "2022-05-05",
+   "abstract": "We use energies and forces predicted within response operator based quantum machine learning (OQML) to perform geometry optimization and transition state search calculations with legacy optimizers. For randomly sampled initial coordinates of small organic query molecules we report systematic improvement of equilibrium and transition state geometry output as training set sizes increase. Out-of-sample S$_\\mathrm{N}$2 reactant complexes and transition state geometries have been predicted using the LBFGS and the QST2 algorithm with an RMSD of 0.16 and 0.4 \u00c5 -- after training on up to 200 reactant complexes relaxations and transition state search trajectories from the QMrxn20 data-set, respectively. For geometry optimizations, we have also considered relaxation paths up to 5'500 constitutional isomers with sum formula C$_7$H$_{10}$O$_2$ from the QM9-database. Using the resulting OQML models with an LBFGS optimizer reproduces the minimum geometry with an RMSD of 0.14~\u00c5. For converged equilibrium and transition state geometries subsequent vibrational normal mode frequency analysis indicates deviation from MP2 reference results by on average 14 and 26\\,cm$^{-1}$, respectively. While the numerical cost for OQML predictions is negligible in comparison to DFT or MP2, the number of steps until convergence is typically larger in either case. The success rate for reaching convergence, however, improves systematically with training set size, underscoring OQML's potential for universal applicability.",
+   "queries": [
+    "abs:\"quantum machine learning\" AND abs:isomer"
+   ]
+  },
+  "http://arxiv.org/abs/2210.06971v3": {
+   "id": "http://arxiv.org/abs/2210.06971v3",
+   "title": "Shot-frugal and Robust quantum kernel classifiers",
+   "published": "2022-10-13",
+   "abstract": "Quantum kernel methods are a candidate for quantum speed-ups in supervised machine learning. The number of quantum measurements N required for a reasonable kernel estimate is a critical resource, both from complexity considerations and because of the constraints of near-term quantum hardware. We emphasize that for classification tasks, the aim is reliable classification and not precise kernel evaluation, and demonstrate that the former is far more resource efficient. Furthermore, it is shown that the accuracy of classification is not a suitable performance metric in the presence of noise and we motivate a new metric that characterizes the reliability of classification. We then obtain a bound for N which ensures, with high probability, that classification errors over a dataset are bounded by the margin errors of an idealized quantum kernel classifier. Using chance constraint programming and the subgaussian bounds of quantum kernel distributions, we derive several Shot-frugal and Robust (ShofaR) programs starting from the primal formulation of the Support Vector Machine. This significantly reduces the number of quantum measurements needed and is robust to noise by construction. Our strategy is applicable to uncertainty in quantum kernels arising from any source of unbiased noise.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2605.22275v2": {
+   "id": "http://arxiv.org/abs/2605.22275v2",
+   "title": "Adaptive Measurement Allocation for Learning Kernelized SVMs Under Noisy Observations",
+   "published": "2026-05-21",
+   "abstract": "Kernel methods are typically formulated under the assumption of exact, noise-free access to the Gram matrix. However, in emerging settings each kernel entry must be inferred from noisy observations, and its accuracy depends on how a limited measurement budget is allocated. Despite this, existing approaches overwhelmingly rely on uniform allocation, which equalizes estimator variance but ignores the highly non-uniform dependence of kernelized classifiers on the Gram matrix. In this work, we formulate measurement allocation for noisy kernel estimation as a task-aware optimization problem tailored to kernelized Support Vector Machines (SVMs). We derive a variance-aware allocation framework that combines classifier sensitivity with estimator uncertainty, leading to a Neyman-type allocation rule for measurement-based kernels and a Bernoulli specialization relevant to quantum kernel estimation. Building on this analysis, we develop an adaptive measurement allocation strategy that combines margin sensitivity and active set instability, concentrating measurements on the most classifier-relevant regions of the kernel matrix. Theoretical analysis reveals distinct allocation regimes governed by the heterogeneity of the induced allocation weights, identifying conditions under which adaptive or uniform strategies are preferable. Experiments on synthetic and quantum-kernel datasets demonstrate improved classifier fidelity relative to uniform allocation, while a dual coefficient stability criterion enables substantial measurement savings through early stopping. Together, these results establish adaptive measurement allocation as an effective alternative to uniform sampling for learning with noisy kernels, improving both predictive accuracy and measurement efficiency.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2510.26487v1": {
+   "id": "http://arxiv.org/abs/2510.26487v1",
+   "title": "Quantum Gated Recurrent GAN with Gaussian Uncertainty for Network Anomaly Detection",
+   "published": "2025-10-30",
+   "abstract": "Anomaly detection in time-series data is a critical challenge with significant implications for network security. Recent quantum machine learning approaches, such as quantum kernel methods and variational quantum circuits, have shown promise in capturing complex data distributions for anomaly detection but remain constrained by limited qubit counts. We introduce in this work a novel Quantum Gated Recurrent Unit (QGRU)-based Generative Adversarial Network (GAN) employing Successive Data Injection (SuDaI) and a multi-metric gating strategy for robust network anomaly detection. Our model uniquely utilizes a quantum-enhanced generator that outputs parameters (mean and log-variance) of a Gaussian distribution via reparameterization, combined with a Wasserstein critic to stabilize adversarial training. Anomalies are identified through a novel gating mechanism that initially flags potential anomalies based on Gaussian uncertainty estimates and subsequently verifies them using a composite of critic scores and reconstruction errors. Evaluated on benchmark datasets, our method achieves a high time-series aware F1 score (TaF1) of 89.43% demonstrating superior capability in detecting anomalies accurately and promptly as compared to existing classical and quantum models. Furthermore, the trained QGRU-WGAN was deployed on real IBM Quantum hardware, where it retained high anomaly detection performance, confirming its robustness and practical feasibility on current noisy intermediate-scale quantum (NISQ) devices.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2209.12788v2": {
+   "id": "http://arxiv.org/abs/2209.12788v2",
+   "title": "Application of Quantum Machine Learning in a Higgs Physics Study at the CEPC",
+   "published": "2022-09-26",
+   "abstract": "Machine learning has blossomed in recent decades and has become essential in many fields. It significantly solved some problems in particle physics -- particle reconstruction, event classification, etc. However, it is now time to break the limitation of conventional machine learning with quantum computing. A support-vector machine algorithm with a quantum kernel estimator (QSVM-Kernel) leverages high-dimensional quantum state space to identify a signal from backgrounds. In this study, we have pioneered employing this quantum machine learning algorithm to study the $e^{+}e^{-} \\rightarrow ZH$ process at the Circular Electron-Positron Collider (CEPC), a proposed Higgs factory to study electroweak symmetry breaking of particle physics. Using 6 qubits on quantum computer simulators, we optimised the QSVM-Kernel algorithm and obtained a classification performance similar to the classical support-vector machine algorithm. Furthermore, we have validated the QSVM-Kernel algorithm using 6-qubits on quantum computer hardware from both IBM and Origin Quantum: the classification performances of both are approaching noiseless quantum computer simulators. In addition, the Origin Quantum hardware results are similar to the IBM Quantum hardware within the uncertainties in our study. Our study shows that state-of-the-art quantum computing technologies could be utilised by particle physics, a branch of fundamental science that relies on big experimental data.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"uncertainty\""
+   ]
+  },
+  "http://arxiv.org/abs/2601.03375v1": {
+   "id": "http://arxiv.org/abs/2601.03375v1",
+   "title": "Enhancing Small Dataset Classification Using Projected Quantum Kernels with Convolutional Neural Networks",
+   "published": "2026-01-06",
+   "abstract": "Convolutional Neural Networks (CNNs) have shown promising results in efficiency and accuracy in image classification. However, their efficacy often relies on large, labeled datasets, posing challenges for applications with limited data availability. Our research addresses these challenges by introducing an innovative approach that leverages projected quantum kernels (PQK) to enhance feature extraction for CNNs, specifically tailored for small datasets. Projected quantum kernels, derived from quantum computing principles, offer a promising avenue for capturing complex patterns and intricate data structures that traditional CNNs might miss. By incorporating these kernels into the feature extraction process, we improved the representational ability of CNNs. Our experiments demonstrated that, with 1000 training samples, the PQK-enhanced CNN achieved 95% accuracy on the MNIST dataset and 90% on the CIFAR-10 dataset, significantly outperforming the classical CNN, which achieved only 60% and 12% accuracy on the respective datasets. This research reveals the potential of quantum computing in overcoming data scarcity issues in machine learning and paves the way for future exploration of quantum-assisted neural networks, suggesting that projected quantum kernels can serve as a powerful approach for enhancing CNN-based classification in data-constrained environments.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2504.14002v2": {
+   "id": "http://arxiv.org/abs/2504.14002v2",
+   "title": "Predicting fermionic densities using a Projected Quantum Kernel method",
+   "published": "2025-04-18",
+   "abstract": "We use a support vector regressor based on a projected quantum kernel method to predict the density structure of 1D fermionic systems of interest in quantum chemistry and quantum matter. The kernel is built on with the observables of a quantum reservoir implementable with interacting Rydberg atoms. Training and test data of the fermionic system are generated using a Density Functional Theory approach. We test the performance of the method for several Hamiltonian parameters, finding a general common behavior of the error as a function of measurement time. At sufficiently large measurement times, we find that the method outperforms the classical linear kernel method and can be competitive with the radial basis function method.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2310.00361v1": {
+   "id": "http://arxiv.org/abs/2310.00361v1",
+   "title": "Effect of alternating layered ansatzes on trainability of projected quantum kernel",
+   "published": "2023-09-30",
+   "abstract": "Quantum kernel methods have been actively examined from both theoretical and practical perspectives due to the potential of quantum advantage in machine learning tasks. Despite a provable advantage of fine-tuned quantum kernels for specific problems, widespread practical usage of quantum kernel methods requires resolving the so-called vanishing similarity issue, where exponentially vanishing variance of the quantum kernels causes implementation infeasibility and trainability problems. In this work, we analytically and numerically investigate the vanishing similarity issue in projected quantum kernels with alternating layered ansatzes. We find that variance depends on circuit depth, size of local unitary blocks and initial state, indicating the issue is avoidable if shallow alternating layered ansatzes are used and initial state is not highly entangled. Our work provides some insights into design principles of projected quantum kernels and implies the need for caution when using highly entangled states as input to quantum kernel-based learning models.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2312.00260v1": {
+   "id": "http://arxiv.org/abs/2312.00260v1",
+   "title": "Quantum Multiple Kernel Learning in Financial Classification Tasks",
+   "published": "2023-12-01",
+   "abstract": "Financial services is a prospect industry where unlocked near-term quantum utility could yield profitable potential, and, in particular, quantum machine learning algorithms could potentially benefit businesses by improving the quality of predictive models. Quantum kernel methods have demonstrated success in financial, binary classification tasks, like fraud detection, and avoid issues found in variational quantum machine learning approaches. However, choosing a suitable quantum kernel for a classical dataset remains a challenge. We propose a hybrid, quantum multiple kernel learning (QMKL) methodology that can improve classification quality over a single kernel approach. We test the robustness of QMKL on several financially relevant datasets using both fidelity and projected quantum kernel approaches. We further demonstrate QMKL on quantum hardware using an error mitigation pipeline and show the benefits of QMKL in the large qubit regime.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2505.14593v2": {
+   "id": "http://arxiv.org/abs/2505.14593v2",
+   "title": "Assessing Projected Quantum Kernels for the Classification of IoT Data",
+   "published": "2025-05-20",
+   "abstract": "The use of quantum computing for machine learning is among the most promising applications of quantum technologies. Quantum models inspired by classical algorithms are developed to explore some possible advantages over classical approaches. A primary challenge in the development and testing of Quantum Machine Learning (QML) algorithms is the scarcity of datasets designed specifically for a quantum approach. Existing datasets, often borrowed from classical machine learning, need modifications to be compatible with current quantum hardware. In this work, we utilize a dataset generated by Internet-of-Things (IoT) devices in a format directly compatible with the proposed quantum data process, eliminating the need for feature reduction. Among quantum-inspired machine learning algorithms, the Projected Quantum Kernel (PQK) stands out for its elegant solution of projecting the data encoded in the Hilbert space into a classical space. For a prediction task concerning office room occupancy, we compare PQK with the standard Quantum Kernel (QK) and their classical counterparts to investigate how different feature maps affect the encoding of IoT data. Our findings show that the PQK demonstrates comparable effectiveness to classical methods when the proposed shallow circuit is used for quantum encoding.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2507.22710v1": {
+   "id": "http://arxiv.org/abs/2507.22710v1",
+   "title": "Enhanced Prediction of CAR T-Cell Cytotoxicity with Quantum-Kernel Methods",
+   "published": "2025-07-30",
+   "abstract": "Chimeric antigen receptor (CAR) T-cells are T-cells engineered to recognize and kill specific tumor cells. Through their extracellular domains, CAR T-cells bind tumor cell antigens which triggers CAR T activation and proliferation. These processes are regulated by co-stimulatory domains present in the intracellular region of the CAR T-cell. Through integrating novel signaling components into the co-stimulatory domains, it is possible to modify CAR T-cell phenotype. Identifying and experimentally testing new CAR constructs based on libraries of co-stimulatory domains is nontrivial given the vast combinatorial space defined by such libraries. This leads to a highly data constrained, poorly explored combinatorial problem, where the experiments undersample all possible combinations. We propose a quantum approach using a Projected Quantum Kernel (PQK) to address this challenge. PQK operates by embedding classical data into a high dimensional Hilbert space and employs a kernel method to measure sample similarity. Using 61 qubits on a gate-based quantum computer, we demonstrate the largest PQK application to date and an enhancement in the classification performance over purely classical machine learning methods for CAR T cytotoxicity prediction. Importantly, we show improved learning for specific signaling domains and domain positions, particularly where there was lower information highlighting the potential for quantum computing in data-constrained problems.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2405.01780v1": {
+   "id": "http://arxiv.org/abs/2405.01780v1",
+   "title": "Quantum Machine Learning: Quantum Kernel Methods",
+   "published": "2024-05-02",
+   "abstract": "Quantum algorithms based on quantum kernel methods have been investigated previously [1]. A quantum advantage is derived from the fact that it is possible to construct a family of datasets for which, only quantum processing can recognise the intrinsic labelling patterns, while for classical computers the dataset looks like noise. This is due to the algorithm leveraging inherent efficiencies in the computation of logarithms in a cyclic group. The discrete log problem.is a well-known advantage of quantum vs classical computation: where it is possible to generate all the members of the group using a single mathematical operation. Kernel methods are a powerful and popular technique in classical Machine Learning. The use of a quantum feature space that can only be calculated efficiently on a quantum computer potentially allows for deriving a quantum advantage. In this paper, we intend to first describe the application of such a kernel method to a Quantum version of the classical Support Vector Machine (SVM) algorithm to identify conditions under which, a quantum advantage is realised. A data dependent projected quantum kernel was shown to provide significant advantage over classical kernels. Further, we present results of investigations and ideas pertaining to extending the use of quantum kernels as a feature extraction layer in a Convolutional Neural Networks (CNN) that is a widely used architecture in deep-learning applications.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2204.02797v1": {
+   "id": "http://arxiv.org/abs/2204.02797v1",
+   "title": "Classification of NEQR Processed Classical Images using Quantum Neural Networks (QNN)",
+   "published": "2022-03-29",
+   "abstract": "A quantum neural network (QNN) is interpreted today as any quantum circuit with trainable continuous parameters. This work builds on previous works by the authors and addresses QNN for image classification with Novel Enhanced Quantum Representation of (NEQR) processed classical data where Principal component analysis (PCA) and Projected Quantum Kernel features (PQK) were investigated previously by the authors as a path to quantum advantage for the same classical dataset. For each of these cases the Fashion-MNIST dataset was downscaled using PCA to convert into quantum data where the classical NN easily outperformed the QNN. However, we demonstrated quantum advantage by using PQK where quantum models achieved more than ~90% accuracy surpassing their classical counterpart on the same training dataset as in the first case. In this current work, we use the same dataset fed into a QNN and compare that with performance of a classical NN model. We built an NEQR model circuit to pre-process the same data and feed the images into the QNN. Our results showed marginal improvements (only about ~5.0%) where the QNN performance with NEQR exceeded the performance of QNN without NEQR. We conclude that given the computational cost and the massive circuit depth associated with running NEQR, the advantage offered by this specific Quantum Image Processing (QIMP) algorithm is questionable at least for classical image dataset. No actual quantum computing hardware platform exists today that can support the circuit depth needed to run NEQR even for the reduced image sizes of our toy classical dataset.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2411.16970v1": {
+   "id": "http://arxiv.org/abs/2411.16970v1",
+   "title": "Unsupervised Quantum Anomaly Detection on Noisy Quantum Processors",
+   "published": "2024-11-25",
+   "abstract": "Whether in fundamental physics, cybersecurity or finance, the detection of anomalies with machine learning techniques is a highly relevant and active field of research, as it potentially accelerates the discovery of novel physics or criminal activities. We provide a systematic analysis of the generalization properties of the One-Class Support Vector Machine (OCSVM) algorithm, using projected quantum kernels for a realistic dataset of the latter application. These results were both theoretically simulated and experimentally validated on trapped-ion and superconducting quantum processors, by leveraging partial state tomography to obtain precise approximations of the quantum states that are used to estimate the quantum kernels. Moreover, we analyzed both platforms respective hardware-efficient feature maps over a wide range of anomaly ratios and showed that for our financial dataset in all anomaly regimes, the quantum-enhanced OCSVMs lead to better generalization properties compared to the purely classical approach. As such our work bridges the gap between theory and practice in the noisy intermediate scale quantum (NISQ) era and paves the path towards useful quantum applications.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2506.16530v2": {
+   "id": "http://arxiv.org/abs/2506.16530v2",
+   "title": "Neutrino Telescope Event Classification on Quantum Computers",
+   "published": "2025-06-19",
+   "abstract": "Quantum computers represent a new computational paradigm with steadily improving hardware capabilities. In this article, we present the first study exploring how current quantum computers can be used to classify different neutrino event types observed in neutrino telescopes. We investigate two quantum machine learning approaches, Neural Projected Quantum Kernels (NPQKs) and Quantum Convolutional Neural Networks (QCNNs), and find that both achieve classification performance comparable to classical machine learning methods across a wide energy range. By introducing a moment-of-inertia-based encoding scheme and a novel preprocessing approach, we enable efficient and scalable learning with large neutrino astronomy datasets. Tested on both simulators and the IBM Strasbourg quantum processor, the NPQK achieves a testing accuracy near 80%, with robust results above 1 TeV and close agreement between simulation and hardware performance. A simulated QCNN achieves a ~70% accuracy over the same energy range. These results underscore the promise of quantum machine learning for neutrino astronomy, paving the way for future advances as quantum hardware matures.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2311.13552v1": {
+   "id": "http://arxiv.org/abs/2311.13552v1",
+   "title": "A Unified Framework for Trace-induced Quantum Kernels",
+   "published": "2023-11-22",
+   "abstract": "Quantum kernel methods are promising candidates for achieving a practical quantum advantage for certain machine learning tasks. Similar to classical machine learning, an exact form of a quantum kernel is expected to have a great impact on the model performance. In this work we combine all trace-induced quantum kernels, including the commonly-used global fidelity and local projected quantum kernels, into a common framework. We show how generalized trace-induced quantum kernels can be constructed as combinations of the fundamental building blocks we coin \"Lego\" kernels, which impose an inductive bias on the resulting quantum models. We relate the expressive power and generalization ability to the number of non-zero weight Lego kernels and propose a systematic approach to increase the complexity of a quantum kernel model, leading to a new form of the local projected kernels that require fewer quantum resources in terms of the number of quantum gates and measurement shots. We show numerically that models based on local projected kernels can achieve comparable performance to the global fidelity quantum kernel. Our work unifies existing quantum kernels and provides a systematic framework to compare their properties.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2407.15776v1": {
+   "id": "http://arxiv.org/abs/2407.15776v1",
+   "title": "In Search of Quantum Advantage: Estimating the Number of Shots in Quantum Kernel Methods",
+   "published": "2024-07-22",
+   "abstract": "Quantum Machine Learning (QML) has gathered significant attention through approaches like Quantum Kernel Machines. While these methods hold considerable promise, their quantum nature presents inherent challenges. One major challenge is the limited resolution of estimated kernel values caused by the finite number of circuit runs performed on a quantum device. In this study, we propose a comprehensive system of rules and heuristics for estimating the required number of circuit runs in quantum kernel methods. We introduce two critical effects that necessitate an increased measurement precision through additional circuit runs: the spread effect and the concentration effect. The effects are analyzed in the context of fidelity and projected quantum kernels. To address these phenomena, we develop an approach for estimating desired precision of kernel values, which, in turn, is translated into the number of circuit runs. Our methodology is validated through extensive numerical simulations, focusing on the problem of exponential value concentration. We stress that quantum kernel methods should not only be considered from the machine learning performance perspective, but also from the context of the resource consumption. The results provide insights into the possible benefits of quantum kernel methods, offering a guidance for their application in quantum machine learning tasks.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2409.04406v3": {
+   "id": "http://arxiv.org/abs/2409.04406v3",
+   "title": "Quantum Kernel Methods under Scrutiny: A Benchmarking Study",
+   "published": "2024-09-06",
+   "abstract": "Since the entry of kernel theory in the field of quantum machine learning, quantum kernel methods (QKMs) have gained increasing attention with regard to both probing promising applications and delivering intriguing research insights. Benchmarking these methods is crucial to gain robust insights and to understand their practical utility. In this work, we present a comprehensive large-scale study examining QKMs based on fidelity quantum kernels (FQKs) and projected quantum kernels (PQKs) across a manifold of design choices. Our investigation encompasses both classification and regression tasks for five dataset families and 64 datasets, systematically comparing the use of FQKs and PQKs quantum support vector machines and kernel ridge regression. This resulted in over 20,000 models that were trained and optimized using a state-of-the-art hyperparameter search to ensure robust and comprehensive insights. We delve into the importance of hyperparameters on model performance scores and support our findings through rigorous correlation analyses. Additionally, we provide an in-depth analysis addressing the design freedom of PQKs and explore the underlying principles responsible for learning. Our goal is not to identify the best-performing model for a specific task but to uncover the mechanisms that lead to effective QKMs and reveal universal patterns.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2607.11701v1": {
+   "id": "http://arxiv.org/abs/2607.11701v1",
+   "title": "$\\mathtt{Q^2SAR}$: overcoming classical bottlenecks in drug discovery via quantum multiple kernel learning",
+   "published": "2026-07-13",
+   "abstract": "Quantitative Structure-Activity Relationship ($\\mathtt{QSAR}$) modeling is a foundational computational methodology in early-stage drug discovery, heavily relied upon for predicting compound toxicity, bioavailability, and therapeutic potential. However, classical methods often struggle to effectively map the highly complex, non-linear, and high-dimensional interactions inherent in molecular data, leading to reduced predictive accuracy and costly late-stage clinical failures. In this paper, we present a Quantum Multiple Kernel Learning ($\\mathtt{QMKL}$) framework, dubbed Next-Gen $\\mathtt{Q^2SAR}$, that leverages Quantum Support Vector Machines ($\\mathtt{QSVMs}$) to overcome these classical limitations. By encoding molecular descriptors into exponentially large quantum Hilbert spaces, our approach substantially enhances the expressiveness of non-linear modeling. Benchmarking our quantum-enhanced framework on a dataset targeting the $\\mathtt{DYRK1A}$ kinase (a critical target for Alzheimer's disease), the $\\mathtt{QMKL}$-$\\mathtt{SVM}$ achieves an impressive Area Under the Curve ($\\mathtt{AUC}$) score of $0.8750$, significantly outperforming classical state-of-the-art Gradient Boosting models ($\\mathtt{AUC} = 0.8037$). Furthermore, we establish a theoretical and empirical pathway toward resolving classical data bottlenecks through projected quantum kernels ($\\mathtt{PQK}$) and measurement accelerators. As quantum computing architecture matures, this framework paves the way for autonomous cognitive architectures and self-improving drug discovery pipelines, promising to unlock deeper insights across vast chemical spaces and to accelerate the development of life-saving therapeutics.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2309.14419v2": {
+   "id": "http://arxiv.org/abs/2309.14419v2",
+   "title": "On the expressivity of embedding quantum kernels",
+   "published": "2023-09-25",
+   "abstract": "One of the most natural connections between quantum and classical machine learning has been established in the context of kernel methods. Kernel methods rely on kernels, which are inner products of feature vectors living in large feature spaces. Quantum kernels are typically evaluated by explicitly constructing quantum feature states and then taking their inner product, here called embedding quantum kernels. Since classical kernels are usually evaluated without using the feature vectors explicitly, we wonder how expressive embedding quantum kernels are. In this work, we raise the fundamental question: can all quantum kernels be expressed as the inner product of quantum feature states? Our first result is positive: Invoking computational universality, we find that for any kernel function there always exists a corresponding quantum feature map and an embedding quantum kernel. The more operational reading of the question is concerned with efficient constructions, however. In a second part, we formalize the question of universality of efficient embedding quantum kernels. For shift-invariant kernels, we use the technique of random Fourier features to show that they are universal within the broad class of all kernels which allow a variant of efficient Fourier sampling. We then extend this result to a new class of so-called composition kernels, which we show also contains projected quantum kernels introduced in recent works. After proving the universality of embedding quantum kernels for both shift-invariant and composition kernels, we identify the directions towards new, more exotic, and unexplored quantum kernel families, for which it still remains open whether they correspond to efficient embedding quantum kernels.",
+   "queries": [
+    "abs:\"projected quantum kernel\""
+   ]
+  },
+  "http://arxiv.org/abs/2505.15902v3": {
+   "id": "http://arxiv.org/abs/2505.15902v3",
+   "title": "On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features",
+   "published": "2025-05-21",
+   "abstract": "In the quest for quantum advantage, a central question is under what conditions can classical algorithms achieve a performance comparable to quantum algorithms--a concept known as dequantization. Random Fourier features (RFFs) have demonstrated potential for dequantizing certain quantum neural networks (QNNs) applied to regression tasks, but their applicability to other learning problems and architectures remained unexplored. In this work, we derive bounds on the true risk gap between classical RFF models and quantum models for regression and classification tasks with both QNN and quantum kernel architectures. Furthermore, we provide sufficient conditions under which this gap is small and thus the quantum system can be dequantized via the RFF method. We support our findings with numerical experiments that illustrate the practical dequantization of existing quantum kernel-based methods. Our findings not only broaden the applicability of RFF-dequantization but also enhance the understanding of potential quantum advantages in practical machine-learning tasks.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2503.20683v3": {
+   "id": "http://arxiv.org/abs/2503.20683v3",
+   "title": "New perspectives on quantum kernels through the lens of entangled tensor kernels",
+   "published": "2025-03-26",
+   "abstract": "Quantum kernel methods are one of the most explored approaches to quantum machine learning. However, the structural properties and inductive bias of quantum kernels are not fully understood. In this work, we introduce the notion of entangled tensor kernels - a generalization of product kernels from classical kernel theory - and show that all embedding quantum kernels can be understood as an entangled tensor kernel. We discuss how this perspective allows one to gain novel insights into both the unique inductive bias of quantum kernels, and potential methods for their dequantization.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2307.06937v2": {
+   "id": "http://arxiv.org/abs/2307.06937v2",
+   "title": "Dequantizing quantum machine learning models using tensor networks",
+   "published": "2023-07-13",
+   "abstract": "Ascertaining whether a classical model can efficiently replace a given quantum model -- dequantization -- is crucial in assessing the true potential of quantum algorithms. In this work, we introduced the dequantizability of the function class of variational quantum-machine-learning~(VQML) models by employing the tensor network formalism, effectively identifying every VQML model as a subclass of matrix product state (MPS) model characterized by constrained coefficient MPS and tensor product-based feature maps. From this formalism, we identify the conditions for which a VQML model's function class is dequantizable or not. Furthermore, we introduce an efficient quantum kernel-induced classical kernel which is as expressive as given any quantum kernel, hinting at a possible way to dequantize quantum kernel methods. This presents a thorough analysis of VQML models and demonstrates the versatility of our tensor-network formalism to properly distinguish VQML models according to their genuine quantum characteristics, thereby unifying classical and quantum machine-learning models within a single framework.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2406.07072v3": {
+   "id": "http://arxiv.org/abs/2406.07072v3",
+   "title": "On the relation between trainability and dequantization of variational quantum learning models",
+   "published": "2024-06-11",
+   "abstract": "The quest for successful variational quantum machine learning (QML) relies on the design of suitable parametrized quantum circuits (PQCs), as analogues to neural networks in classical machine learning. Successful QML models must fulfill the properties of trainability and non-dequantization, among others. Recent works have highlighted an intricate interplay between trainability and dequantization of such models, which is still unresolved. In this work we contribute to this debate from the perspective of machine learning, proving a number of results identifying, among others when trainability and non-dequantization are not mutually exclusive. We begin by providing a number of new somewhat broader definitions of the relevant concepts, compared to what is found in other literature, which are operationally motivated, and consistent with prior art. With these precise definitions given and motivated, we then study the relation between trainability and dequantization of variational QML. Next, we also discuss the degrees of \"variationalness\" of QML models, where we distinguish between models like the hardware efficient ansatz and quantum kernel methods. Finally, we introduce recipes for building PQC-based QML models which are both trainable and nondequantizable, and corresponding to different degrees of variationalness. We do not address the practical utility for such models. Our work however does point toward a way forward for finding more general constructions, for which finding applications may become feasible.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2608.08433v1": {
+   "id": "http://arxiv.org/abs/2608.08433v1",
+   "title": "The Input Problem: A Permanent Bottleneck for Quantum Machine Learning",
+   "published": "2026-08-09",
+   "abstract": "Quantum algorithms are conventionally presented with their input state supplied for free. When the input is classical data, this convention conceals a cost that is frequently larger than the algorithm it precedes. We review what the three standard encodings, such as basis encoding, amplitude encoding, and Grover--Rudolph distribution loading, actually cost once transpiled to a hardware gate set, and argue that the resulting $\u0398(N)$ bound is a counting theorem rather than an engineering limitation that improved hardware will remove. Measured gate counts for a representative loading task are reported: an optimal library implementation requires $247$ CNOT gates at $n=8$ qubits and doubles with each additional qubit, while the classical preprocessing that produces the rotation angles requires reading the entire input vector. We show how this cost eliminates the quadratic advantage of quantum amplitude estimation for Monte Carlo integration, and argue that the same accounting constrains quantum machine learning more broadly: the strong input models that make quantum algorithms fast on classical data also enable classical dequantization, and quantum kernel methods carry a $\u0398(M^2)$ state-preparation cost for the Gram matrix that does not amortize. We explain that the efficiently preparable states, device-generated distributions, variationally learned loading, and amortized preparation are required to get advantage from quantum machine learning and close with a checklist for evaluating input-dependent advantage claims. Executable notebooks reproducing every construction and measurement discussed here are available.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"dequantization\""
+   ]
+  },
+  "http://arxiv.org/abs/2111.05451v4": {
+   "id": "http://arxiv.org/abs/2111.05451v4",
+   "title": "Importance of Kernel Bandwidth in Quantum Machine Learning",
+   "published": "2021-11-09",
+   "abstract": "Quantum kernel methods are considered a promising avenue for applying quantum computers to machine learning problems. Identifying hyperparameters controlling the inductive bias of quantum machine learning models is expected to be crucial given the central role hyperparameters play in determining the performance of classical machine learning methods. In this work we introduce the hyperparameter controlling the bandwidth of a quantum kernel and show that it controls the expressivity of the resulting model. We use extensive numerical experiments with multiple quantum kernels and classical datasets to show consistent change in the model behavior from underfitting (bandwidth too large) to overfitting (bandwidth too small), with optimal generalization in between. We draw a connection between the bandwidth of classical and quantum kernels and show analogous behavior in both cases. Furthermore, we show that optimizing the bandwidth can help mitigate the exponential decay of kernel values with qubit count, which is the cause behind recent observations that the performance of quantum kernel methods decreases with qubit count. We reproduce these negative results and show that if the kernel bandwidth is optimized, the performance instead improves with growing qubit count and becomes competitive with the best classical methods.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2311.18719v2": {
+   "id": "http://arxiv.org/abs/2311.18719v2",
+   "title": "Quantum fidelity kernel with a trapped-ion simulation platform",
+   "published": "2023-11-30",
+   "abstract": "Quantum kernel methods leverage a kernel function computed by embedding input information into the Hilbert space of a quantum system. However, large Hilbert spaces can hinder generalization capability, and the scalability of quantum kernels becomes an issue. To overcome these challenges, various strategies under the concept of inductive bias have been proposed. Bandwidth optimization is a promising approach that can be implemented using quantum simulation platforms. We propose trapped-ion simulation platforms as a means to compute quantum kernels and demonstrate their effectiveness for binary classification tasks. We compare the performance of the proposed method with an optimized classical kernel and evaluate the robustness of the quantum kernel against noise. The results show that ion trap platforms are well-suited for quantum kernel computation and can achieve high accuracy with only a few qubits.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2206.06686v3": {
+   "id": "http://arxiv.org/abs/2206.06686v3",
+   "title": "Bandwidth Enables Generalization in Quantum Kernel Models",
+   "published": "2022-06-14",
+   "abstract": "Quantum computers are known to provide speedups over classical state-of-the-art machine learning methods in some specialized settings. For example, quantum kernel methods have been shown to provide an exponential speedup on a learning version of the discrete logarithm problem. Understanding the generalization of quantum models is essential to realizing similar speedups on problems of practical interest. Recent results demonstrate that generalization is hindered by the exponential size of the quantum feature space. Although these results suggest that quantum models cannot generalize when the number of qubits is large, in this paper we show that these results rely on overly restrictive assumptions. We consider a wider class of models by varying a hyperparameter that we call quantum kernel bandwidth. We analyze the large-qubit limit and provide explicit formulas for the generalization of a quantum model that can be solved in closed form. Specifically, we show that changing the value of the bandwidth can take a model from provably not being able to generalize to any target function to good generalization for well-aligned targets. Our analysis shows how the bandwidth controls the spectrum of the kernel integral operator and thereby the inductive bias of the model. We demonstrate empirically that our theory correctly predicts how varying the bandwidth affects generalization of quantum models on challenging datasets, including those far outside our theoretical assumptions. We discuss the implications of our results for quantum advantage in machine learning.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2609.13360v1": {
+   "id": "http://arxiv.org/abs/2609.13360v1",
+   "title": "Structured Quantum Kernels for Chaotic Forecasting",
+   "published": "2026-09-11",
+   "abstract": "Quantum kernels promise exponentially large feature spaces, but expressive circuits render their Gram matrices uninformative, bandwidth tuning collapses them toward classical RBF, and the practical consensus is that quantum kernels add nothing on classical data. We answer another productive question, an architectural one: whether the structure of an encoding circuit can carry an inductive bias that tuned classical kernels lack. We introduce AeRot, a quantum kernel fusing amplitude encoding of l2-normalized delay windows with a grouped single-qubit rotation layer that assigns contiguous temporal blocks to each qubit, making the circuit delay-window-aware. On Lorenz-63 kernel ridge regression with cross-validated bandwidths over 100 seeds, AeRot outperforms tuned RBF and Matern-5/2, the advantage emerging at physical horizons >= 0.15 tu and reaching +0.137 mean R^2 at 0.25 tu (5 qubits, window 32). Linear-stability analysis of the window tail localises the advantage to the unstable saddle-approach regime: AeRot wins 83% of windows in the most unstable decile, with the win rate rising monotonically with tail instability and a sign flip at the local stability boundary. The difficulty is fold-branch ambiguity: trajectories approaching the saddle are locally diverging, and Euclidean kernels struggle to resolve which lobe the trajectory will commit to. Structural diagnostics confirm Gram matrices structurally distinct from tuned RBF, with strictly higher target-kernel alignment at every horizon. The gain is architectural: a finite-sample inductive-bias effect of temporally structured encoding on a folded attractor, with no computational-separation claim attached. To our knowledge this is the first mechanistic localisation of quantum-kernel advantage to a specific dynamical regime of a classical system.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2608.29422v2": {
+   "id": "http://arxiv.org/abs/2608.29422v2",
+   "title": "The ZZ feature map induces a signless Laplacian metric: a closed-form classical surrogate for quantum kernel regression",
+   "published": "2026-08-29",
+   "abstract": "Bandwidth-tuned quantum kernels have been shown to lose their advantage over classical kernels and to resemble radial basis function kernels, but the analytical support for that observation rests on separable encoding circuits and captures entangling circuits only qualitatively. We close this gap for the ZZ feature map. We prove that in the small-bandwidth regime the induced kernel has, to leading order, the anisotropic Mahalanobis geometry defined by M = I + pi^2 Q, where Q is the signless Laplacian of the entanglement graph, and that it admits a parameter-free Gaussian surrogate matching it through second order. The quadratic structure persists at any fixed depth as a pullback of the Fubini-Study metric. The anisotropy depends entirely on a phase convention: under the unshifted convention the metric is the identity irrespective of entanglement, which accounts analytically for the isotropic resemblance previously reported. The derivation is verified against direct simulation for path, cycle and complete graphs, with relative error below 10^-3. The corresponding classical kernel requires no fitted parameters and no quantum simulation. Compared with the quantum kernel on two near-infrared spectroscopic benchmarks, across four targets, five preprocessing pipelines and 100 resampled splits per cell, the paired 95% bootstrap interval contains zero in 18 of 20 cells, the typical relative difference in test error is 2.7%, and the two families select the same preprocessing pipeline in 96% of splits. The regime in which the reduction fails adds no robust predictive value: restricting the grid to the classical regime improves mean test error by 3.8%, a gain that an equally large random restriction does not reproduce.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2609.00475v1": {
+   "id": "http://arxiv.org/abs/2609.00475v1",
+   "title": "Fractal dimension predicts quantum kernel collapse in angle-encoded data",
+   "published": "2026-08-31",
+   "abstract": "Angle-encoded quantum kernels on tabular data collapse when the feature map is wider than the intrinsic dimension of the data. We propose the correlation fractal dimension D2 as an a priori qubit budget: encode D2 coordinates chosen by FD-ASE instead of the PCA-95% width or all E attributes. On nine data sets and a statevector simulator (n= 32), a one-layer ZZ fidelity kernel at q=D2 stays geometrically alive while the same kernel at the PCA-95% width has already collapsed. The budget is map-dependent: product-state and IQP maps overshoot it; a second ZZ layer undershoots it. Packed dense-angle and re-uploading encodings still live at the fractal q, but not when PCA-95% features are stacked onto those qubits. Shrinking the angle bandwidth moves the ZZ knee later; stretching it kills the kernel earlier. On IBM Quantum (ibm_fez, 256 shots, n=8) the one-layer ZZ kernel at the fractal width matches the exact kernel (MAE 0.021); past that width both hardware and simulator have collapsed. The ceiling is a property of the map-data pair at a stated bandwidth, not of the classical table alone.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  },
+  "http://arxiv.org/abs/2608.26224v1": {
+   "id": "http://arxiv.org/abs/2608.26224v1",
+   "title": "Classical and Hybrid Quantum Machine Learning for Trigger-Like Event Selection on CMS Open Data: An Eight-Qubit, PCA-Constrained Benchmark",
+   "published": "2026-08-26",
+   "abstract": "Event triggering sits at the heart of high-energy physics, where the rare events of interest must be retained while an overwhelming background is discarded under tight latency and bandwidth budgets. This work compares four classical machine learning models, namely a support vector machine, an artificial neural network, a convolutional network and a long short-term memory network, with four hybrid quantum counterparts, on a trigger-like binary classification task built from CMS open data. The label is defined by an invariant-mass window, and the inputs combine reconstructed kinematics with physics-motivated derived variables: the pseudorapidity difference, the wrapped azimuthal difference, the angular separation and the total transverse momentum. The quantum models run under a fixed resource budget of eight qubits, a principal-component compression to sixteen features and state-vector simulation. Every model shares the same stratified split, the same preprocessing and a common decision threshold, and performance is reported through accuracy, ROC-AUC, F1-score, precision and recall. The strongest classical model is the artificial neural network, at 93.53 percent accuracy and 0.9819 ROC-AUC, while the strongest quantum model is the quantum convolutional network, at 90.89 percent accuracy and 0.9731 ROC-AUC, with the quantum neural network close behind. The quantum-kernel and recurrent quantum approaches trail both, which places the trainable hybrid embeddings ahead within this budget. The study is meant as a controlled reference point rather than a claim of quantum advantage.",
+   "queries": [
+    "abs:\"quantum kernel\" AND abs:\"bandwidth\""
+   ]
+  }
+ }
+}

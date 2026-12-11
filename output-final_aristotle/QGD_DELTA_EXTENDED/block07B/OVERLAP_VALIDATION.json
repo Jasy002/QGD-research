@@ -1,0 +1,16 @@
+{
+  "task": "molecule_overlap_validation",
+  "n_edges": 1534,
+  "n_unique_molecules": 2749,
+  "total_endpoint_occurrences": 3068,
+  "total_edge_endpoints": 3068,
+  "endpoint_count_match": true,
+  "n_unique_graphs": 181,
+  "graph_count_match": true,
+  "molecules_in_multi_graphs": 0,
+  "max_graphs_per_molecule": 1,
+  "molecule_graph_count_distribution": {
+    "1": 2749
+  },
+  "all_match": true
+}

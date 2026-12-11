@@ -1,0 +1,3514 @@
+[
+ {
+  "source": "arxiv",
+  "title": "Conformal e-prediction",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2001.05989v5",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Computationally efficient versions of conformal predictive distributions",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1911.00941v1",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal e-testing",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2006.02329v2",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal calibrators",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1902.06579v1",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Predictive Inference with Feature Conformal Prediction",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2210.00173v4",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Residual Distribution Predictive Systems",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.26914v1",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "On some practical challenges of conformal prediction",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.10324v2",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Benchmarking non-conformity score functions in conformal prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.24983v2",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal prediction with localization",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1908.08558v3",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Optimized conformal classification using gradient descent approximation",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2105.11255v1",
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A tutorial on conformal prediction",
+  "year": 2007,
+  "id": "https://doi.org/10.48550/arxiv.0706.3188",
+  "cited_by": 625,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal Prediction: A Gentle Introduction",
+  "year": 2023,
+  "id": "https://doi.org/10.1561/2200000101",
+  "cited_by": 658,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction beyond exchangeability",
+  "year": 2023,
+  "id": "https://doi.org/10.1214/23-aos2276",
+  "cited_by": 274,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Regression conformal prediction with random forests",
+  "year": 2014,
+  "id": "https://doi.org/10.1007/s10994-014-5453-0",
+  "cited_by": 192,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Regression Conformal Prediction with Nearest Neighbours",
+  "year": 2011,
+  "id": "https://doi.org/10.1613/jair.3198",
+  "cited_by": 160,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction: A unified review of theory and new challenges",
+  "year": 2022,
+  "id": "https://doi.org/10.3150/21-bej1447",
+  "cited_by": 175,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Inductive Conformal Prediction: Theory and Application to Neural Networks",
+  "year": 2008,
+  "id": "https://doi.org/10.5772/6078",
+  "cited_by": 190,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Introducing Conformal Prediction in Predictive Modeling. A Transparent and Flexible Alternative to Applicability Domain Determination",
+  "year": 2014,
+  "id": "https://doi.org/10.1021/ci5001168",
+  "cited_by": 221,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal Prediction for Reliable Machine Learning: Theory, Adaptations and Applications",
+  "year": 2014,
+  "id": "https://openalex.org/W584332710",
+  "cited_by": 160,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Large scale comparison of QSAR and conformal prediction methods and their applications in drug discovery",
+  "year": 2019,
+  "id": "https://doi.org/10.1186/s13321-018-0325-4",
+  "cited_by": 175,
+  "query": "conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Multi Split Conformal Prediction",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2103.00627v2",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal calibrators",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1902.06579v1",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Computationally efficient versions of conformal predictive distributions",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1911.00941v1",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformalized-DeepONet: A Distribution-Free Framework for Uncertainty Quantification in Deep Operator Networks",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2402.15406v1",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Approximating full conformal prediction: distribution free guarantees via the tournament correction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.29200v5",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "On the Out-of-Distribution Coverage of Combining Split Conformal Prediction and Bayesian Deep Learning",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2311.12688v2",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "conformalInference.multi and conformalInference.fd: Twin Packages for Conformal Prediction",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2206.14663v1",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "CAOS: Conformal Aggregation of One-Shot Predictors",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.05219v2",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal prediction for frequency-severity modeling",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2307.13124v4",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conditional validity of heteroskedastic conformal regression",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2309.08313v2",
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "year": 2024,
+  "id": "https://doi.org/10.1038/s41586-024-07487-w",
+  "cited_by": 16059,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Multi split conformal prediction",
+  "year": 2022,
+  "id": "https://doi.org/10.1016/j.spl.2022.109395",
+  "cited_by": 15,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Universal distribution of the empirical coverage in split conformal prediction",
+  "year": 2025,
+  "id": "https://doi.org/10.1016/j.spl.2024.110350",
+  "cited_by": 5,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Split Conformal Prediction and Non-Exchangeable Data",
+  "year": 2022,
+  "id": "https://doi.org/10.48550/arxiv.2203.15885",
+  "cited_by": 4,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Universal distribution of the empirical coverage in split conformal prediction",
+  "year": 2023,
+  "id": "https://doi.org/10.48550/arxiv.2303.02770",
+  "cited_by": 4,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Distribution-Free Predictive Inference for Regression",
+  "year": 2017,
+  "id": "https://doi.org/10.1080/01621459.2017.1307116",
+  "cited_by": 904,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Multi\u2010split conformal prediction via Cauchy aggregation",
+  "year": 2022,
+  "id": "https://doi.org/10.1002/sta4.522",
+  "cited_by": 3,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved protein structure prediction using potentials from deep learning",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41586-019-1923-7",
+  "cited_by": 3635,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+  "year": 2021,
+  "id": "https://doi.org/10.1109/taslp.2021.3122291",
+  "cited_by": 2895,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Multi split conformal prediction",
+  "year": 2022,
+  "id": "https://doi.org/10.1016/j.spl.2022.109395",
+  "cited_by": 1,
+  "query": "split conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Kandinsky Conformal Prediction: Beyond Class- and Covariate-Conditional Coverage",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2502.17264v2",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Batch Multivalid Conformal Prediction",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2209.15145v1",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction Sets with Improved Conditional Coverage using Trust Scores",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.10139v2",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Generalized Hierarchical Conformal Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.15500v1",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Renormalisation group for TCSA",
+  "year": "2006",
+  "id": "http://arxiv.org/abs/hep-th/0612203v1",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Efficient Federated Conformal Prediction with Group-Conditional Guarantee",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.14198v3",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Distribution-Free Conformal Prediction for Steel Fatigue Strength: Marginal Validity Is Not Enough",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.07589v2",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Adaptive Uncertainty Quantification for Generative AI",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2408.08990v2",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Group conditional validity via multi-group learning",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2303.03995v2",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "The Relationship between No-Regret Learning and Online Conformal Prediction",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2502.10947v1",
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Mfold web server for nucleic acid folding and hybridization prediction",
+  "year": 2003,
+  "id": "https://doi.org/10.1093/nar/gkg595",
+  "cited_by": 13701,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Group-Conditional Conformal Prediction via Quantile Regression Calibration for Crop and Weed Classification",
+  "year": 2023,
+  "id": "https://doi.org/10.1109/iccvw60793.2023.00068",
+  "cited_by": 7,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A tutorial on conformal prediction",
+  "year": 2007,
+  "id": "https://doi.org/10.48550/arxiv.0706.3188",
+  "cited_by": 625,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved protein structure prediction using potentials from deep learning",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41586-019-1923-7",
+  "cited_by": 3635,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved prediction of protein side\u2010chain conformations with SCWRL4",
+  "year": 2009,
+  "id": "https://doi.org/10.1002/prot.22488",
+  "cited_by": 1397,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A Conditional Approach for Multivariate Extreme Values (with Discussion)",
+  "year": 2004,
+  "id": "https://doi.org/10.1111/j.1467-9868.2004.02050.x",
+  "cited_by": 693,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Rationalizing Neural Predictions",
+  "year": 2016,
+  "id": "https://doi.org/10.18653/v1/d16-1011",
+  "cited_by": 735,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Distributional conformal prediction",
+  "year": 2021,
+  "id": "https://doi.org/10.1073/pnas.2107794118",
+  "cited_by": 92,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conditional Positional Encodings for Vision Transformers",
+  "year": 2021,
+  "id": "https://doi.org/10.48550/arxiv.2102.10882",
+  "cited_by": 411,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+  "year": 2013,
+  "id": "https://doi.org/10.1017/s0140525x12000477",
+  "cited_by": 6150,
+  "query": "group-conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conditional validity and a fast approximation formula of full conformal prediction sets",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2508.05272v1",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Full Conformal Prediction under Stochastic Non-Conformity Measure",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.28730v1",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Unifying Different Theories of Conformal Prediction",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2504.02292v2",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction Sets with Improved Conditional Coverage using Trust Scores",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.10139v2",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction for Dyadic Regression Under Complex Missingness",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.11136v4",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Distribution-free Conformal Prediction for Ordinal Classification",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2404.16610v2",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal e-prediction",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2001.05989v5",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Fair Conformal Prediction for Incomplete Covariate Data",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2504.12582v2",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Self-Calibrating Conformal Prediction",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2402.07307v3",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Isotonic Conformal Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2607.16675v1",
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Bias reduction through conditional conformal prediction",
+  "year": 2015,
+  "id": "https://doi.org/10.3233/ida-150786",
+  "cited_by": 27,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Mfold web server for nucleic acid folding and hybridization prediction",
+  "year": 2003,
+  "id": "https://doi.org/10.1093/nar/gkg595",
+  "cited_by": 13701,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Class-Conditional Conformal Prediction with Many Classes",
+  "year": 2023,
+  "id": "https://doi.org/10.52202/075280-2817",
+  "cited_by": 15,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Class-Conditional Conformal Prediction with Many Classes",
+  "year": 2023,
+  "id": "https://doi.org/10.48550/arxiv.2306.09335",
+  "cited_by": 12,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A tutorial on conformal prediction",
+  "year": 2007,
+  "id": "https://doi.org/10.48550/arxiv.0706.3188",
+  "cited_by": 625,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction with conditional guarantees",
+  "year": 2025,
+  "id": "https://doi.org/10.1093/jrsssb/qkaf008",
+  "cited_by": 26,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Group-Conditional Conformal Prediction via Quantile Regression Calibration for Crop and Weed Classification",
+  "year": 2023,
+  "id": "https://doi.org/10.1109/iccvw60793.2023.00068",
+  "cited_by": 7,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved protein structure prediction using potentials from deep learning",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41586-019-1923-7",
+  "cited_by": 3635,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+  "year": 2021,
+  "id": "https://doi.org/10.1109/taslp.2021.3122291",
+  "cited_by": 2895,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "On the Behaviour of Commodity Prices",
+  "year": 1992,
+  "id": "https://doi.org/10.2307/2297923",
+  "cited_by": 1178,
+  "query": "conditional conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Predictive Systems Under Covariate Shift",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2404.15018v2",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Weighted Conformal Prediction for Survival Analysis under Covariate Shift",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2512.03738v1",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Generalized Conformal Predictive Systems Under Distributional Shifts",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.11044v1",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Group-Weighted Conformal Prediction",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2401.17452v4",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction for Dose-Response Models with Continuous Treatments",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2409.20412v2",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "KMM-CP: Practical Conformal Prediction under Covariate Shift via Selective Kernel Mean Matching",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.26415v1",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Not all distributional shifts are equal: Fine-grained robust conformal inference",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2402.13042v3",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Wasserstein-regularized Conformal Prediction under General Distribution Shift",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.13430v2",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Generalization and Informativeness of Weighted Conformal Risk Control Under Covariate Shift",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.11413v1",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty Quantification With Multiple Sources",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.06479v4",
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal Prediction Under Covariate Shift",
+  "year": 2019,
+  "id": "https://doi.org/10.48550/arxiv.1904.06019",
+  "cited_by": 53,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction under feedback covariate shift for biomolecular design",
+  "year": 2022,
+  "id": "https://doi.org/10.1073/pnas.2204569119",
+  "cited_by": 44,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A Distribution-Free Test of Covariate Shift Using Conformal Prediction",
+  "year": 2020,
+  "id": "https://openalex.org/W3092762989",
+  "cited_by": 11,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction beyond exchangeability",
+  "year": 2023,
+  "id": "https://doi.org/10.1214/23-aos2276",
+  "cited_by": 274,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Using MetaboAnalyst 5.0 for LC\u2013HRMS spectra processing, multi-omics integration and covariate adjustment of global metabolomics data",
+  "year": 2022,
+  "id": "https://doi.org/10.1038/s41596-022-00710-w",
+  "cited_by": 1581,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction: A unified review of theory and new challenges",
+  "year": 2022,
+  "id": "https://doi.org/10.3150/21-bej1447",
+  "cited_by": 175,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "CoDrug: Conformal Drug Property Prediction with Density Estimation under Covariate Shift",
+  "year": 2023,
+  "id": "https://doi.org/10.52202/075280-1641",
+  "cited_by": 3,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal Prediction Under Feedback Covariate Shift for Biomolecular Design",
+  "year": 2022,
+  "id": "https://doi.org/10.48550/arxiv.2202.03613",
+  "cited_by": 2,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "The impact of norm\u2010conforming behaviors on firm reputation",
+  "year": 2011,
+  "id": "https://doi.org/10.1002/smj.919",
+  "cited_by": 308,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction with conditional guarantees",
+  "year": 2025,
+  "id": "https://doi.org/10.1093/jrsssb/qkaf008",
+  "cited_by": 26,
+  "query": "covariate shift conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction Under Covariate Shift",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1904.06019v3",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Generalized Conformal Predictive Systems Under Distributional Shifts",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.11044v1",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2505.04733v3",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Cost-Sensitive Conformal Training with Provably Controllable Learning Bounds",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2511.17861v1",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Multi-Agent Conformal Prediction with Personalized Statistical Validity",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.00717v1",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction for Dose-Response Models with Continuous Treatments",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2409.20412v2",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Prediction for Dyadic Regression Under Complex Missingness",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.11136v4",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Weighted Aggregation of Conformity Scores for Classification",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2407.10230v2",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Bayes under Continuous Label Shift: Sensitivity Analysis and the Limits of Exact Validity",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2609.27976v1",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Dynamic Regime-Aware Conformal Calibration for Reliable Economic Forecast Intervals under Multiple Distribution Shifts",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.17079v1",
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "year": 2024,
+  "id": "https://doi.org/10.1038/s41586-024-07487-w",
+  "cited_by": 16059,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction beyond exchangeability",
+  "year": 2023,
+  "id": "https://doi.org/10.1214/23-aos2276",
+  "cited_by": 274,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty Quantification for Learning-based MPC using Weighted Conformal Prediction",
+  "year": 2023,
+  "id": "https://doi.org/10.1109/cdc49753.2023.10383587",
+  "cited_by": 6,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+  "year": 2021,
+  "id": "https://doi.org/10.1109/taslp.2021.3122291",
+  "cited_by": 2895,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+  "year": 2015,
+  "id": "https://doi.org/10.1038/gim.2015.30",
+  "cited_by": 33520,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty quantification in automated valuation models with spatially weighted conformal prediction",
+  "year": 2025,
+  "id": "https://doi.org/10.1007/s41060-025-00862-4",
+  "cited_by": 2,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformer Generation with OMEGA: Algorithm and Validation Using High Quality Structures from the Protein Databank and Cambridge Structural Database",
+  "year": 2010,
+  "id": "https://doi.org/10.1021/ci100031x",
+  "cited_by": 1699,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A Weighted and Directed Interareal Connectivity Matrix for Macaque Cerebral Cortex",
+  "year": 2012,
+  "id": "https://doi.org/10.1093/cercor/bhs270",
+  "cited_by": 979,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "A Two-Sample Conditional Distribution Test Using Conformal Prediction and Weighted Rank Sum",
+  "year": 2023,
+  "id": "https://doi.org/10.1080/01621459.2023.2177165",
+  "cited_by": 13,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Regression conformal prediction with random forests",
+  "year": 2014,
+  "id": "https://doi.org/10.1007/s10994-014-5453-0",
+  "cited_by": 192,
+  "query": "weighted conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Multi-Distribution Robust Conformal Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.02998v2",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Contraction for Robust Nonlinear Control with Distribution-Free Uncertainty Quantification",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2507.13613v1",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformity-Based Bayesian Projective Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.24601v2",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Not all distributional shifts are equal: Fine-grained robust conformal inference",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2402.13042v3",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Learning the Center and Radius of Wasserstein Ambiguity Sets for Data-Driven Decision Making",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.18123v1",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Learning to Adapt Control Barrier Functions Under Epistemic and Aleatoric Uncertainty",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2504.03038v6",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Safety Screening for Voltage Control in Active Distribution Grids via Distributionally Robust Conformal Screening",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.30889v1",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Unified Perspective on Conformal Prediction and Wasserstein Distributionally Robust Optimization for Uncertainty Quantification",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.29789v1",
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction beyond exchangeability",
+  "year": 2023,
+  "id": "https://doi.org/10.1214/23-aos2276",
+  "cited_by": 274,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Robustness of linear mixed\u2010effects models to violations of distributional assumptions",
+  "year": 2020,
+  "id": "https://doi.org/10.1111/2041-210x.13434",
+  "cited_by": 1436,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved protein structure prediction using potentials from deep learning",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41586-019-1923-7",
+  "cited_by": 3635,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+  "year": 2021,
+  "id": "https://doi.org/10.1109/taslp.2021.3122291",
+  "cited_by": 2895,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Robust Conformal Prediction for STL Runtime Verification under Distribution Shift",
+  "year": 2024,
+  "id": "https://doi.org/10.1109/iccps61052.2024.00022",
+  "cited_by": 14,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "The conformal bootstrap: Theory, numerical techniques, and applications",
+  "year": 2019,
+  "id": "https://doi.org/10.1103/revmodphys.91.015002",
+  "cited_by": 780,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformer Generation with OMEGA: Algorithm and Validation Using High Quality Structures from the Protein Databank and Cambridge Structural Database",
+  "year": 2010,
+  "id": "https://doi.org/10.1021/ci100031x",
+  "cited_by": 1699,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Regression conformal prediction with random forests",
+  "year": 2014,
+  "id": "https://doi.org/10.1007/s10994-014-5453-0",
+  "cited_by": 192,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Distributional conformal prediction",
+  "year": 2021,
+  "id": "https://doi.org/10.1073/pnas.2107794118",
+  "cited_by": 92,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "openalex",
+  "title": "Generalized parton distributions",
+  "year": 2003,
+  "id": "https://doi.org/10.1016/j.physrep.2003.08.002",
+  "cited_by": 1225,
+  "query": "distributionally robust conformal prediction"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Risk Control for Ordinal Classification",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.00417v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Risk Control",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2208.02814v4",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conditional Conformal Risk Adaptation",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2504.07611v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Risk Control for Non-Monotonic Losses",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2602.20151v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "PromptShift-CRC: Drift-Aware Conformal Risk Control for Foundation Models Under Prompt and Domain Shift",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.15964v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Training-Aware Risk Control for Intensity Modulated Radiation Therapies Quality Assurance with Conformal Prediction",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.08963v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Risk Training: End-to-End Optimization of Conformal Risk Control",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.08748v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Selective Conformal Risk Control",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2512.12844v2",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Adversarially Robust Control of Conditional Value-at-Risk via Rockafellar-Uryasev Conformal Inference",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.00320v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Safe Probabilistic Planning for Human-Robot Interaction using Conformal Risk Control",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.10392v1",
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal Risk Control",
+  "year": 2022,
+  "id": "https://doi.org/10.48550/arxiv.2208.02814",
+  "cited_by": 26,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Stereotype threat and the intellectual test performance of African Americans.",
+  "year": 1995,
+  "id": "https://doi.org/10.1037/0022-3514.69.5.797",
+  "cited_by": 8165,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Tight blood pressure control and risk of macrovascular and microvascular complications in type 2 diabetes: UKPDS 38",
+  "year": 1998,
+  "id": "https://doi.org/10.1136/bmj.317.7160.703",
+  "cited_by": 6743,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Cross-Validation Conformal Risk Control",
+  "year": 2024,
+  "id": "https://doi.org/10.1109/isit57864.2024.10619172",
+  "cited_by": 7,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Comparison of Conventional-Dose vs High-Dose Conformal Radiation Therapy in Clinically Localized Adenocarcinoma of the Prostate",
+  "year": 2005,
+  "id": "https://doi.org/10.1001/jama.294.10.1233",
+  "cited_by": 1228,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Forking Uncertainties: Reliable Prediction and Model Predictive Control With Sequence Models via Conformal Risk Control",
+  "year": 2024,
+  "id": "https://doi.org/10.1109/jsait.2024.3368229",
+  "cited_by": 12,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Comparison of radiation side-effects of conformal and conventional radiotherapy in prostate cancer: a randomised trial",
+  "year": 1999,
+  "id": "https://doi.org/10.1016/s0140-6736(98)05180-0",
+  "cited_by": 742,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "HIGH DOSE RADIATION DELIVERED BY INTENSITY MODULATED CONFORMAL RADIOTHERAPY IMPROVES THE OUTCOME OF LOCALIZED PROSTATE CANCER",
+  "year": 2001,
+  "id": "https://doi.org/10.1016/s0022-5347(05)65855-7",
+  "cited_by": 689,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "The Importance of Climate Risks for Institutional Investors",
+  "year": 2019,
+  "id": "https://doi.org/10.1093/rfs/hhz137",
+  "cited_by": 3044,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "openalex",
+  "title": "Escalated-dose versus control-dose conformal radiotherapy for prostate cancer: long-term results from the MRC RT01 randomised controlled trial",
+  "year": 2014,
+  "id": "https://doi.org/10.1016/s1470-2045(14)70040-3",
+  "cited_by": 466,
+  "query": "conformal risk control"
+ },
+ {
+  "source": "arxiv",
+  "title": "Post-Abstention: Towards Reliably Re-Attempting the Abstained Instances in QA",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2305.01812v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Selective Ensembles for Consistent Predictions",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2111.08230v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Knowing When Not to Predict: Self Supervised Learning and Abstention for Safer DR Screening",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.19133v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Selective Nonparametric Regression via Testing",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2309.16412v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Selective Classification Can Magnify Disparities Across Groups",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2010.14134v3",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.12471v2",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Unequal Uncertainty: Rethinking Algorithmic Interventions for Mitigating Discrimination from AI",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2508.07872v2",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Privacy-Preserving Heterogeneous Federated Learning for Sensitive Healthcare Data",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2406.10563v2",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Fair Classifiers that Abstain without Harm",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2310.06205v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "Improving Selective Visual Question Answering by Learning from Your Peers",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2306.08751v1",
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "The Art of Abstention: Selective Prediction and Error Regularization for Natural Language Processing",
+  "year": 2021,
+  "id": "https://doi.org/10.18653/v1/2021.acl-long.84",
+  "cited_by": 43,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective \u201cSelective Prediction\u201d: Reducing Unnecessary Abstention in Vision-Language Reasoning",
+  "year": 2024,
+  "id": "https://doi.org/10.18653/v1/2024.findings-acl.767",
+  "cited_by": 6,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Policy Alienation, Social Alienation and Working-Class Abstention in Britain, 1964\u20132010",
+  "year": 2016,
+  "id": "https://doi.org/10.1017/s0007123416000272",
+  "cited_by": 141,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective Question Answering under Domain Shift",
+  "year": 2020,
+  "id": "https://doi.org/10.18653/v1/2020.acl-main.503",
+  "cited_by": 126,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Second opinion needed: communicating uncertainty in medical machine learning",
+  "year": 2021,
+  "id": "https://doi.org/10.1038/s41746-020-00367-3",
+  "cited_by": 523,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "TrustDTI: Trustworthy Drug\u2013Target Interaction Prediction via Evidential Deep Learning and Selective Abstention",
+  "year": 2026,
+  "id": "https://doi.org/10.1109/access.2026.3707193",
+  "cited_by": 1,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Reproductive activity in relation to male dominance and the likelihood of ovulation in rhesus monkeys",
+  "year": 1983,
+  "id": "https://doi.org/10.1007/bf00290774",
+  "cited_by": 125,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Know Your Limits: A Survey of Abstention in Large Language Models",
+  "year": 2025,
+  "id": "https://doi.org/10.1162/tacl_a_00754",
+  "cited_by": 32,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective prediction for extracting unstructured clinical data",
+  "year": 2023,
+  "id": "https://doi.org/10.1093/jamia/ocad182",
+  "cited_by": 20,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "openalex",
+  "title": "Investigating Selective Prediction Approaches Across Several Tasks in IID, OOD, and Adversarial Settings",
+  "year": 2022,
+  "id": "https://doi.org/10.18653/v1/2022.findings-acl.158",
+  "cited_by": 32,
+  "query": "selective prediction abstention"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Hybrid Both Filter and Wrapper Feature Selection Method for Microarray Classification",
+  "year": "2016",
+  "id": "http://arxiv.org/abs/1612.08669v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Feature Selection for Gender Classification in TUIK Life Satisfaction Survey",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1807.04800v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Facies Classification with Copula Entropy",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2501.14351v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Feature Selection for MAUC-Oriented Classification Systems",
+  "year": "2011",
+  "id": "http://arxiv.org/abs/1105.2943v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Comparing Model Selection and Regularization Approaches to Variable Selection in Model-Based Clustering",
+  "year": "2013",
+  "id": "http://arxiv.org/abs/1307.7860v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Employing Iterative Feature Selection in Fuzzy Rule-Based Binary Classification",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2401.16244v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Feature Selection and Dualities in Maximum Entropy Discrimination",
+  "year": "2013",
+  "id": "http://arxiv.org/abs/1301.3865v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Confidence-aware Contrastive Learning for Selective Classification",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2406.04745v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Latent regularization for feature selection using kernel methods in tumor classification",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2004.04866v1",
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "A novel embedded min-max approach for feature selection in nonlinear support vector machine classification",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2004.09863v4",
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "ImageNet classification with deep convolutional neural networks",
+  "year": 2017,
+  "id": "https://doi.org/10.1145/3065386",
+  "cited_by": 109787,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "On the Foundations of Noise-free Selective Classification",
+  "year": 2010,
+  "id": "https://openalex.org/W2101946573",
+  "cited_by": 170,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective Classification for Deep Neural Networks",
+  "year": 2017,
+  "id": "https://doi.org/10.48550/arxiv.1705.08500",
+  "cited_by": 178,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective Classification for Deep Neural Networks",
+  "year": 2017,
+  "id": "https://openalex.org/W2963613748",
+  "cited_by": 115,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective Classification for Improved Robustness of Myoelectric Control Under Nonideal Conditions",
+  "year": 2011,
+  "id": "https://doi.org/10.1109/tbme.2011.2113182",
+  "cited_by": 173,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Classification of antineoplastic agents by their selective toxicities toward oxygenated and hypoxic tumor cells.",
+  "year": 1981,
+  "id": "https://openalex.org/W2151520426",
+  "cited_by": 556,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Selective Search for Object Recognition",
+  "year": 2013,
+  "id": "https://doi.org/10.1007/s11263-013-0620-5",
+  "cited_by": 6189,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "Agnostic Selective Classification",
+  "year": 2011,
+  "id": "https://openalex.org/W2169063797",
+  "cited_by": 32,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "The Lenke Classification of Adolescent Idiopathic Scoliosis: How it Organizes Curve Patterns as a Template to Perform Selective Fusions of the Spine",
+  "year": 2003,
+  "id": "https://doi.org/10.1097/01.brs.0000092216.16155.33",
+  "cited_by": 422,
+  "query": "selective classification"
+ },
+ {
+  "source": "openalex",
+  "title": "A classification system for selective intrauterine growth restriction in monochorionic pregnancies according to umbilical artery Doppler flow in the smaller twin",
+  "year": 2007,
+  "id": "https://doi.org/10.1002/uog.4046",
+  "cited_by": 472,
+  "query": "selective classification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Learning-to-defer for sequential medical decision-making under uncertainty",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2109.06312v2",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Causal Framework for Evaluating Deferring Systems",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.18902v2",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Deferring Concept Bottleneck Models: Learning to Defer Interventions to Inaccurate Experts",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2503.16199v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Learning to Defer with Limited Expert Predictions",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2304.07306v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Learning to Complement and to Defer to Multiple Users",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2407.07003v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Off-Switching Not Guaranteed",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2502.08864v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Unifying Post-Processing Framework for Multi-Objective Learn-to-Defer Problems",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2407.12710v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "In Defense of Softmax Parametrization for Calibrated and Consistent Learning to Defer",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2311.01106v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+  "year": "2017",
+  "id": "http://arxiv.org/abs/1711.06664v3",
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "L2D-Clinical: Learning to Defer for Adaptive Model Selection in Clinical Text Classification",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2604.13285v1",
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+  "year": 2017,
+  "id": "https://doi.org/10.48550/arxiv.1711.06664",
+  "cited_by": 57,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "year": 2019,
+  "id": "https://doi.org/10.48550/arxiv.1912.01703",
+  "cited_by": 16077,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Latent Learning and Deferred Imitation at 3 Months",
+  "year": 2005,
+  "id": "https://doi.org/10.1207/s15327078in0703_2",
+  "cited_by": 48,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Consistent Estimators for Learning to Defer to an Expert",
+  "year": 2020,
+  "id": "https://doi.org/10.48550/arxiv.2006.01862",
+  "cited_by": 24,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Advances and Open Problems in Federated Learning",
+  "year": 2020,
+  "id": "https://doi.org/10.1561/2200000083",
+  "cited_by": 6306,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Human-AI Collaboration in Decision-Making: Beyond Learning to Defer",
+  "year": 2022,
+  "id": "https://doi.org/10.48550/arxiv.2206.13202",
+  "cited_by": 21,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Incorporating uncertainty in learning to defer algorithms for safe computer-aided diagnosis",
+  "year": 2022,
+  "id": "https://doi.org/10.1038/s41598-022-05725-7",
+  "cited_by": 13,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Deferred Feedback Sharply Dissociates Implicit and Explicit Category Learning",
+  "year": 2013,
+  "id": "https://doi.org/10.1177/0956797613509112",
+  "cited_by": 75,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Learning to Defer with Limited Expert Predictions",
+  "year": 2023,
+  "id": "https://doi.org/10.1609/aaai.v37i5.25742",
+  "cited_by": 7,
+  "query": "learning to defer"
+ },
+ {
+  "source": "openalex",
+  "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to\\n Defer",
+  "year": 2017,
+  "id": "https://doi.org/10.48550/arxiv.1711.06664",
+  "cited_by": 52,
+  "query": "learning to defer"
+ },
+ {
+  "source": "arxiv",
+  "title": "Why I'm not Answering: Understanding Determinants of Classification of an Abstaining Classifier for Cancer Pathology Reports",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2009.05094v5",
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "arxiv",
+  "title": "Training Private Models That Know What They Don't Know",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2305.18393v1",
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "arxiv",
+  "title": "SweetDeep: A Wearable AI Solution for Real-Time Non-Invasive Diabetes Screening",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2512.03471v2",
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Probabilistic Reframing for Cost-Sensitive Regression",
+  "year": 2014,
+  "id": "https://doi.org/10.1145/2641758",
+  "cited_by": 23,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "On the use of ROC analysis for the optimization of abstaining classifiers",
+  "year": 2007,
+  "id": "https://doi.org/10.1007/s10994-007-5013-y",
+  "cited_by": 56,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Consistent algorithms for multiclass classification with an abstain option",
+  "year": 2018,
+  "id": "https://doi.org/10.1214/17-ejs1388",
+  "cited_by": 36,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Second opinion needed: communicating uncertainty in medical machine learning",
+  "year": 2021,
+  "id": "https://doi.org/10.1038/s41746-020-00367-3",
+  "cited_by": 523,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods",
+  "year": 2021,
+  "id": "https://doi.org/10.1007/s10994-021-05946-3",
+  "cited_by": 1652,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Distribution-free, Risk-controlling Prediction Sets",
+  "year": 2021,
+  "id": "https://doi.org/10.1145/3478535",
+  "cited_by": 131,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Variations on probabilistic suffix trees: statistical modeling and prediction of protein families",
+  "year": 2001,
+  "id": "https://doi.org/10.1093/bioinformatics/17.1.23",
+  "cited_by": 170,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Want To Reduce Labeling Cost? GPT-3 Can Help",
+  "year": 2021,
+  "id": "https://doi.org/10.18653/v1/2021.findings-emnlp.354",
+  "cited_by": 175,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Evaluating pointwise reliability of machine learning prediction",
+  "year": 2022,
+  "id": "https://doi.org/10.1016/j.jbi.2022.103996",
+  "cited_by": 98,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "openalex",
+  "title": "Learning to Abstain from Binary Prediction",
+  "year": 2016,
+  "id": "https://doi.org/10.48550/arxiv.1602.08151",
+  "cited_by": 8,
+  "query": "cost-sensitive prediction abstain"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty quantification of molecular property prediction using Bayesian neural network models",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1905.06945v1",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Quantifying and Visualizing Uncertainties in Molecular Models",
+  "year": "2015",
+  "id": "http://arxiv.org/abs/1508.03882v2",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty-Aware Metabolic Stability Prediction with Dual-View Contrastive Learning",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2506.00936v1",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty Quantification for Molecular Property Predictions with Graph Neural Architecture Search",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2307.10438v3",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Practical Deep Heteroskedastic Regression",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.01750v1",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Question Rephrasing for Quantifying Uncertainty in Large Language Models: Applications in Molecular Chemistry Tasks",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2408.03732v1",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Physics-Informed Gaussian Process Inference of Liquid Structure from Scattering Data",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2507.07948v2",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "GAUCHE: A Library for Gaussian Processes in Chemistry",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2212.04450v2",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "EZFF: Python Library for Multi-Objective Parameterization and Uncertainty Quantification of Interatomic Forcefields for Molecular Dynamics",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2009.14470v1",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Leveraging Active Subspaces to Capture Epistemic Model Uncertainty in Deep Generative Models for Molecular Design",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.00202v2",
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty Quantification Using Neural Networks for Molecular Property Prediction",
+  "year": 2020,
+  "id": "https://doi.org/10.1021/acs.jcim.0c00502",
+  "cited_by": 358,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty quantification in classical molecular dynamics",
+  "year": 2021,
+  "id": "https://doi.org/10.1098/rsta.2020.0082",
+  "cited_by": 119,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Bayesian uncertainty quantification and propagation in molecular dynamics simulations: A high performance computing framework",
+  "year": 2012,
+  "id": "https://doi.org/10.1063/1.4757266",
+  "cited_by": 201,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "The HITRAN2016 molecular spectroscopic database",
+  "year": 2017,
+  "id": "https://doi.org/10.1016/j.jqsrt.2017.06.038",
+  "cited_by": 7972,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.inffus.2021.05.008",
+  "cited_by": 2710,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty quantification in molecular dynamics studies of the glass transition temperature",
+  "year": 2016,
+  "id": "https://doi.org/10.1016/j.polymer.2016.01.074",
+  "cited_by": 139,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41586-020-2308-7",
+  "cited_by": 10434,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Best Practices for Quantification of Uncertainty and Sampling Quality in Molecular Simulations [Article v1.0]",
+  "year": 2018,
+  "id": "https://doi.org/10.33011/livecoms.1.1.5067",
+  "cited_by": 191,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "A Bayesian graph convolutional network for reliable prediction of molecular properties with uncertainty quantification",
+  "year": 2019,
+  "id": "https://doi.org/10.1039/c9sc01992h",
+  "cited_by": 159,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty quantification in molecular simulations with dropout neural network potentials",
+  "year": 2020,
+  "id": "https://doi.org/10.1038/s41524-020-00390-8",
+  "cited_by": 101,
+  "query": "molecular uncertainty quantification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty Quantification for Free Energy Calculations by Generalized Hierarchical Bayesian Inference",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2607.22338v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Fast and Accurate Uncertainty Estimation in Chemical Machine Learning",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1809.07653v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty quantification of molecular property prediction with Bayesian neural networks",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1903.08375v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Improved Uncertainty Estimation of Graph Neural Network Potentials Using Engineered Latent Space Distances",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2407.10844v2",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Calibrated Uncertainty for Molecular Property Prediction using Ensembles of Message Passing Neural Networks",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2107.06068v2",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Coherent energy and force uncertainty in deep learning force fields",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2312.04174v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Assigning Confidence to Molecular Property Prediction",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2102.11439v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty quantification of receptor ligand binding sites prediction",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2401.11312v3",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Graph Neural Network Interatomic Potential Ensembles with Calibrated Aleatoric and Epistemic Uncertainty on Energy and Forces",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2305.16325v2",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Impact of the molecular resonances on the 12C+12C fusion reaction rate",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2401.05803v1",
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "The HITRAN2016 molecular spectroscopic database",
+  "year": 2017,
+  "id": "https://doi.org/10.1016/j.jqsrt.2017.06.038",
+  "cited_by": 7972,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Molecular Models of Hydroxide, Oxyhydroxide, and Clay Phases and the Development of a General Force Field",
+  "year": 2004,
+  "id": "https://doi.org/10.1021/jp0363287",
+  "cited_by": 3228,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Machine learning for molecular and materials science",
+  "year": 2018,
+  "id": "https://doi.org/10.1038/s41586-018-0337-2",
+  "cited_by": 5046,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "The cosmological constant and dark energy",
+  "year": 2003,
+  "id": "https://doi.org/10.1103/revmodphys.75.559",
+  "cited_by": 5318,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent interactions, excited states, and transition elements: two new functionals and systematic testing of four M06-class functionals and 12 other functionals",
+  "year": 2007,
+  "id": "https://doi.org/10.1007/s00214-007-0310-x",
+  "cited_by": 30702,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "An Energy Budget for Signaling in the Grey Matter of the Brain",
+  "year": 2001,
+  "id": "https://doi.org/10.1097/00004647-200110000-00001",
+  "cited_by": 3635,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Statistical potential for assessment and prediction of protein structures",
+  "year": 2006,
+  "id": "https://doi.org/10.1110/ps.062416606",
+  "cited_by": 2425,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Methodological uncertainties in drug-receptor binding free energy predictions based on classical molecular dynamics",
+  "year": 2020,
+  "id": "https://doi.org/10.1016/j.sbi.2020.08.001",
+  "cited_by": 48,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.inffus.2021.05.008",
+  "cited_by": 2710,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty Quantification Using Neural Networks for Molecular Property Prediction",
+  "year": 2020,
+  "id": "https://doi.org/10.1021/acs.jcim.0c00502",
+  "cited_by": 358,
+  "query": "molecular energy prediction uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty quantification of receptor ligand binding sites prediction",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2401.11312v3",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Distribution-Aware Reward: Reinforcement Learning over Predictive Distributions for LLM Regression",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.20740v1",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.10950v2",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Adapting Evidential Neural Networks to Test-Time Neighbor Fusion Improves Molecular Property Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2607.11091v1",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "EnSol: an environment-aware graph neural network for molecular solubility prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2609.21151v1",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Reliable estimation of prediction uncertainty for physico-chemical property models",
+  "year": "2017",
+  "id": "http://arxiv.org/abs/1703.01685v2",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Benchmarking Machine-Learning Interatomic Potentials for Dynamical Stability in Inorganic Semiconductor Nanocrystals: A CdSe Case Study",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2609.15299v1",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Large language models as uncertainty-calibrated optimizers for experimental discovery",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2504.06265v3",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Automatic feature selection and weighting in molecular systems using Differentiable Information Imbalance",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2411.00851v2",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Importance-Sampling Estimation of Gaussian Molecular Shape Overlap: Exact Union Volumes and Confidence-Bounded Virtual Screening",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2607.20766v1",
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "The HITRAN2016 molecular spectroscopic database",
+  "year": 2017,
+  "id": "https://doi.org/10.1016/j.jqsrt.2017.06.038",
+  "cited_by": 7972,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Improving the Accuracy of Demographic and Molecular Clock Model Comparison While Accommodating Phylogenetic Uncertainty",
+  "year": 2012,
+  "id": "https://doi.org/10.1093/molbev/mss084",
+  "cited_by": 1223,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.inffus.2021.05.008",
+  "cited_by": 2710,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Uncertainty Quantification Using Neural Networks for Molecular Property Prediction",
+  "year": 2020,
+  "id": "https://doi.org/10.1021/acs.jcim.0c00502",
+  "cited_by": 358,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent interactions, excited states, and transition elements: two new functionals and systematic testing of four M06-class functionals and 12 other functionals",
+  "year": 2007,
+  "id": "https://doi.org/10.1007/s00214-007-0310-x",
+  "cited_by": 30702,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Seven Golden Rules for heuristic filtering of molecular formulas obtained by accurate mass spectrometry",
+  "year": 2007,
+  "id": "https://doi.org/10.1186/1471-2105-8-105",
+  "cited_by": 1230,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations?",
+  "year": 2015,
+  "id": "https://doi.org/10.1186/s13321-015-0069-3",
+  "cited_by": 1724,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Assessing Calibration Uncertainty in Molecular Dating: The Assignment of Fossils to Alternative Calibration Points",
+  "year": 2007,
+  "id": "https://doi.org/10.1080/10635150701491156",
+  "cited_by": 143,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design",
+  "year": 2019,
+  "id": "https://doi.org/10.1038/s41524-019-0153-8",
+  "cited_by": 842,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "openalex",
+  "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+  "year": 2021,
+  "id": "https://doi.org/10.1021/acs.jcim.1c00203",
+  "cited_by": 7488,
+  "query": "molecular ranking uncertainty"
+ },
+ {
+  "source": "arxiv",
+  "title": "Classical computational simulation of the FeMo-cofactor model to chemical accuracy and its implications",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.04621v2",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Accurate water properties from an efficient ab-initio method",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1909.13207v1",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Sizes and shapes of very heavy nuclei in high-K states",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2006.02245v1",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Infinite energy maps and rigidity",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2112.13961v1",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Deformed self-consistent Green's function method for atomic nuclei at second and third order in the algebraic diagrammatic construction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2608.23700v1",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Alchemical normal modes unify chemical space",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1809.03302v2",
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent interactions, excited states, and transition elements: two new functionals and systematic testing of four M06-class functionals and 12 other functionals",
+  "year": 2007,
+  "id": "https://doi.org/10.1007/s00214-007-0310-x",
+  "cited_by": 30702,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "How Evolutionary Crystal Structure Prediction Works\u2014and Why",
+  "year": 2011,
+  "id": "https://doi.org/10.1021/ar1001318",
+  "cited_by": 1268,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "Electronic structure and energy decomposition analyses as a tool to interpret the redox potential ranking of naphtho-, biphenyl- and biphenylene-quinone isomers",
+  "year": 2016,
+  "id": "https://doi.org/10.1039/c6cp04225b",
+  "cited_by": 16,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "Isomer-Specific Degradation and Endocrine Disrupting Activity of Nonylphenols",
+  "year": 2008,
+  "id": "https://doi.org/10.1021/es800577a",
+  "cited_by": 114,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+  "year": 2021,
+  "id": "https://doi.org/10.1021/acs.jcim.1c00203",
+  "cited_by": 7488,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "CREST\u2014A program for the exploration of low-energy molecular chemical space",
+  "year": 2024,
+  "id": "https://doi.org/10.1063/5.0197592",
+  "cited_by": 562,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "Emerging Disinfection Byproducts, Halobenzoquinones: Effects of Isomeric Structure and Halogen Substitution on Cytotoxicity, Formation of Reactive Oxygen Species, and Genotoxicity",
+  "year": 2016,
+  "id": "https://doi.org/10.1021/acs.est.5b05585",
+  "cited_by": 164,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "Use of mechanism-based structure-activity relationships analysis in carcinogenic potential ranking for drinking water disinfection by-products.",
+  "year": 2002,
+  "id": "https://doi.org/10.1289/ehp.02110s175",
+  "cited_by": 248,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "Isomers of the Elemental Composition CN2O",
+  "year": 1997,
+  "id": "https://doi.org/10.1002/anie.199717071",
+  "cited_by": 49,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "openalex",
+  "title": "How Accurate Are the Minnesota Density Functionals for Noncovalent Interactions, Isomerization Energies, Thermochemistry, and Barrier Heights Involving Molecules Composed of Main-Group Elements?",
+  "year": 2016,
+  "id": "https://doi.org/10.1021/acs.jctc.6b00637",
+  "cited_by": 496,
+  "query": "isomer ranking energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Improving the accuracy of the energy estimation by combining quantum annealing with classical computation",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2102.05323v1",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Logical Error Rates for a [[4,2,2]]-Encoded Variational Quantum Eigensolver Ansatz",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.03032v2",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Statistical phase estimation and error mitigation on a superconducting quantum processor",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2304.05126v1",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Demonstrating Bayesian Quantum Phase Estimation with Quantum Error Detection",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2306.16608v2",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Universal Quantum Error Mitigation via Random Inverse Depolarizing Approximation",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2508.17513v1",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Experimental demonstration of Robust Amplitude Estimation on near-term quantum devices for chemistry applications",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2410.00686v1",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Compilation of a simple chemistry application to quantum error correction primitives",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2307.03233v2",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Quantum Advantage in Computational Chemistry?",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2508.20972v1",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Application of fermionic marginal constraints to hybrid quantum algorithms",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1801.03524v2",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "Optimizing Shot Assignment in Variational Quantum Eigensolver Measurement",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2307.06504v2",
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum supremacy using a programmable superconducting processor",
+  "year": 2019,
+  "id": "https://doi.org/10.1038/s41586-019-1666-5",
+  "cited_by": 8055,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "A variational eigenvalue solver on a photonic quantum processor",
+  "year": 2014,
+  "id": "https://doi.org/10.1038/ncomms5213",
+  "cited_by": 4755,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum machine learning",
+  "year": 2017,
+  "id": "https://doi.org/10.1038/nature23474",
+  "cited_by": 4782,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Variational quantum algorithms",
+  "year": 2021,
+  "id": "https://doi.org/10.1038/s42254-021-00348-9",
+  "cited_by": 3296,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Scalable Quantum Simulation of Molecular Energies",
+  "year": 2015,
+  "id": "https://doi.org/10.48550/arxiv.1512.06860",
+  "cited_by": 920,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Jaguar: A high\u2010performance quantum chemistry software program with strengths in life and materials sciences",
+  "year": 2013,
+  "id": "https://doi.org/10.1002/qua.24481",
+  "cited_by": 1829,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Towards quantum chemistry on a quantum computer",
+  "year": 2010,
+  "id": "https://doi.org/10.1038/nchem.483",
+  "cited_by": 820,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "The theory of variational hybrid quantum-classical algorithms",
+  "year": 2016,
+  "id": "https://doi.org/10.1088/1367-2630/18/2/023023",
+  "cited_by": 2328,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Barren plateaus in quantum neural network training landscapes",
+  "year": 2018,
+  "id": "https://doi.org/10.1038/s41467-018-07090-4",
+  "cited_by": 2323,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "openalex",
+  "title": "Noisy intermediate-scale quantum algorithms",
+  "year": 2022,
+  "id": "https://doi.org/10.1103/revmodphys.94.015004",
+  "cited_by": 1806,
+  "query": "quantum chemistry error estimation"
+ },
+ {
+  "source": "arxiv",
+  "title": "MFBind: a Multi-Fidelity Approach for Evaluating Drug Compounds in Practical Generative Modeling",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2402.10387v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "ADEPT-PolyGraphMT: Automated Molecular Simulation and Multi-Task Multi-Fidelity Machine Learning for Polymer Property Generation and Prediction",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.27106v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "MF-LAL: Drug Compound Generation Using Multi-Fidelity Latent Space Active Learning",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2410.11226v3",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Composable Score-based Graph Diffusion Model for Multi-Conditional Molecular Generation",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2509.09451v2",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "BLAST: Bridging Length/time scales via Atomistic Simulation Toolkit",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2002.10401v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Implicit Delta Learning of High Fidelity Neural Network Potentials",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2412.06064v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Multi-Fidelity Machine Learning for Excited State Energies of Molecules",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2305.11292v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Machine Learning for Multi-fidelity Scale Bridging and Dynamical Simulations of Materials",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2004.00232v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Quantum Ornstein-Zernike Theory for Two-Temperature Two-Component Plasmas",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2411.02363v2",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "Saturn: Sample-efficient Generative Molecular Design using Memory Manipulation",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2405.17066v1",
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "The HITRAN2016 molecular spectroscopic database",
+  "year": 2017,
+  "id": "https://doi.org/10.1016/j.jqsrt.2017.06.038",
+  "cited_by": 7972,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum scales",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.cpc.2021.108171",
+  "cited_by": 12638,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Machine learning for molecular and materials science",
+  "year": 2018,
+  "id": "https://doi.org/10.1038/s41586-018-0337-2",
+  "cited_by": 5046,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Printability and Shape Fidelity of Bioinks in 3D Bioprinting",
+  "year": 2020,
+  "id": "https://doi.org/10.1021/acs.chemrev.0c00084",
+  "cited_by": 1346,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Multi-fidelity machine learning models for accurate bandgap predictions of solids",
+  "year": 2016,
+  "id": "https://doi.org/10.1016/j.commatsci.2016.12.004",
+  "cited_by": 355,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "ISOLDE : a physically realistic environment for model building into low-resolution electron-density maps",
+  "year": 2018,
+  "id": "https://doi.org/10.1107/s2059798318002425",
+  "cited_by": 2455,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Fast predictive models based on multi-fidelity sampling of properties in molecular dynamics simulations",
+  "year": 2018,
+  "id": "https://doi.org/10.1016/j.commatsci.2018.05.029",
+  "cited_by": 22,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "A molecular marker of artemisinin-resistant Plasmodium falciparum malaria",
+  "year": 2013,
+  "id": "https://doi.org/10.1038/nature12876",
+  "cited_by": 2226,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Dynamics of Loschmidt echoes and fidelity decay",
+  "year": 2006,
+  "id": "https://doi.org/10.1016/j.physrep.2006.09.003",
+  "cited_by": 632,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "openalex",
+  "title": "Multi-fidelity prediction of molecular optical peaks with deep learning",
+  "year": 2022,
+  "id": "https://doi.org/10.1039/d1sc05677h",
+  "cited_by": 101,
+  "query": "multi-fidelity molecular modelling"
+ },
+ {
+  "source": "arxiv",
+  "title": "The Transferability Limits of Static Benchmarks",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2204.06659v2",
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "arxiv",
+  "title": "Reference Quadrupole Moments of Transition Elements from Lamb Shifts in Muonic Atoms",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2511.17546v2",
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum supremacy using a programmable superconducting processor",
+  "year": 2019,
+  "id": "https://doi.org/10.1038/s41586-019-1666-5",
+  "cited_by": 8055,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum Computing in the NISQ era and beyond",
+  "year": 2018,
+  "id": "https://doi.org/10.22331/q-2018-08-06-79",
+  "cited_by": 8754,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Extended tight\u2010binding quantum chemistry methods",
+  "year": 2020,
+  "id": "https://doi.org/10.1002/wcms.1493",
+  "cited_by": 1691,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Variational quantum algorithms",
+  "year": 2021,
+  "id": "https://doi.org/10.1038/s42254-021-00348-9",
+  "cited_by": 3296,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Jaguar: A high\u2010performance quantum chemistry software program with strengths in life and materials sciences",
+  "year": 2013,
+  "id": "https://doi.org/10.1002/qua.24481",
+  "cited_by": 1829,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Noisy intermediate-scale quantum algorithms",
+  "year": 2022,
+  "id": "https://doi.org/10.1103/revmodphys.94.015004",
+  "cited_by": 1806,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "The Variational Quantum Eigensolver: A review of methods and best practices",
+  "year": 2022,
+  "id": "https://doi.org/10.1016/j.physrep.2022.08.003",
+  "cited_by": 1068,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum chemistry as a benchmark for near-term quantum computers",
+  "year": 2019,
+  "id": "https://doi.org/10.1038/s41534-019-0209-0",
+  "cited_by": 235,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum Monte Carlo methods for nuclear physics",
+  "year": 2015,
+  "id": "https://doi.org/10.1103/revmodphys.87.1067",
+  "cited_by": 834,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+  "year": 2018,
+  "id": "https://doi.org/10.1103/physrevx.8.031022",
+  "cited_by": 446,
+  "query": "reference method uncertainty quantum chemistry benchmark"
+ },
+ {
+  "source": "arxiv",
+  "title": "Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.08831v2",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformal Graph Prediction with Z-Gromov-Wasserstein Distances",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2603.02460v5",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Relational Conformal Prediction for Correlated Time Series",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2502.09443v2",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Non-exchangeable Conformal Prediction for Temporal Graph Neural Networks",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2507.02151v1",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conformalized Link Prediction on Graph Neural Networks",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2406.18763v2",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Relational and Sequential Conformal Inference for Energy Time Series over Graphs via Foundation Models",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.31804v1",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Distribution Free Prediction Sets for Node Classification",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2211.14555v3",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Conditional Uncertainty Quantification for Tensorized Topological Neural Networks",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2410.15241v1",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.04957v1",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Uncertainty Quantification over Graph with Conformalized Graph Neural Networks",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2305.14535v2",
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "PHENIX : a comprehensive Python-based system for macromolecular structure solution",
+  "year": 2010,
+  "id": "https://doi.org/10.1107/s0907444909052925",
+  "cited_by": 24924,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "REFMAC 5 for the refinement of macromolecular crystal structures",
+  "year": 2011,
+  "id": "https://doi.org/10.1107/s0907444911001314",
+  "cited_by": 8778,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "New Generation of Parton Distributions with Uncertainties from Global QCD Analysis",
+  "year": 2002,
+  "id": "https://doi.org/10.1088/1126-6708/2002/07/012",
+  "cited_by": 4114,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Knowledge Graphs",
+  "year": 2021,
+  "id": "https://doi.org/10.1145/3447772",
+  "cited_by": 1841,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "PHENIX: a comprehensive Python-based system for macromolecular structure solution",
+  "year": 2012,
+  "id": "https://doi.org/10.1107/97809553602060000865",
+  "cited_by": 7379,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformer Generation with OMEGA: Algorithm and Validation Using High Quality Structures from the Protein Databank and Cambridge Structural Database",
+  "year": 2010,
+  "id": "https://doi.org/10.1021/ci100031x",
+  "cited_by": 1699,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Towards automated crystallographic structure refinement with phenix.refine",
+  "year": 2012,
+  "id": "https://doi.org/10.1107/s0907444912001308",
+  "cited_by": 5835,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.inffus.2021.05.008",
+  "cited_by": 2710,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison",
+  "year": 2019,
+  "id": "https://doi.org/10.1609/aaai.v33i01.3301590",
+  "cited_by": 2724,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "The Hearsay-II Speech-Understanding System: Integrating Knowledge to Resolve Uncertainty",
+  "year": 1980,
+  "id": "https://doi.org/10.1145/356810.356816",
+  "cited_by": 1355,
+  "query": "graph-structured uncertainty conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Interpretable Multivariate Conformal Prediction with Fast Transductive Standardization",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2512.15383v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "QUTCC: Quantile Uncertainty Training and Conformal Calibration for Imaging Inverse Problems",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2507.14760v2",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Improved Online Conformal Prediction via Strongly Adaptive Online Learning",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2302.07869v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "PICPIs: Prediction-Interval-Conditional Prediction Intervals",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2609.25388v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Evaluating Machine Translation Quality with Conformal Predictive Distributions",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2306.01549v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "SpeedCP: Fast Kernel-based Conditional Conformal Prediction",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2509.24100v2",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Asymptotics for conformal inference",
+  "year": "2024",
+  "id": "http://arxiv.org/abs/2409.12019v3",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Optimization-based Online Conformal Prediction for Multi-step Forecasting",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2508.13362v3",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2609.27955v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Training-Free Probabilistic Time-Series Forecasting with Conformal Seasonal Pools",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.03789v1",
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "The conformal bootstrap: Theory, numerical techniques, and applications",
+  "year": 2019,
+  "id": "https://doi.org/10.1103/revmodphys.91.015002",
+  "cited_by": 780,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Improved prediction of protein side\u2010chain conformations with SCWRL4",
+  "year": 2009,
+  "id": "https://doi.org/10.1002/prot.22488",
+  "cited_by": 1397,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "An epidermal patch for the simultaneous monitoring of haemodynamic and metabolic biomarkers",
+  "year": 2021,
+  "id": "https://doi.org/10.1038/s41551-021-00685-1",
+  "cited_by": 654,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Conformal prediction: A unified review of theory and new challenges",
+  "year": 2022,
+  "id": "https://doi.org/10.3150/21-bej1447",
+  "cited_by": 175,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Predictions not commands: active inference in the motor system",
+  "year": 2012,
+  "id": "https://doi.org/10.1007/s00429-012-0475-5",
+  "cited_by": 833,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Valid prediction intervals for regression problems",
+  "year": 2022,
+  "id": "https://doi.org/10.1007/s10462-022-10178-5",
+  "cited_by": 64,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Human Decisions and Machine Predictions",
+  "year": 2017,
+  "id": "https://doi.org/10.3386/w23180",
+  "cited_by": 573,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "6d Conformal matter",
+  "year": 2015,
+  "id": "https://doi.org/10.1007/jhep02(2015)054",
+  "cited_by": 282,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Least angle regression",
+  "year": 2004,
+  "id": "https://doi.org/10.1214/009053604000000067",
+  "cited_by": 9571,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "openalex",
+  "title": "Judgment of duration relations: Simultaneous and sequential presentation",
+  "year": 1977,
+  "id": "https://doi.org/10.3758/bf03198766",
+  "cited_by": 53,
+  "query": "simultaneous prediction intervals conformal"
+ },
+ {
+  "source": "arxiv",
+  "title": "Simultaneous Confidence Tubes for Comparison of Several Multivariate Linear Regression Models",
+  "year": "2020",
+  "id": "http://arxiv.org/abs/2005.10059v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Graphical Test for Discrete Uniformity and its Applications in Goodness of Fit Evaluation and Multiple Sample Comparison",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2103.10522v2",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Wild Bootstrapping Rank-Based Procedures: Multiple Testing in Nonparametric Split-Plot Designs",
+  "year": "2017",
+  "id": "http://arxiv.org/abs/1710.04532v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Causal inference with a functional outcome",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2304.07113v2",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Simultaneous Frequentist Calibration of Confidence Regions for Multiple Functionals in Constrained Inverse Problems",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.11708v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Confidence Regions for Multiple Outcomes, Effect Modifiers, and Other Multiple Comparisons",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.07076v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Confidence Intervals for Evaluation of Data Mining",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2502.07016v2",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Simultaneous Inference for Empirical Best Predictors with a Poverty Study in Small Areas",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1912.11028v2",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "Seven recommendations for alternatives to the common analysis of variance (ANOVA) with application in the life sciences -- using R",
+  "year": "2022",
+  "id": "http://arxiv.org/abs/2205.15866v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "On Steel's Test with Ties",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2308.05873v1",
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "nparcomp : An R Software Package for Nonparametric Multiple Comparisons and Simultaneous Confidence Intervals",
+  "year": 2015,
+  "id": "https://doi.org/10.18637/jss.v064.i09",
+  "cited_by": 318,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models",
+  "year": 2008,
+  "id": "https://doi.org/10.3758/brm.40.3.879",
+  "cited_by": 33925,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "New Tables for Multiple Comparisons with a Control",
+  "year": 1964,
+  "id": "https://doi.org/10.2307/2528490",
+  "cited_by": 3125,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Constrained Simultaneous Confidence Intervals for Multiple Comparisons with the Best",
+  "year": 1984,
+  "id": "https://doi.org/10.1214/aos/1176346732",
+  "cited_by": 199,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Multiple Comparisons among Means",
+  "year": 1961,
+  "id": "https://doi.org/10.1080/01621459.1961.10482090",
+  "cited_by": 4643,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Applied Multivariate Statistical Analysis.",
+  "year": 1988,
+  "id": "https://doi.org/10.2307/2531616",
+  "cited_by": 11412,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Difference-in-Differences with multiple time periods",
+  "year": 2020,
+  "id": "https://doi.org/10.1016/j.jeconom.2020.12.001",
+  "cited_by": 8914,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Simultaneous Statistical Inference",
+  "year": 1981,
+  "id": "https://doi.org/10.1007/978-1-4613-8122-8",
+  "cited_by": 5646,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Simultaneous comparison of multiple treatments: combining direct and indirect evidence",
+  "year": 2005,
+  "id": "https://doi.org/10.1136/bmj.331.7521.897",
+  "cited_by": 1629,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "openalex",
+  "title": "Relaxed Phylogenetics and Dating with Confidence",
+  "year": 2006,
+  "id": "https://doi.org/10.1371/journal.pbio.0040088",
+  "cited_by": 6689,
+  "query": "multiple comparisons simultaneous confidence"
+ },
+ {
+  "source": "arxiv",
+  "title": "The sequential rejection principle of familywise error control",
+  "year": "2012",
+  "id": "http://arxiv.org/abs/1211.3313v1",
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "arxiv",
+  "title": "ADDIS-Graphs for online error control with application to platform trials",
+  "year": "2023",
+  "id": "http://arxiv.org/abs/2301.11711v3",
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "arxiv",
+  "title": "Smoothed Nested Testing on Directed Acyclic Graphs",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1911.09200v2",
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "arxiv",
+  "title": "A Graphical Framework for Testing Hierarchically Structured Hypothesis Families",
+  "year": "2018",
+  "id": "http://arxiv.org/abs/1812.00250v2",
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "arxiv",
+  "title": "Weighted Holm Procedures: Theory, Properties, and Recommendations",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2604.20016v1",
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "The sequential rejection principle of familywise error control",
+  "year": 2010,
+  "id": "https://doi.org/10.1214/10-aos829",
+  "cited_by": 116,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "A multiple testing method for hypotheses structured in a directed acyclic graph",
+  "year": 2014,
+  "id": "https://doi.org/10.1002/bimj.201300253",
+  "cited_by": 45,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "The Inheritance Procedure: Multiple Testing of Tree-structured Hypotheses",
+  "year": 2012,
+  "id": "https://doi.org/10.1515/1544-6115.1554",
+  "cited_by": 58,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Multiple Testing and Error Control in Gaussian Graphical Model Selection",
+  "year": 2007,
+  "id": "https://doi.org/10.1214/088342307000000113",
+  "cited_by": 145,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Memory and other properties of multiple test procedures generated by entangled graphs",
+  "year": 2012,
+  "id": "https://doi.org/10.1002/sim.5711",
+  "cited_by": 27,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "On familywise type I error control for multiplicity in equivalence trials with three or more treatments",
+  "year": 2011,
+  "id": "https://doi.org/10.1002/bimj.201100073",
+  "cited_by": 6,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Faster permutation inference in brain imaging",
+  "year": 2016,
+  "id": "https://doi.org/10.1016/j.neuroimage.2016.05.068",
+  "cited_by": 360,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Detecting crosstalk errors in quantum information processors",
+  "year": 2020,
+  "id": "https://doi.org/10.22331/q-2020-09-11-321",
+  "cited_by": 205,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Highly Nonrandom Features of Synaptic Connectivity in Local Cortical Circuits",
+  "year": 2005,
+  "id": "https://doi.org/10.1371/journal.pbio.0030068",
+  "cited_by": 1626,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "openalex",
+  "title": "Scale-free networks are rare",
+  "year": 2019,
+  "id": "https://doi.org/10.1038/s41467-019-08746-5",
+  "cited_by": 891,
+  "query": "familywise error graph structured hypotheses"
+ },
+ {
+  "source": "arxiv",
+  "title": "Tunable Approximations to Control Time-to-Solution in an HPC Molecular Docking Mini-App",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1901.06363v1",
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "arxiv",
+  "title": "Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.05792v1",
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "arxiv",
+  "title": "Spatial statistics for screening molecular structures",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2605.17147v2",
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "arxiv",
+  "title": "Foundation Models for Discovery and Exploration in Chemical Space",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2510.18900v2",
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "arxiv",
+  "title": "DPA4: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with EMFA SO(2) Convolution",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2606.02419v4",
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Recent developments in the general atomic and molecular electronic structure system",
+  "year": 2020,
+  "id": "https://doi.org/10.1063/5.0005188",
+  "cited_by": 1496,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Accessible High-Throughput Virtual Screening Molecular Docking Software for Students and Educators",
+  "year": 2012,
+  "id": "https://doi.org/10.1371/journal.pcbi.1002499",
+  "cited_by": 116,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "In silico toxicology: computational methods for the prediction of chemical toxicity",
+  "year": 2016,
+  "id": "https://doi.org/10.1002/wcms.1240",
+  "cited_by": 745,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "MolTrans: Molecular Interaction Transformer for drug\u2013target interaction prediction",
+  "year": 2020,
+  "id": "https://doi.org/10.1093/bioinformatics/btaa880",
+  "cited_by": 678,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Computational Ligand Descriptors for Catalyst Design",
+  "year": 2019,
+  "id": "https://doi.org/10.1021/acs.chemrev.8b00588",
+  "cited_by": 440,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "The molecular ecologist's guide to expressed sequence tags",
+  "year": 2006,
+  "id": "https://doi.org/10.1111/j.1365-294x.2006.03195.x",
+  "cited_by": 510,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "CREST\u2014A program for the exploration of low-energy molecular chemical space",
+  "year": 2024,
+  "id": "https://doi.org/10.1063/5.0197592",
+  "cited_by": 562,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Molecular and Computational Methods for the Detection of Microsatellite Instability in Cancer",
+  "year": 2018,
+  "id": "https://doi.org/10.3389/fonc.2018.00621",
+  "cited_by": 119,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Prediction of Drug Combinations by Integrating Molecular and Pharmacological Data",
+  "year": 2011,
+  "id": "https://doi.org/10.1371/journal.pcbi.1002323",
+  "cited_by": 213,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "Quantum computing enhanced computational catalysis",
+  "year": 2021,
+  "id": "https://doi.org/10.1103/physrevresearch.3.033055",
+  "cited_by": 262,
+  "query": "molecular screening computational budget"
+ },
+ {
+  "source": "openalex",
+  "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+  "year": 2021,
+  "id": "https://doi.org/10.1016/j.inffus.2021.05.008",
+  "cited_by": 2710,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Crop Prediction Based on Characteristics of the Agricultural Environment Using Various Feature Selection Techniques and Classifiers",
+  "year": 2022,
+  "id": "https://doi.org/10.1109/access.2022.3154350",
+  "cited_by": 156,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "The renewing of Energy Performance Certificates\u2014Reaching comparability between decade-apart energy records",
+  "year": 2019,
+  "id": "https://doi.org/10.1016/j.apenergy.2019.113902",
+  "cited_by": 50,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Joint Optimization of Radio and Computational Resources for Multicell Mobile-Edge Computing",
+  "year": 2015,
+  "id": "https://doi.org/10.1109/tsipn.2015.2448520",
+  "cited_by": 927,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "DEUP: Direct Epistemic Uncertainty Prediction",
+  "year": 2021,
+  "id": "https://doi.org/10.48550/arxiv.2102.08501",
+  "cited_by": 27,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Why Is Green Hotel Certification Unpopular in Taiwan? An Analytic Hierarchy Process (AHP) Approach",
+  "year": 2021,
+  "id": "https://doi.org/10.3390/ijgi10040255",
+  "cited_by": 17,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Design-based conformal prediction",
+  "year": 2023,
+  "id": "https://doi.org/10.48550/arxiv.2303.01422",
+  "cited_by": 1,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "\u201cNotame\u201d: Workflow for Non-Targeted LC\u2013MS Metabolic Profiling",
+  "year": 2020,
+  "id": "https://doi.org/10.3390/metabo10040135",
+  "cited_by": 195,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Stakeholder pressures, EMS implementation, and green innovation in MNC overseas subsidiaries",
+  "year": 2018,
+  "id": "https://doi.org/10.1016/j.ibusrev.2018.02.004",
+  "cited_by": 250,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "openalex",
+  "title": "Showing Academic Performance Predictions during Term Planning: Effects on Students\u2019 Decisions, Behaviors, and Preferences",
+  "year": 2021,
+  "id": "https://doi.org/10.1145/3411764.3445718",
+  "cited_by": 23,
+  "query": "conformal prediction pairwise differences ordering certification"
+ },
+ {
+  "source": "arxiv",
+  "title": "Piecing together formic acid isomerism in dark clouds. Detection of cis-formic acid in TMC-1 and astrochemical modeling",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2509.18315v1",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "A New Energy Ordering of Gas Phase Glycine and the Dipole Moment via Plane-wave Density Functional Theory Calculations",
+  "year": "2017",
+  "id": "http://arxiv.org/abs/1707.06148v3",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Hydrolysis of ferric ion in water and conformational equilibrium",
+  "year": "1997",
+  "id": "http://arxiv.org/abs/physics/9710026v1",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Accurate water properties from an efficient ab-initio method",
+  "year": "2019",
+  "id": "http://arxiv.org/abs/1909.13207v1",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Quantum Study of Dispersion-Corrected Electronic and Optical Properties of syn- and anti- B18H22 Clusters with/without Sulfur Doping for Tunable Optoelectronics",
+  "year": "2026",
+  "id": "http://arxiv.org/abs/2601.02049v1",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Machine learning based energy-free structure predictions of molecules (closed and open-shell), transition states, and solids",
+  "year": "2021",
+  "id": "http://arxiv.org/abs/2102.02806v5",
+  "query": "conformal prediction isomer energy"
+ },
+ {
+  "source": "arxiv",
+  "title": "Laboratory Detection and Rotational Spectroscopy of $trans$-HNSO: Implications for Astronomical Observations",
+  "year": "2025",
+  "id": "http://arxiv.org/abs/2511.22548v1",
+  "query": "conformal prediction isomer energy"
+ }
+]

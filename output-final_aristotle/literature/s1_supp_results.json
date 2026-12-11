@@ -1,0 +1,731 @@
+{
+ "distribution-free inference hierarchical data unseen group": {
+  "arxiv": [
+   {
+    "id": "2608.15500v1",
+    "title": "Generalized Hierarchical Conformal Prediction",
+    "published": "2026-08-16",
+    "summary": "Many prediction problems arise with data collected in groups. In this setting, hierarchical conformal prediction (HCP) (Lee et al., 2026) provides distribution-free prediction sets for a new observation from a previously unseen group under hierarchical exchangeability. In many applications, however, prediction is conducted only after a few observations from the group of interest have already been collected. Standard HCP cannot leverage these observations, as its required symmetry conditions do not hold in this setting. At the same time, the initial sample may still be too small for standard conformal prediction applied within the test group to be informative. We develop predictive inference "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1145/3786352",
+    "title": "Distribution-free inference with hierarchical data",
+    "year": 2026,
+    "venue": "ACM Journal of Data Science",
+    "authors": "Lee, Barber, Willett"
+   },
+   {
+    "doi": "10.2139/ssrn.4990538",
+    "title": "Likelihood-Free Inference and Hierarchical Data Assimilation for Geological Carbon Storage",
+    "year": 2024,
+    "venue": "",
+    "authors": "Teng, Durlofsky"
+   },
+   {
+    "doi": "10.7717/peerjcs.156/fig-2",
+    "title": "Figure 2: Distribution of free parameters after querying the gender inference services with all f/m names from our test data set.",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acsami.6b08844.s001",
+    "title": "Resolving Electrode Morphologys Impact on Platinum Group Metal-Free Cathode Performance Using Nano-CT of 3D Hierarchical Pore and Ionomer Distribution",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1016/j.advwatres.2025.104961",
+    "title": "Likelihood-free inference and hierarchical data assimilation for geological carbon storage",
+    "year": 2025,
+    "venue": "Advances in Water Resources",
+    "authors": "Teng, Durlofsky"
+   },
+   {
+    "doi": "10.1201/9781420011579-16",
+    "title": "Targets of inference in hierarchical models for longitudinal data",
+    "year": 2008,
+    "venue": "Longitudinal Data Analysis",
+    "authors": ""
+   },
+   {
+    "doi": "10.1214/aos/1032181174",
+    "title": "On distribution-free inference for record-value data with trend",
+    "year": 1996,
+    "venue": "The Annals of Statistics",
+    "authors": "Feuerverger, Hall"
+   },
+   {
+    "doi": "10.32614/cran.package.surv2samplecomp",
+    "title": "surv2sampleComp: Inference for Model-Free Between-Group Parameters for Censored Survival Data",
+    "year": 2013,
+    "venue": "CRAN: Contributed Packages",
+    "authors": ""
+   }
+  ]
+ },
+ "conformal prediction two-layer hierarchical model": {
+  "arxiv": [
+   {
+    "id": "1809.07441v4",
+    "title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+    "published": "2018-09-20",
+    "summary": "We consider the problem of constructing distribution-free prediction sets for data from two-layer hierarchical distributions. For iid data, prediction sets can be constructed using the method of conformal prediction. The validity of conformal prediction hinges on the exchangeability of the data, which does not hold when groups of observations come from distinct distributions, such as multiple observations on each patient in a medical database. We extend conformal methods to this hierarchical setting. We develop CDF pooling, single subsampling, and repeated subsampling approaches to construct prediction sets in unsupervised and supervised settings. We compare these approaches in terms of cove"
+   },
+   {
+    "id": "2312.16160v3",
+    "title": "SymmPI: Predictive Inference for Data with Group Symmetries",
+    "published": "2023-12-26",
+    "summary": "Quantifying the uncertainty of predictions is a core problem in modern statistics. Methods for predictive inference have been developed under a variety of assumptions, often -- for instance, in standard conformal prediction -- relying on the invariance of the distribution of the data under special groups of transformations such as permutation groups. Moreover, many existing methods for predictive inference aim to predict unobserved outcomes in sequences of feature-outcome observations. Meanwhile, there is interest in predictive inference under more general observation models (e.g., for partially observed features) and for data satisfying more general distributional symmetries (e.g., rotation"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acsaem.2c03523.s001",
+    "title": "Hierarchical Porous Electrode Impedance Model Based on Diffusion Dynamics and the Electrode Morphology and Prediction of Electric Double-Layer Structures",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.2139/ssrn.7132794",
+    "title": "Interpretable Hierarchical Transfer and Conformal Interval Forecasting for Small-Sample Electrified Community Load Prediction",
+    "year": 2026,
+    "venue": "",
+    "authors": "Lu, Cao, Xue"
+   },
+   {
+    "doi": "10.1142/9789811225956_0006",
+    "title": "Two-layer SW model",
+    "year": 2020,
+    "venue": "Gravity Currents and Intrusions",
+    "authors": ""
+   },
+   {
+    "doi": "10.32614/cran.package.pintervals",
+    "title": "pintervals: Model Agnostic Prediction Intervals",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Randahl"
+   },
+   {
+    "doi": "10.32920/24132882",
+    "title": "Quantifying Deep Learning Model Uncertainty in Conformal Prediction",
+    "year": 2024,
+    "venue": "",
+    "authors": "Karimi, Samavi"
+   },
+   {
+    "doi": "10.32920/24132882.v1",
+    "title": "Quantifying Deep Learning Model Uncertainty in Conformal Prediction",
+    "year": 2024,
+    "venue": "",
+    "authors": "Karimi, Samavi"
+   },
+   {
+    "doi": "10.3837/tiis.2015.11.022",
+    "title": "A Two level Detection of Routing Layer Attacks in Hierarchical Wireless Sensor Networks using Learning based Energy Prediction",
+    "year": 2015,
+    "venue": "KSII Transactions on Internet and Information Systems",
+    "authors": ""
+   },
+   {
+    "doi": "10.3390/info12010022",
+    "title": "The Two-Layer Hierarchical Distribution Model of Zeros of Riemann\u2019s Zeta Function along the Critical Line",
+    "year": 2021,
+    "venue": "Information",
+    "authors": "Riguidel"
+   }
+  ]
+ },
+ "conformal prediction energy difference molecules": {
+  "arxiv": [
+   {
+    "id": "1705.04308v2",
+    "title": "A Sobering Assessment of Small-Molecule Force Field Methods for Low Energy Conformer Predictions",
+    "published": "2017-05-11",
+    "summary": "We have carried out a large scale computational investigation to assess the utility of common small-molecule force fields for computational screening of low energy conformers of typical organic molecules. Using statistical analyses on the energies and relative rankings of up to 250 diverse conformers of 700 different molecular structures, we find that energies from widely-used classical force fields (MMFF94, UFF, and GAFF) show unconditionally poor energy and rank correlation with semiempirical (PM7) and Kohn-Sham density functional theory (DFT) energies calculated at PM7 and DFT optimized geometries. In contrast, semiempirical PM7 calculations show significantly better correlation with DFT "
+   },
+   {
+    "id": "1106.2038v1",
+    "title": "Folding and unfolding of a triple-branch DNA molecule with four conformational states",
+    "published": "2011-06-10",
+    "summary": "Single-molecule experiments provide new insights into biological processes hitherto not accessible by measurements performed on bulk systems. We report on a study of the kinetics of a triple-branch DNA molecule with four conformational states by pulling experiments with optical tweezers and theoretical modelling. Three distinct force rips associated with different transitions between the conformational states are observed in the folding and unfolding trajectories. By applying transition rate theory to a free energy model of the molecule, probability distributions for the first rupture forces of the different transitions are calculated. Good agreement of the theoretical predictions with the e"
+   },
+   {
+    "id": "2410.19316v1",
+    "title": "An Open Quantum Chemistry Property Database of 120 Kilo Molecules with 20 Million Conformers",
+    "published": "2024-10-25",
+    "summary": "Artificial intelligence is revolutionizing computational chemistry, bringing unprecedented innovation and efficiency to the field. To further advance research and expedite progress, we introduce the Quantum Open Organic Molecular (QO2Mol) database -- a large-scale quantum chemistry dataset designed for professional and transformative research in organic molecular sciences under an open-source license. The database comprises 120,000 organic molecules and approximately 20 million conformers, encompassing 10 different elements (C, H, O, N, S, P, F, Cl, Br, I), with heavy atom counts exceeding 40. Utilizing the high-precision B3LYP/def2-SVP quantum mechanical level, each conformation was meticul"
+   },
+   {
+    "id": "1812.08576v2",
+    "title": "Chemical diversity in molecular orbital energy predictions with kernel ridge regression",
+    "published": "2018-12-20",
+    "summary": "Instant machine learning predictions of molecular properties are desirable for materials design, but the predictive power of the methodology is mainly tested on well-known benchmark datasets. Here, we investigate the performance of machine learning with kernel ridge regression (KRR) for the prediction of molecular orbital energies on three large datasets: the standard QM9 small organic molecules set, amino acid and dipeptide conformers, and organic crystal-forming molecules extracted from the Cambridge Structural Database. We focus on prediction of highest occupied molecular orbital (HOMO) energies, computed at density-functional level of theory. Two different representations that encode mol"
+   },
+   {
+    "id": "2103.01103v1",
+    "title": "Challenges for Machine Learning Force Fields in Reproducing Potential Energy Surfaces of Flexible Molecules",
+    "published": "2021-03-01",
+    "summary": "Dynamics of flexible molecules are often determined by an interplay between local chemical bond fluctuations and conformational changes driven by long-range electrostatics and van der Waals interactions. This interplay between interactions yields complex potential-energy surfaces (PES) with multiple minima and transition paths between them. In this work, we assess the performance of state-of-the-art Machine Learning (ML) models, namely sGDML, SchNet, GAP/SOAP, and BPNN for reproducing such PES, while using limited amounts of reference data. As a benchmark, we use the cis to trans thermal relaxation in an azobenzene molecule, where at least three different transition mechanisms should be cons"
+   },
+   {
+    "id": "2310.14782v1",
+    "title": "Towards equilibrium molecular conformation generation with GFlowNets",
+    "published": "2023-10-20",
+    "summary": "Sampling diverse, thermodynamically feasible molecular conformations plays a crucial role in predicting properties of a molecule. In this paper we propose to use GFlowNet for sampling conformations of small molecules from the Boltzmann distribution, as determined by the molecule's energy. The proposed approach can be used in combination with energy estimation methods of different fidelity and discovers a diverse set of low-energy conformations for highly flexible drug-like molecules. We demonstrate that GFlowNet can reproduce molecular potential energy surfaces by sampling proportionally to the Boltzmann distribution."
+   },
+   {
+    "id": "2101.01621v1",
+    "title": "Free energy and segregation dynamics of two channel-confined polymers of different length",
+    "published": "2021-01-05",
+    "summary": "Polymers confined to a narrow channel are subject to strong entropic forces that tend to drive the molecules apart. In this study, we use Monte Carlo computer simulations to study the segregation behavior of two flexible hard-sphere polymers under confinement in a cylindrical channel. We focus on the effects of using polymers of different lengths. We measure the variation of the conformational free energy, $F$, with the center-of-mass separation distance, $\u03bb$. The simulations reveal four different separation regimes, characterized by different scaling properties of the free energy with respect to the polymer lengths and the channel diameter, $D$. We propose a regime map in which the state of"
+   },
+   {
+    "id": "2104.06099v1",
+    "title": "Impact of the characteristics of quantum chemical databases on machine learning predictions of tautomerization energies",
+    "published": "2021-04-13",
+    "summary": "An essential aspect for adequate predictions of chemical properties by machine learning models is the database used for training them. However, studies that analyze how the content and structure of the databases used for training impact the prediction quality are scarce. In this work, we analyze and quantify the relationships learned by a machine learning model (Neural Network) trained on five different reference databases (QM9, PC9, ANI-1E, ANI-1 and ANI-1x) to predict tautomerization energies from molecules in Tautobase. For this, characteristics such as the number of heavy atoms in a molecule, number of atoms of a given element, bond composition, or initial geometry on the quality of the "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.chemrestox.0c00253.s001",
+    "title": "Skin Doctor CP: Conformal Prediction of the Skin Sensitization Potential of Small Organic Molecules",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Wang, Hyndman"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning",
+    "authors": ""
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00015-8",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning",
+    "authors": ""
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00001-8",
+    "title": "The Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning",
+    "authors": "Vovk"
+   },
+   {
+    "doi": "10.1016/j.anucene.2026.112751",
+    "title": "Quantifying uncertainty in void swelling prediction: A conformal prediction framework for reactor safety margins",
+    "year": 2027,
+    "venue": "Annals of Nuclear Energy",
+    "authors": "Kim, Yang"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00002-x",
+    "title": "Beyond the Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning",
+    "authors": "Vovk"
+   },
+   {
+    "doi": "10.1093/biomet/asac040",
+    "title": "Localized conformal prediction: a generalized inference framework for conformal prediction",
+    "year": 2022,
+    "venue": "Biometrika",
+    "authors": "Guan"
+   }
+  ]
+ },
+ "uncertainty relative energies conformers isomers machine learning calibration": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.1017/9781316681411.027",
+    "title": "Uncertainty Calibration",
+    "year": 2022,
+    "venue": "Probabilistic Numerics",
+    "authors": ""
+   },
+   {
+    "doi": "10.1063/5.0174943",
+    "title": "Calibration in machine learning uncertainty quantification: Beyond consistency to target adaptivity",
+    "year": 2023,
+    "venue": "APL Machine Learning",
+    "authors": "Pernot"
+   },
+   {
+    "doi": "10.1021/jp064643y.s001",
+    "title": "Calculation of Relative Energies of Permethylated Oligosilane Conformers in Vapor and in Alkane Solution",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1109/metrosustainability67617.2025.11548096",
+    "title": "Machine Learning for Air Quality Monitoring with Low-Cost Sensors: Evaluating Calibration Approaches Through Relative Expanded Uncertainty",
+    "year": 2025,
+    "venue": "2025 IEEE International Workshop on Metrology for Sustainability (MetroSustainability)",
+    "authors": "Bagkis, Kassandros, Karatzas"
+   },
+   {
+    "doi": "10.1021/ic051789n.s001",
+    "title": "Relative Energies of a and b Isomers of Keggin Dodecatungstogallate",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/ic051789n.s002",
+    "title": "Relative Energies of a and b Isomers of Keggin Dodecatungstogallate",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.5244/c.22.74",
+    "title": "Global Uncertainty-based Selection of Relative Poses for Multi Camera Calibration",
+    "year": 2008,
+    "venue": "Procedings of the British Machine Vision Conference 2008",
+    "authors": "Bajramovic, Denzler"
+   },
+   {
+    "doi": "10.26434/chemrxiv.15003369/v1",
+    "title": "Revisiting the C60ISO and iso-C60 datasets of relative energies for C60 isomers",
+    "year": 2026,
+    "venue": "",
+    "authors": "Reimann, Kaupp"
+   }
+  ]
+ },
+ "cycle closure relative binding free energy network what can see": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.26434/chemrxiv.15007931/v1",
+    "title": "What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network",
+    "year": 2026,
+    "venue": "",
+    "authors": "Polomoshnov"
+   },
+   {
+    "doi": "10.26434/chemrxiv.15007931/v3",
+    "title": "What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network",
+    "year": 2026,
+    "venue": "",
+    "authors": "Polomoshnov"
+   },
+   {
+    "doi": "10.26434/chemrxiv.15007931/v2",
+    "title": "What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network",
+    "year": 2026,
+    "venue": "",
+    "authors": "Polomoshnov"
+   },
+   {
+    "doi": "10.1021/jacs.7b08938.s001",
+    "title": "Can Relative Binding Free Energy Predict Selectivity of Reversible Covalent Inhibitors?",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jcim.5c00033.s001",
+    "title": "QuantumBind-RBFE: Accurate Relative Binding Free Energy Calculations Using Neural Network Potentials",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.2139/ssrn.6829026",
+    "title": "Assessment of Binding Free Energy Predictions in Cucurbit[7]uril Host\u2013Guest Systems Using Thermodynamic Integration and Cycle Closure",
+    "year": 2026,
+    "venue": "",
+    "authors": "Phromchaloem, Muensritharam, Boonyarat"
+   },
+   {
+    "doi": "10.1021/acs.jctc.5c01069.s001",
+    "title": "Benchmarking Alchemical Relative Binding Free Energy Calculations for Nucleotide Binding to Multimeric ATPases",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jcim.9b01118.s002",
+    "title": "Impact of Different Automated Binding Pose Generation Approaches on Relative Binding Free Energy Simulations",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   }
+  ]
+ },
+ "systematic error estimation chemical reaction energies": {
+  "arxiv": [
+   {
+    "id": "1603.08557v1",
+    "title": "Systematic Error Estimation for Chemical Reaction Energies",
+    "published": "2016-03-28",
+    "summary": "For the theoretical understanding of the reactivity of complex chemical systems accurate relative energies between intermediates and transition states are required. Despite its popularity, density functional theory (DFT) often fails to provide sufficiently accurate data, especially for molecules containing transition metals. Due to the huge number of intermediates that need to be studied for all but the simplest chemical processes, DFT is to date the only method that is computationally feasible. Here, we present a Bayesian framework for DFT that allows for error estimation of calculated properties. Since the optimal choice of parameters in present-day density functionals is strongly system d"
+   },
+   {
+    "id": "1805.09886v2",
+    "title": "Error-Controlled Exploration of Chemical Reaction Networks with Gaussian Processes",
+    "published": "2018-05-24",
+    "summary": "For a theoretical understanding of the reactivity of complex chemical systems, relative energies of stationary points on potential energy hypersurfaces need to be calculated to high accuracy. Due to the large number of intermediates present in all but the simplest chemical processes, approximate quantum chemical methods are required that allow for fast evaluations of the relative energies, but at the expense of accuracy. Despite the plethora of benchmark studies, the accuracy of a quantum chemical method is often difficult to assess. Moreover, a significant improvement of a method's accuracy (e.g., through reparameterization or systematic model extension) is rarely possible. Here, we present"
+   },
+   {
+    "id": "1803.09346v3",
+    "title": "Mechanism Deduction from Noisy Chemical Reaction Networks",
+    "published": "2018-03-25",
+    "summary": "We introduce KiNetX, a fully automated meta-algorithm for the kinetic analysis of complex chemical reaction networks derived from semi-accurate but efficient electronic structure calculations. It is designed to (i) accelerate the automated exploration of such networks, and (ii) cope with model-inherent errors in electronic structure calculations on elementary reaction steps. We developed and implemented KiNetX to possess three features. First, KiNetX evaluates the kinetic relevance of every species in a (yet incomplete) reaction network to confine the search for new elementary reaction steps only to those species that are considered possibly relevant. Second, KiNetX identifies and eliminates"
+   },
+   {
+    "id": "2010.02832v2",
+    "title": "Systematic partitioning of proteins for quantum-chemical fragmentation methods using graph algorithms",
+    "published": "2020-10-06",
+    "summary": "Quantum-chemical fragmentation methods offer an efficient approach for the treatment of large proteins, in particular if local target quantities such as protein--ligand interaction energies, enzymatic reaction energies, or spectroscopic properties of embedded chromophores are sought. However, the accuracy that is achievable for such local target quantities intricately depends on how the protein is partitioned into smaller fragments. While the commonly employed na\u00efve approach of using fragments with a fixed size is widely used, it can result in large and unpredictable errors when varying the fragment size. Here, we present a systematic partitioning scheme that aims at minimizing the fragmenta"
+   },
+   {
+    "id": "1804.02766v1",
+    "title": "Quantifying Confidence in DFT Predicted Surface Pourbaix Diagrams and Associated Reaction Pathways for Chlorine Evolution",
+    "published": "2018-04-08",
+    "summary": "Density functional theory calculations can be used to identify dominant reaction mechanisms. However, the dominant reaction mechanism is sensitive to choice of the exchange correlation functional. Here, we demonstrate using the example case of chlorine evolution reaction on rutile oxides, which can occur through at least three reaction mechanisms each mediated by different surface intermediates and active sites. We utilize Bayesian error estimation capabilities within the BEEF-vdW exchange correlation (XC) functional to quantify the uncertainty associated with predictions of the operative reaction mechanism by systematically propagating the uncertainty originating from DFT-computed adsorptio"
+   },
+   {
+    "id": "2109.13380v1",
+    "title": "Sensitivity of Coupled Cluster Electronic Properties on the Reference Determinant: Can Kohn-Sham Orbitals Be More Beneficial than Hartree-Fock Orbitals?",
+    "published": "2021-09-27",
+    "summary": "Coupled cluster calculations are traditionally performed over Hartree-Fock reference orbitals (HF-CC methodology). However, it has been repeatedly argued in the literature that the use of a Kohn-Sham reference (KS-CC methodology) might result in improved performance relative to HF-CC at the same computational cost. In the present theoretical study, we re-examine the relation of HF-CC and KS-CC methods by comparing the results of widely applied truncated CC calculations (CCSD, CCSD(T), CCSDT) to the limit of full configuration interaction (FCI), which in contrast to wave-function diagnostics with vague physical meaning or experimental data with considerable uncertainty serves as an undebatabl"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.jctc.6b00318.s002",
+    "title": "Systematic Error Estimation for Chemical Reaction Energies",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jctc.6b00318.s001",
+    "title": "Systematic Error Estimation for Chemical Reaction Energies",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jctc.6b00318",
+    "title": "Systematic Error Estimation for Chemical Reaction Energies",
+    "year": 2016,
+    "venue": "Journal of Chemical Theory and Computation",
+    "authors": "Simm, Reiher"
+   },
+   {
+    "doi": "10.3390/en14217387",
+    "title": "Estimation of Prediction Error in Regression Air Quality Models",
+    "year": 2021,
+    "venue": "Energies",
+    "authors": "Hoffman"
+   },
+   {
+    "doi": "10.1039/d1cp04800g",
+    "title": "Estimation of electrochemical cell potentials and reaction energies using Fermi energies",
+    "year": 2022,
+    "venue": "Physical Chemistry Chemical Physics",
+    "authors": "Kalantarian, Haghipour"
+   },
+   {
+    "doi": "10.3390/en18051265",
+    "title": "Estimation of Working Error of Electricity Meter Using Artificial Neural Network (ANN)",
+    "year": 2025,
+    "venue": "Energies",
+    "authors": "Tasci, Duzkaya"
+   },
+   {
+    "doi": "10.3390/en10081160",
+    "title": "A Back-EMF Estimation Error Compensation Method for Accurate Rotor Position Estimation of Surface Mounted Permanent Magnet Synchronous Motors",
+    "year": 2017,
+    "venue": "Energies",
+    "authors": "Jung, Jang, Park"
+   },
+   {
+    "doi": "10.3390/en15218165",
+    "title": "Individuation of Wind Turbine Systematic Yaw Error through SCADA Data",
+    "year": 2022,
+    "venue": "Energies",
+    "authors": "Astolfi, Pandit, Gao, Hong"
+   }
+  ]
+ },
+ "simultaneous prediction intervals clustered data conformal": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.32614/cran.package.fabprediction",
+    "title": "fabPrediction: Compute FAB (Frequentist and Bayes) Conformal Prediction Intervals",
+    "year": 2024,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Bersson"
+   },
+   {
+    "doi": "10.32614/cran.package.extremeconformal",
+    "title": "ExtremeConformal: Extreme Conformal Prediction Intervals",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Pasche"
+   },
+   {
+    "doi": "10.2139/ssrn.7221760",
+    "title": "Conformal Kelly: Conformal Prediction Intervals as the Scale in Fractional Kelly Position Sizing",
+    "year": 2026,
+    "venue": "",
+    "authors": "Ryan"
+   },
+   {
+    "doi": "10.32614/cran.package.pintervals",
+    "title": "pintervals: Model Agnostic Prediction Intervals",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Randahl"
+   },
+   {
+    "doi": "10.31274/cc-20240624-413",
+    "title": "Conformal prediction intervals for neural networks using cross validation",
+    "year": 2020,
+    "venue": "",
+    "authors": "Khaki"
+   },
+   {
+    "doi": "10.64898/2026.05.28.26354326",
+    "title": "Locally adaptive conformal prediction intervals for polygenic score-based phenotype prediction via residual normalization and data-driven stratification",
+    "year": 2026,
+    "venue": "",
+    "authors": "Yun, Hao, Zhang"
+   },
+   {
+    "doi": "10.5194/egusphere-egu24-8166",
+    "title": "Conformal Prediction Intervals For Water Demand Forecasting",
+    "year": 2025,
+    "venue": "",
+    "authors": "Wewer, Taormina"
+   },
+   {
+    "doi": "10.1007/s10614-024-10758-3",
+    "title": "Simultaneous Confidence Intervals for Multi-way Clustered Stock Return Data",
+    "year": 2024,
+    "venue": "Computational Economics",
+    "authors": "Koley, Jana, Basak"
+   }
+  ]
+ },
+ "conformal prediction supremum score joint coverage multiple outputs": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.52202/085713-2903",
+    "title": "Sample-Conditional Coverage in Split-Conformal Prediction",
+    "year": 2025,
+    "venue": "Advances in Neural Information Processing Systems 38",
+    "authors": "Duchi"
+   },
+   {
+    "doi": "10.2139/ssrn.7156458",
+    "title": "Sequentially Valid Uncertainty: A Bound on Coverage Degradation for Dropout-Informed Conformal Prediction under Regime Shift",
+    "year": 2026,
+    "venue": "",
+    "authors": "Albayaydh"
+   },
+   {
+    "doi": "10.2139/ssrn.7331507",
+    "title": "Coverage properties of conformal prediction under OWA fusion of\u00a0heterogeneous uncertainty scores \u200b",
+    "year": 2026,
+    "venue": "",
+    "authors": "Henri Claver, Berhane, Hien"
+   },
+   {
+    "doi": "10.2139/ssrn.6868419",
+    "title": "Conformal Prediction Sets for Tabular Regression Under Covariate Shift: Finite-Sample Marginal and Conditional Coverage Guarantees for Gradient-Boosted Models",
+    "year": 2026,
+    "venue": "",
+    "authors": "Banerjee"
+   },
+   {
+    "doi": "10.31224/7905",
+    "title": "Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems.",
+    "year": 2026,
+    "venue": "",
+    "authors": "Bui Thanh Lam"
+   },
+   {
+    "doi": "10.32614/cran.package.predictset",
+    "title": "predictset: Conformal Prediction and Uncertainty Quantification",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages",
+    "authors": "Coverdale"
+   },
+   {
+    "doi": "10.20944/preprints202512.2631.v1",
+    "title": "The Coverage-Deferral Trade-Off: Fairness Implications of Conformal Prediction in Human-in-the-Loop Decision Systems",
+    "year": 2025,
+    "venue": "",
+    "authors": "Tasar"
+   },
+   {
+    "doi": "10.64898/2026.05.28.26354326",
+    "title": "Locally adaptive conformal prediction intervals for polygenic score-based phenotype prediction via residual normalization and data-driven stratification",
+    "year": 2026,
+    "venue": "",
+    "authors": "Yun, Hao, Zhang"
+   }
+  ]
+ },
+ "correlated errors ranking molecules density functional approximations": {
+  "arxiv": [
+   {
+    "id": "2007.06436v5",
+    "title": "Critical Benchmarking of the G4(MP2) Model, the Correlation Consistent Composite Approach and Popular Density Functional Approximations on a Probabilistically Pruned Benchmark Dataset of Formation Enthalpies",
+    "published": "2020-07-13",
+    "summary": "First-principles calculation of the standard formation enthalpy, $\u0394H_f^\\circ$ (298K), in such large scale as required by chemical space explorations, is amenable only with density functional approximations (DFAs) and some composite wave function theories (cWFTs). Alas, the accuracies of popular range-separated hybrid, `rung-4' DFAs, and cWFTs that offer the best accuracy-vs.-cost trade-off have as yet been established only for datasets predominantly comprising small molecules, hence, their transferability to larger datasets remains vague. In this study, we present an extended benchmark dataset of over 1600 values of $\u0394H_f^\\circ$ for structurally and electronically diverse molecules. We apply"
+   },
+   {
+    "id": "2609.01459v1",
+    "title": "Reference-Density Hartree Screening for Gausslet Hamiltonians",
+    "published": "2026-09-01",
+    "summary": "Gausslets are among the few electronic-structure bases that permit the four-index electron--electron interaction to be replaced by an accurate two-index integral diagonal approximation (IDA). Near a many-electron nucleus, however, the nuclear attraction and core-electron Hartree field are individually large and substantially cancel. Treating the first as a full finite-basis matrix while treating the second with IDA leaves an avoidable imbalance. We introduce reference-density Hartree screening: the Hartree field of a chosen reference density is represented accurately, and IDA is applied only to density fluctuations about it. Tests on He, Ne, atomic F, F$_2$, and Cr$_2$ show large reductions "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.jctc.8b00600.s001",
+    "title": "Assessment of Density Functional Approximations for Highly Correlated Oxides: The Case of CeO2 and Ce2O3",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jctc.0c01222.s001",
+    "title": "Benchmarking Density Functional Approximations for Diamagnetic and Paramagnetic Molecules in Nonuniform Magnetic Fields",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jpca.4c05313.s001",
+    "title": "Ground and Excited Electronic Structure Analysis of FeH with Correlated Wave Function Theory and Density Functional Approximations",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jpca.9b10257.s001",
+    "title": "Analysis of Density-Functional Errors for Noncovalent Interactions between Charged Molecules",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jctc.1c00981.s001",
+    "title": "Electronic Energy and Local Property Errors at QTAIM Critical Points while Climbing Perdews Ladder of Density-Functional Approximations",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.3390/molecules26247434",
+    "title": "Benchmarking Density Functional Approximations for Excited-State Properties of Fluorescent Dyes",
+    "year": 2021,
+    "venue": "Molecules",
+    "authors": "Grabarz, O\u015bmia\u0142owski"
+   },
+   {
+    "doi": "10.29172/5c567aa1-5c30-4feb-867d-3685a6a7c71d",
+    "title": "Density functional approximations",
+    "year": null,
+    "venue": "Physics Subject Headings (PhySH)",
+    "authors": ""
+   },
+   {
+    "doi": "10.29172/5c567aa15c304feb867d3685a6a7c71d",
+    "title": "Density functional approximations",
+    "year": null,
+    "venue": "Physics Subject Headings (PhySH)",
+    "authors": ""
+   }
+  ]
+ },
+ "error cancellation similar molecules density functional isomer ranking": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.jpclett.3c03088.s001",
+    "title": "Unconventional Error Cancellation Explains the Success of HartreeFock Density Functional Theory for Barrier Heights",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/acs.jpclett.3c03088.s002",
+    "title": "Unconventional Error Cancellation Explains the Success of HartreeFock Density Functional Theory for Barrier Heights",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.26434/chemrxiv-2025-wfft9-v2",
+    "title": "Hartree-Fock density functional theory works through error cancellation for the interaction energies of halogen and chalcogen bonded complexes",
+    "year": 2025,
+    "venue": "",
+    "authors": "Pangeni, Shahi, Perdew, Subramanian"
+   },
+   {
+    "doi": "10.26434/chemrxiv-2025-wfft9",
+    "title": "Hartree-Fock density functional theory works through error cancellation for the interaction energies of halogen and chalcogen bonded complexes",
+    "year": 2025,
+    "venue": "",
+    "authors": "Pangeni, Shahi, Perdew, Subramanian"
+   },
+   {
+    "doi": "10.26434/chemrxiv.13076030.v1",
+    "title": "Accurate, Automated Density Functional Theory for Complex Molecules Using On-the-fly Error Correction",
+    "year": 2020,
+    "venue": "",
+    "authors": "Blau, Spotte-Smith, Wood, Dwaraknath"
+   },
+   {
+    "doi": "10.1093/oso/9780195092769.001.0001",
+    "title": "Density-Functional Theory of Atoms and Molecules",
+    "year": 1995,
+    "venue": "",
+    "authors": "Parr, Weitao"
+   },
+   {
+    "doi": "10.1021/acs.jpclett.9b03661.s001",
+    "title": "Highly Accurate Prediction of Core Spectra of Molecules at Density Functional Theory Cost: Attaining Sub-electronvolt Error from a Restricted Open-Shell KohnSham Approach",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   },
+   {
+    "doi": "10.1021/ol0610486.s001",
+    "title": "Many Density Functional Theory Approaches Fail To Give Reliable Large Hydrocarbon Isomer Energy Differences",
+    "year": null,
+    "venue": "",
+    "authors": ""
+   }
+  ]
+ }
+}

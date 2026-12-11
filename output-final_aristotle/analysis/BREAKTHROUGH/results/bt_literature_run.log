@@ -1,0 +1,52 @@
+[K1a_decision_level_utility] quantum computing chemistry utility estimation application: arxiv=12/30, openalex=12/10238
+[K1a_decision_level_utility] fault-tolerant quantum computing catalyst discovery feasibility: arxiv=1/1, openalex=12/331
+[K1a_decision_level_utility] quantum advantage chemistry which molecules need quantum computer: arxiv=3/3, openalex=12/49396
+[K1a_decision_level_utility] quantum utility chemistry classical hardness instances: arxiv=0/0, openalex=12/1404
+[K1a_decision_level_utility] resource estimation quantum chemistry relative energies precision: arxiv=1/1, openalex=12/5556
+[K1a_decision_level_utility] chemical accuracy requirement quantum phase estimation energy differences: arxiv=3/3, openalex=12/23144
+[K1a_decision_level_utility] quantum computing drug discovery resource estimate decision: arxiv=0/0, openalex=12/5972
+[K1a_decision_level_utility] value of information quantum computation chemistry: arxiv=0/0, openalex=12/170853
+[K1a_decision_level_utility] quantum computer screening transition metal complexes classical methods reliability: arxiv=0/0, openalex=12/4228
+[K1a_decision_level_utility] precision requirement quantum algorithm chemistry decision: arxiv=0/0, openalex=12/10046
+[K1b_active_space_floor] active space truncation error quantum computing chemistry: arxiv=1/1, openalex=12/9276
+[K1b_active_space_floor] dynamic correlation correction quantum phase estimation: arxiv=7/7, openalex=12/35858
+[K1b_active_space_floor] perturbation theory reference wavefunction quantum computer NEVPT2: arxiv=0/0, openalex=12/277
+[K1b_active_space_floor] basis set incompleteness quantum computing chemistry accuracy: arxiv=0/0, openalex=12/10866
+[K1b_active_space_floor] uncertainty quantification active space selection: arxiv=12/24, openalex=12/261987
+[K1b_active_space_floor] active space error estimate spin state energetics: arxiv=0/0, openalex=12/28433
+[K1b_active_space_floor] quantum computing active space size relative energy convergence: arxiv=2/2, openalex=12/41694
+[K1b_active_space_floor] systematic error bound complete active space energy differences: arxiv=0/0, openalex=12/131693
+[K1c_qpe_decisions] phase estimation energy gap sign: arxiv=9/9, openalex=12/142551
+[K1c_qpe_decisions] quantum phase estimation decision problem energy threshold: arxiv=0/0, openalex=12/17837
+[K1c_qpe_decisions] guided local Hamiltonian problem quantum chemistry: arxiv=4/4, openalex=12/12878
+[K1c_qpe_decisions] dequantization quantum chemistry precision guiding state: arxiv=0/0, openalex=12/112
+[K1c_qpe_decisions] ground state energy estimation early fault tolerant quantum computer certification: arxiv=1/1, openalex=12/456
+[K1c_qpe_decisions] phase estimation overlap initial state cost chemistry: arxiv=4/4, openalex=12/39780
+[K1c_qpe_decisions] initial state preparation quantum chemistry overlap: arxiv=9/9, openalex=12/49396
+[K1c_qpe_decisions] energy difference phase estimation spin states quantum computer: arxiv=8/8, openalex=12/20209
+[K1d_classical_certify_hardness] reliability classical methods spin state energetics uncertainty: arxiv=0/0, openalex=12/3558
+[K1d_classical_certify_hardness] P450 classical quantum computers reliably assessing electronic structure: arxiv=1/1, openalex=12/387
+[K1d_classical_certify_hardness] error bars DMRG extrapolation spin gap: arxiv=1/1, openalex=12/637
+[K1d_classical_certify_hardness] auxiliary field quantum Monte Carlo spin state transition metal benchmark: arxiv=1/1, openalex=12/1687
+[K1d_classical_certify_hardness] evaluating evidence exponential quantum advantage ground state chemistry: arxiv=0/0, openalex=12/16526
+[K1d_classical_certify_hardness] classical simulation FeMoco chemical accuracy: arxiv=0/0, openalex=12/160
+[K1d_classical_certify_hardness] conformal prediction quantum chemistry error: arxiv=3/3, openalex=12/14529
+[K1d_classical_certify_hardness] calibrated uncertainty coupled cluster error prediction: arxiv=3/3, openalex=12/42588
+[K2_certified_bounds] lower bound ground state energy molecules semidefinite: arxiv=0/0, openalex=12/919
+[K2_certified_bounds] certified energy ordering lower upper bounds quantum computer: arxiv=2/2, openalex=12/1556
+[K3_active_space_selection_quantum] orbital entanglement active space selection quantum computer: arxiv=1/1, openalex=12/2490
+[K3_active_space_selection_quantum] quantum information active space selection automated: arxiv=5/5, openalex=12/38242
+[K5_reaction_selectivity_quantum] reaction barrier quantum phase estimation selectivity: arxiv=0/0, openalex=12/16566
+[K5_reaction_selectivity_quantum] transition state quantum computer catalysis resource: arxiv=4/4, openalex=12/3824
+[K6_excited_ordering_quantum] excited state ordering quantum phase estimation photochemistry: arxiv=0/0, openalex=12/4167
+[K6_excited_ordering_quantum] multiple eigenstates phase estimation excited states chemistry: arxiv=0/0, openalex=12/2331
+[K7_overlap_prediction] predicting overlap trial state ground state quantum chemistry: arxiv=0/0, openalex=12/9346
+[K7_overlap_prediction] orthogonality catastrophe quantum phase estimation molecules: arxiv=1/1, openalex=12/646
+[K8_rare_sampling] quantum walk sampling molecular conformations speedup: arxiv=0/0, openalex=12/174
+[K8_rare_sampling] quantum Markov chain Monte Carlo molecular: arxiv=12/16, openalex=12/7193
+[K14_verification] verifying quantum chemistry results beyond classical: arxiv=0/0, openalex=12/32504
+[K14_verification] verifiable quantum advantage chemistry energy: arxiv=3/3, openalex=12/1700
+[K15_embedding_floor] quantum embedding error quantum computer solver DMET: arxiv=0/0, openalex=12/175
+[K15_embedding_floor] embedding uncertainty quantum computing chemistry: arxiv=2/2, openalex=12/18041
+[K16_multifidelity_allocation] multi-fidelity allocation quantum classical computation chemistry: arxiv=0/0, openalex=12/1178
+[K16_multifidelity_allocation] adaptive allocation quantum computer resources molecules screening: arxiv=0/0, openalex=12/1193

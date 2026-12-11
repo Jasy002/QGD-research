@@ -1,0 +1,205 @@
+{
+ "qm9": {
+  "criteria": {
+   "S1": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S2": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S3": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S4": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S5": [
+    true
+   ],
+   "S6": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "S7": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S8": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "supports": {
+   "S1": true,
+   "S2": true,
+   "S3": true,
+   "S4": true,
+   "S5": true,
+   "S6": true,
+   "S7": true,
+   "S8": true
+  },
+  "all_supported": true,
+  "fail_conditions": {
+   "a": false,
+   "b": false,
+   "c": false
+  }
+ },
+ "gmtkn55": {
+  "criteria": {
+   "S1": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "S2": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "S3": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "S4": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "S5": [
+    true
+   ],
+   "S6": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "S7": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "S8": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "supports": {
+   "S1": true,
+   "S2": false,
+   "S3": true,
+   "S4": false,
+   "S5": true,
+   "S6": false,
+   "S7": false,
+   "S8": true
+  },
+  "all_supported": false,
+  "fail_conditions": {
+   "a": false,
+   "b": false,
+   "c": true
+  }
+ },
+ "posthoc_qm9_bond_additive": {
+  "criteria": {
+   "S1": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S2": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S3": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S4": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S5": [
+    true
+   ],
+   "S6": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S7": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "S8": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "supports": {
+   "S1": true,
+   "S2": true,
+   "S3": true,
+   "S4": true,
+   "S5": true,
+   "S6": true,
+   "S7": true,
+   "S8": true
+  },
+  "all_supported": true,
+  "fail_conditions": {
+   "a": false,
+   "b": false,
+   "c": false
+  }
+ },
+ "E0_decision": "CONDITIONAL PASS"
+}

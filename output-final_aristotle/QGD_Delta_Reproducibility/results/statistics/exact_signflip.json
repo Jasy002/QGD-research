@@ -1,0 +1,88 @@
+{
+ "source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+ "n_graphs": 181,
+ "n_edges": 1534,
+ "tests": {
+  "B0": {
+   "p_exact": 2.1954587318174498e-06,
+   "graphs_nonzero": 90,
+   "diff": 65,
+   "p_exact_holm": 4.3909174636348996e-06
+  },
+  "B3": {
+   "p_exact": 6.095248153813094e-36,
+   "graphs_nonzero": 137,
+   "diff": -263,
+   "p_exact_holm": 3.047624076906547e-35
+  },
+  "B4": {
+   "p_exact": 6.915359287732492e-21,
+   "graphs_nonzero": 118,
+   "diff": -153,
+   "p_exact_holm": 2.0746077863197477e-20
+  },
+  "B5MF": {
+   "p_exact": 0.6224108401708023,
+   "graphs_nonzero": 61,
+   "diff": -6,
+   "p_exact_holm": 0.6224108401708023
+  },
+  "B5WL": {
+   "p_exact": 3.1496718856028702e-24,
+   "graphs_nonzero": 118,
+   "diff": -171,
+   "p_exact_holm": 1.2598687542411481e-23
+  }
+ },
+ "historical_mc": {
+  "n_permutations": 10000,
+  "raw_floor": 9.999000099990002e-05,
+  "holm_floor_first_of_5": 0.0004999500049995,
+  "reported_in_abstract": 0.0005
+ },
+ "checks": [
+  {
+   "check": "n graphs",
+   "observed": 181,
+   "expected": 181,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "n edges",
+   "observed": 1534,
+   "expected": 1534,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1-B0 diff",
+   "observed": 65,
+   "expected": 65,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1-B0 exact raw p \u2248 2.20e-6",
+   "observed": 2.1954587318174498e-06,
+   "expected": 2.1954587318174498e-06,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "Q1-B0 exact Holm p \u2248 4.39e-6",
+   "observed": 4.3909174636348996e-06,
+   "expected": 4.3909174636348996e-06,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "Q1-MF diff",
+   "observed": -6,
+   "expected": -6,
+   "tol": 0.0,
+   "match": true
+  }
+ ],
+ "all_checks_pass": true
+}

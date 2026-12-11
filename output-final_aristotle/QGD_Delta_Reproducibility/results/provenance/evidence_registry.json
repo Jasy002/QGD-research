@@ -1,0 +1,2249 @@
+{
+ "n_rows": 132,
+ "n_discrepancies": 0,
+ "rows": [
+  {
+   "group": "A",
+   "claim": "Molecules after the join (none dropped)",
+   "value": "133,055",
+   "package_value": 133055,
+   "original_value": 133055,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "TRAIN formulas / molecules",
+   "value": "127 / 34,610",
+   "package_value": [
+    127,
+    34610
+   ],
+   "original_value": [
+    127,
+    34610
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.1, Table 1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "CAL formulas / molecules",
+   "value": "219 / 52,532",
+   "package_value": [
+    219,
+    52532
+   ],
+   "original_value": [
+    219,
+    52532
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.1, Table 1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "TEST formulas / molecules",
+   "value": "271 / 45,913",
+   "package_value": [
+    271,
+    45913
+   ],
+   "original_value": [
+    271,
+    45913
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.1, Table 1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "CAL graphs / pairs",
+   "value": "143 / 1,197",
+   "package_value": [
+    143,
+    1197
+   ],
+   "original_value": [
+    143,
+    1197
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.1, Table 1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "TEST graphs / pairs / molecules",
+   "value": "181 / 1,534 / 2,749",
+   "package_value": [
+    181,
+    1534,
+    2749
+   ],
+   "original_value": [
+    181,
+    1534,
+    2749
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Abstract, §3.1, Table 1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "A",
+   "claim": "GFN2-xTB level check: median |Δ| per molecule, within-formula centred (classical S2 analysis)",
+   "value": "0.0016 kcal/mol (RMS 0.021; 34,593 molecules)",
+   "package_value": 0.0015776464524606126,
+   "original_value": null,
+   "package_source": "results/provenance/xtb_level_check.json",
+   "original_source": "analysis/S2/data/qm9_xtb_tblite.csv + analysis/E0/data/qm9_molecules.csv",
+   "script": "trace_xtb_level_check.py",
+   "manuscript": "§3.4",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "B",
+   "claim": "B0 (original certifier): certified / incorrect (GFN2-xTB)",
+   "value": "287 / 2",
+   "package_value": [
+    287,
+    2
+   ],
+   "original_value": [
+    287,
+    2
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "B0 (original certifier): graph coverage",
+   "value": "0.934",
+   "package_value": 0.9337016574585635,
+   "original_value": 0.9337016574585635,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ: certified / incorrect (GFN2-xTB)",
+   "value": "352 / 0",
+   "package_value": [
+    352,
+    0
+   ],
+   "original_value": [
+    352,
+    0
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ: graph coverage",
+   "value": "0.961",
+   "package_value": 0.9613259668508287,
+   "original_value": 0.9613259668508287,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Mean-field control: certified / incorrect (GFN2-xTB)",
+   "value": "358 / 0",
+   "package_value": [
+    358,
+    0
+   ],
+   "original_value": [
+    358,
+    0
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Mean-field control: graph coverage",
+   "value": "0.928",
+   "package_value": 0.9281767955801105,
+   "original_value": 0.9281767955801105,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "WL kernel: certified / incorrect (GFN2-xTB)",
+   "value": "523 / 0",
+   "package_value": [
+    523,
+    0
+   ],
+   "original_value": [
+    523,
+    0
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "WL kernel: graph coverage",
+   "value": "0.961",
+   "package_value": 0.9613259668508287,
+   "original_value": 0.9613259668508287,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Fingerprint kernel: certified / incorrect (GFN2-xTB)",
+   "value": "505 / 1",
+   "package_value": [
+    505,
+    1
+   ],
+   "original_value": [
+    505,
+    1
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Fingerprint kernel: graph coverage",
+   "value": "0.906",
+   "package_value": 0.9060773480662984,
+   "original_value": 0.9060773480662984,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Gradient boosting: certified / incorrect (GFN2-xTB)",
+   "value": "615 / 0",
+   "package_value": [
+    615,
+    0
+   ],
+   "original_value": [
+    615,
+    0
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Gradient boosting: graph coverage",
+   "value": "0.956",
+   "package_value": 0.9558011049723757,
+   "original_value": 0.9558011049723757,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Shuffled-label control: certified / incorrect (GFN2-xTB)",
+   "value": "200 / 3",
+   "package_value": [
+    200,
+    3
+   ],
+   "original_value": [
+    200,
+    3
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Shuffled-label control: graph coverage",
+   "value": "0.945",
+   "package_value": 0.9447513812154696,
+   "original_value": 0.9447513812154696,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Random-feature control: certified / incorrect (GFN2-xTB)",
+   "value": "208 / 2",
+   "package_value": [
+    208,
+    2
+   ],
+   "original_value": [
+    208,
+    2
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1–4.2, Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "Random-feature control: graph coverage",
+   "value": "0.945",
+   "package_value": 0.9447513812154696,
+   "original_value": 0.9447513812154696,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Tables 2–3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ − B0: difference and 95% graph-cluster bootstrap CI",
+   "value": "+65 [39, 92]",
+   "package_value": [
+    65,
+    39.0,
+    92.0
+   ],
+   "original_value": [
+    65.0,
+    39.0,
+    92.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Abstract, §4.1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ − B0: graphs better / worse",
+   "value": "67 / 23",
+   "package_value": [
+    67,
+    23
+   ],
+   "original_value": [
+    67,
+    23
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ − B0: historical Holm p (10⁴ Monte-Carlo permutations; resolution floor)",
+   "value": "0.0005",
+   "package_value": 0.0004999500049995,
+   "original_value": 0.0004999500049995,
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.14, Table 2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "QGD-Δ − B0: exact sign-flip p (raw / Holm over 5 comparators)",
+   "value": "2.20e-06 / 4.39e-06",
+   "package_value": [
+    2.1954587318174498e-06,
+    4.3909174636348996e-06
+   ],
+   "original_value": null,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz (certificates)",
+   "script": "exact_signflip_check.py",
+   "manuscript": "Abstract, §3.14, §4.1",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "B",
+   "claim": "Exact p consistent with the Stage-1 10⁶-permutation bound (raw p ≤ 1.0 × 10⁻⁶ floor is a bound; exact raw p ≥ floor)",
+   "value": "2.20e-06 vs floor 1.0e-06",
+   "package_value": 1,
+   "original_value": 1,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "script": "exact_signflip_check.py",
+   "manuscript": "§3.14",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "B0 → QGD-Δ: TEST reference molecules still needed",
+   "value": "2,256 → 2,155",
+   "package_value": [
+    2256,
+    2155
+   ],
+   "original_value": [
+    2256,
+    2155
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "B0 → QGD-Δ: median bound (kcal/mol)",
+   "value": "10.56 → 11.49",
+   "package_value": [
+    10.561504820720872,
+    11.488566397614896
+   ],
+   "original_value": [
+    10.561504820730482,
+    11.488566397614674
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.1",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "B",
+   "claim": "0 vs 2 incorrect certificates: exact binomial p (descriptive only)",
+   "value": "0.5",
+   "package_value": 0.5,
+   "original_value": 0.5,
+   "package_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "script": "—",
+   "manuscript": "§3.14",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "QGD-Δ − MF: difference, CI, exact Holm p",
+   "value": "−6 [-26, 14], p = 0.622",
+   "package_value": [
+    -6,
+    -26.0,
+    14.0
+   ],
+   "original_value": [
+    -6.0,
+    -26.0,
+    14.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Abstract, §4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "QGD-Δ − MF exact p agrees with the Stage-1 10⁶-permutation estimate",
+   "value": "0.622",
+   "package_value": 0.6224108401708023,
+   "original_value": 0.6220843779156221,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "script": "exact_signflip_check.py",
+   "manuscript": "§4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Pearson r of QGD-Δ and MF predictions: molecule level (2,749) / pair level (1,534)",
+   "value": "0.85 / 0.73",
+   "package_value": [
+    0.8546410216603233,
+    0.7257238576198053
+   ],
+   "original_value": [
+    0.8546410216603233,
+    0.7257238576198053
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Abstract, §4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Interaction off (U = 0): certified / incorrect / coverage",
+   "value": "418 / 1 / 0.928",
+   "package_value": [
+    418,
+    1,
+    0.9281767955801105
+   ],
+   "original_value": [
+    418,
+    1,
+    0.9281767955801105
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "U0 − QGD-Δ: difference and CI",
+   "value": "+66 [43, 90]",
+   "package_value": [
+    66.0,
+    43.0,
+    90.0
+   ],
+   "original_value": [
+    66.0,
+    43.0,
+    90.0
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "C11 composition/bond-count descriptors: certified / incorrect",
+   "value": "353 / 2",
+   "package_value": [
+    353,
+    2
+   ],
+   "original_value": [
+    353,
+    2
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Feature-block ablation, excitation-number block only: QGD-Δ / MF",
+   "value": "76 / 230",
+   "package_value": [
+    76,
+    230
+   ],
+   "original_value": [
+    76,
+    230
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Feature-block ablation, element block only: QGD-Δ / MF",
+   "value": "349 / 302",
+   "package_value": [
+    349,
+    302
+   ],
+   "original_value": [
+    349,
+    302
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Feature-block ablation, bond-order block only: QGD-Δ / MF",
+   "value": "307 / 299",
+   "package_value": [
+    307,
+    299
+   ],
+   "original_value": [
+    307,
+    299
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5_failure_first.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "C",
+   "claim": "Kernel–target alignment: QGD-Δ / MF / WL / fingerprint",
+   "value": "0.041 / 0.043 / 0.044 / 0.089",
+   "package_value": [
+    0.04118796907768165,
+    0.04268059277142447,
+    0.043678430220477696,
+    0.08910132532274224
+   ],
+   "original_value": [
+    0.04118796907768165,
+    0.04268059277142447,
+    0.043678430220477696,
+    0.08910132532274224
+   ],
+   "package_source": "analysis/QML/results/qml_kernel_audit.json",
+   "original_source": "analysis/QML/results/qml_kernel_audit.json",
+   "script": "—",
+   "manuscript": "§4.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − WL: difference, CI",
+   "value": "−171 [−201, −141]",
+   "package_value": [
+    -171,
+    -201.0,
+    -141.0
+   ],
+   "original_value": [
+    -171.0,
+    -201.0,
+    -141.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − WL: exact Holm p",
+   "value": "1.3e-23",
+   "package_value": 1.2598687542411481e-23,
+   "original_value": null,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "exact_signflip_check.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − fingerprint: difference, CI",
+   "value": "−153 [−181, −124]",
+   "package_value": [
+    -153,
+    -181.0,
+    -124.0
+   ],
+   "original_value": [
+    -153.0,
+    -181.0,
+    -124.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − fingerprint: exact Holm p",
+   "value": "2.1e-20",
+   "package_value": 2.0746077863197477e-20,
+   "original_value": null,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "exact_signflip_check.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − gradient boosting: difference, CI",
+   "value": "−263 [−298, −229]",
+   "package_value": [
+    -263,
+    -298.0,
+    -229.0
+   ],
+   "original_value": [
+    -263.0,
+    -298.0,
+    -229.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "QGD-Δ − gradient boosting: exact Holm p",
+   "value": "3.0e-35",
+   "package_value": 3.047624076906547e-35,
+   "original_value": null,
+   "package_source": "results/statistics/exact_signflip.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "exact_signflip_check.py",
+   "manuscript": "§4.3, Table 3",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "D",
+   "claim": "Fingerprint kernel graph coverage and CP interval (under-coverage)",
+   "value": "0.906 [0.854, 0.944]",
+   "package_value": [
+    0.9060773480662984,
+    0.8538812208645717,
+    0.9443304443523369
+   ],
+   "original_value": [
+    0.9060773480662984,
+    0.8538812208645716,
+    0.9443304443523369
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "Abstract, §4.3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "Fingerprint kernel mean coverage over 200 re-splits",
+   "value": "0.952",
+   "package_value": 0.952403314917127,
+   "original_value": 0.952403314917127,
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "Gradient boosting training molecules vs kernel models (ratio)",
+   "value": "34,610 vs 8,000 (4.3×)",
+   "package_value": [
+    34610,
+    8000
+   ],
+   "original_value": [
+    34610,
+    8000
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "results/main_results/main_results.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "Abstract, §3.10",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "D",
+   "claim": "WL mean certificates / incorrect over 200 re-splits",
+   "value": "536.6 / 0.005",
+   "package_value": 536.565,
+   "original_value": 536.565,
+   "package_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "script": "—",
+   "manuscript": "§4.3",
+   "status": "RECORDED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, QGD-Δ, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "257.5 ± 40.3 (173–315)",
+   "package_value": [
+    257.5,
+    40.311288741492746,
+    173.0,
+    315.0
+   ],
+   "original_value": [
+    257.5,
+    40.311288741492746,
+    173.0,
+    315.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, QGD-Δ, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "382.9 ± 25.8 (329–423)",
+   "package_value": [
+    382.9,
+    25.79657259976094,
+    329.0,
+    423.0
+   ],
+   "original_value": [
+    382.9,
+    25.79657259976094,
+    329.0,
+    423.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, Mean-field, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "275.3 ± 75.4 (159–408)",
+   "package_value": [
+    275.3,
+    75.39167900476747,
+    159.0,
+    408.0
+   ],
+   "original_value": [
+    275.3,
+    75.39167900476747,
+    159.0,
+    408.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, Mean-field, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "377.9 ± 58.6 (244–450)",
+   "package_value": [
+    377.95,
+    58.64745249548804,
+    244.0,
+    450.0
+   ],
+   "original_value": [
+    377.95,
+    58.64745249548804,
+    244.0,
+    450.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, Interaction off, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "437.8 ± 21.5 (395–471)",
+   "package_value": [
+    437.75,
+    21.48898126458008,
+    395.0,
+    471.0
+   ],
+   "original_value": [
+    437.75,
+    21.48898126458008,
+    395.0,
+    471.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, Interaction off, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "429.1 ± 24.4 (382–470)",
+   "package_value": [
+    429.1,
+    24.3913271903204,
+    382.0,
+    470.0
+   ],
+   "original_value": [
+    429.1,
+    24.3913271903204,
+    382.0,
+    470.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, ND24, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "494.6 ± 46.2 (328–537)",
+   "package_value": [
+    494.65,
+    46.167059343443704,
+    328.0,
+    537.0
+   ],
+   "original_value": [
+    494.65,
+    46.167059343443704,
+    328.0,
+    537.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, ND24, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "480.4 ± 30.5 (429–523)",
+   "package_value": [
+    480.35,
+    30.463567541711544,
+    429.0,
+    523.0
+   ],
+   "original_value": [
+    480.35,
+    30.463567541711544,
+    429.0,
+    523.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "324.6 ± 23.9 (257–352)",
+   "package_value": [
+    324.6,
+    23.893183348526748,
+    257.0,
+    352.0
+   ],
+   "original_value": [
+    324.6,
+    23.893183348526748,
+    257.0,
+    352.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "328.1 ± 17.1 (293–352)",
+   "package_value": [
+    328.15,
+    17.082693612326825,
+    293.0,
+    352.0
+   ],
+   "original_value": [
+    328.15,
+    17.082693612326825,
+    293.0,
+    352.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ Q, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "344.9 ± 81.9 (94–479)",
+   "package_value": [
+    344.95,
+    81.94380295120104,
+    94.0,
+    479.0
+   ],
+   "original_value": [
+    344.95,
+    81.94380295120104,
+    94.0,
+    479.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ Q, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "403.4 ± 57.8 (296–506)",
+   "package_value": [
+    403.45,
+    57.84141204507737,
+    296.0,
+    506.0
+   ],
+   "original_value": [
+    403.45,
+    57.84141204507737,
+    296.0,
+    506.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ MF, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "400.9 ± 91.2 (219–517)",
+   "package_value": [
+    400.95,
+    91.20853780442405,
+    219.0,
+    517.0
+   ],
+   "original_value": [
+    400.95,
+    91.20853780442405,
+    219.0,
+    517.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ MF, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "418.8 ± 59.2 (294–517)",
+   "package_value": [
+    418.8,
+    59.16666913763276,
+    294.0,
+    517.0
+   ],
+   "original_value": [
+    418.8,
+    59.16666913763276,
+    294.0,
+    517.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ U0, validation-loss: mean ± SD (range) of 20 draws",
+   "value": "465.3 ± 37.2 (370–523)",
+   "package_value": [
+    465.3,
+    37.22916231015398,
+    370.0,
+    523.0
+   ],
+   "original_value": [
+    465.3,
+    37.22916231015398,
+    370.0,
+    523.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, C11 ⊕ U0, decision-aligned: mean ± SD (range) of 20 draws",
+   "value": "457.4 ± 40.5 (364–520)",
+   "package_value": [
+    457.35,
+    40.540136057726144,
+    364.0,
+    520.0
+   ],
+   "original_value": [
+    457.35,
+    40.540136057726144,
+    364.0,
+    520.0
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2, QGD-Δ draws above B0 (validation-loss / decision-aligned)",
+   "value": "5/20 / 20/20",
+   "package_value": [
+    5,
+    20
+   ],
+   "original_value": [
+    5,
+    20
+   ],
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "Abstract, §5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P5 (Q − MF), validation-loss: mean; decision",
+   "value": "-17.80; inconclusive",
+   "package_value": -17.8,
+   "original_value": -17.8,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P6 (Q − U0), validation-loss: mean; decision",
+   "value": "-180.25; negative",
+   "package_value": -180.25,
+   "original_value": -180.25,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P3 (C11+Q − C11+U0), validation-loss: mean; decision",
+   "value": "-120.35; negative",
+   "package_value": -120.35,
+   "original_value": -120.35,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P4 (Q − C11), validation-loss: mean; decision",
+   "value": "-67.10; negative",
+   "package_value": -67.1,
+   "original_value": -67.1,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P5 (Q − MF), decision-aligned: mean; decision",
+   "value": "+4.95; inconclusive",
+   "package_value": 4.95,
+   "original_value": 4.95,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P6 (Q − U0), decision-aligned: mean; decision",
+   "value": "-46.20; negative",
+   "package_value": -46.2,
+   "original_value": -46.2,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P3 (C11+Q − C11+U0), decision-aligned: mean; decision",
+   "value": "-53.90; negative",
+   "package_value": -53.9,
+   "original_value": -53.9,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage 2 contrast P4 (Q − C11), decision-aligned: mean; decision",
+   "value": "+54.75; supported",
+   "package_value": 54.75,
+   "original_value": 54.75,
+   "package_source": "analysis/STAGE2/results/s2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Stage-2 pre-specified status",
+   "value": "E",
+   "package_value": 1,
+   "original_value": 1,
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "QGD-Δ decision-aligned − validation-loss: mean change and CI",
+   "value": "+125.4 [103.9, 146.9]",
+   "package_value": 125.4,
+   "original_value": 125.4,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "QGD-Δ instability: λ-profile range / calibration-bootstrap SD vs across-draw SD",
+   "value": "359 / 53.4 vs 40.3",
+   "package_value": [
+    358.75,
+    53.36094890212758,
+    40.311288741492746
+   ],
+   "original_value": [
+    358.75,
+    53.36094890212758,
+    40.311288741492746
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§5, Table 4b",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Seven Stage-1 training redraws (frozen grid): QGD-Δ certificates",
+   "value": "352, 335, 272, 233, 136, 257, 252",
+   "package_value": [
+    352,
+    335,
+    272,
+    233,
+    136,
+    257,
+    252
+   ],
+   "original_value": [
+    352,
+    335,
+    272,
+    233,
+    136,
+    257,
+    252
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5c_subsample_summary.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§5, Table 6b",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Seven Stage-1 training redraws: QGD-Δ incorrect certificates",
+   "value": "0, 0, 5, 2, 1, 0, 1",
+   "package_value": [
+    0,
+    0,
+    5,
+    2,
+    1,
+    0,
+    1
+   ],
+   "original_value": [
+    0,
+    0,
+    5,
+    2,
+    1,
+    0,
+    1
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5c_subsample_summary.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "E",
+   "claim": "Seven Stage-1 training redraws: MF certificates",
+   "value": "358, 319, 316, 328, 376, 366, 200",
+   "package_value": [
+    358,
+    319,
+    316,
+    328,
+    376,
+    366,
+    200
+   ],
+   "original_value": [
+    358,
+    319,
+    316,
+    328,
+    376,
+    366,
+    200
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5c_subsample_summary.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§5, Table 6b",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "F",
+   "claim": "Setup A (trained and deployed on 1,000-shot features): mean ± SD, range, incorrect, below B0",
+   "value": "242.9 ± 26.0 (196–281); 6 incorrect; 10/10 below B0",
+   "package_value": [
+    242.9,
+    25.963435828102565,
+    196,
+    281,
+    6
+   ],
+   "original_value": [
+    242.9,
+    25.963435828102565,
+    196,
+    281,
+    6
+   ],
+   "package_source": "results/finite_shot/finite_shot_setupA.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a4_finite_shot_repeats.json",
+   "script": "reproduce_finite_shot.py",
+   "manuscript": "Abstract, §6, Table 5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "F",
+   "claim": "Historical single unseeded setup-A value (not regenerable; salted hash seed)",
+   "value": "246",
+   "package_value": 246,
+   "original_value": 246,
+   "package_source": "results/finite_shot/finite_shot_setupA.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a4_finite_shot_repeats.json",
+   "script": "—",
+   "manuscript": "§6",
+   "status": "HISTORICAL"
+  },
+  {
+   "group": "F",
+   "claim": "Setup B, 1,000 shots: mean ± SD; incorrect / certificates",
+   "value": "19.15 ± 7.8; 58/383 = 15.1%",
+   "package_value": [
+    19.15,
+    7.8087333024936685,
+    58,
+    383
+   ],
+   "original_value": [
+    19.15,
+    7.8087333024936685,
+    58,
+    383
+   ],
+   "package_source": "results/finite_shot/finite_shot_setupB.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json; analysis/STAGE2/results/s2_fs1_recorded_model_shots.json",
+   "script": "reproduce_finite_shot.py",
+   "manuscript": "Abstract, §6, Table 5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "F",
+   "claim": "Setup B, 10,000 shots: mean ± SD; incorrect rate",
+   "value": "39.9 ± 15.4; 6.0%",
+   "package_value": [
+    39.9,
+    15.423286866870427,
+    24
+   ],
+   "original_value": [
+    39.9,
+    15.423286866870427,
+    24
+   ],
+   "package_source": "results/finite_shot/finite_shot_setupB.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json; analysis/STAGE2/results/s2_fs1_recorded_model_shots.json",
+   "script": "reproduce_finite_shot.py",
+   "manuscript": "§6, Table 5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "F",
+   "claim": "Setup C (Stage-2 FS2), QGD-Δ, validation-loss: mean ± SD; pooled incorrect rate",
+   "value": "11.6 ± 5.0; 30.2%",
+   "package_value": [
+    11.6,
+    4.967261238401532
+   ],
+   "original_value": [
+    11.6,
+    4.967261238401532
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "F",
+   "claim": "Setup C (Stage-2 FS2), QGD-Δ, decision-aligned: mean ± SD; pooled incorrect rate",
+   "value": "19.6 ± 9.7; 12.2%",
+   "package_value": [
+    19.6,
+    9.692102047815178
+   ],
+   "original_value": [
+    19.6,
+    9.692102047815178
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/SZ: QGD-Δ − B0 [CI]",
+   "value": "+25 [9, 42]",
+   "package_value": [
+    25,
+    9.0,
+    42.0
+   ],
+   "original_value": [
+    25.0,
+    9.0,
+    42.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/SZ: exact Holm p (QGD-Δ − B0)",
+   "value": "0.0093",
+   "package_value": 0.009286054231779417,
+   "original_value": null,
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/SZ: B0 / QGD-Δ / MF certificates",
+   "value": "41 / 66 / 74",
+   "package_value": [
+    41,
+    66,
+    74
+   ],
+   "original_value": [
+    41,
+    66,
+    74
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/DZP: QGD-Δ − B0 [CI]",
+   "value": "+52 [30, 74]",
+   "package_value": [
+    52,
+    30.0,
+    74.0
+   ],
+   "original_value": [
+    52.0,
+    30.0,
+    74.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/DZP: exact Holm p (QGD-Δ − B0)",
+   "value": "1.4e-05",
+   "package_value": 1.4357572737080091e-05,
+   "original_value": null,
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "G",
+   "claim": "PBE/DZP: B0 / QGD-Δ / MF certificates",
+   "value": "679 / 731 / 750",
+   "package_value": [
+    679,
+    731,
+    750
+   ],
+   "original_value": [
+    679,
+    731,
+    750
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "B3LYP/TZP: QGD-Δ − B0 [CI]",
+   "value": "−24 [−45, −3]",
+   "package_value": [
+    -24,
+    -45.0,
+    -3.0
+   ],
+   "original_value": [
+    -24.0,
+    -45.0,
+    -3.0
+   ],
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "B3LYP/TZP: exact Holm p (QGD-Δ − B0)",
+   "value": "0.037",
+   "package_value": 0.03660684960786383,
+   "original_value": null,
+   "package_source": "results/statistics/main_tests.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a2_cert_*.npz",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§7.1, Table 6a",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "G",
+   "claim": "B3LYP/TZP: B0 / QGD-Δ / MF certificates",
+   "value": "830 / 806 / 851",
+   "package_value": [
+    830,
+    806,
+    851
+   ],
+   "original_value": [
+    830,
+    806,
+    851
+   ],
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "Table 6a",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "200 CAL/TEST re-splits: QGD-Δ / B0 / MF mean",
+   "value": "380 / 255 / 338",
+   "package_value": [
+    380.095,
+    254.895,
+    338.385
+   ],
+   "original_value": [
+    380.095,
+    254.895,
+    338.385
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§7.2, Table 6b",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Calibration-graph bootstrap: QGD-Δ − B0 / QGD-Δ − MF mean [2.5%, 97.5%]",
+   "value": "+93 [-25, 244] / -2 [-118, 115]",
+   "package_value": [
+    92.8965,
+    -2.473
+   ],
+   "original_value": [
+    92.8965,
+    -2.473
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3_statistics.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§7.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "External X1: B0 / QGD-Δ / MF / WL / fingerprint / GB certificates",
+   "value": "4 / 3 / 17 / 8 / 7 / 11",
+   "package_value": [
+    4,
+    3,
+    17,
+    8,
+    7,
+    11
+   ],
+   "original_value": [
+    4,
+    3,
+    17,
+    8,
+    7,
+    11
+   ],
+   "package_source": "analysis/QML/results/qml_external.json",
+   "original_source": "analysis/QML/results/qml_external.json",
+   "script": "generate_tables.py",
+   "manuscript": "§7.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "External X2 (C8H8): B0 / QGD-Δ certified (incorrect)",
+   "value": "180 (2) / 211 (1)",
+   "package_value": [
+    180,
+    211
+   ],
+   "original_value": [
+    180,
+    211
+   ],
+   "package_source": "analysis/QML/results/qml_external.json",
+   "original_source": "analysis/QML/results/qml_external.json",
+   "script": "generate_tables.py",
+   "manuscript": "§7.2",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 800, validation-loss: Q − MF mean; decision",
+   "value": "-59.2; inconclusive",
+   "package_value": -59.25,
+   "original_value": -59.25,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 800, decision-aligned: Q − MF mean; decision",
+   "value": "+4.5; inconclusive",
+   "package_value": 4.45,
+   "original_value": 4.45,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 2000, validation-loss: Q − MF mean; decision",
+   "value": "-21.6; inconclusive",
+   "package_value": -21.65,
+   "original_value": -21.65,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 2000, decision-aligned: Q − MF mean; decision",
+   "value": "+4.2; inconclusive",
+   "package_value": 4.25,
+   "original_value": 4.25,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 4000, validation-loss: Q − MF mean; decision",
+   "value": "-59.8; negative",
+   "package_value": -59.75,
+   "original_value": -59.75,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Low-data n = 4000, decision-aligned: Q − MF mean; decision",
+   "value": "-4.8; inconclusive",
+   "package_value": -4.75,
+   "original_value": -4.75,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "G",
+   "claim": "Molecular strata: Q − MF negative in all 5 strata; none supported",
+   "value": "5/5 negative; 0 supported",
+   "package_value": [
+    5,
+    0
+   ],
+   "original_value": [
+    5,
+    0
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6d",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "TRAIN pairs / graphs used for the scale model and PD-CV",
+   "value": "742 / 88",
+   "package_value": [
+    742,
+    88
+   ],
+   "original_value": null,
+   "package_source": "results/main_results/main_results.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a1_dataset_recount.json",
+   "script": "reproduce_main_result.py",
+   "manuscript": "§3.12, Table 1",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "I",
+   "claim": "Frozen MSE-CV selection at GFN2-xTB, QGD-Δ: (m, λ)",
+   "value": "(0.25, 0.01)",
+   "package_value": [
+    0.25,
+    0.01
+   ],
+   "original_value": [
+    0.25,
+    0.01
+   ],
+   "package_source": "analysis/QML/results/qml_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "qml_main.py (original)",
+   "manuscript": "§3.13",
+   "status": "RECORDED"
+  },
+  {
+   "group": "I",
+   "claim": "Frozen MSE-CV selection at GFN2-xTB, MF: (m, λ)",
+   "value": "(0.25, 0.001)",
+   "package_value": [
+    0.25,
+    0.001
+   ],
+   "original_value": [
+    0.25,
+    0.001
+   ],
+   "package_source": "analysis/QML/results/qml_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "qml_main.py (original)",
+   "manuscript": "§3.13",
+   "status": "RECORDED"
+  },
+  {
+   "group": "I",
+   "claim": "Frozen MSE-CV selection at GFN2-xTB, WL: (m, λ)",
+   "value": "(0.25, 0.01)",
+   "package_value": [
+    0.25,
+    0.01
+   ],
+   "original_value": [
+    0.25,
+    0.01
+   ],
+   "package_source": "analysis/QML/results/qml_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "qml_main.py (original)",
+   "manuscript": "§3.13",
+   "status": "RECORDED"
+  },
+  {
+   "group": "I",
+   "claim": "Frozen MSE-CV selection at GFN2-xTB, fingerprint (p, λ): (m, λ)",
+   "value": "(1, 0.001)",
+   "package_value": [
+    1.0,
+    0.001
+   ],
+   "original_value": [
+    1.0,
+    0.001
+   ],
+   "package_source": "analysis/QML/results/qml_results.json",
+   "original_source": "analysis/QML/results/qml_results.json",
+   "script": "qml_main.py (original)",
+   "manuscript": "§3.13",
+   "status": "RECORDED"
+  },
+  {
+   "group": "I",
+   "claim": "Seven Stage-1 redraws: QGD-Δ mean ± SD; draws above B0",
+   "value": "262.4 ± 71.1; 2/7",
+   "package_value": [
+    262.42857142857144,
+    2
+   ],
+   "original_value": [
+    262.42857142857144,
+    2
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a5c_subsample_summary.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Stage 2: MF decision-aligned mean graph coverage (fails gate)",
+   "value": "0.922",
+   "package_value": 0.9218232044198895,
+   "original_value": 0.9218232044198895,
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, Table 4",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Stage 2: QGD-Δ bandwidth on the lower grid edge (validation-loss / decision-aligned)",
+   "value": "0% / 95%",
+   "package_value": [
+    0.0,
+    0.95
+   ],
+   "original_value": null,
+   "package_source": "results/stage2/stage2_summary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json (per-draw selected hp)",
+   "script": "reproduce_stage2.py",
+   "manuscript": "§5, §3.13",
+   "status": "RECOMPUTED"
+  },
+  {
+   "group": "I",
+   "claim": "Stage 2 instability D1: SD(fixed hp) / SD(validation-loss) [CI]",
+   "value": "0.91 [0.73, 1.03]",
+   "package_value": 0.9055215241888129,
+   "original_value": 0.9055215241888129,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§5, Table 4b",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup A: pooled incorrect-certificate rate",
+   "value": "6/2429 = 0.2%",
+   "package_value": 6,
+   "original_value": 6,
+   "package_source": "results/finite_shot/finite_shot_setupA.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a4_finite_shot_repeats.json",
+   "script": "reproduce_finite_shot.py",
+   "manuscript": "§6, Table 5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup B, 10,000 shots: incorrect certificates (pooled)",
+   "value": "24 (6.0%)",
+   "package_value": 24,
+   "original_value": 24,
+   "package_source": "results/finite_shot/finite_shot_setupB.json",
+   "original_source": "analysis/STAGE2/results/s2_fs1_recorded_model_shots.json",
+   "script": "reproduce_finite_shot.py",
+   "manuscript": "§6, Table 5",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup C, C11 ⊕ Q, validation-loss: mean ± SD; pooled incorrect rate",
+   "value": "11.7 ± 6.1; 20.2%",
+   "package_value": [
+    11.65,
+    6.054793664179604
+   ],
+   "original_value": [
+    11.65,
+    6.054793664179604
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup C, QGD-Δ, validation-loss: range; incorrect total; draws below B0",
+   "value": "3–21; 70; 20/20",
+   "package_value": [
+    3.0,
+    21.0,
+    70,
+    20
+   ],
+   "original_value": [
+    3.0,
+    21.0,
+    70,
+    20
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup C, C11 ⊕ Q, decision-aligned: mean ± SD; pooled incorrect rate",
+   "value": "16.8 ± 7.4; 14.6%",
+   "package_value": [
+    16.8,
+    7.445238676319814
+   ],
+   "original_value": [
+    16.8,
+    7.445238676319814
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Setup C, QGD-Δ, decision-aligned: range; incorrect total; draws below B0",
+   "value": "5–34; 48; 20/20",
+   "package_value": [
+    5.0,
+    34.0,
+    48,
+    20
+   ],
+   "original_value": [
+    5.0,
+    34.0,
+    48,
+    20
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6, Table 5c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Engineering check (setup-B code path, 100,000 shots, one realisation): certified / incorrect",
+   "value": "131 / 1",
+   "package_value": [
+    131,
+    1
+   ],
+   "original_value": [
+    131,
+    1
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_fs1_engineering_check.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§6",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Low-data n = 4000, validation-loss: Q − MF CI and Holm p",
+   "value": "[-97, -22]; p_Holm 0.032",
+   "package_value": [
+    -96.9,
+    -21.85,
+    0.031948089599609375
+   ],
+   "original_value": [
+    -96.9,
+    -21.85,
+    0.031948089599609375
+   ],
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "Low-data, decision-aligned: sizes with Q − C11 supported",
+   "value": "3/3",
+   "package_value": 3,
+   "original_value": 3,
+   "package_source": "results/stage2/stage2_supplementary.json",
+   "original_source": "analysis/STAGE2/results/s2_summary.json",
+   "script": "extract_stage2_supplementary.py",
+   "manuscript": "§7.3, Table 6c",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "I",
+   "claim": "200 CAL/TEST re-splits (frozen models): QGD-Δ − MF mean [2.5%, 97.5%]",
+   "value": "+41.7 [-35.1, 110.1]",
+   "package_value": [
+    41.71,
+    -35.099999999999994,
+    110.05000000000001
+   ],
+   "original_value": [
+    41.71,
+    -35.099999999999994,
+    110.05000000000001
+   ],
+   "package_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "script": "—",
+   "manuscript": "§7.2",
+   "status": "RECORDED"
+  },
+  {
+   "group": "I",
+   "claim": "200 CAL/TEST re-splits: gradient boosting / fingerprint mean certificates",
+   "value": "614.1 / 482.6",
+   "package_value": [
+    614.07,
+    482.575
+   ],
+   "original_value": [
+    614.07,
+    482.575
+   ],
+   "package_source": "results/controls/controls.json",
+   "original_source": "analysis/STAGE1_AUDIT/results/a3b_resplit.json",
+   "script": "reproduce_controls.py",
+   "manuscript": "§4.3",
+   "status": "VERIFIED"
+  },
+  {
+   "group": "H",
+   "claim": "Removed value: 392 (no-dynamics model)",
+   "value": "—",
+   "package_value": null,
+   "original_value": null,
+   "package_source": "docs/EXPERIMENT_REGISTRY.md",
+   "original_source": "—",
+   "script": "manuscript_consistency_audit.py",
+   "manuscript": "not reported",
+   "status": "REMOVED (no traceable source)"
+  },
+  {
+   "group": "H",
+   "claim": "Removed value: 352, 291, 277, 232, 347, 253 (six-draw list)",
+   "value": "—",
+   "package_value": null,
+   "original_value": null,
+   "package_source": "docs/EXPERIMENT_REGISTRY.md",
+   "original_source": "—",
+   "script": "manuscript_consistency_audit.py",
+   "manuscript": "not reported",
+   "status": "REMOVED (only 352 traces to a training draw)"
+  },
+  {
+   "group": "H",
+   "claim": "Removed value: 0.002 kcal/mol 'pair-gap' check",
+   "value": "—",
+   "package_value": null,
+   "original_value": null,
+   "package_source": "docs/EXPERIMENT_REGISTRY.md",
+   "original_source": "—",
+   "script": "manuscript_consistency_audit.py",
+   "manuscript": "not reported",
+   "status": "REMOVED (mislabelled; the traced statistic is per-molecule (0.0016 kcal/mol))"
+  },
+  {
+   "group": "H",
+   "claim": "Removed value: 228 / 321 / 307 (100 shots, 10,000 shots, analog noise)",
+   "value": "—",
+   "package_value": null,
+   "original_value": null,
+   "package_source": "docs/EXPERIMENT_REGISTRY.md",
+   "original_source": "—",
+   "script": "manuscript_consistency_audit.py",
+   "manuscript": "not reported",
+   "status": "REMOVED (single unseeded runs; not regenerable)"
+  }
+ ]
+}

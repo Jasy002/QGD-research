@@ -1,0 +1,9 @@
+# Conda environment equivalent to requirements.txt (Python interpreter pinned; packages installed from PyPI with exact pins).
+name: qgd-delta-repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,47 @@
+# QGD-Δ — final manuscript package
+
+**FINAL STATUS: READY WITH QUALIFICATIONS.**
+
+Every number was checked against the committed result files. The evidence registry found 0 discrepancies between the
+package result files and the original run records. The manuscript consistency audit passes all its checks
+(`../QGD_Delta_Reproducibility/results/provenance/manuscript_consistency_audit.md`). No experiment, result,
+hyper-parameter, seed or citation was added or changed.
+
+| File | Content | Source (edit this, then rebuild) |
+|---|---|---|
+| 01_FINAL_MANUSCRIPT.md | complete manuscript: Abstract; §1 Introduction; §2 Related work; §3 Methods (3.1–3.15); §4 Results; §5 Training-draw analysis; §6 Finite-shot analysis; §7 Robustness; §8 Discussion (eight questions); §9 Limitations; §10–12; References (30); Tables 1, 2, 3, 4, 4b, 5, 5c, 6, 6c, 6d, 7; Figures 1–5 | `source/manuscript_template.md` + `../QGD_Delta_Reproducibility/tables/` |
+| 02_FINAL_MANUSCRIPT.docx | Word version of 01, with tables and figures embedded | generated from 01 |
+| 03_FINAL_ABSTRACT.md | final abstract; status of the submitted title and abstract; closest stored draft of the historical abstract, quoted verbatim; table of differences | `source/abstract_template.md` |
+| 04_FINAL_CLAIM_EVIDENCE_MAP.md | claims A–G with status; SOURCE → SCRIPT → RESULT FILE → TABLE/FIGURE trace; discrepancies found and how they were resolved; full evidence registry; claim-discipline scan | `source/claim_map_template.md` + `results/provenance/evidence_registry.md` |
+| 05_FINAL_REPRODUCIBILITY_SUMMARY.md | value checks, registry, deep re-executions, seeds, non-regenerable values, commands | generated from the result files and logs |
+| 06_FINAL_LIMITATIONS.md | 23 limitations, each with evidence, where it is disclosed and its consequence | `source/limitations_template.md` |
+| 07_FINAL_REFERENCE_AUDIT.md | every cited reference with its verification level, the claim it supports and where it is cited | `results/references/reference_verification.json` |
+
+Rebuild (from `../QGD_Delta_Reproducibility/`):
+
+```
+python scripts/generate_tables.py && python scripts/generate_figures.py && python scripts/generate_manuscript_supplement.py
+python scripts/build_manuscript_package.py      # runs build_evidence_registry.py first; stops on any discrepancy
+python scripts/manuscript_consistency_audit.py
+python scripts/build_manuscript_package.py      # embeds the audit result in 04/05
+```
+
+## Remaining blockers (to be resolved by the authors)
+
+1. **Submitted title and abstract are not available.** The working title uses "Ordering"; the stored draft uses
+   "Ranking". The authors must supply the submitted text and choose the wording.
+2. **Placeholders:** author names, affiliations, corresponding e-mail, repository URL / archive DOI.
+3. **No software licence chosen.**
+4. **References:** Holm (1979) bibliographic details are not registry-verifiable; 11 references are verified from
+   metadata only; journal versions of preprint-only entries were not checked.
+5. **Historical finite-shot value 246** cannot be regenerated (salted hash seed). It is reported only as a historical
+   value, and the seeded setup A is reported as the result.
+
+6. **Traceability repair items, now resolved** (see `../FINAL_TRACEABILITY_REPAIR_REPORT.md`, §10):
+   (a) §3.15 — the exchangeability sentence for finite-shot setups B and C was re-assessed against the code: calibration
+   and deployment both use shot-estimated features, so the assumption holds under the same conditions as in the noiseless
+   evaluation; the pending note was replaced by this assessment (S-1); (b) §7.2 / Table 6 / registry E11 — X1 is now
+   described as "10–14 heavy atoms", as in the stored X1 molecule file (the former "8–14" was the qubit range over X1
+   and X2 together) (C-3).
+
+None of these affects a reported certificate count, confidence interval or p-value.

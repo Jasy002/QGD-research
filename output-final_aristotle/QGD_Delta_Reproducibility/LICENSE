@@ -1,0 +1,10 @@
+LICENSE — TO BE CHOSEN BY THE AUTHORS BEFORE PUBLIC RELEASE
+
+No open-source licence has been selected for this repository yet; this is an explicit
+remaining blocker for public code release (see 05_FINAL_REPRODUCIBILITY_REPORT.md).
+Until the authors add a licence, all rights are reserved by the authors.
+
+Third-party data used by the scripts (not redistributed under this file):
+  * MultiXC-QM9 (figshare article 20936530)
+  * QM9-G4(MP2) (figshare article 7951892, DOI 10.6084/m9.figshare.7951892)
+Their own licences/terms apply; see data/README.md.

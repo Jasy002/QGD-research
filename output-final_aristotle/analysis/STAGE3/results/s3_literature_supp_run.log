@@ -1,0 +1,49 @@
+[retry] anytime valid conformal prediction: arxiv_error:HTTPError, crossref=12
+[retry] conformal prediction active sampling budget: arxiv=0/0, crossref=12
+[retry] Pauli propagation classical simulation: arxiv=20/33, crossref=12
+[retry] classical shadows surrogate quantum model: arxiv=1/1, crossref=12
+[retry] mean-field classical simulation quantum dynamics features: arxiv_error:HTTPError, crossref=12
+[retry] quantum reservoir computing dequantization: arxiv_error:HTTPError, crossref=12
+[retry] reference data uncertainty benchmark quantum chemistry: arxiv=1/1, crossref=12
+[retry] G4(MP2) error multireference: arxiv=0/0, crossref=12
+[retry] label noise quantum chemistry reference errors machine learning: arxiv_error:HTTPError, crossref=12
+[extra] active feature acquisition conformal prediction: arxiv_error:HTTPError, crossref=12
+[extra] test-time feature acquisition cost-sensitive: arxiv_error:TimeoutError, crossref=12
+[extra] active feature acquisition uncertainty: arxiv_error:HTTPError, crossref=12
+[extra] conformal prediction costly features budget: arxiv=0/0, crossref=12
+[extra] shot allocation quantum kernel adaptive: arxiv=1/1, crossref=12
+[extra] quantum kernel estimation shot noise robustness: arxiv=2/2, crossref=12
+[extra] shot noise robust quantum machine learning training: arxiv=19/19, crossref=12
+[extra] measurement-efficient quantum machine learning inference: arxiv=20/50, crossref=12
+[extra] adaptive shots quantum neural network inference: arxiv=2/2, crossref=12
+[extra] quantum reservoir computing finite measurements: arxiv=20/31, crossref=12
+[extra] quantum extreme learning machine measurement noise: arxiv=11/11, crossref=12
+[extra] classical shadows quantum reservoir computing: arxiv=1/1, crossref=12
+[extra] quantum conformal prediction shot: arxiv=9/9, crossref=12
+[extra] conformal prediction quantum measurement outcomes: arxiv=9/9, crossref=12
+[extra] adaptive stopping variational quantum eigensolver measurements: arxiv=0/0, crossref=12
+[extra] Bayesian phase estimation adaptive stopping: arxiv=1/1, crossref=12
+[extra] quantum computing energy ranking stopping rule: arxiv=0/0, crossref=12
+[extra] sequential probability ratio test quantum: arxiv=4/4, crossref=12
+[extra] ranking and selection simulation budget allocation: arxiv=0/0, crossref=12
+[extra] optimal computing budget allocation ranking: arxiv=20/32, crossref=12
+[extra] quantum algorithm relative energies chemical accuracy measurement cost: arxiv=1/1, crossref=12
+[extra] measurement cost energy difference variational quantum eigensolver: arxiv=5/5, crossref=12
+[extra] machine learning multireference diagnostics transition metal: arxiv=2/2, crossref=12
+[extra] T1 diagnostic machine learning prediction: arxiv=14/14, crossref=12
+[extra] reference method reliability diagnostic benchmark: arxiv=17/17, crossref=12
+[extra] quantum computing strongly correlated drug molecules resource estimate: arxiv=0/0, crossref=12
+[extra] quantum kernel regression molecular energies benchmark classical: arxiv=0/0, crossref=12
+[extra] quantum machine learning molecular property benchmark classical baselines: arxiv=7/7, crossref=12
+[extra] quantum machine learning benchmark hype classical outperform: arxiv=0/0, crossref=12
+[extra] better than classical quantum machine learning benchmarks: arxiv=20/26, crossref=12
+[extra] quantum advantage machine learning data: arxiv=20/592, crossref=12
+[extra] mean-field approximation quantum reservoir: arxiv=20/28, crossref=12
+[extra] entanglement ablation quantum machine learning: arxiv=15/15, crossref=12
+[extra] quantum graph kernel Ising dynamics molecular property: arxiv=0/0, crossref=12
+[extra] conformal prediction ranking pairwise certification: arxiv=0/0, crossref=12
+[extra] error cancellation isomers semiempirical: arxiv=0/0, crossref=12
+[extra] quantum circuit Born machine molecular: arxiv=2/2, crossref=12
+[extra] quantum embedding delta learning: arxiv=3/3, crossref=12
+[extra] quantum computing multi-fidelity active learning chemistry: arxiv=0/0, crossref=12
+[extra] hybrid quantum classical screening selective escalation: arxiv=0/0, crossref=12

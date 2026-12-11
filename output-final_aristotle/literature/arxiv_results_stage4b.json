@@ -1,0 +1,488 @@
+{
+ "2607.02888v1": {
+  "id": "2607.02888v1",
+  "title": "Decision Kernels for Quantum Error Mitigation: Why Accuracy Gains Need Not Improve Downstream Decisions",
+  "published": "2026-07-03",
+  "abstract": "Quantum error mitigation (QEM) is usually benchmarked by expectation-value accuracy, but many near-term workflows use those values only to make downstream choices such as argmin selection, ranking, top-k filtering, optimizer-step acceptance, or phase labeling. This creates a structural mismatch: accuracy is measured in the ambient landscape space, whereas shift-invariant decisions depend only on gaps. We develop a quotient-space theory of finite-shot QEM for downstream decisions. The minimal decision-complete object is the residual gap law; in Gaussian finite-shot regimes it is summarized by effective margins and a decision kernel. The QEM-specific point is that this kernel is not free: it is the pullback of shared physical device noise through the mitigation map. We prove quotient factorization, gap-law minimality, a marginal no-go theorem, a QEM pullback theorem, Gaussian decision-risk formulas, and a fixed-allocation shot-level converse. Finite-shot Qiskit Aer simulations demonstrate the predicted divergence in the evaluated regimes. Clifford-data regression can be decision-flat while improving mean-squared error, and probabilistic error cancellation can improve accuracy while worsening decision risk through sampling overhead. Decision-aware selection modestly reduces static held-out failure relative to accuracy-based selection, often by retaining Raw, but the dynamic success target is not reached. Pre-registered stress tests under a calibrated device-noise model and on a hardware micro-cell probe robustness beyond these regimes. The operational implication in the evaluated regimes is to select QEM methods through residual gap geometry, not from expectation-value accuracy alone.",
+  "authors": [
+   "Vicenzo Scavino"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2402.15776v3": {
+  "id": "2402.15776v3",
+  "title": "Truly No-Regret Learning in Constrained MDPs",
+  "published": "2024-02-24",
+  "abstract": "Constrained Markov decision processes (CMDPs) are a common way to model safety constraints in reinforcement learning. State-of-the-art methods for efficiently solving CMDPs are based on primal-dual algorithms. For these algorithms, all currently known regret bounds allow for error cancellations -- one can compensate for a constraint violation in one round with a strict constraint satisfaction in another. This makes the online learning process unsafe since it only guarantees safety for the final (mixture) policy but not during learning. As Efroni et al. (2020) pointed out, it is an open question whether primal-dual algorithms can provably achieve sublinear regret if we do not allow error cancellations. In this paper, we give the first affirmative answer. We first generalize a result on last-iterate convergence of regularized primal-dual schemes to CMDPs with multiple constraints. Building upon this insight, we propose a model-based primal-dual algorithm to learn in an unknown CMDP. We prove that our algorithm achieves sublinear regret without error cancellations.",
+  "authors": [
+   "Adrian M\u00fcller",
+   "Pragnya Alatur",
+   "Volkan Cevher",
+   "Giorgia Ramponi",
+   "Niao He"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2212.11806v3": {
+  "id": "2212.11806v3",
+  "title": "Phonon Self-Energy Corrections: To Screen, or Not to Screen",
+  "published": "2022-12-22",
+  "abstract": "First-principles calculations of phonons are often based on the adiabatic approximation and on Brillouin-zone samplings that might not always be sufficient to capture the subtleties of Kohn anomalies. These shortcomings can be addressed through corrections to the phonon self-energy arising from the low-energy electrons. The exact self-energy involves a product of a bare and a screened electron-phonon vertex [Rev. Mod. Phys. 89, 015003 (2017)]; still, calculations often employ two adiabatically screened vertices, which have been proposed as a reliable approximation for self-energy differences [Phys. Rev. B 82, 165111 (2010)]. We assess the accuracy of both approaches in estimating the phonon spectral functions of model Hamiltonians and the adiabatic low-temperature phonon dispersions of monolayer TaS$_2$ and doped MoS$_2$. We find that the approximate method yields excellent corrections at low computational cost, due to its designed error cancellation to first order, while using a bare vertex could in principle improve these results but is challenging in practice. We offer an alternative strategy based on downfolding to partially screened phonons and interactions [Phys. Rev. B 92, 245108 (2015)]. This is a natural scheme to include electron-electron interactions and tackle phonons in strongly correlated materials and the frequency dependence of the electron-phonon vertex.",
+  "authors": [
+   "Jan Berges",
+   "Nina Girotto",
+   "Tim Wehling",
+   "Nicola Marzari",
+   "Samuel Ponc\u00e9"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2509.03401v1": {
+  "id": "2509.03401v1",
+  "title": "A Comprehensive Assessment and Benchmark Study of Large Atomistic Foundation Models for Phonons",
+  "published": "2025-09-03",
+  "abstract": "The rapid development of universal machine learning potentials (uMLPs) has enabled efficient, accurate predictions of diverse material properties across broad chemical spaces. While their capability for modeling phonon properties is emerging, systematic benchmarking across chemically diverse systems remains limited. We evaluate six recent uMLPs (EquiformerV2, MatterSim, MACE, and CHGNet) on 2,429 crystalline materials from the Open Quantum Materials Database. Models were used to compute atomic forces in displaced supercells, derive interatomic force constants (IFCs), and predict phonon properties including lattice thermal conductivity (LTC), compared with density functional theory (DFT) and experimental data. The EquiformerV2 pretrained model trained on the OMat24 dataset exhibits strong performance in predicting atomic forces and third-order IFC, while its fine-tuned counterpart consistently outperforms other models in predicting second-order IFC, LTC, and other phonon properties. Although MACE and CHGNet demonstrated comparable force prediction accuracy to EquiformerV2, notable discrepancies in IFC fitting led to poor LTC predictions. Conversely, MatterSim, despite lower force accuracy, achieved intermediate IFC predictions, suggesting error cancellation and complex relationships between force accuracy and phonon predictions. This benchmark guides the evaluation and selection of uMLPs for high-throughput screening of materials with targeted thermal transport properties.",
+  "authors": [
+   "Md Zaibul Anam",
+   "Ogheneyoma Aghoghovbia",
+   "Mohammed Al-Fahdi",
+   "Lingyu Kong",
+   "Victor Fung",
+   "Ming Hu"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2605.14745v1": {
+  "id": "2605.14745v1",
+  "title": "Functional and Density-Driven Errors in Density Functional Theory: Quantum Monte Carlo Benchmarks for Solids",
+  "published": "2026-05-14",
+  "abstract": "We introduce a systematic analysis of density functional approximation errors in solids by separating functional-driven from density-driven contributions using quantum Monte Carlo densities of silicon, sodium chloride, and copper as reference. Typically, functional errors dominate, but we identify important exceptions where density-driven errors exceed functional errors by factors of 2-3, notably for SOGGA11 and \u03c4-HCTH in the semiconductor and the insulator. Material dependence is striking: 63% of functionals show error cancellation in silicon versus 18% in copper, and only five functionals surpass LDA accuracy for metallic copper even with exact densities. For silicon and sodium chloride, GILL or BECKE exchange combined with PBE, PW91, or P86 correlation achieves near-exact xc energies on QMC densities, while copper requires specialized functionals like PBEsol or PBELYP. High-quality densities consistently reduce density-driven errors across all systems. Historical analysis reveals that 1990s GGA functionals outperform many modern meta-GGAs, contradicting expectations of systematic improvement along Jacob's ladder. These results provide practical guidance for functional selection and highlight implications for machine learning potential development, where material-dependent error cancellation may compromise transferability.",
+  "authors": [
+   "Ayoub Aouina",
+   "Nicolas Tancogne-Dejean",
+   "Silvana Botti"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2609.13108v1": {
+  "id": "2609.13108v1",
+  "title": "Spacetime mitigation of logical errors",
+  "published": "2026-09-11",
+  "abstract": "Error detection can suppress noise at a lower sampling cost than probabilistic error cancellation (PEC), but leaves residual logical errors. We combine the two approaches to mitigate these errors while lowering the cost of PEC. We introduce a spacetime Pauli-Lindblad representation and use it to construct the post-selected logical noise perturbatively from physical noise and syndrome information. Individually undetected faults contribute at first order, while detected faults with canceling syndromes generate higher-order terms coupling distinct spacetime locations. To reconcile the nonlinearity of post-selection with the linearity of PEC, we formulate the combined protocol in terms of unnormalized post-selected maps, with normalization performed only after averaging. On the ibm_aachen superconducting quantum processor, Clifford experiments validate the post-selected noise model and its perturbative scaling. We then demonstrate error detection with first-order PEC for transverse-field Ising dynamics using 22 data and 27 check qubits. The combined protocol recovers the mean magnetization within statistical uncertainty through six Trotter steps and reduces the inferred sampling overhead by up to a factor of 63 relative to PEC without post-selection.",
+  "authors": [
+   "Laurin E. Fischer",
+   "Ali Javadi-Abhari",
+   "Simon Martiel",
+   "Alireza Seif"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2305.11642v2": {
+  "id": "2305.11642v2",
+  "title": "Quantum channel decomposition with pre- and post-selection",
+  "published": "2023-05-19",
+  "abstract": "The quantum channel decomposition techniques, which contain the so-called probabilistic error cancellation and gate/wire cutting, are powerful approach for simulating a hard-to-implement (or an ideal) unitary operation by concurrently executing relatively easy-to-implement (or noisy) quantum channels. However, such virtual simulation necessitates an exponentially large number of decompositions, thereby significantly limiting their practical applicability. This paper proposes a channel decomposition method for target unitaries that have their input and output conditioned on specific quantum states, namely unitaries with pre- and post-selection. Specifically, we explicitly determine the requisite number of decomposing channels, which could be significantly smaller than the selection-free scenario. Furthermore, we elucidate the structure of the resulting decomposed unitary. We demonstrate an application of this approach to the quantum linear solver algorithm, highlighting the efficacy of the proposed method.",
+  "authors": [
+   "Ryo Nagai",
+   "Shu Kanno",
+   "Yuki Sato",
+   "Naoki Yamamoto"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2604.07979v2": {
+  "id": "2604.07979v2",
+  "title": "Differentiable hybrid force fields support scalable autonomous electrolyte discovery",
+  "published": "2026-04-09",
+  "abstract": "Autonomous electrolyte discovery demands a computational engine that satisfies a critical trilemma: it must be fast enough for high-throughput screening, accurate enough for quantitative property prediction, and calibratable enough for online refinement. Classical empirical force fields (FFs) are fast but rely on error cancellation, while standard machine learning interatomic potentials (MLIPs) are computationally expensive. In this Perspective, we highlight that differentiable hybrid FFs resolve this trilemma by fusing physically motivated functional forms with neural-network short-range corrections. Grounded in Energy Decomposition Analysis (EDA), state-of-the-art models such as PhyNEO-Electrolyte and ByteFF-Pol achieve zero-shot generalization to bulk phases, delivering throughputs on the order of tens of ns/day (up to $\\sim$50 ns/day, depending on model complexity) for 10,000-atom systems. Crucially, their physical skeletons provide a well-conditioned parameter space for differentiable molecular dynamics (dMD). This enables a dual-calibration paradigm: bottom-up \\textit{ab initio} parameterization combined with top-down fine-tuning from macroscopic experimental observables. We propose that this architecture meets the requirements of a ``ChemRobot-ready'' digital twin by integrating physics-grounded simulation with experimentally calibratable refinement, thereby enabling closed-loop autonomous electrolyte discovery.",
+  "authors": [
+   "Xintian Wang",
+   "Junmin Chen",
+   "Zhuoying Zhu",
+   "Peichen Zhong"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2512.24989v1": {
+  "id": "2512.24989v1",
+  "title": "Best Practices for Modelling Electrides",
+  "published": "2025-12-31",
+  "abstract": "Materials in which electrons occupy interstitial sites as anions are called electrides and exhibit unusual dimensionality-dependent electronic behavior. These properties make electrides attractive for catalysis, transparent conductors, and emergent quantum phenomena, yet their theoretical treatment remains challenging. In conventional materials, the ground-state atomic structure dictates the electronic configuration, whereas in electrides the electronic structure can instead govern the atomic arrangement. Here, the performance of commonly used exchange-correlation functionals is evaluated for representative one-, two-, and three-dimensional electrides. The results show that higher-cost approaches do not necessarily perform better across all cases, while standard methods capture the qualitative electride character and many key energetic and structural trends with surprising reliability. This behavior, likely arising from fortuitous error cancellation, supports the reliability of legacy studies in the field and the viability of efficient high-throughput exploration using low-cost methods. Overall, the findings support a tiered computational strategy for electride modelling, integrating system-specific heuristics with efficient first-principles screening. This approach balances computational feasibility with physical fidelity and underscores the continuing leadership of theory in the predictive discovery of electride materials across dimensionalities.",
+  "authors": [
+   "Lee A. Burton"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2602.10917v2": {
+  "id": "2602.10917v2",
+  "title": "Near-Constant Strong Violation and Last-Iterate Convergence for Online CMDPs via Decaying Safety Margins",
+  "published": "2026-02-11",
+  "abstract": "We study safe online reinforcement learning in Constrained Markov Decision Processes (CMDPs) under strong regret and violation metrics, which forbid error cancellation over time. Existing primal-dual methods that achieve sublinear strong reward regret inevitably incur growing strong constraint violation or are restricted to average-iterate convergence due to inherent oscillations. To address these limitations, we propose the Flexible safety Domain Optimization via Margin-regularized Exploration (FlexDOME) algorithm, the first to provably achieve near-constant $\\tilde{O}(1)$ strong constraint violation alongside sublinear strong regret and non-asymptotic last-iterate convergence. FlexDOME incorporates time-varying safety margins and regularization terms into the primal-dual framework. Our theoretical analysis relies on a novel term-wise asymptotic dominance strategy, where the safety margin is rigorously scheduled to asymptotically majorize the functional decay rates of the optimization and statistical errors, thereby clamping cumulative violations to a near-constant level. Furthermore, we establish non-asymptotic last-iterate convergence guarantees via a policy-dual Lyapunov argument. Experiments corroborate our theoretical findings.",
+  "authors": [
+   "Qian Zuo",
+   "Zhiyong Wang",
+   "Fengxiang He"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2202.04946v1": {
+  "id": "2202.04946v1",
+  "title": "Introducing screening in one-body density matrix functionals: impact on the Extended Koopmans' Theorem's charged excitations of model systems",
+  "published": "2022-02-10",
+  "abstract": "In this work we get insight into the impact of reduced density matrix functionals on the quality of removal/addition energies obtained using the Extended Koopmans' Theorem (EKT). Within reduced density matrix functional theory (RDMFT) the EKT approach reduces to a matrix diagonalization, whose ingredients are the one- and two-body reduced density matrices. A striking feature of the EKT within RDMFT is that it opens a band gap, although too large, in strongly correlated materials, which are a challenge for state-of-the-art methods such as GW . Using the one-dimensional Hubbard model and the homogeneous electron gas as test cases, we find that: i) with exact or very accurate density matrices the EKT systematically overestimates the band gap in the Hubbard model and the bandwidth in the homogeneous electron gas; ii) with approximate density matrices, instead, the EKT can benefit from error cancellation. In particular we test a new approximation which combines RPA screening with the Power functional (PF) approximation to the two-body reduced density matrix introduced by Sharma et al. [Phys. Rev. B 78, 201103(R) (2008)]. An important feature of this approximation is that it reduces the EKT band gap in the studied models; it can hence be a promising approximation for correcting the EKT band-gap overestimation in strongly correlated materials.",
+  "authors": [
+   "S. Di Sabatino",
+   "J. Koskelo",
+   "J. A. Berger",
+   "P. Romaniello"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2602.02151v1": {
+  "id": "2602.02151v1",
+  "title": "Revisiting Adaptive Rounding with Vectorized Reparameterization for LLM Quantization",
+  "published": "2026-02-02",
+  "abstract": "Adaptive Rounding has emerged as an alternative to round-to-nearest (RTN) for post-training quantization by enabling cross-element error cancellation. Yet, dense and element-wise rounding matrices are prohibitively expensive for billion-parameter large language models (LLMs). We revisit adaptive rounding from an efficiency perspective and propose VQRound, a parameter-efficient optimization framework that reparameterizes the rounding matrix into a compact codebook. Unlike low-rank alternatives, VQRound minimizes the element-wise worst-case error under $L_\\infty$ norm, which is critical for handling heavy-tailed weight distributions in LLMs. Beyond reparameterization, we identify rounding initialization as a decisive factor and develop a lightweight end-to-end finetuning pipeline that optimizes codebooks across all layers using only 128 samples. Extensive experiments on OPT, LLaMA, LLaMA2, and Qwen3 models demonstrate that VQRound achieves better convergence than traditional adaptive rounding at the same number of steps while using as little as 0.2% of the trainable parameters. Our results show that adaptive rounding can be made both scalable and fast-fitting. The code is available at https://github.com/zhoustan/VQRound.",
+  "authors": [
+   "Yuli Zhou",
+   "Qingxuan Chen",
+   "Luca Benini",
+   "Guolei Sun",
+   "Yawei Li"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2605.24733v1": {
+  "id": "2605.24733v1",
+  "title": "StepGap: A Hybrid NLI-LLM Checker for Step-Level Evidence-Gap Detectionin Multi-Hop Question Answering",
+  "published": "2026-05-23",
+  "abstract": "We present \\textbf{StepGap}, a hybrid NLI-LLM decision tree that detects step-level evidence gaps in multi-hop QA and emits one of three typed labels: \\textsc{Contradicted Claim} (CC), \\textsc{Irrelevant Evidence} (IE), or \\textsc{Missing Bridge} (MB), each tied to a concrete repair action. On 82 multi-hop questions (181 annotated steps, $\u03ba{=}0.704$), StepGap reaches sF1$=$72.0, within the bootstrap confidence interval of an LLM-only baseline (70.1) but with a more decomposable structure: every StepGap stage \\emph{hurts} F1 when removed, while three of four LLM-only removals \\emph{improve} F1 -- a sign of \\emph{competing-error cancellation}, where internal stages mask each other's errors. We further expose a \\emph{Q-F1 trap}: question-level F1 is mechanically inflated by checkers that flag every step, making step-level F1 the necessary diagnostic. Used as a typed GRPO process reward, StepGap improves Qwen2.5-7B-Instruct Exact Match from $32.1{\\pm}0.3$ to $35.4{\\pm}0.9$ across three seeds, with the single-run comparison showing a $+5.6$ Avg EM gain over the matched Search-R1 GRPO reproduction.",
+  "authors": [
+   "Yuelyu Ji",
+   "Zhuochun Li",
+   "Hui Ji",
+   "Daqing He"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2605.12149v1": {
+  "id": "2605.12149v1",
+  "title": "Zeno-Enhanced Probabilistic Error Cancellation with Quantum Error Detection Codes",
+  "published": "2026-05-12",
+  "abstract": "Probabilistic error cancellation (PEC) is unbiased but suffers exponential sampling overhead set by noise-weighted circuit volume, whereas quantum error-detecting codes (QEDCs) remove many physical faults by stabilizer post-selection but leave an undetectable logical residue. We exploit this complementarity by using post-selection to map physical noise to a weaker accepted logical channel, and then applying PEC only to the residual channel. The resulting feedback-free QED+PEC scheme interleaves Clifford logical blocks, stabilizer measurements, post-selection, and probabilistic cancellation on accepted trajectories, without real-time decoding or active recovery. A key complication is that post-selection correlates accepted fault branches through stabilizer-commutation constraints, so the sparse Pauli-Lindblad factorization underlying bare PEC no longer applies directly. We therefore construct the inverse channel perturbatively: for fixed order $K$, only accepted fault branches up to order $K$ are retained, reducing preprocessing from $2^m$ branches to $O(m^K)$ per block. The order-$K$ protocol cancels the normalized post-selected channel through degree $K$, leaving a per-block error $O(W^{K+1})$ that accumulates at most linearly. For logical GHZ-state preparation with the $[[n,n-2,2]]$ Iceberg code under circuit-level depolarizing noise and ideal stabilizer measurements, first-order QED+PEC reaches $n=200$ physical qubits and lowers sampling overhead by three to four orders of magnitude relative to standard PEC while maintaining $F\\simeq0.956$. Syndrome-noise tests show that readout-only flips mainly increase post-selection cost, whereas noisy GHZ-assisted global stabilizer extraction can remove the advantage. This identifies a discrete-Zeno trade-off: cheap detection reshapes the effective channel PEC must invert, rather than simply adding overhead.",
+  "authors": [
+   "Yi Yuan",
+   "Yuanchen Zhao",
+   "Dong E. Liu"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2609.18219v1": {
+  "id": "2609.18219v1",
+  "title": "APGEM: Adaptive Policy-Guided Error Mitigation for Quantum Reinforcement Learning on a Real-World CVRP Case Study",
+  "published": "2026-09-16",
+  "abstract": "Quantum Reinforcement Learning (QRL) represents policies as variational quantum circuits (VQCs), making it attractive for combinatorial optimization such as the Capacitated Vehicle Routing Problem (CVRP). On noisy intermediate-scale quantum (NISQ) hardware, however, decoherence degrades fidelity and destabilizes learning, and conventional error mitigation is applied statically without regard to the learning context. We introduce Adaptive Policy-Guided Error Mitigation (APGEM), a controller that selects among Zero-Noise Extrapolation (ZNE), Probabilistic Error Cancellation (PEC), Clifford Data Regression (CDR), and Readout Error Mitigation (REM) online, driven by a fidelity, entropy, and cost aware utility function and an epsilon-greedy rule over temporal-difference Q-scores. We evaluate on a realistic urban-logistics testbed, a Delhi-based CVRP over real landmarks with geodesic inter-node costs, exercised across five noise families and four severity levels. On this instance, the QRL agent outperforms constructive heuristics and approaches metaheuristics, while mitigation restores approximation ratios from 0.84-0.87 to 0.92-0.94 under high noise. The controller shifts from a CDR-dominated regime under short training horizons to a balanced deployment across all four techniques under longer horizons, indicating genuine regime-dependent selection. These preliminary results position adaptive, learning-aware mitigation as a practical route to noise-resilient QRL.",
+  "authors": [
+   "Shabir Ahmad Sofi",
+   "Bisma Majid",
+   "Mir Mohammad Yousuf"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2607.01072v1": {
+  "id": "2607.01072v1",
+  "title": "Optimizing Symmetry Informed Probabilistic Error Cancellation",
+  "published": "2026-07-01",
+  "abstract": "We show that combining quantum error detection (QED) with probabilistic error cancellation (PEC) gives more accurate and lower-variance estimates than PEC alone, provided that the symmetry measurements required for QED are carefully chosen. Because noisy symmetry measurements can negate the benefits of the PEC+QED approach, we cast the selection of measurement configurations as a classical optimization problem that systematically suppresses the impact of noise. Applying optimized PEC+QED to GHZ-state output distributions and to simulating the time-dynamics of a generalized superfast encoded Fermi-Hubbard model, we find consistent improvements over PEC. For GHZ states, the optimization over symmetry measurement configurations is essential for achieving an advantage. For the Fermi-Hubbard model, PEC+QED improves observable estimation on a $2 \\times 2$ lattice and for larger systems the mitigation overheads can be reduced by measuring only subsets of stabilizers. Our results demonstrate the importance of circuit-specific tailoring of QEM techniques and that fault-tolerant design principles may already provide value for near-term devices.",
+  "authors": [
+   "Tom O'Leary",
+   "Daniel J. Egger",
+   "Dieter Jaksch"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2503.11785v3": {
+  "id": "2503.11785v3",
+  "title": "Near-Term Fermionic Simulation with Subspace Noise Tailored Quantum Error Mitigation",
+  "published": "2025-03-14",
+  "abstract": "Quantum error mitigation (QEM) has emerged as a powerful tool for the extraction of useful quantum information from quantum devices. Here, we introduce the Subspace Noise Tailoring (SNT) algorithm, which efficiently combines the cheap cost of Symmetry Verification (SV) and low bias of Probabilistic Error Cancellation (PEC) QEM techniques. We study the performance of our method by simulating the Trotterized time evolution of the spin-1/2 Fermi-Hubbard model (FHM) using a variety of local fermion-to-qubit encodings, which define a computational subspace through a set of stabilizers, the measurement of which can be used to post-select noisy quantum data. We study different combinations of QEM and encodings and uncover a rich state diagram of optimal combinations, depending on the hardware performance, system size and available shot budget. We then demonstrate how SNT extends the reach of current noisy quantum computers in terms of the number of fermionic lattice sites and the number of Trotter steps, and quantify the required hardware performance beyond which a noisy device may compete with current state-of-the-art classical computational methods.",
+  "authors": [
+   "Miha Papi\u010d",
+   "Manuel G. Algaba",
+   "Emiliano Godinez-Ramirez",
+   "In\u00e9s de Vega",
+   "Adrian Auer",
+   "Fedor \u0160imkovic"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2507.19876v1": {
+  "id": "2507.19876v1",
+  "title": "A unified diagrammatic formulation of single-reference and multi-reference random phase approximations: the particle-hole and particle-particle channels",
+  "published": "2025-07-26",
+  "abstract": "A diagrammatic multi-reference generalization of many-body perturbation theory was recently introduced [J. Phys. Chem. Lett., 2025, 16, 3047]. This framework allows us to extend single-reference (SR) Green's function methods defined at the diagrammatic level naturally into multi-reference case, as previously exemplified by the formulation of multi-reference direct random phase approximation (MR-dRPA) and the multi-reference second-order screened exchange approximation (MR-SOSEX). In this work, we further elaborate this framework and use it to develop MR generalizations of two other RPA variants, namely, particle-hole (ph) RPA with exchange (MR-RPAx) and particle-particle RPA (MR-ppRPA). We define these two MR generalizations by infinite order resummations of the generalized `ring' and `ladder' diagrams with antisymmetrized interaction vertices, respectively, which incorporate the contributions from the active-space connected two-body Green's functions. As for MR-dRPA, we derive unified sets of equations that hold at both SR and MR levels for RPAx and ppRPA, respectively. We perform numerical studies of prototypical systems using the three MR-RPA methods and carry out a perturbative analysis to gain a deeper understanding of their behaviors. We find that error cancellation between the second and third orders is a key factor for both SR-RPA and MR-RPA. In addition, we observe that MR-phRPA (MR-dRPA and MR-RPAx) and MR-ppRPA tend to overestimate and underestimate correlation energies, respectively, suggesting that a better accuracy can be achieved by further combining these two channels in the future.",
+  "authors": [
+   "Yuqi Wang",
+   "Wei-Hai Fang",
+   "Zhendong Li"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2311.15408v4": {
+  "id": "2311.15408v4",
+  "title": "Techniques for learning sparse Pauli-Lindblad noise models",
+  "published": "2023-11-26",
+  "abstract": "Error-mitigation techniques such as probabilistic error cancellation and zero-noise extrapolation benefit from accurate noise models. The sparse Pauli-Lindblad noise model is one of the most successful models for those applications. In existing implementations, the model decomposes into a series of simple Pauli channels with one- and two-local terms that follow the qubit topology. While the model has been shown to accurately capture the noise in contemporary superconducting quantum processors for error mitigation, it is important to consider higher-weight terms and effects beyond nearest-neighbor interactions. For such extended models to remain practical, however, we need to ensure that they can be learned efficiently. In this work we present new techniques that accomplish exactly this. We introduce twirling based on Pauli rotations, which enables us to automatically generate single-qubit learning correction sequences and reduce the number of unique fidelities that need to be learned. In addition, we propose a basis-selection strategy that leverages graph coloring and uniform covering arrays to minimize the number of learning bases. Taken together, these techniques ensure that the learning of the extended noise models remains efficient, despite their increased complexity.",
+  "authors": [
+   "Ewout van den Berg",
+   "Pawel Wocjan"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2602.24182v1": {
+  "id": "2602.24182v1",
+  "title": "Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers",
+  "published": "2026-02-27",
+  "abstract": "Optimizing the consolidation process in container-based fulfillment centers requires trading off competing objectives such as processing speed, resource usage, and space utilization while adhering to a range of real-world operational constraints. This process involves moving items between containers via a combination of human and robotic workstations to free up space for inbound inventory and increase container utilization. We formulate this problem as a large-scale Multi-Objective Reinforcement Learning (MORL) task with high-dimensional state spaces and dynamic system behavior. Our method builds on recent theoretical advances in solving constrained RL problems via best-response and no-regret dynamics in zero-sum games, enabling principled minimax policy learning. Policy evaluation on realistic warehouse simulations shows that our approach effectively trades off objectives, and we empirically observe that it learns a single policy that simultaneously satisfies all constraints, even if this is not theoretically guaranteed. We further introduce a theoretical framework to handle the problem of error cancellation, where time-averaged solutions display oscillatory behavior. This method returns a single iterate whose Lagrangian value is close to the minimax value of the game. These results demonstrate the promise of MORL in solving complex, high-impact decision-making problems in large-scale industrial systems.",
+  "authors": [
+   "Sikata Sengupta",
+   "Guangyi Liu",
+   "Omer Gottesman",
+   "Joseph W Durham",
+   "Michael Kearns",
+   "Aaron Roth"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2603.12737v1": {
+  "id": "2603.12737v1",
+  "title": "Reaction-Level Consistency within the Variational Quantum Eigensolver: Homodesmotic Ring Strain Energies of Cyclic Hydrocarbons",
+  "published": "2026-03-13",
+  "abstract": "Simulation of chemical reactions on quantum computing platforms using quantum classical hybrid algorithms such as the Variational Quantum Eigensolver (VQE) is challenged by the need for a reaction consistent treatment of electron correlation in reaction energy evaluations. In this work, we employ a previously reported symmetry guided active space selection protocol to compute ring strain energies of cyclic hydrocarbons using homodesmotic reaction schemes. The protocol enforces symmetry consistency across all reactants and products by selecting active spaces that yield identical symmetry matched fraction (SMF) values, thereby ensuring balanced correlation treatment at the reaction level. When multiple active spaces satisfy this criterion for a given molecule, larger active spaces often provide improved correlation treatment; however, smaller symmetry consistent active spaces can also yield comparable agreement due to favorable error cancellation within the homodesmotic framework. Using this framework, ring strain energies were evaluated for a series of saturated and unsaturated cyclic hydrocarbons, ranging from cyclopropane to the structurally complex adamantane. The resulting energies achieve chemical accuracy relative to density functional theory (DFT) and remain in close agreement with coupled cluster singles and doubles (CCSD) benchmarks. The systematic performance across increasing molecular complexity highlights the effectiveness of combining homodesmotic reaction design with symmetry-consistent VQE calculations. This approach, which enforces physically grounded consistency across reaction species, demonstrates clear potential for extending reaction based quantum simulations to larger molecular systems and broader classes of chemical reactions.",
+  "authors": [
+   "L. Roy",
+   "M. Sarkar",
+   "M. Tewari",
+   "A. Kumar",
+   "M. Paranjothy"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2606.04955v1": {
+  "id": "2606.04955v1",
+  "title": "Expressibility, Noise, and Error Mitigation in VQE Ansatz Selection",
+  "published": "2026-06-03",
+  "abstract": "The variational quantum eigensolver (VQE) is a promising algorithm for near-term quantum chemistry applications, but selecting optimal ansatz circuits remains challenging. Expressibility, a metric quantifying a circuit's ability to explore the Hilbert space, has been proposed as a guide for ansatz selection, but recent work showed it inconsistently predicts VQE performance under realistic noise for $H_2$. We extend this investigation to cover both $H_2$ and $H_3^+$ under four execution scenarios: ideal, noisy, and noisy with zero-noise extrapolation (ZNE) or probabilistic error cancellation (PEC). We find that error mitigation does not reliably restore expressibility's predictive power. ZNE reduces error for only 4 of 12 $H_2$ circuits and 4 of 6 $H_3^+$ circuits, while PEC actually increases error in 11 of 12 $H_2$ circuits and all 6 $H_3^+$ circuits. We reproduce and extend Saib et al.'s key finding that circuit rankings scramble under noise (Spearman $\u03c1\\approx -0.1$ between ideal and noisy rankings), and identify a new result: ZNE largely preserves noisy rankings ($\u03c1= +0.80$ for $H_2$) while PEC actively reorders them ($\u03c1= -0.22$). Noisy expressibility, computed from density matrix simulations, strongly predicts unmitigated performance for $H_3^+$ (Pearson $r = +0.91$, $p = 0.01$), but this metric is computationally intractable at scale. We demonstrate that zero-cost circuit topology metrics such as two-qubit gate count provide comparable or superior predictive power for PEC degradation ($r = +0.96$ for $H_3^+$), while standard expressibility best predicts noisy and ZNE performance for $H_2$ ($r = +0.74$ and $r = +0.77$).",
+  "authors": [
+   "Peter Annis",
+   "Abe Kassem",
+   "Evan Coleman"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2607.28374v1": {
+  "id": "2607.28374v1",
+  "title": "LEDGERMIND: Provenance-Constrained Multimodal Agentic Reasoning with a Structured Evidence Ledger",
+  "published": "2026-07-30",
+  "abstract": "Multimodal agents for visual question answering increasingly operate as multi-step trajectories that interleave perception, retrieval, and reasoning, yet evaluation still largely reduces to final-answer accuracy. This aggregate signal cannot tell whether a correct answer was reached through grounded evidence, language priors, or accidental error cancellation. We propose to treat a multimodal agent trajectory as a provenance-constrained state machine: tool outputs are normalized into a Structured Evidence Ledger that serves as the trajectory state, downstream reasoning and decision claims may cite only active ledger entries, grounding is checked at the entity and numeric level, and repair is realized as typed state transitions that cannot introduce content without tool-produced provenance. We instantiate this design as LedgerMind (Provenance-Constrained Multimodal Agentic Reasoning with a Structured Evidence Ledger), augmented by a Three-Layer Grounding Protocol, an Adaptive Dual-Path Dispatcher that matches reasoning depth to question complexity, and an Event-Triggered Verification-and-Repair engine with a formal provenance non-amplification guarantee. We use LedgerMind to target four recurring failure patterns that final-answer accuracy tends to obscure: unsupported intermediate reasoning, citation-backed entity hallucination (Phantom Grounding), over-reasoning on simple queries, and repair-time amplification. Experiments across multiple multimodal reasoning benchmarks and backbone MLLMs show that LedgerMind improves both answer accuracy and trajectory-level faithfulness.",
+  "authors": [
+   "Enjun Du",
+   "Hange Zhou",
+   "Chenxu Du",
+   "Siyi Liu",
+   "Zirong Chen",
+   "Ziyu Zheng"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "1907.10028v1": {
+  "id": "1907.10028v1",
+  "title": "Revealing the role of van der Waals interactions in thiophene adsorption on copper surfaces",
+  "published": "2019-07-23",
+  "abstract": "Accurate modeling of electronic and structural properties of organic molecule-metal interfaces are challenging problems because of the complicated electronic distribution of molecule and screening of charges at the metallic surface. This is also the reason why the organic/inorganic system can be engineered for several applications by fine-tuning the metallic work function. Here, we use density-functional theory (DFT) calculations with different level of functional approximations for a systematic study of thiophene interacting with Copper surfaces. In particular, we considered adsorbed structures with the thiophene molecule seated on the top site, with the S atom of the molecule located on the top of a Cu atom. In this work, we find that the weak chemisorption hypothesis of thiophene binding on the copper surface is well justified by the two meta-GGAs-based approximations, SCAN and SCAN+rVV10. PBE-GGA and TM meta-GGA describe it as a physisorption phenomenon by significantly underestimating the adsorption energies. Calculated adsorption energy curves reveal that non-local dispersion interaction between the molecule and metallic surface predominantly controls the bonding mechanism and thus, modifies the copper's work function. Our results imply that semi-local functionals without any kind of van der Waals (vdW) correction can often misinterpret this as physisorption, while, a fortuitous error cancellation can give a right description of this adsorption picture for a wrong reason as in the case of SCAN. The calculated density of states of the adsorbed molecule shows that the long-range vdW correction of SCAN+rVV10 causes more than enough hybridization between the \\textit{p} orbitals of S atom and the copper \\textit{d}-bands and therefore overestimates the adsorption energies by an average of 16\\%.",
+  "authors": [
+   "Abhirup Patra",
+   "Adrienn Ruzsinszky"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2601.18680v1": {
+  "id": "2601.18680v1",
+  "title": "Error-mitigation aware benchmarking strategy for quantum optimization problems",
+  "published": "2026-01-26",
+  "abstract": "Assessing whether a noisy quantum device can potentially exhibit quantum advantage is essential for selecting practical quantum utility tasks that are not efficiently verifiable by classical means. For optimization, a prominent candidate for quantum advantage, entropy benchmarking provides insights based concomitantly on the specifics of the application and its implementation, as well as hardware noise. However, such an approach still does not account for finite-shot effects or for quantum error mitigation (QEM), a key near-term error suppression strategy that reduces estimation bias at the cost of increased sampling overhead. We address this limitation by developing a benchmarking framework that explicitly incorporates finite-shot statistics and the resource overhead induced by QEM. Our framework quantifies quantum advantage through the confidence that an estimated energy lies within an interval defined by the best-known classical upper and lower bounds. Using a proof-of-principle numerical study of the two-dimensional Fermi-Hubbard model at size $8\\times8$, we demonstrate that the framework effectively identifies noise and shot-budget regimes in which the probabilistic error cancellation (PEC), a representative QEM method, is operationally advantageous, and potential quantum advantage is not hindered by finite-shot effects. Overall, our approach equips end-users with a framework based on lightweight numerics for assessing potential practical quantum advantage in optimization on near-future quantum hardware, in light of the allocated shot budget.",
+  "authors": [
+   "Marine Demarty",
+   "Bo Yang",
+   "Kenza Hammam",
+   "Pauline Besserve"
+  ],
+  "queries": [
+   "s4b_error_cancellation_decision"
+  ]
+ },
+ "2412.19971v1": {
+  "id": "2412.19971v1",
+  "title": "Relative Binding Free Energy Estimation of Congeneric Ligands and Macromolecular Mutants with the Alchemical Transfer with Coordinate Swapping Method",
+  "published": "2024-12-28",
+  "abstract": "We present the Alchemical Transfer with Coordinate Swapping (ATS) method to enable the calculation of the relative binding free energies between large congeneric ligands and single-point mutant peptides to protein receptors with the Alchemical Transfer Method (ATM) framework. Similarly to ATM, the new method implements the alchemical transformation as a coordinate transformation, and works with any unmodified force fields and standard chemical topologies. Unlike ATM, which transfers the whole ligands in and out of the receptor binding site, ATS limits the magnitude of the alchemical perturbation by transferring only the portion of the molecules that differ between the the bound and unbound ligands. The common region of the two ligands, which can be arbitrarily large, is unchanged and does not contribute to the magnitude and statistical fluctuations of the perturbation energy. Internally, the coordinates of the atoms of the common regions are swapped to maintain the integrity of the covalent bonding data structures of the molecular dynamics engine. The work successfully validates the method on protein-ligand and protein-peptide RBFE benchmarks. This advance paves the road for the application of the relative binding free energy Alchemical Transfer Method protocol to study the effect of protein and nucleic acid mutations on the binding affinity and specificity of macromolecular complexes.",
+  "authors": [
+   "Emilio Gallicchio"
+  ],
+  "queries": [
+   "s4b_rbfe_certify"
+  ]
+ },
+ "2406.07263v1": {
+  "id": "2406.07263v1",
+  "title": "Active learning for affinity prediction of antibodies",
+  "published": "2024-06-11",
+  "abstract": "The primary objective of most lead optimization campaigns is to enhance the binding affinity of ligands. For large molecules such as antibodies, identifying mutations that enhance antibody affinity is particularly challenging due to the combinatorial explosion of potential mutations. When the structure of the antibody-antigen complex is available, relative binding free energy (RBFE) methods can offer valuable insights into how different mutations will impact the potency and selectivity of a drug candidate, thereby reducing the reliance on costly and time-consuming wet-lab experiments. However, accurately simulating the physics of large molecules is computationally intensive. We present an active learning framework that iteratively proposes promising sequences for simulators to evaluate, thereby accelerating the search for improved binders. We explore different modeling approaches to identify the most effective surrogate model for this task, and evaluate our framework both using pre-computed pools of data and in a realistic full-loop setting.",
+  "authors": [
+   "Alexandra Gessner",
+   "Sebastian W. Ober",
+   "Owen Vickery",
+   "Dino Ogli\u0107",
+   "Talip U\u00e7ar"
+  ],
+  "queries": [
+   "s4b_rbfe_active_learning"
+  ]
+ },
+ "2010.10797v4": {
+  "id": "2010.10797v4",
+  "title": "Tensor Train Random Projection",
+  "published": "2020-10-21",
+  "abstract": "This work proposes a novel tensor train random projection (TTRP) method for dimension reduction, where pairwise distances can be approximately preserved. Our TTRP is systematically constructed through a tensor train (TT) representation with TT-ranks equal to one. Based on the tensor train format, this new random projection method can speed up the dimension reduction procedure for high-dimensional datasets and requires less storage costs with little loss in accuracy, compared with existing methods. We provide a theoretical analysis of the bias and the variance of TTRP, which shows that this approach is an expected isometric projection with bounded variance, and we show that the Rademacher distribution is an optimal choice for generating the corresponding TT-cores. Detailed numerical experiments with synthetic datasets and the MNIST dataset are conducted to demonstrate the efficiency of TTRP.",
+  "authors": [
+   "Yani Feng",
+   "Kejun Tang",
+   "Lianxing He",
+   "Pingqiang Zhou",
+   "Qifeng Liao"
+  ],
+  "queries": [
+   "s4b_pairwise_bias_bound_ranking"
+  ]
+ },
+ "2609.19599v1": {
+  "id": "2609.19599v1",
+  "title": "Human-Anchored Inference for Ranking New Models with Large Language Model Judges",
+  "published": "2026-09-17",
+  "abstract": "Human pairwise comparisons provide a reference for evaluating large language models (LLMs), but collecting sufficient judgments for each new release is costly and time-consuming. LLM judges offer a scalable alternative, although their comparisons may differ systematically from human preferences and across judges. We study the ranking of a new model that has received LLM-judge comparisons but no human comparisons. We propose ANCHOR (ANchored Comparisons for Human-reference inference with Orthogonal Riesz correction), which uses historical human and LLM comparisons to learn judge-specific sensitivities to human score differences and feature-dependent judge biases. These estimates are then used to infer the new model's human-reference score from its judge comparisons. The framework allows the feature distribution to change between historical and new-model comparisons. For inference, we construct a Neyman-orthogonal estimator through a joint Riesz correction that removes the first-order effects of estimating the historical human scores, judge sensitivities, and bias functions. We establish identification, convergence rates, and asymptotic normality with consistently estimable variance, and show that ANCHOR attains the semiparametric efficiency bound. Simulations demonstrate gains in score estimation and ranking accuracy. On Chatbot Arena, ANCHOR achieves the lowest score RMSE and insertion MAE among competing methods, with narrower score intervals on average.",
+  "authors": [
+   "Xin Zhou",
+   "Sinian Zhang",
+   "Zhanyan Yang",
+   "Mingyuan Xu",
+   "Molei Liu",
+   "Doudou Zhou"
+  ],
+  "queries": [
+   "s4b_pairwise_bias_bound_ranking"
+  ]
+ },
+ "1801.05557v1": {
+  "id": "1801.05557v1",
+  "title": "Widom delta of supercritical gas-liquid coexistence",
+  "published": "2018-01-17",
+  "abstract": "We report on the coexistence of liquid-like and gas-like structures in supercritical fluid (SCF). The deltoid coexistence region encloses the Widom line, and may therefore be termed the \"Widom delta\". Machine learning analysis of simulation data shows continuous transition across the delta, from liquid-like to gas-like states, with fractions following a simplified two-state model. This suggests a microscopic view of the SCF as a mixture of liquid-like and gas-like structures, where the anomalous behavior near the critical point originates from fluctuations between the two types.",
+  "authors": [
+   "Min Young Ha",
+   "Tae Jun Yoon",
+   "Tsvi Tlusty",
+   "Yongseok Jho",
+   "Won Bo Lee"
+  ],
+  "queries": [
+   "s4b_delta_ml_uncertainty"
+  ]
+ },
+ "2607.18092v1": {
+  "id": "2607.18092v1",
+  "title": "Correcting DFT formation energies towards experimental accuracy using foundational MLIPs and latent-feature delta-learning",
+  "published": "2026-07-20",
+  "abstract": "Crystal structure databases curated by high-throughput density functional theory calculations typically serve as the starting point for computational materials discovery efforts. Thermodynamic stability data, such as formation energies and the energy above the convex hull, are important quantities to guide the search for novel materials, enabling filtering for (meta)stable structures. Here, we present the thermodynamic stability of the fully open-source, reproducible, and experimentally focused Materials Cloud three-dimensional crystals database (MC3D). We compare against two other DFT databases, the Open Quantum Materials Database (OQMD) and the Materials Project (MP), as well as against experimental formation enthalpies. We then demonstrate how recent foundational machine learning interatomic potentials (MLIPs) trained at the r$^2$SCAN level (specifically, we test PET-OMATPES here) can be leveraged to improve the agreement of formation energies with experiment, reducing the mean absolute error by more than 40% relative to GGA without requiring any additional DFT calculation. Our results validate and extend the established practice of combining PBEsol geometries with meta-GGA energies to the era of foundational MLIPs. Finally, we train classical machine learning models to further correct the formation energies in a delta-learning framework, where we use the information-rich latent features of the foundational MLIP. These models further reduce the mean absolute error below 50 meV/atom, bringing it down to values comparable with the experimental uncertainty itself. Notably, compared to purely compositional features, the latent features (combined with carefully tuned regularization) simultaneously reduce the prediction error and limit the impact of the learned corrections on the relative phase stability.",
+  "authors": [
+   "Timo Reents",
+   "Marnik Bercx",
+   "Giovanni Pizzi"
+  ],
+  "queries": [
+   "s4b_delta_ml_uncertainty"
+  ]
+ },
+ "2608.27333v1": {
+  "id": "2608.27333v1",
+  "title": "Evaluating Quantum Kernel Methods for Track-Based Classification in High-Energy Physics",
+  "published": "2026-08-27",
+  "abstract": "We present a systematic design for large-scale quantum kernel classification, demonstrated through a quantum support vector classifier (QSVC) for particle-track classification using centroid-based CLAS12 drift-chamber features. Each event is encoded into a six-qubit state via a fully entangled ZZFeatureMap, whose fidelities define a quantum kernel within a standard SVM framework. By decoupling state preparation from kernel construction and distributing evaluation across a multi-node MPI-based HPC allocation, the approach scales to 1.0x10^5 training and 4.0x10^5 test events with an exactly constructed kernel matrix, to our knowledge more than an order of magnitude larger than prior high-energy-physics quantum-kernel studies. Benchmarked against linear, polynomial, RBF, and sigmoid SVM kernels and extremely randomized trees (ERT), the ideal QSVC achieves the highest recall (99.99%) among all models. Under a calibrated hardware noise model (FakeMumbaiV2, 500 training / 2,000 test events), AUC falls from 0.9985 to 0.9671 and peak significance improvement falls from 17.5 to ~3.5, yet recall remains at 99.51% -- indicating this signal-retention advantage is attenuated but not eliminated by circuit-level decoherence. Geometric analysis of the quantum embedding shows near-orthogonal inter-class states with coherent intra-class neighborhoods under ideal simulation; under noise this structure compresses toward the maximally mixed state while preserving its relative ordering. These results demonstrate a scalable, reproducible workflow for quantum kernel experimentation at HEP-relevant scale, quantifying the practical cost of realistic hardware noise on quantum-enhanced classification.",
+  "authors": [
+   "Emmanuel Billias",
+   "Nikos Chrisochoides"
+  ],
+  "queries": [
+   "s4b_quantum_drift_calibration_batch"
+  ]
+ },
+ "2607.22276v3": {
+  "id": "2607.22276v3",
+  "title": "The Threshold Theorem in Watts: Fault Tolerance as a Question About Objective Probability",
+  "published": "2026-07-24",
+  "abstract": "In 2011 Hagar &amp; Sergioli proposed a new interpretation of objective probability in deterministic physics. On it, the probability of a physical state supervenes on the resources, energy over time, required to realize it from a given state, relative to the resources available (arXiv:1101.3521). The motivation for that paper was an objective alternative to QBism, the view that sees quantum probabilities as subjective degrees of belief. Here I apply this interpretation to a more practical subject matter: fault-tolerant quantum computing (FTQC). Under the resource-bounded measure Hagar &amp; Sergioli proposed, the threshold theorem becomes a claim about classification: it asserts that error-corrected logical states belong to the class of relatively cheaply realizable states, whose probability remains near 1 as the machine grows. The theorem originally derived this claim from a resource inventory that was partial, and left out four resources consumed by error correction: calibration of a drifting device, decoding within the correction cycle, coherence as a finite time budget, and entropy flush through fresh ancillas. These entered the original derivation at zero price. Here I translate the feasibility of FTQC into a measurable quantity, watts per decade of suppressed logical error (a decade, in the engineer's usage, being one factor of ten in the error rate). I then show that the published record already contains its first data points for this translation, and I state the two measurements that would settle the question empirically. The three-decade debate on FTQC, conducted so far as an exchange about noise-model assumptions, turns out to be, under this interpretation, a quantitative dispute about a single object: the resource-bounded objective probability of the target logical states.",
+  "authors": [
+   "Amit Hagar"
+  ],
+  "queries": [
+   "s4b_quantum_drift_calibration_batch"
+  ]
+ }
+}

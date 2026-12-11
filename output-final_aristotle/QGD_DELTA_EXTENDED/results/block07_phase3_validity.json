@@ -1,0 +1,13 @@
+{
+  "phase": "conformal_validity_audit",
+  "formula_level_disjoint": true,
+  "formula_disjoint_source": "s1_qm9.py line 60, LEAK[\"formulas_disjoint\"]",
+  "cal_test_independence_source": "s1_qm9.py line 216, LEAK_local[\"cal_test_graphs_disjoint\"]",
+  "bound_construction": "sig = exp(PHI @ theta), q = conf_quantile(Rg_cal, alpha), bound = sig * q",
+  "cal_graphs": 143,
+  "cal_edges": 1197,
+  "theta_fit_on_train_only": true,
+  "coverage_type": "Graph-level empirical coverage (graph_max of per-edge scores)",
+  "theoretical_guarantee": "Split conformal provides marginal coverage under exchangeability",
+  "edge_dependence_note": "Edges share molecules - ordinary split conformal exchangeability at edge level violated; graph-level conformal accounts via graph-max quantile"
+}

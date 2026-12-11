@@ -1,0 +1,49 @@
+{
+  "edge_csv_shape": [
+    1534,
+    23
+  ],
+  "edge_csv_columns": [
+    "graph",
+    "i",
+    "k",
+    "formula",
+    "eclass",
+    "family",
+    "tanimoto",
+    "s_GFN2-xTB",
+    "dgraph_GFN2-xTB",
+    "dhat_GFN2-xTB",
+    "dref_GFN2-xTB",
+    "s_PBE/SZ",
+    "dgraph_PBE/SZ",
+    "dhat_PBE/SZ",
+    "dref_PBE/SZ",
+    "s_PBE/DZP",
+    "dgraph_PBE/DZP",
+    "dhat_PBE/DZP",
+    "dref_PBE/DZP",
+    "s_B3LYP/TZP",
+    "dgraph_B3LYP/TZP",
+    "dhat_B3LYP/TZP",
+    "dref_B3LYP/TZP"
+  ],
+  "n_unique_graphs": 181,
+  "n_unique_formulas": 181,
+  "n_unique_molecules": 2749,
+  "n_molecules_in_multi_graphs": 0,
+  "frac_molecules_in_multi_graphs": 0.0,
+  "mol_graph_count_distribution": {
+    "1": 2749
+  },
+  "edge_ordering_match": {
+    "i": true,
+    "k": true,
+    "graph": true
+  },
+  "observation_inv_range": [
+    0,
+    180
+  ],
+  "observation_unique_inv": 181
+}

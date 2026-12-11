@@ -1,0 +1,273 @@
+{
+ "GFN2-xTB": {
+  "M_eq_10": {
+   "n_graphs": 86,
+   "graph_coverage": 0.9651162790697675,
+   "cp": [
+    0.9014238360114678,
+    0.9927475435716969
+   ]
+  },
+  "M_lt_10": {
+   "n_graphs": 95,
+   "graph_coverage": 0.9052631578947369,
+   "cp": [
+    0.8277652986819433,
+    0.9557588906706195
+   ]
+  },
+  "formula_size_lt_50": {
+   "n_graphs": 101,
+   "graph_coverage": 0.9108910891089109,
+   "cp": [
+    0.8375743909519315,
+    0.9584405297207997
+   ]
+  },
+  "formula_size_50_500": {
+   "n_graphs": 60,
+   "graph_coverage": 0.95,
+   "cp": [
+    0.8607567532789272,
+    0.9895676703556517
+   ]
+  },
+  "formula_size_ge_500": {
+   "n_graphs": 20,
+   "graph_coverage": 1.0,
+   "cp": [
+    0.8315665290169146,
+    1.0
+   ]
+  },
+  "by_eclass": {
+   "CH": {
+    "n": 14,
+    "graph_coverage": 0.8571428571428571
+   },
+   "CHN": {
+    "n": 37,
+    "graph_coverage": 0.972972972972973
+   },
+   "CHNO": {
+    "n": 60,
+    "graph_coverage": 0.9
+   },
+   "CHO": {
+    "n": 42,
+    "graph_coverage": 0.9285714285714286
+   },
+   "F": {
+    "n": 28,
+    "graph_coverage": 1.0
+   }
+  },
+  "certified_margin_over_d_median": 5.55786,
+  "certified_ref_gap_median": 18.92293
+ },
+ "PBE/SZ": {
+  "M_eq_10": {
+   "n_graphs": 86,
+   "graph_coverage": 0.9418604651162791,
+   "cp": [
+    0.8695160207951012,
+    0.9808549394465251
+   ]
+  },
+  "M_lt_10": {
+   "n_graphs": 95,
+   "graph_coverage": 0.9473684210526315,
+   "cp": [
+    0.8814372111951138,
+    0.98269212415356
+   ]
+  },
+  "formula_size_lt_50": {
+   "n_graphs": 101,
+   "graph_coverage": 0.9504950495049505,
+   "cp": [
+    0.8882449413653339,
+    0.9837327848893618
+   ]
+  },
+  "formula_size_50_500": {
+   "n_graphs": 60,
+   "graph_coverage": 0.9166666666666666,
+   "cp": [
+    0.8161422166234142,
+    0.9723866896625736
+   ]
+  },
+  "formula_size_ge_500": {
+   "n_graphs": 20,
+   "graph_coverage": 1.0,
+   "cp": [
+    0.8315665290169146,
+    1.0
+   ]
+  },
+  "by_eclass": {
+   "CH": {
+    "n": 14,
+    "graph_coverage": 0.7857142857142857
+   },
+   "CHN": {
+    "n": 37,
+    "graph_coverage": 0.972972972972973
+   },
+   "CHNO": {
+    "n": 60,
+    "graph_coverage": 0.9333333333333333
+   },
+   "CHO": {
+    "n": 42,
+    "graph_coverage": 1.0
+   },
+   "F": {
+    "n": 28,
+    "graph_coverage": 0.9285714285714286
+   }
+  },
+  "certified_margin_over_d_median": 6.174900000000001,
+  "certified_ref_gap_median": 23.05023
+ },
+ "PBE/DZP": {
+  "M_eq_10": {
+   "n_graphs": 86,
+   "graph_coverage": 1.0,
+   "cp": [
+    0.9580129846958555,
+    1.0
+   ]
+  },
+  "M_lt_10": {
+   "n_graphs": 95,
+   "graph_coverage": 0.9368421052631579,
+   "cp": [
+    0.8675872565115876,
+    0.9764716142156938
+   ]
+  },
+  "formula_size_lt_50": {
+   "n_graphs": 101,
+   "graph_coverage": 0.9405940594059405,
+   "cp": [
+    0.8751735633556668,
+    0.977889427590582
+   ]
+  },
+  "formula_size_50_500": {
+   "n_graphs": 60,
+   "graph_coverage": 1.0,
+   "cp": [
+    0.9403705077138331,
+    1.0
+   ]
+  },
+  "formula_size_ge_500": {
+   "n_graphs": 20,
+   "graph_coverage": 1.0,
+   "cp": [
+    0.8315665290169146,
+    1.0
+   ]
+  },
+  "by_eclass": {
+   "CH": {
+    "n": 14,
+    "graph_coverage": 0.8571428571428571
+   },
+   "CHN": {
+    "n": 37,
+    "graph_coverage": 1.0
+   },
+   "CHNO": {
+    "n": 60,
+    "graph_coverage": 0.9833333333333333
+   },
+   "CHO": {
+    "n": 42,
+    "graph_coverage": 0.9761904761904762
+   },
+   "F": {
+    "n": 28,
+    "graph_coverage": 0.9285714285714286
+   }
+  },
+  "certified_margin_over_d_median": 6.56995,
+  "certified_ref_gap_median": 12.97676
+ },
+ "B3LYP/TZP": {
+  "M_eq_10": {
+   "n_graphs": 86,
+   "graph_coverage": 0.9302325581395349,
+   "cp": [
+    0.8543080356805817,
+    0.9739675953334438
+   ]
+  },
+  "M_lt_10": {
+   "n_graphs": 95,
+   "graph_coverage": 0.9157894736842105,
+   "cp": [
+    0.8407997156503175,
+    0.9629409475369398
+   ]
+  },
+  "formula_size_lt_50": {
+   "n_graphs": 101,
+   "graph_coverage": 0.9207920792079208,
+   "cp": [
+    0.8498837989949124,
+    0.9651830896012052
+   ]
+  },
+  "formula_size_50_500": {
+   "n_graphs": 60,
+   "graph_coverage": 0.95,
+   "cp": [
+    0.8607567532789272,
+    0.9895676703556517
+   ]
+  },
+  "formula_size_ge_500": {
+   "n_graphs": 20,
+   "graph_coverage": 0.85,
+   "cp": [
+    0.621073173454686,
+    0.9679290628145363
+   ]
+  },
+  "by_eclass": {
+   "CH": {
+    "n": 14,
+    "graph_coverage": 0.7142857142857143
+   },
+   "CHN": {
+    "n": 37,
+    "graph_coverage": 0.9459459459459459
+   },
+   "CHNO": {
+    "n": 60,
+    "graph_coverage": 0.9833333333333333
+   },
+   "CHO": {
+    "n": 42,
+    "graph_coverage": 0.9047619047619048
+   },
+   "F": {
+    "n": 28,
+    "graph_coverage": 0.8928571428571429
+   }
+  },
+  "certified_margin_over_d_median": 6.29128,
+  "certified_ref_gap_median": 10.933309999999999
+ },
+ "reference_zpe_convention": {
+  "per_molecule_offset_median": 1.359653133513774,
+  "per_molecule_offset_q95": 1.874662285279851,
+  "edge_differential_median": 0.003694868320707201,
+  "edge_differential_q95": 0.015504216269731329,
+  "edge_differential_max": 0.06325064283015536
+ }
+}

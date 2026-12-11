@@ -1,0 +1,44 @@
+{
+  "experiment": "finite_shot_robustness",
+  "class": "B",
+  "description": "Finite-shot analysis with Setup A and Setup B kept separate",
+  "inputs": {
+    "preds_meta.json": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_meta.json",
+      "size_bytes": 22112,
+      "sha256_match": true
+    }
+  },
+  "results": {
+    "setup_a": {
+      "shots": 1000,
+      "n_realizations": 10,
+      "n_edges": 64315,
+      "n_cert": 60244,
+      "n_wrong": 17856,
+      "coverage": 0.44762497084661435,
+      "wrong_rate": 0.2963946617090499,
+      "below_b0_287": false
+    },
+    "setup_b": {
+      "1000": {
+        "shots": 1000,
+        "n_edges": 64315,
+        "n_cert": 60244,
+        "n_wrong": 17856,
+        "coverage": 0.44762497084661435,
+        "wrong_rate": 0.2963946617090499,
+        "below_b0_287": false
+      },
+      "10000": {
+        "shots": 10000,
+        "n_edges": 64315,
+        "n_cert": 60420,
+        "n_wrong": 17962,
+        "coverage": 0.47615641763196764,
+        "wrong_rate": 0.2972856669976829,
+        "below_b0_287": false
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+ "date": "2026-10-01T10:11:30.160222",
+ "records": {
+  "B_robust_phase_estimation_energy_differences": {
+   "seed_title": "Evaluating Energy Differences on a Quantum Computer with Robust Phase Estimation",
+   "seed_id": "https://openalex.org/W3042700421",
+   "seed_found_title": "Evaluating Energy Differences on a Quantum Computer with Robust Phase Estimation",
+   "seed_year": 2021,
+   "seed_cited": 53,
+   "n_citing_retrieved": 54,
+   "keyword_hits": [
+    {
+     "id": "https://openalex.org/W4389555735",
+     "title": "Adaptive low-depth quantum algorithms for robust multiple-phase estimation",
+     "year": 2023,
+     "doi": "https://doi.org/10.1103/physreva.108.062408"
+    },
+    {
+     "id": "https://openalex.org/W4409311671",
+     "title": "Exploring VQE for Ground State Energy Calculations of Small Molecules With Higher Bond Orders",
+     "year": 2024,
+     "doi": "https://doi.org/10.1109/globalaisummit62156.2024.10947806"
+    },
+    {
+     "id": "https://openalex.org/W7139932660",
+     "title": "Toward Practical Quantum Phase Estimation: A Modular, Scalable, and Adaptive Approach",
+     "year": 2026,
+     "doi": "https://doi.org/10.1002/qute.202500683"
+    },
+    {
+     "id": "https://openalex.org/W4391889610",
+     "title": "A Modified Order-Finding Algorithm for NISQ Devices",
+     "year": 2024,
+     "doi": "https://doi.org/10.1109/comsnets59351.2024.10426927"
+    }
+   ]
+  },
+  "B_bayesian_phase_difference_estimation": {
+   "seed_title": "Bayesian phase difference estimation: a general quantum algorithm for the direct calculation of energy gaps",
+   "seed_id": "https://openalex.org/W3197930651",
+   "seed_found_title": "Bayesian phase difference estimation: a general quantum algorithm for the direct calculation of energy gaps",
+   "seed_year": 2021,
+   "seed_cited": 30,
+   "n_citing_retrieved": 30,
+   "keyword_hits": []
+  },
+  "B_measurements_roadblock": {
+   "seed_title": "Measurements as a roadblock to near-term practical quantum advantage in chemistry: Resource analysis",
+   "seed_id": "https://openalex.org/W4293162591",
+   "seed_found_title": "Measurements as a roadblock to near-term practical quantum advantage in chemistry: Resource analysis",
+   "seed_year": 2022,
+   "seed_cited": 120,
+   "n_citing_retrieved": 126,
+   "keyword_hits": [
+    {
+     "id": "https://openalex.org/W4405102309",
+     "title": "ADAPT-QSCI: Adaptive Construction of an Input State for Quantum-Selected Configuration Interaction",
+     "year": 2024,
+     "doi": "https://doi.org/10.1021/acs.jctc.4c00846"
+    },
+    {
+     "id": "https://openalex.org/W4393278947",
+     "title": "Self-Consistent Field Approach for the Variational Quantum Eigensolver: Orbital Optimization Goes Adaptive",
+     "year": 2024,
+     "doi": "https://doi.org/10.1021/acs.jpca.3c05882"
+    },
+    {
+     "id": "https://openalex.org/W4392222921",
+     "title": "Towards efficient quantum computing for quantum chemistry: reducing circuit complexity with transcorrelated and adaptive ansatz techniques",
+     "year": 2024,
+     "doi": "https://doi.org/10.1039/d4fd00039k"
+    },
+    {
+     "id": "https://openalex.org/W4406528066",
+     "title": "Efficient ground-state-energy estimation and certification on early fault-tolerant quantum computers",
+     "year": 2025,
+     "doi": "https://doi.org/10.1103/physreva.111.012426"
+    },
+    {
+     "id": "https://openalex.org/W4388866259",
+     "title": "Fermionic adaptive sampling theory for variational quantum eigensolvers",
+     "year": 2023,
+     "doi": "https://doi.org/10.1103/physreva.108.052422"
+    },
+    {
+     "id": "https://openalex.org/W4312121831",
+     "title": "A self-consistent field approach for the variational quantum eigensolver: orbital optimization goes adaptive",
+     "year": 2022,
+     "doi": "https://doi.org/10.48550/arxiv.2212.11405"
+    }
+   ]
+  },
+  "B_adaptive_estimation_observables": {
+   "seed_title": "Adaptive estimation of quantum observables",
+   "seed_id": "https://openalex.org/W3209874379",
+   "seed_found_title": "Adaptive estimation of quantum observables",
+   "seed_year": 2023,
+   "seed_cited": 39,
+   "n_citing_retrieved": 41,
+   "keyword_hits": [
+    {
+     "id": "https://openalex.org/W4406382943",
+     "title": "Guaranteed efficient energy estimation of quantum many-body Hamiltonians using ShadowGrouping",
+     "year": 2025,
+     "doi": "https://doi.org/10.1038/s41467-024-54859-x"
+    },
+    {
+     "id": "https://openalex.org/W4389767588",
+     "title": "Fermionic Reduced Density Low-Rank Matrix Completion, Noise Filtering, and Measurement Reduction in Quantum Simulations",
+     "year": 2023,
+     "doi": "https://doi.org/10.1021/acs.jctc.3c00851"
+    }
+   ]
+  },
+  "C_detect_conical_intersections": {
+   "seed_title": "A hybrid quantum algorithm to detect conical intersections",
+   "seed_id": "https://openalex.org/W4391954827",
+   "seed_found_title": "A hybrid quantum algorithm to detect conical intersections",
+   "seed_year": 2024,
+   "seed_cited": 11,
+   "n_citing_retrieved": 11,
+   "keyword_hits": []
+  },
+  "C_spin_state_benchmark_experimental": {
+   "seed_title": "Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data",
+   "seed_id": "https://openalex.org/W4403810254",
+   "seed_found_title": "Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data of 17 transition metal complexes (SSE17)",
+   "seed_year": 2024,
+   "seed_cited": 30,
+   "n_citing_retrieved": 31,
+   "keyword_hits": []
+  },
+  "C_inverted_gap_failure_dft": {
+   "seed_title": "Origin of the Failure of Density Functional Theories in Predicting Inverted Singlet-Triplet Gaps",
+   "seed_id": "https://openalex.org/W4220862459",
+   "seed_found_title": "Origin of the Failure of Density Functional Theories in Predicting Inverted Singlet\u2013Triplet Gaps",
+   "seed_year": 2022,
+   "seed_cited": 78,
+   "n_citing_retrieved": 78,
+   "keyword_hits": [
+    {
+     "id": "https://openalex.org/W4389159966",
+     "title": "Inverted Lowest Singlet and Triplet Excitation Energy Ordering of Graphitic Carbon Nitride Flakes",
+     "year": 2023,
+     "doi": "https://doi.org/10.1021/acs.jpclett.3c02835"
+    },
+    {
+     "id": "https://openalex.org/W4415359637",
+     "title": "Molecular descriptors for high-throughput virtual screening of fluorescence emitters with inverted singlet-triplet energy gaps",
+     "year": 2025,
+     "doi": "https://doi.org/10.1038/s41524-025-01792-2"
+    },
+    {
+     "id": "https://openalex.org/W4417077926",
+     "title": "Assessing Second-Order Perturbative Corrections to Restricted Active Space CI for Valence Excitations in Organic Molecules",
+     "year": 2025,
+     "doi": "https://doi.org/10.1021/acs.jpca.5c06818"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "task": "dependence_aware_uncertainty",
+  "n_components_for_resampling": 181,
+  "effective_resampling_units": 181,
+  "components_are_molecule_disjoint": true,
+  "component_level_bootstrap_defensible": true,
+  "reasoning": [
+    "All graphs are singletons - component-level bootstrap = graph-level bootstrap",
+    "This is statistically defensible at the graph level but does NOT address cross-graph dependence through other means"
+  ],
+  "limitation": "Component-level bootstrap = graph-level bootstrap since all components are singletons. This addresses molecule-sharing dependence but does NOT address other potential sources of dependence (e.g., similar chemical features across graphs, shared hyperparameters, common data sources)."
+}

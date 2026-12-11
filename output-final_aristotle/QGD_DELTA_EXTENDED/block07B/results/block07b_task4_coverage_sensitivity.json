@@ -1,0 +1,157 @@
+{
+  "task": "coverage_sensitivity",
+  "models": {
+    "Q1": {
+      "model": "Q1",
+      "edge_level": {
+        "n_covered": 1524,
+        "n_total": 1534,
+        "coverage": 0.9934810951760105,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 174,
+        "n_graphs_total": 181,
+        "coverage": 0.9613259668508287,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 174,
+        "n_components_total": 181,
+        "coverage": 0.9613259668508287,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    },
+    "B0": {
+      "model": "B0",
+      "edge_level": {
+        "n_covered": 1522,
+        "n_total": 1534,
+        "coverage": 0.9921773142112125,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 169,
+        "n_graphs_total": 181,
+        "coverage": 0.9337016574585635,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 169,
+        "n_components_total": 181,
+        "coverage": 0.9337016574585635,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    },
+    "B5MF": {
+      "model": "B5MF",
+      "edge_level": {
+        "n_covered": 1520,
+        "n_total": 1534,
+        "coverage": 0.9908735332464146,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 168,
+        "n_graphs_total": 181,
+        "coverage": 0.9281767955801105,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 168,
+        "n_components_total": 181,
+        "coverage": 0.9281767955801105,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    },
+    "B5WL": {
+      "model": "B5WL",
+      "edge_level": {
+        "n_covered": 1526,
+        "n_total": 1534,
+        "coverage": 0.9947848761408083,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 174,
+        "n_graphs_total": 181,
+        "coverage": 0.9613259668508287,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 174,
+        "n_components_total": 181,
+        "coverage": 0.9613259668508287,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    },
+    "B4": {
+      "model": "B4",
+      "edge_level": {
+        "n_covered": 1514,
+        "n_total": 1534,
+        "coverage": 0.9869621903520208,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 164,
+        "n_graphs_total": 181,
+        "coverage": 0.9060773480662984,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 164,
+        "n_components_total": 181,
+        "coverage": 0.9060773480662984,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    },
+    "B3": {
+      "model": "B3",
+      "edge_level": {
+        "n_covered": 1525,
+        "n_total": 1534,
+        "coverage": 0.9941329856584094,
+        "denominator": "n_edges = 1,534",
+        "estimand": "Fraction of edges where s <= bound"
+      },
+      "graph_level": {
+        "n_graphs_covered": 173,
+        "n_graphs_total": 181,
+        "coverage": 0.9558011049723757,
+        "denominator": "n_graphs = 181",
+        "estimand": "Fraction of graphs where ALL incident edges satisfy s <= bound"
+      },
+      "component_level": {
+        "n_components_covered": 173,
+        "n_components_total": 181,
+        "coverage": 0.9558011049723757,
+        "denominator": "n_components = 181 (all singletons)",
+        "estimand": "Fraction of connected components where ALL incident edges satisfy s <= bound",
+        "note": "Component-level = graph-level because all components are singletons (molecule-disjoint graphs)"
+      }
+    }
+  },
+  "denominator_warning": "Edge-level, graph-level, and component-level coverage have DIFFERENT denominators and estimands. They are NOT interchangeable.",
+  "component_equals_graph": "Since all graphs are molecule-disjoint singletons, component-level coverage = graph-level coverage exactly."
+}

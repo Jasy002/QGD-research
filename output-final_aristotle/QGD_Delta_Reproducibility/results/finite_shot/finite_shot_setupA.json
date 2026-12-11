@@ -1,0 +1,74 @@
+{
+ "setup": "A: trained AND deployed on 1,000-shot features",
+ "source": "analysis/STAGE1_AUDIT/results/a4_finite_shot_repeats.json",
+ "shots": 1000,
+ "n_realisations": 10,
+ "per_run_cert": [
+  252,
+  248,
+  224,
+  196,
+  220,
+  281,
+  225,
+  257,
+  256,
+  270
+ ],
+ "per_run_wrong": [
+  1,
+  0,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0,
+  2
+ ],
+ "mean": 242.9,
+ "sd": 25.963435828102565,
+ "min": 196,
+ "max": 281,
+ "wrong_total": 6,
+ "wrong_rate": 0.002470152326060107,
+ "t_ci95": [
+  224.32816724068408,
+  261.47183275931593
+ ],
+ "n_below_B0": 10,
+ "historical_unseeded_single_draw": 246,
+ "checks": [
+  {
+   "check": "setup A: 10 realisations",
+   "observed": 10,
+   "expected": 10,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "setup A mean 242.9",
+   "observed": 242.9,
+   "expected": 242.9,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "setup A sd 26.0",
+   "observed": 26.0,
+   "expected": 26.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "setup A: all realisations below B0 (287)",
+   "observed": 10,
+   "expected": 10,
+   "tol": 0.0,
+   "match": true
+  }
+ ],
+ "all_checks_pass": true,
+ "DO_NOT_POOL_WITH": "setup B"
+}

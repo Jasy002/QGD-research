@@ -1,0 +1,44 @@
+{
+ "source_statement": "analysis/S2/S2_PROTOCOL.md (section 2, level transfer checks)",
+ "inputs": {
+  "qm9_table": {
+   "path": "analysis/E0/data/qm9_molecules.csv",
+   "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba"
+  },
+  "xtb_tblite": {
+   "path": "analysis/S2/data/qm9_xtb_tblite.csv",
+   "sha256": "129098d264683137f36b98f25e5a886a48ec02b506508cdc8affd0b0c9cd3b16"
+  }
+ },
+ "n_molecules": 34593,
+ "n_formulas": 110,
+ "median_abs_diff_kcal": 0.0015776464524606126,
+ "rms_diff_kcal": 0.021249259360741,
+ "max_abs_diff_kcal": 1.9842791763985588,
+ "definition": "per-molecule GFN2-xTB energies centred within formula; tblite (QM9 geometries) vs MultiXC-QM9; TRAIN formulas with >= 2 molecules",
+ "NOT": "a Stage-1 pair-gap statistic",
+ "checks": [
+  {
+   "check": "n molecules 34,593",
+   "observed": 34593,
+   "expected": 34593,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "median |diff| rounds to 0.0016 kcal/mol",
+   "observed": 0.0016,
+   "expected": 0.0016,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "RMS rounds to 0.021 kcal/mol",
+   "observed": 0.021,
+   "expected": 0.021,
+   "tol": 0.0,
+   "match": true
+  }
+ ],
+ "all_checks_pass": true
+}

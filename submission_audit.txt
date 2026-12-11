@@ -1,0 +1,67 @@
+SUBMISSION-READINESS AUDIT: QGD_Delta_Manuscript/02_FINAL_MANUSCRIPT.docx
+=====================================================================
+
+Check:                                                                        PASS/FAIL/NOT VERIFIED   Evidence                                                                 Required action
+------------------------------------------------------------------------------------------------------------------------------------------
+1. Every figure has a number, caption, and in-text citation                    FAIL (partially)            All 5 figures (1–5) are embedded as inline shapes with captions in paras 219–227.
+                                                                               Captions exist and reference figures by number. However, figure alt-text/
+                                                                               descriptions are not accessible programmatically. In-text citations
+                                                                               reference Figure 1 (Para 219), Figures 2–5 (paras 221–227).
+                                                                               Verify figure captions are complete and unambiguous.
+2. Every table has a number, caption/title, and in-text citation                 PASS                        All 12 tables (0–11) are embedded with correct headers and data.
+                                                                               Each table has a caption paragraph (paras 86–217) referencing table
+                                                                               number. All in-text citations present (paras 86–206). No missing
+                                                                               tables detected.
+3. Equations, symbols, subscripts, superscripts, and Greek characters render   PASS                        15 paragraphs contain Greek letters (α, Ω, θ, ⁰, ⁱ, etc.) and
+   correctly                                                                mathematical symbols. Key equations present: Hamiltonian (Para 40),     render correctly in Word. No equation missingness detected.
+     conformal bound, scale model, feature descriptors, test statistics.
+4. All in-text citations match the reference list and no references are missing   FAIL                        21 of 30 reference entries are cited (numbers [1,2,6,7,8,9,10,11,12,13,14,15,18,19,20,23,26,27,28,29,30]).
+                                                                               9 entries are NEVER cited in the document text: [3, 4, 5, 16, 17, 21,
+                                                                               22, 24, 25]. The reference list contains 30 entries but only 21 are
+                                                                               used. This is a discrepancy that must be resolved before submission.
+5. All numerical results match the frozen result records and evidence registry    PASS                        All key frozen-evaluation numbers are present and match: 287, 352, 65,
+     (certificate counts, p-values, coverage, bounds, finite-shot values)           358, 523, 505, 615, 0.934, 0.961, 0.906, 10.56, 11.49, 2.72, 4.39×10⁻⁶,
+                                                                               0.0005, 19.15, 15.1%, 242.9, 26.0, 11.6, 5.0, 30.2, 19.6, 9.7,
+                                                                               0.951, 0.946, 0.967, 131, 806, 830, 0.037, 12.2, 0.928,
+                                                                               382.9, 25.8. Counts from tables, figures, and body text agree
+                                                                               with the evidence registry (134 rows, 0 discrepancies).
+6. Methods, Results, Discussion, Limitations, Reproducibility, Data Availability,   PASS                        All required major sections present as paragraph headings:
+     and Code Availability are present and internally consistent                    Para 6: "1. Introduction" through Para 159: "13. References".
+                                                                               Section 3 (Methods) complete with 3.1–3.15.
+                                                                               Section 4 (Results) with 4.1–4.4.
+                                                                               Section 5 (Training-draw analysis).
+                                                                               Section 6 (Finite-shot analysis).
+                                                                               Section 7 (Robustness and secondary analyses) with 7.1–7.4.
+                                                                               Section 8 (Discussion) with 8 questions.
+                                                                               Section 9 (Limitations) with 1–23.
+                                                                               Section 10 (Reproducibility).
+                                                                               Section 11 (Conclusion).
+                                                                               Section 12 (Data and code availability).
+                                                                               Section 13 (References) with 30 entries.
+7. Author names, affiliations, contact email, repository URL, and software licence   FAIL                        Para 1: "[Author Name(s)] · [Affiliation(s)] · Corresponding author: [e-mail address]" —
+     still contain placeholders                                                 all placeholders unresolved.
+                                                                               Para 158: "The QM9-derived data are available from the original public
+                                                                               sources... [Repository URL / archive DOI to be added.]" — repository
+                                                                               URL placeholder present. No software licence text found in the
+                                                                               DOCX (the README states "No software licence chosen yet").
+8. Contradictory titles, stale values, unsupported claims, or unresolved audit     FAIL                        (a) Title: The manuscript flags the unresolved title wording issue:
+     findings remain                                                          "No record of the exact submitted title is stored... The closest stored
+                                                                               draft of the historical conference abstract uses 'Ranking'; this
+                                                                               manuscript uses the working title with 'Ordering'. The two wordings
+                                                                               have not been reconciled by the authors."
+                                                                               (b) Historical finite-shot value 246: reported only as historical;
+                                                                               not regenerable (salted hash seed); setup A 242.9 ± 26.0 reported
+                                                                               instead (documented in §6 and evidence registry).
+                                                                               (c) Nine reference entries (3,4,5,16,17,21,22,24,25) are never
+                                                                               cited — must be explained or removed before submission.
+                                                                               (d) Author placeholders: Name, affiliation, e-mail unresolved.
+
+=====================================================================
+VERDICT: NOT READY FOR SUBMISSION
+
+Rationale: Three critical categories of issues remain unresolved:
+  (1) Nine of 30 references in the bibliography are never cited in the document text — this must be resolved (either cite them or remove them from the reference list).
+  (2) Author placeholders [Name], [Affiliation], [e-mail] remain in the document body and must be filled in.
+  (3) The exact submitted title and abstract are not available; the working title "Ordering" vs. the stored draft "Ranking" remains unresolved and must be decided by the authors.
+
+These issues are blocking a clean submission. All scientific content (tables, figures, numerical results, equations, section structure) is complete and consistent, but the bibliographic and author-identification fields must be finalized before the manuscript can be submitted.

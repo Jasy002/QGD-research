@@ -1,0 +1,13 @@
+{
+    "experiment_name": "QGD_DELTA_EXTENDED",
+    "random_seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+    ],
+    "confidence_level": 0.95,
+    "bootstrap_repetitions": 10000,
+    "output_directory": "extended_experiments/results"
+}

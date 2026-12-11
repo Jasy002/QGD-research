@@ -1,0 +1,1786 @@
+{
+ "conformal prediction molecular property": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2006.05531v4",
+    "title": "GEOM: Energy-annotated molecular conformations for property prediction and molecular generation",
+    "published": "2020-06-09",
+    "summary": "Machine learning (ML) outperforms traditional approaches in many molecular design tasks. ML models usually predict molecular properties from a 2D chemical graph or a single 3D structure, but neither of these representations accounts for the ensemble of 3D conformers that are accessible to a molecule. Property prediction could be improved by using conformer ensembles as input, but there is no large-scale dataset that contains graphs annotated with accurate conformers and experimental data. Here we use advanced sampling and semi-empirical density functional theory (DFT) to generate 37 million mo"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.17678v1",
+    "title": "Conformal Prediction for Molecular Properties under Label Shift",
+    "published": "2026-08-18",
+    "summary": "Drug discovery and development underpins healthcare but remains costly and failure-prone. A critical bottleneck lies in predicting molecular properties such as solubility, potency, and toxicity, which directly determine whether a candidate can advance from preclinical to clinical trials. Artificial Intelligence (AI) has accelerated this process, yet its reliability is often undermined by distribution shift, as experimental conditions frequently diverge from training data. In addition, conventional point predictions provide only single-value estimates, offering limited guidance for high-stakes "
+   },
+   {
+    "id": "http://arxiv.org/abs/2606.08825v1",
+    "title": "When Three-Dimensional Conformer Ensembles Improve Molecular Property Prediction Beyond Two-Dimensional Fingerprints: A Systematic Study",
+    "published": "2026-06-07",
+    "summary": "When do three-dimensional conformer ensembles improve molecular property prediction beyond two-dimensional fingerprints? We provide the first systematic, mechanistically grounded answer. Through ~1,000 experiments spanning 13 model configurations, 14 regression targets, and 2 classification targets across MoleculeNet, QM9, and MARCEL benchmarks, we discover selective complementarity: conformer ensemble statistics extracted via Distribution Kernel Operators (DKOs) yield statistically significant RMSE reductions on solvation-dependent properties (ESOL -11.0%, p < 10^{-9}; FreeSolv -13.5%, p < 3x"
+   },
+   {
+    "id": "http://arxiv.org/abs/2602.22405v1",
+    "title": "MolFM-Lite: Multi-Modal Molecular Property Prediction with Conformer Ensemble Attention and Cross-Modal Fusion",
+    "published": "2026-02-25",
+    "summary": "Most machine learning models for molecular property prediction rely on a single molecular representation (either a sequence, a graph, or a 3D structure) and treat molecular geometry as static. We present MolFM-Lite, a multi-modal model that jointly encodes SELFIES sequences (1D), molecular graphs (2D), and conformer ensembles (3D) through cross-attention fusion, while conditioning predictions on experimental context via Feature-wise Linear Modulation (FiLM). Our main methodological contributions are: (1) a conformer ensemble attention mechanism that combines learnable attention with Boltzmann-"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.10157v2",
+    "title": "MolSight: Molecular Property Prediction with Images",
+    "published": "2026-05-11",
+    "summary": "Every molecule ever synthesised can be drawn as a 2D skeletal diagram, yet in modern property prediction this universally available representation has received less focus in favour of molecular graphs, 3D conformers, or billion-parameter language models, each imposing its own computational and data-engineering overhead. We present $\\textbf{MolSight}$, the first systematic large-scale study of vision-based Molecular Property Prediction (MPP). Using 10 vision architectures, 7 pre-training strategies, and $2\\,M$ molecule images, we evaluate performance across 10 downstream tasks spanning physical"
+   },
+   {
+    "id": "http://arxiv.org/abs/2306.07812v2",
+    "title": "Automated 3D Pre-Training for Molecular Property Prediction",
+    "published": "2023-06-13",
+    "summary": "Molecular property prediction is an important problem in drug discovery and materials science. As geometric structures have been demonstrated necessary for molecular property prediction, 3D information has been combined with various graph learning methods to boost prediction performance. However, obtaining the geometric structure of molecules is not feasible in many real-world applications due to the high computational cost. In this work, we propose a novel 3D pre-training framework (dubbed 3D PGT), which pre-trains a model on 3D molecular graphs, and then fine-tunes it on molecular graphs wit"
+   },
+   {
+    "id": "http://arxiv.org/abs/2511.09564v1",
+    "title": "Mamba-driven multi-perspective structural understanding for molecular ground-state conformation prediction",
+    "published": "2025-11-10",
+    "summary": "A comprehensive understanding of molecular structures is important for the prediction of molecular ground-state conformation involving property information. Meanwhile, state space model (e.g., Mamba) has recently emerged as a promising mechanism for long sequence modeling and has achieved remarkable results in various language and vision tasks. However, towards molecular ground-state conformation prediction, exploiting Mamba to understand molecular structure is underexplored. To this end, we strive to design a generic and efficient framework with Mamba to capture critical components. In genera"
+   },
+   {
+    "id": "http://arxiv.org/abs/2412.11082v1",
+    "title": "EquiFlow: Equivariant Conditional Flow Matching with Optimal Transport for 3D Molecular Conformation Prediction",
+    "published": "2024-12-15",
+    "summary": "Molecular 3D conformations play a key role in determining how molecules interact with other molecules or protein surfaces. Recent deep learning advancements have improved conformation prediction, but slow training speeds and difficulties in utilizing high-degree features limit performance. We propose EquiFlow, an equivariant conditional flow matching model with optimal transport. EquiFlow uniquely applies conditional flow matching in molecular 3D conformation prediction, leveraging simulation-free training to address slow training speeds. It uses a modified Equiformer model to encode Cartesian"
+   },
+   {
+    "id": "http://arxiv.org/abs/2106.07273v1",
+    "title": "Flexible dual-branched message passing neural network for quantum mechanical property prediction with molecular conformation",
+    "published": "2021-06-14",
+    "summary": "A molecule is a complex of heterogeneous components, and the spatial arrangements of these components determine the whole molecular properties and characteristics. With the advent of deep learning in computational chemistry, several studies have focused on how to predict molecular properties based on molecular configurations. Message passing neural network provides an effective framework for capturing molecular geometric features with the perspective of a molecule as a graph. However, most of these studies assumed that all heterogeneous molecular features, such as atomic charge, bond length, o"
+   },
+   {
+    "id": "http://arxiv.org/abs/2306.11681v2",
+    "title": "MoleCLUEs: Molecular Conformers Maximally In-Distribution for Predictive Models",
+    "published": "2023-06-20",
+    "summary": "Structure-based molecular ML (SBML) models can be highly sensitive to input geometries and give predictions with large variance. We present an approach to mitigate the challenge of selecting conformations for such models by generating conformers that explicitly minimize predictive uncertainty. To achieve this, we compute estimates of aleatoric and epistemic uncertainties that are differentiable w.r.t. latent posteriors. We then iteratively sample new latents in the direction of lower uncertainty by gradient descent. As we train our predictive models jointly with a conformer decoder, the new la"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.jcim.6c00727.s001",
+    "title": "Reliable Molecular Retrieval from Mass Spectra Using Conformal Prediction",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.26434/chemrxiv-2022-g7mfn",
+    "title": "Molecular-Property Prediction with Sparsity",
+    "year": 2022,
+    "venue": ""
+   },
+   {
+    "doi": "10.52202/075280-1641",
+    "title": "CoDrug: Conformal Drug Property Prediction with Density Estimation under Covariate Shift",
+    "year": 2023,
+    "venue": "Advances in Neural Information Processing Systems 36"
+   },
+   {
+    "doi": "10.26434/chemrxiv-2021-vr43g",
+    "title": "Self-Supervised Learning for Molecular Property Prediction",
+    "year": 2021,
+    "venue": ""
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00015-8",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00001-8",
+    "title": "The Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.18297/etd/2891",
+    "title": "Enhancing performance of ionic liquid property prediction with molecular dynamics.",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00002-x",
+    "title": "Beyond the Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   }
+  ]
+ },
+ "conformal prediction quantum chemistry uncertainty": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.1109/tqe.2023.3333224",
+    "title": "Quantum Conformal Prediction for Reliable Uncertainty Quantification in Quantum Machine Learning",
+    "year": 2024,
+    "venue": "IEEE Transactions on Quantum Engineering"
+   },
+   {
+    "doi": "10.1117/12.2600838.6274947727001",
+    "title": "",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1117/12.2600838.6271648997001",
+    "title": "",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1177/25152459251380452/v2/review1",
+    "title": "Review for \"A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction\"",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.1177/25152459251380452/v2/review2",
+    "title": "Review for \"A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction\"",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.32920/24132882",
+    "title": "Quantifying Deep Learning Model Uncertainty in Conformal Prediction",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.32920/24132882.v1",
+    "title": "Quantifying Deep Learning Model Uncertainty in Conformal Prediction",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.1177/25152459251380452/v3/review2",
+    "title": "Review for \"A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction\"",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.1177/25152459251380452/v3/review1",
+    "title": "Review for \"A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction\"",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acs.jcim.8b00054.s001",
+    "title": "Conformal Regression for Quantitative StructureActivity Relationship ModelingQuantifying Prediction Uncertainty",
+    "year": null,
+    "venue": ""
+   }
+  ]
+ },
+ "conformal prediction pairwise differences": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2601.17329v1",
+    "title": "Conformal Feedback Alignment: Quantifying Answer-Level Reliability for Robust LLM Alignment",
+    "published": "2026-01-24",
+    "summary": "Preference-based alignment like Reinforcement Learning from Human Feedback (RLHF) learns from pairwise preferences, yet the labels are often noisy and inconsistent. Existing uncertainty-aware approaches weight preferences, but ignore a more fundamental factor: the reliability of the \\emph{answers} being compared. To address the problem, we propose Conformal Feedback Alignment (CFA), a framework that grounds preference weighting in the statistical guarantees of Conformal Prediction (CP). CFA quantifies answer-level reliability by constructing conformal prediction sets with controllable coverage"
+   },
+   {
+    "id": "http://arxiv.org/abs/2305.13254v1",
+    "title": "ALMERIA: Boosting pairwise molecular contrasts with scalable methods",
+    "published": "2023-04-28",
+    "summary": "Searching for potential active compounds in large databases is a necessary step to reduce time and costs in modern drug discovery pipelines. Such virtual screening methods seek to provide predictions that allow the search space to be narrowed down. Although cheminformatics has made great progress in exploiting the potential of available big data, caution is needed to avoid introducing bias and provide useful predictions with new compounds. In this work, we propose the decision-support tool ALMERIA (Advanced Ligand Multiconformational Exploration with Robust Interpretable Artificial Intelligenc"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.26962v1",
+    "title": "Packora: Systematic Design for Generative Molecular Crystal Structure Prediction",
+    "published": "2026-08-27",
+    "summary": "Molecular crystal structure prediction (CSP) is important in pharmaceuticals, agrochemicals, and organic electronics, where subtle differences in molecular conformation and packing can strongly affect material properties. We present Packora, a flow-based generative model for molecular CSP that jointly predicts atomic coordinates and the lattice from molecular graphs. Packora supports multi-component and organometallic crystals and can condition on any subset of molecular conformers, stereochemical labels, and space-group information within a single model. Inspired by the CCDC CSP blind test, w"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.18982v1",
+    "title": "Monroe: A Molecular Foundation Model for In-Context Probabilistic Inference",
+    "published": "2026-08-19",
+    "summary": "Bioassay activity prediction is often data-limited because drug-discovery datasets rely on time-consuming and expensive wet-lab experiments for data generation and evaluation. This challenge has inspired recent research into molecular foundation models (MFMs), which aim to encode general-purpose chemical knowledge into molecular representations that generalize well in data-constrained scenarios. This paper presents Monroe, a new MFM with several innovations over the existing state of the art: increased scale allowing pre-training on over 81 million molecules from the PM6 quantum chemistry data"
+   },
+   {
+    "id": "http://arxiv.org/abs/2604.02085v2",
+    "title": "Dynamical mean-field theory of active, self-interacting heteropolymers",
+    "published": "2026-04-02",
+    "summary": "Analytical theories of polymer dynamics typically focus on the linear response around some steady state obtained via perturbative calculations. The present study derives a dynamical, nonlinear mean-field theory that yields unified access to the evolution of conformations, contact probabilities, and fluctuations of active polymers within a single analytical framework. As in previous mean-field descriptions of passive polymers, the object of interest is the two-point correlator, which is the lowest-order relevant observable in the general Langevin equation of a polymer. In contrast, the present "
+   },
+   {
+    "id": "http://arxiv.org/abs/1906.09342v1",
+    "title": "Gaussian Process-Based Refinement of Dispersion Corrections",
+    "published": "2019-06-21",
+    "summary": "We employ Gaussian process (GP) regression to adjust for systematic errors in D3-type dispersion corrections introducing the associated, statistically improved model D3-GP. We generated a data set containing interaction energies for 1,248 molecular dimers, which resemble the dispersion-dominated systems contained in the S66 data set. Our systems do not only represent equilibrium structures, but also dimers with various relative orientations and conformations at both shorter and longer distances. To train our D3-GP model, we engineered two different vectorial representations of (supra-)molecula"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.7717/peerj.11149/fig-3",
+    "title": "Figure 3: Average pairwise differences-Global populations.",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.7717/peerj.11149/supp-3",
+    "title": "Supplemental Information 3: Average pairwise differences-Pakistan.",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00015-8",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.7717/peerj.4735/supp-7",
+    "title": "Supplemental Information 7: Pairwise environmental differences between all sites.",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00001-8",
+    "title": "The Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00002-x",
+    "title": "Beyond the Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.7717/peerj-cs.2230/table-2",
+    "title": "Table 2: Pairwise comparisons showing significant differences between backgrounds (Bkg).",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.32614/cran.package.clustorus",
+    "title": "ClusTorus: Prediction and Clustering on the Torus by Conformal Prediction",
+    "year": 2021,
+    "venue": "CRAN: Contributed Packages"
+   }
+  ]
+ },
+ "conformal prediction ranking certification": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2606.15217v1",
+    "title": "Conformal Candidate Certification for Offline Model-Based Optimization",
+    "published": "2026-06-13",
+    "summary": "Offline model-based optimization (MBO) proposes candidates by optimizing a surrogate trained on a fixed historical dataset. Because candidates are deliberately out-of-distribution, surrogate rankings are least reliable exactly where the optimizer is most aggressive, yet existing methods provide no per-candidate statistical certificate that a design meets a target threshold. We propose \\emph{Conformal Candidate Certification} (CCC), a post-hoc wrapper that attaches a calibrated one-sided lower bound to each candidate and advances only those whose bound exceeds the target. We show that entropy-r"
+   },
+   {
+    "id": "http://arxiv.org/abs/2512.04016v1",
+    "title": "TARA Test-by-Adaptive-Ranks for Quantum Anomaly Detection with Conformal Prediction Guarantees",
+    "published": "2025-12-03",
+    "summary": "Quantum key distribution (QKD) security fundamentally relies on the ability to distinguish genuine quantum correlations from classical eavesdropper simulations, yet existing certification methods lack rigorous statistical guarantees under finite-sample conditions and adversarial scenarios. We introduce TARA (Test by Adaptive Ranks), a novel framework combining conformal prediction with sequential martingale testing for quantum anomaly detection that provides distribution-free validity guarantees. TARA offers two complementary approaches. TARA k, based on Kolmogorov Smirnov calibration against "
+   },
+   {
+    "id": "http://arxiv.org/abs/2506.06228v2",
+    "title": "Statistical Guarantees in Data-Driven Nonlinear Control: Conformal Robustness for Stability and Safety",
+    "published": "2025-06-06",
+    "summary": "We present a true-dynamics-agnostic, statistically rigorous framework for establishing exponential stability and safety guarantees of closed-loop, data-driven nonlinear control. Central to our approach is the novel concept of conformal robustness, which robustifies the Lyapunov and zeroing barrier certificates of data-driven dynamical systems against model prediction uncertainties using conformal prediction. It quantifies these uncertainties by leveraging rank statistics of prediction scores over system trajectories, without assuming any specific underlying structure of the prediction model or"
+   },
+   {
+    "id": "http://arxiv.org/abs/2607.14157v1",
+    "title": "Certified Domain Consistency for Multi-Domain Retrieval: Label-Free Per-Domain Contamination Control with Conformal Risk Guarantees",
+    "published": "2026-07-14",
+    "summary": "Retrieval over corpora that mix several domains often returns relevant but wrong-domain evidence that ranking metrics miss and that conformal risk control bounds only marginally, under-covering the worst domains. This work introduces C3R, a drop-in control layer that, from an inferred domain posterior and no query-time label, certifies a per-domain contamination budget where feasible and otherwise abstains rather than silently violating; on the hardest domains it guarantees a reduction, not a tight bound. The core is a two-split scheme built on risk-controlling prediction sets, whose finite-sa"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.21275/sr24203222016",
+    "title": "Re-Ranking Matching Algorithm for Direct Certification Eligibility Determination",
+    "year": 2018,
+    "venue": "International Journal of Science and Research (IJSR)"
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00015-8",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00001-8",
+    "title": "The Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00002-x",
+    "title": "Beyond the Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.2139/ssrn.320022",
+    "title": "Certification Disclosure and Informational Efficiency: A Case for Ordered Ranking of Levels",
+    "year": 2002,
+    "venue": ""
+   },
+   {
+    "doi": "10.1093/biomet/asac040",
+    "title": "Localized conformal prediction: a generalized inference framework for conformal prediction",
+    "year": 2022,
+    "venue": "Biometrika"
+   },
+   {
+    "doi": "10.17771/pucrio.acad.71621",
+    "title": "ENHANCING ASSET PRICE PREDICTION: CONFORMAL PREDICTION ENSEMBLES",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.7221760",
+    "title": "Conformal Kelly: Conformal Prediction Intervals as the Scale in Fractional Kelly Position Sizing",
+    "year": 2026,
+    "venue": ""
+   }
+  ]
+ },
+ "uncertainty aware ranking molecules": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.21203/rs.3.rs-10415604/v1",
+    "title": "Cross-Granularity Ranking Disagreement for Uncertainty-Aware Image-Text Retrieval",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.21203/rs.3.rs-8080575/v1",
+    "title": "Gaussian Uncertainty-Aware Learn to Ranking",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.7300705",
+    "title": "What equal U-values conceal: uncertainty-aware, climate-resolved dynamic ranking of multilayer walls",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.7048938",
+    "title": "Scoring vs. Ranking in Cold-Start Fraud Detection: A Premature Top K Rate Metric for Uncertainty-Aware Queue Placement",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.3390/stats9050087",
+    "title": "Score Cloud Analysis for Rule-Aware Ranking Robustness Under Discrete Judgment Uncertainty",
+    "year": 2026,
+    "venue": "Stats"
+   },
+   {
+    "doi": "10.2139/ssrn.6740200",
+    "title": "Dynamic and Uncertainty\u2011Aware Risk Ranking in Nuclear Cooling Systems Using a BN\u2011Driven p\u2011VIKOR Approach",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.20944/preprints202601.1933.v4",
+    "title": "Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritization, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.20944/preprints202601.1933.v3",
+    "title": "Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritisation, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.20944/preprints202601.1933.v2",
+    "title": "Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritisation, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.6308960",
+    "title": "Decision-grade risk and cost mapping for illegal gold mining at Crucitas, Costa Rica: prioritisation, phased remediation portfolios, and uncertainty-aware policy ranking",
+    "year": 2026,
+    "venue": ""
+   }
+  ]
+ },
+ "correlated errors computational chemistry uncertainty": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2003.01572v1",
+    "title": "Probabilistic performance estimators for computational chemistry methods: Systematic Improvement Probability and Ranking Probability Matrix. II. Applications",
+    "published": "2020-03-03",
+    "summary": "In the first part of this study (Paper I), we introduced the systematic improvement probability (SIP) as a tool to assess the level of improvement on absolute errors to be expected when switching between two computational chemistry methods. We developed also two indicators based on robust statistics to address the uncertainty of ranking in computational chemistry benchmarks: Pinv , the inversion probability between two values of a statistic, and Pr , the ranking probability matrix. In this second part, these indicators are applied to nine data sets extracted from the recent benchmarking litera"
+   },
+   {
+    "id": "http://arxiv.org/abs/2003.00987v4",
+    "title": "Probabilistic performance estimators for computational chemistry methods: Systematic Improvement Probability and Ranking Probability Matrix. I. Theory",
+    "published": "2020-03-02",
+    "summary": "The comparison of benchmark error sets is an essential tool for the evaluation of theories in computational chemistry. The standard ranking of methods by their Mean Unsigned Error is unsatisfactory for several reasons linked to the non-normality of the error distributions and the presence of underlying trends. Complementary statistics have recently been proposed to palliate such deficiencies, such as quantiles of the absolute errors distribution or the mean prediction uncertainty. We introduce here a new score, the systematic improvement probability (SIP), based on the direct system-wise compa"
+   },
+   {
+    "id": "http://arxiv.org/abs/1306.4212v1",
+    "title": "Optimized structure and vibrational properties by error affected potential energy surfaces",
+    "published": "2013-06-18",
+    "summary": "The precise theoretical determination of the geometrical parameters of molecules at the minima of their potential energy surface and of the corresponding vibrational properties are of fundamental importance for the interpretation of vibrational spectroscopy experiments. Quantum Monte Carlo techniques are correlated electronic structure methods promising for large molecules, which are intrinsically affected by stochastic errors on both energy and force calculations, making the mentioned calculations more challenging with respect to other more traditional quantum chemistry tools. To circumvent t"
+   },
+   {
+    "id": "http://arxiv.org/abs/2402.16621v2",
+    "title": "Uncertainty quantification by direct propagation of shallow ensembles",
+    "published": "2024-02-26",
+    "summary": "Statistical learning algorithms provide a generally-applicable framework to sidestep time-consuming experiments, or accurate physics-based modeling, but they introduce a further source of error on top of the intrinsic limitations of the experimental or theoretical setup. Uncertainty estimation is essential to quantify this error, and make application of data-centric approaches more trustworthy. To ensure that uncertainty quantification is used widely, one should aim for algorithms that are reasonably accurate, but also easy to implement and apply. In particular, including uncertainty quantific"
+   },
+   {
+    "id": "http://arxiv.org/abs/2604.26813v2",
+    "title": "Classical simulation of free-fermionic dynamics and quantum chemistry with magic input",
+    "published": "2026-04-29",
+    "summary": "Establishing the precise computational boundary between classically tractable fermionic systems and those capable of genuine quantum advantage is a central challenge in quantum simulation. While injecting non-Gaussian ``magic\" inputs into free-fermion circuits is widely expected to generate intractable complexity, we identify a physically motivated intermediate regime. We prove that for block-product paired non-Gaussian fermionic states, essential quantum simulation primitives -- transition amplitudes, overlaps, and arbitrary-weight number correlators -- can be efficiently approximated to addi"
+   },
+   {
+    "id": "http://arxiv.org/abs/2506.20635v4",
+    "title": "Reducing Self-Interaction Error in Transition-Metal Oxides with Different Exact-Exchange Fractions for Energy and Density",
+    "published": "2025-06-25",
+    "summary": "Density functional theory (DFT) in chemistry and materials science aims for \"chemical accuracy,\" but this goal is challenged by the need to approximate the exact exchange-correlation (XC) energy functional. The r$^2$SCAN, meta-generalized gradient approximation to the XC functional fulfills 17 exact constraints of the XC energy, and has significantly boosted prediction accuracy for molecules and materials. However, r$^2$SCAN remains inadequate at predicting properties of open \\textit{d} and \\textit{f} transition-metal strongly correlated compounds, such as band gaps, magnetic moments, and oxid"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.13123v2",
+    "title": "Using Diffusion Models to Estimate Uncertainties in Analytic Continuation",
+    "published": "2026-08-13",
+    "summary": "Inverse problems are ubiquitous in physics, chemistry, and engineering, arising when reconstructing hidden quantities from indirect measurements. A key example is the analytic continuation of imaginary-time correlation functions (iTCFs) to the real-frequency domain. This process requires an inverse Laplace transform, which is inherently ill-posed and highly sensitive to small input variations. Recent neural network (NN)-based methods have shown promising results by learning mappings from imaginary-time to real-frequency spectra, often outperforming traditional techniques such as maximum entrop"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.16568v1",
+    "title": "Scientific applications of quantum computing: challenges and opportunities",
+    "published": "2026-08-17",
+    "summary": "The predictive simulation of molecules and materials has had a broad and significant impact. It nevertheless remains constrained by the cost of accurately treating electronic correlation, excited states, and complex energy landscapes. Quantum computing offers a fundamentally different computational paradigm in which quantum states are encoded and manipulated directly rather than approximated on classical hardware. Here we discuss where this approach may provide a genuine scientific advantage in chemistry, materials science, and biochemistry. Promising directions include the high-accuracy treat"
+   },
+   {
+    "id": "http://arxiv.org/abs/2607.14392v1",
+    "title": "Unified Uncertainty Quantification Framework Bridging Noisy Quantum Backends Across Variational Quantum Algorithms and Quantum Signal Processing",
+    "published": "2026-07-15",
+    "summary": "We present an uncertainty quantification (UQ) framework for application level benchmarking and characterization of noisy quantum backends. The framework compares two workload classes under one statistical pipeline: noisy intermediate scale quantum (NISQ) variational quantum algorithms (VQAs) and Quantum Singular Value Transformation (QSVT) based Green's function reconstruction. For the VQA branch, we evaluate ten benchmark families spanning chemistry, optimization, simulation, compiling, linear solving, partial differential equations, metrology, error correction, tomography, and channel fideli"
+   },
+   {
+    "id": "http://arxiv.org/abs/2412.18350v1",
+    "title": "Learning Generalized Residual Exchange-Correlation-Uncertain Functional for Density Functional Theory",
+    "published": "2024-12-24",
+    "summary": "Density Functional Theory (DFT) stands as a widely used and efficient approach for addressing the many-electron Schr\u00f6dinger equation across various domains such as physics, chemistry, and biology. However, a core challenge that persists over the long term pertains to refining the exchange-correlation (XC) approximation. This approximation significantly influences the triumphs and shortcomings observed in DFT applications. Nonetheless, a prevalent issue among XC approximations is the presence of systematic errors, stemming from deviations from the mathematical properties of the exact XC functio"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.2139/ssrn.7484763",
+    "title": "From pixel predictions to small-area estimates: Uncertainty estimation from remote-sensing map products with correlated errors",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.1007/s001800300143",
+    "title": "A note on P-spline additive models with correlated errors",
+    "year": 2003,
+    "venue": "Computational Statistics"
+   },
+   {
+    "doi": "10.1016/0167-9473(91)90054-6",
+    "title": "Using randomization tests when errors are unequally correlated",
+    "year": 1991,
+    "venue": "Computational Statistics &amp; Data Analysis"
+   },
+   {
+    "doi": "10.1016/s0167-9473(96)00081-3",
+    "title": "A resampling method for regression models with serially correlated errors",
+    "year": 1997,
+    "venue": "Computational Statistics &amp; Data Analysis"
+   },
+   {
+    "doi": "10.1016/0167-9473(90)90074-r",
+    "title": "Some results on the \u03a6p-value when errors are correlated",
+    "year": 1990,
+    "venue": "Computational Statistics &amp; Data Analysis"
+   },
+   {
+    "doi": "10.1016/j.csda.2006.11.032",
+    "title": "Robust balanced measurement designs when errors are serially correlated",
+    "year": 2007,
+    "venue": "Computational Statistics &amp; Data Analysis"
+   },
+   {
+    "doi": "10.2514/6.1995-797",
+    "title": "Effect of correlated precision errors on the uncertainty of a subsonic venturi calibration",
+    "year": 1995,
+    "venue": "33rd Aerospace Sciences Meeting and Exhibit"
+   },
+   {
+    "doi": "10.1016/j.jocs.2022.101764",
+    "title": "A scenario-based desirability function for correlated multi-response optimization problems considering modeling and implementation errors",
+    "year": 2022,
+    "venue": "Journal of Computational Science"
+   },
+   {
+    "doi": "10.5089/9781475555523.001.a001",
+    "title": "Forecast Errors and Uncertainty Shocks",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/j.csda.2007.05.030",
+    "title": "Optimum experimental designs for dynamic systems in the presence of correlated errors",
+    "year": 2007,
+    "venue": "Computational Statistics &amp; Data Analysis"
+   }
+  ]
+ },
+ "pairwise error bounds energy differences": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2609.12631v1",
+    "title": "Confusion-Erasure Bounds of Error-Bounded Decoders under QAM",
+    "published": "2026-09-11",
+    "summary": "6G is expected to push ultra-reliable low-latency communication (URLLC) toward stringent residual-error targets for mission-critical services, where undetected errors and erasures carry fundamentally different costs. Block error rate (BLER) conflates block confusions (undetected errors) and block erasures, which have fundamentally different impacts on system reliability. This paper extends the confusion and erasure analysis of error-bounded decoders to square quadrature amplitude modulation (QAM) constellations in the finite blocklength (FBL) regime. To handle QAM's heterogeneous symbol energi"
+   },
+   {
+    "id": "http://arxiv.org/abs/2211.12655v1",
+    "title": "Bit-Interleaved Coded Energy-Based Modulation with Iterative Decoding",
+    "published": "2022-11-23",
+    "summary": "This paper develops a low-complexity near-optimal non-coherent receiver for a multi-level energy-based coded modulation system. Inspired by the turbo processing principle, we incorporate the fundamentals of bit-interleaved coded modulation with iterative decoding (BICM-ID) into the proposed receiver design. The resulting system is called bit-interleaved coded energy-based modulation with iterative decoding (BICEM-ID) and its error performance is analytically studied. Specifically, we derive upper bounds on the average pairwise error probability (PEP) of the non-coherent BICEM-ID system in the "
+   },
+   {
+    "id": "http://arxiv.org/abs/1608.05696v4",
+    "title": "Bounding the costs of quantum simulation of many-body physics in real space",
+    "published": "2016-08-19",
+    "summary": "We present a quantum algorithm for simulating the dynamics of a first-quantized Hamiltonian in real space based on the truncated Taylor series algorithm. We avoid the possibility of singularities by applying various cutoffs to the system and using a high-order finite difference approximation to the kinetic energy operator. We find that our algorithm can simulate $\u03b7$ interacting particles using a number of calculations of the pairwise interactions that scales, for a fixed spatial grid spacing, as $\\tilde{O}(\u03b7^2)$, versus the $\\tilde{O}(\u03b7^5)$ time required by previous methods (assuming the numbe"
+   },
+   {
+    "id": "http://arxiv.org/abs/2601.21513v2",
+    "title": "Cascaded Transfer: Learning Many Tasks under Budget Constraints",
+    "published": "2026-01-29",
+    "summary": "In distributed applications, such as energy demand forecasting at the substation level or federated learning, a large number of related tasks must be learned by different models, while the exact task relationships are unknown. We propose the novel Cascaded Transfer Learning (CTL) paradigm in which model parameters cascade hierarchically through tasks organized as a rooted tree, respecting a global training budget. Starting from a source task, the tree specifies the order in which tasks are learned and refined, with the budget allocated along its branches. We design cascade mechanisms based on "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1109/sam.2002.1191077",
+    "title": "Chernoff bounds on pairwise error probabilities of space-time codes",
+    "year": null,
+    "venue": "Sensor Array and Multichannel Signal Processing Workshop Proceedings, 2002"
+   },
+   {
+    "doi": "10.1109/icc.2005.1494915",
+    "title": "On the pairwise error probability bounds of STTC over Nakagami-m fading channels",
+    "year": null,
+    "venue": "IEEE International Conference on Communications, 2005. ICC 2005. 2005"
+   },
+   {
+    "doi": "10.1109/ccwc57344.2023.10099052",
+    "title": "Bounds on Pairwise Error Probability for LDPC coded CF-mMIMO System",
+    "year": 2023,
+    "venue": "2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC)"
+   },
+   {
+    "doi": "10.1109/tit.2003.810652",
+    "title": "Chernoff bounds on pairwise error probabilities of space-time codes",
+    "year": 2003,
+    "venue": "IEEE Transactions on Information Theory"
+   },
+   {
+    "doi": "10.1137/1.9781611974331.ch60",
+    "title": "Error Amplification for Pairwise Spanner Lower Bounds",
+    "year": 2015,
+    "venue": "Proceedings of the Twenty-Seventh Annual ACM-SIAM Symposium on Discrete Algorithms"
+   },
+   {
+    "doi": "10.1109/lcomm.2005.1413610",
+    "title": "New tight bounds on the pairwise error probability for unitary space-time modulations",
+    "year": 2005,
+    "venue": "IEEE Communications Letters"
+   },
+   {
+    "doi": "10.2139/ssrn.368960",
+    "title": "Hedging with Energy: Simple Error Bounds for Mis-Specified Diffusions",
+    "year": 2003,
+    "venue": ""
+   },
+   {
+    "doi": "10.1109/icupc.1997.627182",
+    "title": "Bounds on the pairwise error probability of coded DS/SSMA communication systems in Rayleigh fading channels",
+    "year": null,
+    "venue": "Proceedings of ICUPC 97 - 6th International Conference on Universal Personal Communications"
+   },
+   {
+    "doi": "10.1109/tcomm.2007.902532",
+    "title": "New Bounds of Pairwise Error Probability for Space-Time Codes in Rayleigh Fading Channels",
+    "year": 2007,
+    "venue": "IEEE Transactions on Communications"
+   },
+   {
+    "doi": "10.1109/wcnc.2002.993469",
+    "title": "New bounds of pairwise error probability for space-time codes in Rayleigh fading channels",
+    "year": null,
+    "venue": "2002 IEEE Wireless Communications and Networking Conference Record. WCNC 2002 (Cat. No.02TH8609)"
+   }
+  ]
+ },
+ "structured conformal prediction graph": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2410.06296v2",
+    "title": "Conformal Structured Prediction",
+    "published": "2024-10-08",
+    "summary": "Conformal prediction has recently emerged as a promising strategy for quantifying the uncertainty of a predictive model; these algorithms modify the model to output sets of labels that are guaranteed to contain the true label with high probability. However, existing conformal prediction algorithms have largely targeted classification and regression settings, where the structure of the prediction set has a simple form as a level set of the scoring function. However, for complex structured outputs such as text generation, these prediction sets might include a large number of labels and therefore"
+   },
+   {
+    "id": "http://arxiv.org/abs/2603.02460v5",
+    "title": "Conformal Graph Prediction with Z-Gromov-Wasserstein Distances",
+    "published": "2026-03-02",
+    "summary": "Supervised graph prediction addresses regression problems where the outputs are structured graphs. Although several approaches exist for graph-valued prediction, principled uncertainty quantification remains limited. We propose a conformal prediction framework for graph-valued outputs, providing distribution-free coverage guarantees in structured output spaces. Our method defines nonconformity via the Z-Gromov-Wasserstein distance, instantiated in practice through Fused Gromov-Wasserstein (FGW), enabling permutation invariant comparison between predicted and candidate graphs. To obtain adaptiv"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.08074v1",
+    "title": "GRAPHLCP: Structure-Aware Localized Conformal Prediction on Graphs",
+    "published": "2026-05-08",
+    "summary": "Conformal prediction (CP) provides a distribution-free approach to uncertainty quantification with finite-sample guarantees. However, applying CP to graph neural networks (GNNs) remains challenging as the combinatorial nature of graphs often leads to insufficiently certain predictions and indiscriminative embeddings. Existing methods primarily rely on embedding-space proximity for localization, which can be unreliable for graphs and yield inefficient prediction sets. We propose GRAPHLCP, a proximity-based localized CP framework that explicitly incorporates graph topology and inter-node depende"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.04957v1",
+    "title": "Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series",
+    "published": "2026-05-06",
+    "summary": "Point forecasting for graph-structured multivariate time series is a fundamental problem, but rigorous uncertainty quantification for such predictions is still underexplored. Conformal prediction (CP) offers uncertainty estimation with a solid coverage guarantee under the exchangeability assumption, which requires the joint data distribution to be unchanged under permutation. However, in graph-structured time series, inherent cross-node coupling can violate the exchangeability condition, making direct application of CP unreliable. Inspired by the spectral graph theory, such coupling resides in"
+   },
+   {
+    "id": "http://arxiv.org/abs/2507.02151v1",
+    "title": "Non-exchangeable Conformal Prediction for Temporal Graph Neural Networks",
+    "published": "2025-07-02",
+    "summary": "Conformal prediction for graph neural networks (GNNs) offers a promising framework for quantifying uncertainty, enhancing GNN reliability in high-stakes applications. However, existing methods predominantly focus on static graphs, neglecting the evolving nature of real-world graphs. Temporal dependencies in graph structure, node attributes, and ground truth labels violate the fundamental exchangeability assumption of standard conformal prediction methods, limiting their applicability. To address these challenges, in this paper, we introduce NCPNET, a novel end-to-end conformal prediction frame"
+   },
+   {
+    "id": "http://arxiv.org/abs/2406.18763v2",
+    "title": "Conformalized Link Prediction on Graph Neural Networks",
+    "published": "2024-06-26",
+    "summary": "Graph Neural Networks (GNNs) excel in diverse tasks, yet their applications in high-stakes domains are often hampered by unreliable predictions. Although numerous uncertainty quantification methods have been proposed to address this limitation, they often lack \\textit{rigorous} uncertainty estimates. This work makes the first attempt to introduce a distribution-free and model-agnostic uncertainty quantification approach to construct a predictive interval with a statistical guarantee for GNN-based link prediction. We term it as \\textit{conformalized link prediction.} Our approach builds upon co"
+   },
+   {
+    "id": "http://arxiv.org/abs/2405.14303v2",
+    "title": "Similarity-Navigated Conformal Prediction for Graph Neural Networks",
+    "published": "2024-05-23",
+    "summary": "Graph Neural Networks have achieved remarkable accuracy in semi-supervised node classification tasks. However, these results lack reliable uncertainty estimates. Conformal prediction methods provide a theoretical guarantee for node classification tasks, ensuring that the conformal prediction set contains the ground-truth label with a desired probability (e.g., 95%). In this paper, we empirically show that for each node, aggregating the non-conformity scores of nodes with the same label can improve the efficiency of conformal prediction sets while maintaining valid marginal coverage. This obser"
+   },
+   {
+    "id": "http://arxiv.org/abs/2408.13825v2",
+    "title": "RoCP-GNN: Robust Conformal Prediction for Graph Neural Networks in Node-Classification",
+    "published": "2024-08-25",
+    "summary": "Graph Neural Networks (GNNs) have emerged as powerful tools for predicting outcomes in graph-structured data. However, a notable limitation of GNNs is their inability to provide robust uncertainty estimates, which undermines their reliability in contexts where errors are costly. One way to address this issue is by providing prediction sets that contain the true label with a predefined probability margin. Our approach builds upon conformal prediction (CP), a framework that promises to construct statistically robust prediction sets or intervals. There are two primary challenges: first, given dep"
+   },
+   {
+    "id": "http://arxiv.org/abs/2506.20898v2",
+    "title": "Multi-model Online Conformal Prediction with Graph-Structured Feedback",
+    "published": "2025-06-26",
+    "summary": "Online conformal prediction has demonstrated its capability to construct a prediction set for each incoming data point that covers the true label with a predetermined probability. To cope with potential distribution shift, multi-model online conformal prediction has been introduced to select and leverage different models from a preselected candidate set. Along with the improved flexibility, the choice of the preselected set also brings challenges. A candidate set that includes a large number of models may increase the computational complexity. In addition, the inclusion of irrelevant models wi"
+   },
+   {
+    "id": "http://arxiv.org/abs/2503.13947v2",
+    "title": "Conformal Prediction and MLLM aided Uncertainty Quantification in Scene Graph Generation",
+    "published": "2025-03-18",
+    "summary": "Scene Graph Generation (SGG) aims to represent visual scenes by identifying objects and their pairwise relationships, providing a structured understanding of image content. However, inherent challenges like long-tailed class distributions and prediction variability necessitate uncertainty quantification in SGG for its practical viability. In this paper, we introduce a novel Conformal Prediction (CP) based framework, adaptive to any existing SGG method, for quantifying their predictive uncertainty by constructing well-calibrated prediction sets over their generated scene graphs. These scene gra"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.2139/ssrn.4934720",
+    "title": "Conditional Shift-Robust Conformal Prediction for Graph Neural Network",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.4862107",
+    "title": "Conditional Shift-Robust Conformal Prediction for Graph Neural Network",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.6185160",
+    "title": "Cardinality-Preserving Structured Sparse Graph Transformers for Molecular Property Prediction",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.2139/ssrn.6669645",
+    "title": "Calibrated uncertainty for computational drug repurposing via conformal prediction on the Open Targets knowledge graph",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.1007/978-3-031-64350-7_92",
+    "title": "Conformal Inference for\u00a0Cell Type Prediction with\u00a0Graph-Structured Constraints",
+    "year": 2025,
+    "venue": "Italian Statistical Society Series on Advances in Statistics"
+   },
+   {
+    "doi": "10.1021/acsomega.3c00085.s002",
+    "title": "SS-GNN: A Simple-Structured Graph Neural Network for Affinity Prediction",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acsomega.3c00085.s001",
+    "title": "SS-GNN: A Simple-Structured Graph Neural Network for Affinity Prediction",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.21203/rs.3.rs-7414543/v1",
+    "title": "Graph-structured gravity model enhances transferable pedestrian flow prediction",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.54097/0qx9bf49",
+    "title": "Graph-Based Uncertainty-Aware Financial Forecasting via Cross-Asset Conformal Prediction",
+    "year": 2026,
+    "venue": "Computer Life"
+   },
+   {
+    "doi": "10.1101/2025.11.09.686426",
+    "title": "PyrMol: A Knowledge-Structured Pyramid Graph Framework for Generalizable Molecular Property Prediction",
+    "year": 2025,
+    "venue": ""
+   }
+  ]
+ },
+ "cluster conformal prediction hierarchical exchangeability": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.1214/23-aos2276",
+    "title": "Conformal prediction beyond exchangeability",
+    "year": 2023,
+    "venue": "The Annals of Statistics"
+   },
+   {
+    "doi": "10.1007/978-3-032-15120-9_6",
+    "title": "Randomness, Exchangeability, and\u00a0Conformal Prediction",
+    "year": 2026,
+    "venue": "Lecture Notes in Computer Science"
+   },
+   {
+    "doi": "10.32614/cran.package.hcpclust",
+    "title": "HCPclust: Hierarchical Conformal Prediction for Clustered Data with Missing Responses",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.32614/cran.package.spconform",
+    "title": "spconform: Conformal Prediction for Spatially and Spatio-Temporally Dependent Data",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.2139/ssrn.7132794",
+    "title": "Interpretable Hierarchical Transfer and Conformal Interval Forecasting for Small-Sample Electrified Community Load Prediction",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.32614/cran.package.conformalinference.multi",
+    "title": "conformalInference.multi: Conformal Inference Tools for Regression with Multivariate Response",
+    "year": 2022,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.3102/ip.26.2286254",
+    "title": "Towards Robust Prediction and Classification of Cluster-Specific Effects in Hierarchical Linear Modeling",
+    "year": 2026,
+    "venue": "AERA 2026"
+   },
+   {
+    "doi": "10.1214/26-aoas2199",
+    "title": "Hierarchical probabilistic conformal prediction for distributed energy resources adoption",
+    "year": 2026,
+    "venue": "The Annals of Applied Statistics"
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   }
+  ]
+ },
+ "simultaneous conformal prediction multiple outputs": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2512.15383v1",
+    "title": "Interpretable Multivariate Conformal Prediction with Fast Transductive Standardization",
+    "published": "2025-12-17",
+    "summary": "We propose a conformal prediction method for constructing tight simultaneous prediction intervals for multiple, potentially related, numerical outputs given a single input. This method can be combined with any multi-target regression model and guarantees finite-sample coverage. It is computationally efficient and yields informative prediction intervals even with limited data. The core idea is a novel \\emph{coordinate-wise} standardization procedure that makes residuals across output dimensions directly comparable, estimating suitable scaling parameters using the calibration data themselves. Th"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.12668v1",
+    "title": "Online Conformal Prediction: Enforcing monotonicity via Online Optimization",
+    "published": "2026-05-12",
+    "summary": "Conformal prediction provides a principled framework for uncertainty quantification with finite-sample coverage guarantees. While recent work has extended conformal prediction to online and sequential settings, existing methods typically focus on a single coverage level and do not ensure consistency across multiple confidence levels. In many real-world applications, such as weather forecasting, macroeconomic prediction, and risk management, different users operate under heterogeneous risk tolerances and require calibrated uncertainty estimates across a range of coverage levels. In such setting"
+   },
+   {
+    "id": "http://arxiv.org/abs/2306.10193v2",
+    "title": "Conformal Language Modeling",
+    "published": "2023-06-16",
+    "summary": "We propose a novel approach to conformal prediction for generative language models (LMs). Standard conformal prediction produces prediction sets -- in place of single predictions -- that have rigorous, statistical performance guarantees. LM responses are typically sampled from the model's predicted distribution over the large, combinatorial output space of natural language. Translating this process to conformal prediction, we calibrate a stopping rule for sampling different outputs from the LM that get added to a growing set of candidates until we are confident that the output set is sufficien"
+   },
+   {
+    "id": "http://arxiv.org/abs/2507.02496v2",
+    "title": "Online Conformal Prediction with Efficiency Guarantees",
+    "published": "2025-07-03",
+    "summary": "We study the problem of conformal prediction in a novel online framework that directly optimizes efficiency. In our problem, we are given a target miscoverage rate $\u03b1> 0$, and a time horizon $T$. On each day $t \\le T$ an algorithm must output an interval $I_t \\subseteq [0, 1]$, then a point $y_t \\in [0, 1]$ is revealed. The goal of the algorithm is to achieve coverage, that is, $y_t \\in I_t$ on (close to) a $(1 - \u03b1)$-fraction of days, while maintaining efficiency, that is, minimizing the average volume (length) of the intervals played. This problem is an online analogue to the problem of const"
+   },
+   {
+    "id": "http://arxiv.org/abs/2008.13581v1",
+    "title": "An adaptive random experiment design method for engineering experiment",
+    "published": "2020-08-27",
+    "summary": "This paper proposes an adaptive random experiment design (ARED) algorithm that can be applied to optimize the multiple factors and levels experiments. The algorithm takes real-time model error as the adaptive condition, and outputs a model that conforms to the error quantization standard based on the automatic process. According to the actual experimental scenario, the similar number of test cases were selected between the ARED method and the comparative experimental design method under the bimodal Gaussian function, the bimodal surface function and the peaks function, respectively. simultaneo"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.31224/7905",
+    "title": "Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems.",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.21203/rs.3.rs-10555501/v1",
+    "title": "Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.15180/201405/004",
+    "title": "",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.32614/cran.package.conformalforecast",
+    "title": "conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting",
+    "year": 2025,
+    "venue": "CRAN: Contributed Packages"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00014-6",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00015-8",
+    "title": "Conformal Prediction for Reliable Machine Learning",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1364/ao.27.000932",
+    "title": "Polarization-encoded optical shadow-casting programmable logic array: simultaneous generation of multiple outputs",
+    "year": 1988,
+    "venue": "Applied Optics"
+   },
+   {
+    "doi": "10.3390/s110606125",
+    "title": "Simultaneous Second Harmonic Generation of Multiple Wavelength Laser Outputs for Medical Sensing",
+    "year": 2011,
+    "venue": "Sensors"
+   },
+   {
+    "doi": "10.1016/b978-0-12-398537-8.00001-8",
+    "title": "The Basic Conformal Prediction Framework",
+    "year": 2014,
+    "venue": "Conformal Prediction for Reliable Machine Learning"
+   },
+   {
+    "doi": "10.1101/2024.03.01.24303566",
+    "title": "Conformal prediction enables disease course prediction and allows individualized diagnostic uncertainty in multiple sclerosis",
+    "year": 2024,
+    "venue": ""
+   }
+  ]
+ },
+ "relative energy prediction uncertainty machine learning": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2503.04956v2",
+    "title": "Foreclassing: A new machine learning perspective on human decision making with temporal data",
+    "published": "2025-03-06",
+    "summary": "Time series forecasts are widely used to inform decisions. Human decision-makers interpret these forecasts, incorporate prior experience and uncertainty about future outcomes, and then make a decision. In this paper, we propose a new machine learning problem, which we call Foreclassing, which addresses settings in which the aim is to automate human involvement in such decision-making processes. Our aim is to develop a unified end-to-end model that takes a time series as input, produces a forecast, accounts for its predictive uncertainty, and makes a downstream classification decision, enabling"
+   },
+   {
+    "id": "http://arxiv.org/abs/2208.08337v2",
+    "title": "Robust and scalable uncertainty estimation with conformal prediction for machine-learned interatomic potentials",
+    "published": "2022-08-17",
+    "summary": "Uncertainty quantification (UQ) is important to machine learning (ML) force fields to assess the level of confidence during prediction, as ML models are not inherently physical and can therefore yield catastrophically incorrect predictions. Established a-posteriori UQ methods, including ensemble methods, the dropout method, the delta method, and various heuristic distance metrics, have limitations such as being computationally challenging for large models due to model re-training. In addition, the uncertainty estimates are often not rigorously calibrated. In this work, we propose combining the"
+   },
+   {
+    "id": "http://arxiv.org/abs/2307.00469v1",
+    "title": "Data-Driven Probabilistic Energy Consumption Estimation for Battery Electric Vehicles with Model Uncertainty",
+    "published": "2023-07-02",
+    "summary": "This paper presents a novel probabilistic data-driven approach to trip-level energy consumption estimation of battery electric vehicles (BEVs). As there are very few electric vehicle (EV) charging stations, EV trip energy consumption estimation can make EV routing and charging planning easier for drivers. In this research article, we propose a new driver behaviour-centric EV energy consumption estimation model using probabilistic neural networks with model uncertainty. By incorporating model uncertainty into neural networks, we have created an ensemble of neural networks using Monte Carlo appr"
+   },
+   {
+    "id": "http://arxiv.org/abs/2110.06381v3",
+    "title": "Meta Learning Low Rank Covariance Factors for Energy-Based Deterministic Uncertainty",
+    "published": "2021-10-12",
+    "summary": "Numerous recent works utilize bi-Lipschitz regularization of neural network layers to preserve relative distances between data instances in the feature spaces of each layer. This distance sensitivity with respect to the data aids in tasks such as uncertainty calibration and out-of-distribution (OOD) detection. In previous works, features extracted with a distance sensitive model are used to construct feature covariance matrices which are used in deterministic uncertainty estimation or OOD detection. However, in cases where there is a distribution over tasks, these methods result in covariances"
+   },
+   {
+    "id": "http://arxiv.org/abs/2604.01308v1",
+    "title": "An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis",
+    "published": "2026-04-01",
+    "summary": "Designing reliable integrated energy systems for industrial processes requires optimization and verification models across multiple fidelities, from architecture-level sizing to high-fidelity dynamic operation. However, model mismatch across fidelities obscures the sources of performance loss and complicates the quantification of architecture-to-operation performance gaps. We propose an online, machine-learning-accelerated multi-resolution optimization framework that estimates an architecture-specific upper bound on achievable performance while minimizing expensive high-fidelity model evaluati"
+   },
+   {
+    "id": "http://arxiv.org/abs/2509.19417v3",
+    "title": "Analyzing Uncertainty Quantification in Statistical and Deep Learning Models for Probabilistic Electricity Price Forecasting",
+    "published": "2025-09-23",
+    "summary": "Precise probabilistic forecasts are fundamental for energy risk management, and there is a wide range of both statistical and machine learning models for this purpose. Inherent to these probabilistic models is some form of uncertainty quantification. However, most models do not capture the full extent of uncertainty, which arises not only from the data itself but also from model and distributional choices. In this study, we examine uncertainty quantification in state-of-the-art statistical and deep learning probabilistic forecasting models for electricity price forecasting in the German market"
+   },
+   {
+    "id": "http://arxiv.org/abs/2504.17966v1",
+    "title": "Plug-and-Play Physics-informed Learning using Uncertainty Quantified Port-Hamiltonian Models",
+    "published": "2025-04-24",
+    "summary": "The ability to predict trajectories of surrounding agents and obstacles is a crucial component in many robotic applications. Data-driven approaches are commonly adopted for state prediction in scenarios where the underlying dynamics are unknown. However, the performance, reliability, and uncertainty of data-driven predictors become compromised when encountering out-of-distribution observations relative to the training data. In this paper, we introduce a Plug-and-Play Physics-Informed Machine Learning (PnP-PIML) framework to address this challenge. Our method employs conformal prediction to ide"
+   },
+   {
+    "id": "http://arxiv.org/abs/2604.24607v1",
+    "title": "Errors that matter: Uncertainty-aware universal machine-learning potentials calibrated on experiments",
+    "published": "2026-04-27",
+    "summary": "Machine-learning models of atomic-scale interactions achieve the accuracy of the quantum mechanical calculations on which they are trained, but at a dramatically lower computational cost. Their predictions can be made trustworthy by uncertainty quantification techniques that estimate the residual error relative to their reference. These errors, however, do not include uncertainty contributions from the approximations inherent in the electronic structure calculations, which are often the main source of discrepancy with empirical observations. We construct an ensemble of ML potentials trained on"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.29172v1",
+    "title": "Probabilistic bias adjustment of seasonal forecasts using generative machine learning: A case study of Arctic sea ice predictions",
+    "published": "2026-05-27",
+    "summary": "Seasonal climate predictions support planning and risk management by offering early information of the most likely-to-occur climate conditions in the coming months, and associated uncertainties. Ensemble forecasts enable this by simulating many plausible outcomes, allowing predictions to be expressed as usable probabilities. Large ensembles and high-resolution forecasts strengthen this guidance by better sampling uncertainty and capturing finer-scale processes but come with significant computational cost. Moreover, forecast ensembles drift and exhibit systematic biases and spatio-temporal erro"
+   },
+   {
+    "id": "http://arxiv.org/abs/2607.09456v1",
+    "title": "Active rejection enables reliable generalization of universal machine-learning interatomic potentials",
+    "published": "2026-07-10",
+    "summary": "Universal machine learning interatomic potentials (uMLIPs) bridge quantum-mechanical accuracy and large-scale molecular dynamics, but the cost of high-accuracy calculations such as r$^2$SCAN limits training to datasets that remain small relative to the open materials space. Strong average benchmark performance also does not guarantee reliable energy--force predictions for every structure. We propose Adaptive Multi-Teacher Routing (ATR), which reformulates high-fidelity data construction as a structure-wise decision problem under uncertainty. Using a small set of real r$^2$SCAN labels, ATR cali"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.5220/0013528700004619",
+    "title": "Gold Price Relative Return Prediction with Machine Learning Models",
+    "year": 2024,
+    "venue": "Proceedings of the 2nd International Conference on Data Analysis and Machine Learning"
+   },
+   {
+    "doi": "10.2139/ssrn.6331303",
+    "title": "Machine Learning and Uncertainty Quantification of Energy-Based Fatigue Crack Growth Life Prediction Model for PRMMCs",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.1117/12.2600838.6271648997001",
+    "title": "",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1117/12.2600838.6274947727001",
+    "title": "",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1201/9781003759904-4",
+    "title": "Machine Learning in Prediction of Parameter Uncertainty: MLUE Method",
+    "year": 2026,
+    "venue": "Uncertainty Analysis in Rainfall-Runoff Modelling - Application of Machine Learning Techniques"
+   },
+   {
+    "doi": "10.1201/9781003759904-6",
+    "title": "Machine Learning in Prediction of Residual Uncertainty: UNEEC Method",
+    "year": 2026,
+    "venue": "Uncertainty Analysis in Rainfall-Runoff Modelling - Application of Machine Learning Techniques"
+   },
+   {
+    "doi": "10.31223/x5js6k",
+    "title": "Uncertainty analysis in machine learning for lithofacies classification and porosity prediction",
+    "year": 2021,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acsomega.1c03752.s001",
+    "title": "Uncertainty Prediction for Machine Learning Models of Material Properties",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.46855/energy-proceedings-1981",
+    "title": "Relative Humidity Estimation: Machine Learning Approach\u2013Random Forest-Based Prediction Model",
+    "year": 2020,
+    "venue": ""
+   },
+   {
+    "doi": "10.2172/1888406",
+    "title": "Optimizing Machine Learning Decisions with Prediction Uncertainty.",
+    "year": 2021,
+    "venue": "Proposed for presentation at the Machine Learning Deep Learning (MLDL) in ,"
+   }
+  ]
+ },
+ "error correlation density functional theory relative energies": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/cond-mat/0506225v1",
+    "title": "Bayesian Error Estimation in Density Functional Theory",
+    "published": "2005-06-09",
+    "summary": "We present a practical scheme for performing error estimates for Density Functional Theory calculations. The approach which is based on ideas from Bayesian statistics involves creating an ensemble of exchange-correlation functionals by comparing with an experimental database of binding energies for molecules and solids. Fluctuations within the ensemble can then be used to estimate errors relative to experiment on calculated quantities like binding energies, bond lengths, and vibrational frequencies. It is demonstrated that the error bars on energy differences may vary by orders of magnitude fo"
+   },
+   {
+    "id": "http://arxiv.org/abs/1610.03308v2",
+    "title": "Exact ensemble density functional theory for excited states in a model system: investigating the weight dependence of the correlation energy",
+    "published": "2016-10-11",
+    "summary": "Ensemble density functional theory (eDFT) is an exact time-independent alternative to time-dependent DFT (TD-DFT) for the calculation of excitation energies. Despite its formal simplicity and advantages in contrast to TD-DFT (multiple excitations, for example, can be easily taken into account in an ensemble), eDFT is not standard which is essentially due to the lack of reliable approximate exchange-correlation (xc) functionals for ensembles. Following Smith et al. [Phys. Rev. B 93, 245131 (2016)], we propose in this work to construct an exact eDFT for the nontrivial asymmetric Hubbard dimer, t"
+   },
+   {
+    "id": "http://arxiv.org/abs/0904.3859v2",
+    "title": "Efficacy of surface error corrections to density functional theory calculations of vacancy formation energy in transition metals",
+    "published": "2009-04-24",
+    "summary": "We calculate properties like equilibrium lattice parameter, bulk modulus and monovacancy formation energy for nickel (Ni), iron (Fe) and chromium (Cr) using Kohn-Sham density functional theory (DFT). We compare relative performance of local density approximation (LDA) and generalized gradient approximation (GGA) for predicting such physical properties for these metals. We also make a relative study between two different flavors of GGA exchange correlation functional, namely, PW91 and PBE. These calculations show that there is a discrepancy between DFT calculations and experimental data. In ord"
+   },
+   {
+    "id": "http://arxiv.org/abs/1811.11473v1",
+    "title": "The propagation of statistical errors in covariant density functional theory: ground state observables and single-particle properties",
+    "published": "2018-11-28",
+    "summary": "Statistical errors in ground state observables and single-particle properties of spherical even-even nuclei and their propagation to the limits of nuclear landscape have been investigated in covariant density functional theory (CDFT) for the first time. In this study we consider only covariant energy density functionals with non-linear density dependency. Statistical errors for binding energies and neutron skins significantly increase on approaching two-neutron drip line. On the contrary, such a trend does not exist for statistical errors in charge radii and two-neutron separation energies. Th"
+   },
+   {
+    "id": "http://arxiv.org/abs/1211.6292v1",
+    "title": "Energy density functional for nuclei and neutron stars",
+    "published": "2012-11-27",
+    "summary": "We aim to develop a nuclear energy density functional that can be simultaneously applied to finite nuclei and neutron stars. We use the self-consistent nuclear density functional theory (DFT) with Skyrme energy density functionals and covariance analysis to assess correlations between observables for finite nuclei and neutron stars. In a first step two energy functionals -- a high density energy functional giving reasonable neutron properties, and a low density functional fitted to nuclear properties -- are matched. In a second step, we optimize a new functional using exactly the same protocol"
+   },
+   {
+    "id": "http://arxiv.org/abs/2504.14961v1",
+    "title": "Mitigating error cancellation in density functional approximations via machine learning correction",
+    "published": "2025-04-21",
+    "summary": "The integration of machine learning (ML) with density functional theory has emerged as a promising strategy to enhance the accuracy of density functional methods. While practical implementations of density functional approximations (DFAs) often exploit error cancellation between chemical species to achieve high accuracy in thermochemical and kinetic energy predictions, this approach is inherently system-dependent, which severely limits the transferability of DFAs. To address this challenge, we develop a novel ML-based correction to the widely used B3LYP functional, directly targeting its devia"
+   },
+   {
+    "id": "http://arxiv.org/abs/2203.06863v1",
+    "title": "Improving results by improving densities: Density-corrected density functional theory",
+    "published": "2022-03-14",
+    "summary": "DFT calculations have become widespread in both chemistry and materials, because they usually provide useful accuracy at much lower computational cost than wavefunction-based methods. All practical DFT calculations require an approximation to the unknown exchange-correlation energy, which is then used self-consistently in the Kohn-Sham scheme to produce an approximate energy from an approximate density. Density-corrected DFT is simply the study of the relative contributions to the total energy error. In the vast majority of DFT calculations, the error due to the approximate density is negligib"
+   },
+   {
+    "id": "http://arxiv.org/abs/2311.01604v4",
+    "title": "Orbital-optimized versus time-dependent density functional calculations of intramolecular charge transfer excited states",
+    "published": "2023-11-02",
+    "summary": "The performance of time-independent, orbital optimized calculations of excited states is assessed with respect to charge transfer excitations in organic molecules in comparison to the linear-response time-dependent density functional theory (TD-DFT) approach. A direct optimization method to converge on saddle points of the electronic energy surface is used to carry out calculations with the local density approximation (LDA) and the generalized gradient approximation (GGA) functionals PBE and BLYP for a set of 27 excitations in 15 molecules. The time-independent approach is fully variational an"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.10331v1",
+    "title": "Constraint-aware functional cloning for stable and transferable machine-learned density functional theory",
+    "published": "2026-05-11",
+    "summary": "We study a simple but useful test for neural exchange-correlation (XC) functionals: can a neural model reproduce an established XC functional when it is used self-consistently? We call this test functional cloning. The model is trained at the GGA level to reproduce a known semilocal functional, using either a constrained or an unconstrained architecture. The motivation is that an XC functional is not used on a fixed input. In a Kohn-Sham self-consistent-field calculation it contributes to the potential, and the resulting density is part of the outcome of the same calculation. A good pointwise "
+   },
+   {
+    "id": "http://arxiv.org/abs/1509.08033v2",
+    "title": "Combining linear interpolation with extrapolation methods in range-separated ensemble density-functional theory",
+    "published": "2015-09-26",
+    "summary": "The combination of a recently proposed linear interpolation method (LIM) [Senjean et al., Phys. Rev. A 92, 012518 (2015)], which enables the calculation of weight-independent excitation energies in range-separated ensemble density-functional approximations, with the extrapolation scheme of Savin [J. Chem. Phys. 140, 18A509 (2014)] is presented in this work. It is shown that LIM excitation energies vary quadratically with the inverse of the range-separation parameter mu when the latter is large. As a result, the extrapolation scheme, which is usually applied to long-range interacting energies, "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.jctc.0c00585.s001",
+    "title": "Unmasking Static Correlation Error in Hybrid KohnSham Density Functional Theory",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1002/3527600043.ch9",
+    "title": "Relative Energies and Thermochemistry",
+    "year": 2001,
+    "venue": "A Chemist's Guide to Density Functional Theory"
+   },
+   {
+    "doi": "10.1021/acsomega.2c08156.s002",
+    "title": "Understanding the StructureActivity Relationship through Density Functional Theory: A Simple Method Predicts Relative Binding Free Energies of Metalloenzyme Fragment-like Inhibitors",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acsomega.2c08156.s001",
+    "title": "Understanding the StructureActivity Relationship through Density Functional Theory: A Simple Method Predicts Relative Binding Free Energies of Metalloenzyme Fragment-like Inhibitors",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1103/physrevb.33.3869",
+    "title": "Exchange and correlation energies in density-functional theory: Bounds from available data",
+    "year": 1986,
+    "venue": "Physical Review B"
+   },
+   {
+    "doi": "10.1007/s00214-019-2539-6",
+    "title": "Scaling exchange and correlation in the on-top density functional of multiconfiguration pair-density functional theory: effect on electronic excitation energies and bond energies",
+    "year": 2020,
+    "venue": "Theoretical Chemistry Accounts"
+   },
+   {
+    "doi": "10.70675/902af85aze548z4a71z96cdz5111927d3c83",
+    "title": "Range-separated density-functional theory for molecular excitation energies",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.5772/intechopen.99613",
+    "title": "Density Functional Theory Study of the Solvent Effects on Electronic Transition Energies of Porphyrins",
+    "year": 2022,
+    "venue": "Density Functional Theory - Recent Advances, New Perspectives and Applications"
+   },
+   {
+    "doi": "10.1007/978-1-4757-0818-9_8",
+    "title": "Density-Functional Theory and Excitation Energies",
+    "year": 1985,
+    "venue": "Density Functional Methods In Physics"
+   },
+   {
+    "doi": "10.1021/ol062318n.s001",
+    "title": "A Density Functional That Accounts for Medium-Range Correlation Energies in Organic Chemistry",
+    "year": null,
+    "venue": ""
+   }
+  ]
+ },
+ "systematic error cancellation isodesmic": {
+  "arxiv": [],
+  "crossref": [
+   {
+    "doi": "10.1201/9781482267570-7",
+    "title": "REFERENCE AND ERROR SENSING",
+    "year": 1999,
+    "venue": "Understanding Active Noise Cancellation"
+   },
+   {
+    "doi": "10.1117/12.2311503",
+    "title": "Systematic error cancellation for the PIXIE four-port interferometric polarimeter",
+    "year": 2018,
+    "venue": "Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy IX"
+   },
+   {
+    "doi": "10.1117/1.jatis.5.2.024008",
+    "title": "Systematic error cancellation for a four-port interferometric polarimeter",
+    "year": 2019,
+    "venue": "Journal of Astronomical Telescopes, Instruments, and Systems"
+   },
+   {
+    "doi": "10.22331/q-2025-08-29-1840",
+    "title": "Reduced Sampling Overhead for Probabilistic Error Cancellation by Pauli Error Propagation",
+    "year": 2025,
+    "venue": "Quantum"
+   },
+   {
+    "doi": "10.4135/9781036215194",
+    "title": "Additive Systematic Error",
+    "year": 2020,
+    "venue": ""
+   },
+   {
+    "doi": "10.4135/9781036215156",
+    "title": "Introduction to Systematic Error",
+    "year": 2020,
+    "venue": ""
+   },
+   {
+    "doi": "10.1109/icc.2003.1204034",
+    "title": "Capacity optimization by using cancellation-error-ascending decoding order in multimedia CDMA networks with imperfect successive interference cancellation",
+    "year": null,
+    "venue": "IEEE International Conference on Communications, 2003. ICC '03."
+   },
+   {
+    "doi": "10.4135/9781036215217",
+    "title": "Patterns of Responses and Systematic and Random Error",
+    "year": 2020,
+    "venue": ""
+   },
+   {
+    "doi": "10.4135/9781036215248",
+    "title": "Correlational Systematic Error",
+    "year": 2020,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acs.jpca.7b12202.s001",
+    "title": "Accurate Thermochemistry for Organic Cations via Error Cancellation using Connectivity-Based Hierarchy",
+    "year": null,
+    "venue": ""
+   }
+  ]
+ },
+ "uncertainty bounds reaction energy differences": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2507.13063v1",
+    "title": "Systematic study of the propagation of uncertainties to transfer observables",
+    "published": "2025-07-17",
+    "summary": "A systematic study of parametric uncertainties in transfer reactions is performed using the recently developed uncertainty quantified global optical potential (KDUQ). We consider reactions on the doubly-magic spherical nucleus $^{48}$Ca and explore the dependence of the predicted $(d,p)$ angular distribution uncertainties at different beam energies and for different properties of the final single-particle state populated by the reaction. Our results show that correlations between the uncertainties associated with the bound state potential and with the optical potentials may be important for co"
+   },
+   {
+    "id": "http://arxiv.org/abs/1911.04673v4",
+    "title": "Kinetic Proofreading and the Limits of Thermodynamic Uncertainty",
+    "published": "2019-11-12",
+    "summary": "To mitigate errors induced by the cell's heterogeneous noisy environment, its main information channels and production networks utilize the kinetic proofreading (KPR) mechanism. Here, we examine two extensively-studied KPR circuits, DNA replication by the T7 DNA polymerase and translation by the E. coli ribosome. Using experimental data, we analyze the performance of these two vital systems in light of the fundamental bounds set by the recently-discovered thermodynamic uncertainty relation (TUR), which places an inherent trade-off between the precision of a desirable output and the amount of e"
+   },
+   {
+    "id": "http://arxiv.org/abs/hep-ph/0512319v1",
+    "title": "Extending the Regge description of hadronic forward scattering from the multi-TeV down to the GeV region",
+    "published": "2005-12-23",
+    "summary": "We provide a simple Regge parametrization of forward hadronic scattering from the multi-TeV range down to approximately 1 GeV above the threshold of each reaction. We show how, at these relatively low energies, mass effects are relevant and should be properly taken into account, and that the data favor a logarithmic growth of the Pomeron contribution that is based on an improved unitarity bound at intermediate energies as well as a separate factorization of the singularities. Data on both the imaginary and real parts of amplitudes are remarkably well described with this parametrization. Here w"
+   },
+   {
+    "id": "http://arxiv.org/abs/2208.10568v1",
+    "title": "Quantifying uncertainties due to irreducible three-body forces in deuteron-nucleus reactions",
+    "published": "2022-08-22",
+    "summary": "\\noindent{\\bf Background:} Deuteron-induced nuclear reactions are an essential tool for probing the structure of nuclei as well as astrophysical information such as $(n,\u03b3)$ cross sections. The deuteron-nucleus system is typically described within a Faddeev three-body model consisting of a neutron ($n$), a proton ($p$), and the target nucleus ($A$) interacting through pairwise phenomenological potentials. While Faddeev techniques enable the exact description of the three-body dynamics, their predictive power is limited in part by the omission of irreducible neutron-proton-nucleus three-body for"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.19927v1",
+    "title": "A new analysis of the \"hep\" S-factor and the \"hen\" cross section",
+    "published": "2026-05-19",
+    "summary": "We present a new accurate analysis of the $^3$He$(p,e^+\u03bd_e)$${}^4$He (''hep'') reaction at astrophysical energies. The S-factor is computed using a state-of-the-art method to calculate the four-nucleon scattering and bound-state wave functions (the hyperspherical harmonic expansion), and by using nuclear interactions and accompanying electroweak nuclear currents obtained within the chiral effective field theory framework. Our analysis includes a detailed examination of the theoretical uncertainties coming from two different sources: the truncation of the interaction and current chiral expansio"
+   },
+   {
+    "id": "http://arxiv.org/abs/2305.15849v1",
+    "title": "The electromagnetic fine-structure constant in primordial nucleosynthesis revisited",
+    "published": "2023-05-25",
+    "summary": "We study the dependence of the primordial nuclear abundances as a function of the electromagnetic fine-structure constant $\u03b1$, keeping all other fundamental constants fixed. We update the leading nuclear reaction rates, in particular the electromagnetic contribution to the neutron-proton mass difference pertinent to $\u03b2$-decays, and go beyond certain approximations made in the literature. In particular, we include the temperature-dependence of the leading nuclear reactions rates and assess the systematic uncertainties by using four different publicly available codes for Big Bang nucleosynthesis"
+   },
+   {
+    "id": "http://arxiv.org/abs/2006.07256v2",
+    "title": "Improved method for the experimental determination of in-medium effects from heavy-ion collisions",
+    "published": "2020-06-12",
+    "summary": "The equation of state with light clusters for nuclear and stellar matter is determined using chemical equilibrium constants evaluated from the analysis of the recently published (Xe$+$Sn) heavy ion data, corresponding to three reactions with different isotopic contents of the emission source. The measured multiplicities are used to extract the thermodynamic properties, and an in-medium correction to the ideal gas internal partition function of the clusters is included in the analysis. This in-medium correction and its respective uncertainty are calculated via a Bayesian analysis, with the uniq"
+   },
+   {
+    "id": "http://arxiv.org/abs/2112.12838v3",
+    "title": "Performing Bayesian analyses with AZURE2 using BRICK: an application to the ${}^7$Be system",
+    "published": "2021-12-23",
+    "summary": "Phenomenological $R$-matrix has been a standard framework for the evaluation of resolved resonance cross section data in nuclear physics for many years. It is a powerful method for comparing different types of experimental nuclear data and combining the results of many different experimental measurements in order to gain a better estimation of the true underlying cross sections. Yet a practical challenge has always been the estimation of the uncertainty on both the cross sections at the energies of interest and the fit parameters, which can take the form of standard level parameters. Frequenti"
+   },
+   {
+    "id": "http://arxiv.org/abs/2608.26865v1",
+    "title": "Coupled-channel scattering from artificial confinement",
+    "published": "2026-08-27",
+    "summary": "Artificial confinement encodes continuum scattering information in discrete, bound-state-like spectra, allowing reaction observables to be extracted with finite-basis or finite-domain methods. We apply this strategy to a two-channel cluster model of $^4$He with open $^3$H+p and $^3$He+n channels. We extract coupled-channel observables from spectra generated by a harmonic-oscillator (HO) trap, a spherical hard wall, and, within a single-partial-wave truncation, a periodic cubic box. The three geometries are formulated in a unified quantization-condition framework and benchmarked against a conti"
+   },
+   {
+    "id": "http://arxiv.org/abs/1508.06935v1",
+    "title": "How well do we understand Beryllium-7 + proton -> Boron-8 + photon? An Effective Field Theory perspective",
+    "published": "2015-08-27",
+    "summary": "We have studied the 7Be(p,photon)8B reaction in the Halo effective field theory (EFT) framework. The leading order (LO) results were published in Phys.Rev.C89,051602(2014) after the isospin mirror process, 7Li(n,photon)8Li, was addressed in Phys.Rev.C89,024613(2014). In both calculations, one key step was using the final shallow bound state asymptotic normalization coefficients (ANCs) computed by ab initio methods to fix the EFT couplings. Recently we have developed the next-to-LO (NLO) formalism (to appear soon), which could reproduce other model results by no worse than 1% when the 7Be-p ene"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1017/9781009367189.006",
+    "title": "Dual Bounds",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1017/9781009367189.009",
+    "title": "Improved Standard Bounds",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1016/0306-4549(91)90091-b",
+    "title": "Algorithm for evaluation of bounds for covariance-based uncertainty analysis",
+    "year": 1991,
+    "venue": "Annals of Nuclear Energy"
+   },
+   {
+    "doi": "10.1007/978-981-19-9673-3",
+    "title": "Reaction Kinetics Based on Time-Energy Uncertainty Principle",
+    "year": 2023,
+    "venue": ""
+   },
+   {
+    "doi": "10.1007/978-981-19-9673-3_6",
+    "title": "Characteristics of Our Reaction Kinetics",
+    "year": 2023,
+    "venue": "Reaction Kinetics Based on Time-Energy Uncertainty Principle"
+   },
+   {
+    "doi": "10.1017/9781009367189.020",
+    "title": "Moment Bounds in Neighborhood Models",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1017/9781009367189.016",
+    "title": "Risk Bounds under Moment Information",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1017/9781009367189.010",
+    "title": "VaR Bounds with Variance Constraints",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1017/9781009367189.004",
+    "title": "Risk Bounds with Known Marginal Distributions",
+    "year": 2023,
+    "venue": "Model Risk Management"
+   },
+   {
+    "doi": "10.1137/15m1025645",
+    "title": "Path-Space Information Bounds for Uncertainty Quantification and Sensitivity Analysis of Stochastic Dynamics",
+    "year": 2016,
+    "venue": "SIAM/ASA Journal on Uncertainty Quantification"
+   }
+  ]
+ },
+ "selective conformal inference selection conditional coverage": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2301.00584v5",
+    "title": "Selective conformal inference with false coverage-statement rate control",
+    "published": "2023-01-02",
+    "summary": "Conformal inference is a popular tool for constructing prediction intervals (PI). We consider here the scenario of post-selection/selective conformal inference, that is PIs are reported only for individuals selected from an unlabeled test data. To account for multiplicity, we develop a general split conformal framework to construct selective PIs with the false coverage-statement rate (FCR) control. We first investigate the Benjamini and Yekutieli (2005)'s FCR-adjusted method in the present setting, and show that it is able to achieve FCR control but yields uniformly inflated PIs. We then propo"
+   },
+   {
+    "id": "http://arxiv.org/abs/2502.20579v1",
+    "title": "Characterizing the Training-Conditional Coverage of Full Conformal Inference in High Dimensions",
+    "published": "2025-02-27",
+    "summary": "We study the coverage properties of full conformal regression in the proportional asymptotic regime where the ratio of the dimension and the sample size converges to a constant. In this setting, existing theory tells us only that full conformal inference is unbiased, in the sense that its average coverage lies at the desired level when marginalized over both the new test point and the training data. Considerably less is known about the behaviour of these methods conditional on the training set. As a result, the exact benefits of full conformal inference over much simpler alternative methods is"
+   },
+   {
+    "id": "http://arxiv.org/abs/2405.15106v2",
+    "title": "Conformal Classification with Equalized Coverage for Adaptively Selected Groups",
+    "published": "2024-05-23",
+    "summary": "This paper introduces a conformal inference method to evaluate uncertainty in classification by generating prediction sets with valid coverage conditional on adaptively chosen features. These features are carefully selected to reflect potential model limitations or biases. This can be useful to find a practical compromise between efficiency -- by providing informative predictions -- and algorithmic fairness -- by ensuring equalized coverage for the most sensitive groups. We demonstrate the validity and effectiveness of this method on simulated and real data sets."
+   },
+   {
+    "id": "http://arxiv.org/abs/2503.16809v1",
+    "title": "Online Selective Conformal Prediction: Errors and Solutions",
+    "published": "2025-03-21",
+    "summary": "In online selective conformal inference, data arrives sequentially, and prediction intervals are constructed only when an online selection rule is met. Since online selections may break the exchangeability between the selected test datum and the rest of the data, one must correct for this by suitably selecting the calibration data. In this paper, we evaluate existing calibration selection strategies and pinpoint some fundamental errors in the associated claims that guarantee selection-conditional coverage and control of the false coverage rate (FCR). To address these shortcomings, we propose n"
+   },
+   {
+    "id": "http://arxiv.org/abs/2602.10018v1",
+    "title": "Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach",
+    "published": "2026-02-10",
+    "summary": "Selective conformal prediction aims to construct prediction sets with valid coverage for a test unit conditional on it being selected by a data-driven mechanism. While existing methods in the offline setting handle any selection mechanism that is permutation invariant to the labeled data, their extension to the online setting -- where data arrives sequentially and later decisions depend on earlier ones -- is challenged by the fact that the selection mechanism is naturally asymmetric. As such, existing methods only address a limited collection of selection mechanisms. In this paper, we propose "
+   },
+   {
+    "id": "http://arxiv.org/abs/2508.10336v3",
+    "title": "Online selective conformal inference: adaptive scores, convergence rates and optimality",
+    "published": "2025-08-14",
+    "summary": "In a supervised online setting, quantifying uncertainty has been proposed in the seminal work of Gibbs and Cand\u00e8s (2021). For any given point-prediction algorithm, their method (ACI) produces a conformal prediction set with an average miscoverage getting close to a prespecified level $\u03b1$ for a long time horizon. We introduce an extended version of this algorithm, called OnlineSCI, allowing the user to additionally select times where such an inference should be made. OnlineSCI encompasses several prominent online selective tasks, such as building prediction intervals for extreme outcomes, class"
+   },
+   {
+    "id": "http://arxiv.org/abs/2403.07728v5",
+    "title": "CAP: A General Algorithm for Online Selective Conformal Prediction with FCR Control",
+    "published": "2024-03-12",
+    "summary": "We study the problem of post-selection predictive inference in an online fashion. To avoid devoting resources to unimportant units, a preliminary selection of the current individual before reporting its prediction interval is common and meaningful in online predictive tasks. Since the online selection causes a temporal multiplicity in the selected prediction intervals, it is important to control the real-time false coverage-statement rate (FCR) which measures the overall miscoverage level. We develop a general framework named CAP (Calibration after Adaptive Pick) that performs an adaptive pick"
+   },
+   {
+    "id": "http://arxiv.org/abs/2609.28522v1",
+    "title": "Sequential Confidence Sets for Coverage-Constrained Conformal Model Selection",
+    "published": "2026-09-22",
+    "summary": "Modern conformal forecasting systems often maintain several adaptive pipelines that differ in base forecasters, conformity scores, calibration windows, and update rules. Comparing them is difficult because coverage is a hard constraint, whereas efficiency should be optimized only among feasible pipelines. We formulate this problem as sequential inference for a stochastic constrained argmin. At each time, the target is the set of minimum-cost pipelines satisfying multiple prefix-average conditional miscoverage constraints. We introduce Coverage-Constrained Sequential Model Confidence Sets (CC-S"
+   },
+   {
+    "id": "http://arxiv.org/abs/2510.17543v3",
+    "title": "Reliable Inference in Edge-Cloud Model Cascades via Conformal Alignment",
+    "published": "2025-10-20",
+    "summary": "Edge intelligence enables low-latency inference via compact on-device models, but assuring reliability remains challenging. We study edge-cloud cascades that must preserve conditional coverage: whenever the edge returns a prediction set, it should contain the true label with a user-specified probability, as if produced by the cloud model. We formalize conditional coverage with respect to the cloud predictive distribution, and introduce a conformal alignment-based (CAb) cascading mechanism that certifies this property with user control over the risk level. Our method casts escalation from edge "
+   },
+   {
+    "id": "http://arxiv.org/abs/1905.01059v1",
+    "title": "Online Control of the False Coverage Rate and False Sign Rate",
+    "published": "2019-05-03",
+    "summary": "The false coverage rate (FCR) is the expected ratio of number of constructed confidence intervals (CIs) that fail to cover their respective parameters to the total number of constructed CIs. Procedures for FCR control exist in the offline setting, but none so far have been designed with the online setting in mind. In the online setting, there is an infinite sequence of fixed unknown parameters $\u03b8_t$ ordered by time. At each step, we see independent data that is informative about $\u03b8_t$, and must immediately make a decision whether to report a CI for $\u03b8_t$ or not. If $\u03b8_t$ is selected for covera"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.52202/085713-2903",
+    "title": "Sample-Conditional Coverage in Split-Conformal Prediction",
+    "year": 2025,
+    "venue": "Advances in Neural Information Processing Systems 38"
+   },
+   {
+    "doi": "10.1093/jrsssb/qkaf016",
+    "title": "Confidence on the focal: conformal prediction with selection-conditional coverage",
+    "year": 2025,
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+   },
+   {
+    "doi": "10.2139/ssrn.6868419",
+    "title": "Conformal Prediction Sets for Tabular Regression Under Covariate Shift: Finite-Sample Marginal and Conditional Coverage Guarantees for Gradient-Boosted Models",
+    "year": 2026,
+    "venue": ""
+   },
+   {
+    "doi": "10.32469/10355/110119",
+    "title": "Advanced statistical methods for failure time data : variable selection, subgroup analysis, and conformal inference",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1214/08-aos660",
+    "title": "Conditional predictive inference post model selection",
+    "year": 2009,
+    "venue": "The Annals of Statistics"
+   },
+   {
+    "doi": "10.2139/ssrn.5585770",
+    "title": "Inference on Semiparametric Single-index Conditional Factor Models with Instrument Selection",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.1214/23-ejs2145",
+    "title": "Training-conditional coverage for distribution-free predictive inference",
+    "year": 2023,
+    "venue": "Electronic Journal of Statistics"
+   },
+   {
+    "doi": "10.1093/biomet/asae010",
+    "title": "Selective conformal inference with false coverage-statement rate control",
+    "year": 2024,
+    "venue": "Biometrika"
+   },
+   {
+    "doi": "10.1609/aaai.v39i20.35397",
+    "title": "Conformal Inference of Individual Treatment Effects Using Conditional Density Estimates",
+    "year": 2025,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+   },
+   {
+    "doi": "10.1093/imaiai/iaaf013",
+    "title": "Conditional validity of heteroskedastic conformal regression",
+    "year": 2025,
+    "venue": "Information and Inference: A Journal of the IMA"
+   }
+  ]
+ },
+ "conformal prediction covariate shift weighted": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2404.15018v2",
+    "title": "Conformal Predictive Systems Under Covariate Shift",
+    "published": "2024-04-23",
+    "summary": "Conformal Predictive Systems (CPS) offer a versatile framework for constructing predictive distributions, allowing for calibrated inference and informative decision-making. However, their applicability has been limited to scenarios adhering to the Independent and Identically Distributed (IID) model assumption. This paper extends CPS to accommodate scenarios characterized by covariate shifts. We therefore propose Weighted CPS (WCPS), akin to Weighted Conformal Prediction (WCP), leveraging likelihood ratios between training and testing covariate distributions. This extension enables the construc"
+   },
+   {
+    "id": "http://arxiv.org/abs/2609.11401v1",
+    "title": "Improving the Sensitivity of Gravitational Wave Detection with Weighted Conformal Prediction",
+    "published": "2026-09-10",
+    "summary": "In the last decade, kilometre-scale interferometric gravitational-wave detectors have observed hundreds of compact binary mergers, the majority of which are binary black holes. However, the data are noise-dominated, and multiple independent search algorithms (pipelines) are used to enhance sensitivity and improve robustness. Rather than the standard approach of selecting the most significant pipeline output, we combine the outputs from all pipelines using a conformal prediction-based framework to provide statistically rigorous confidence estimates for candidate events. While combining pipeline"
+   },
+   {
+    "id": "http://arxiv.org/abs/2607.02722v1",
+    "title": "Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains",
+    "published": "2026-07-02",
+    "summary": "Predicting thermal volatility in high-performance EV powertrains is difficult as internal temperatures are rarely observable outside the lab, and models calibrated on lab drive cycles fail when deployed against real-world loads. We study this lab-to-track transfer problem using conformal prediction, offering distribution-free uncertainty bounds. We implement Ensemble Batch Prediction Intervals (EnbPI; Xu & Xie, 2021), a leave-one-out bootstrap-ensemble conformal method for autocorrelated time series, and calibrate it on real CALCE lithium-ion cycler data (A123 SP20 cells, FUDS profile). We eva"
+   },
+   {
+    "id": "http://arxiv.org/abs/2512.03738v1",
+    "title": "Weighted Conformal Prediction for Survival Analysis under Covariate Shift",
+    "published": "2025-12-03",
+    "summary": "Reliable uncertainty quantification is essential in survival prediction, particularly in clinical settings where erroneous decisions carry high risk. Conformal prediction has attracted substantial attention as it offers a model-agnostic framework with finite-sample coverage guarantees. Extending it to right-censored outcomes poses nontrivial challenges. Several adaptations of conformal approaches for survival outcomes have been developed, but they either rely on restrictive censoring settings or substantial computation. A recent conformal approach for right-censored data constructs censoring-a"
+   },
+   {
+    "id": "http://arxiv.org/abs/2501.11413v1",
+    "title": "Generalization and Informativeness of Weighted Conformal Risk Control Under Covariate Shift",
+    "published": "2025-01-20",
+    "summary": "Predictive models are often required to produce reliable predictions under statistical conditions that are not matched to the training data. A common type of training-testing mismatch is covariate shift, where the conditional distribution of the target variable given the input features remains fixed, while the marginal distribution of the inputs changes. Weighted conformal risk control (W-CRC) uses data collected during the training phase to convert point predictions into prediction sets with valid risk guarantees at test time despite the presence of a covariate shift. However, while W-CRC pro"
+   },
+   {
+    "id": "http://arxiv.org/abs/1904.06019v3",
+    "title": "Conformal Prediction Under Covariate Shift",
+    "published": "2019-04-12",
+    "summary": "We extend conformal prediction methodology beyond the case of exchangeable data. In particular, we show that a weighted version of conformal prediction can be used to compute distribution-free prediction intervals for problems in which the test and training covariate distributions differ, but the likelihood ratio between these two distributions is known---or, in practice, can be estimated accurately with access to a large set of unlabeled data (test covariate points). Our weighted extension of conformal prediction also applies more generally, to settings in which the data satisfies a certain w"
+   },
+   {
+    "id": "http://arxiv.org/abs/2603.26415v1",
+    "title": "KMM-CP: Practical Conformal Prediction under Covariate Shift via Selective Kernel Mean Matching",
+    "published": "2026-03-27",
+    "summary": "Uncertainty quantification is essential for deploying machine learning models in high-stakes domains such as scientific discovery and healthcare. Conformal Prediction (CP) provides finite-sample coverage guarantees under exchangeability, an assumption often violated in practice due to distribution shift. Under covariate shift, restoring validity requires importance weighting, yet accurate density-ratio estimation becomes unstable when training and test distributions exhibit limited support overlap. We propose KMM-CP, a conformal prediction framework based on Kernel Mean Matching (KMM) for cova"
+   },
+   {
+    "id": "http://arxiv.org/abs/2307.09291v2",
+    "title": "Model-free selective inference under covariate shift via weighted conformal p-values",
+    "published": "2023-07-18",
+    "summary": "This paper introduces novel weighted conformal p-values and methods for model-free selective inference. The problem is as follows: given test units with covariates $X$ and missing responses $Y$, how do we select units for which the responses $Y$ are larger than user-specified values while controlling the proportion of false positives? Can we achieve this without any modeling assumptions on the data and without any restriction on the model for predicting the responses? Last, methods should be applicable when there is a covariate shift between training and test data, which commonly occurs in pra"
+   },
+   {
+    "id": "http://arxiv.org/abs/2502.17744v1",
+    "title": "Conformal Prediction Under Generalized Covariate Shift with Posterior Drift",
+    "published": "2025-02-25",
+    "summary": "In many real applications of statistical learning, collecting sufficiently many training data is often expensive, time-consuming, or even unrealistic. In this case, a transfer learning approach, which aims to leverage knowledge from a related source domain to improve the learning performance in the target domain, is more beneficial. There have been many transfer learning methods developed under various distributional assumptions. In this article, we study a particular type of classification problem, called conformal prediction, under a new distributional assumption for transfer learning. Class"
+   },
+   {
+    "id": "http://arxiv.org/abs/2605.02072v1",
+    "title": "Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts",
+    "published": "2026-05-03",
+    "summary": "Conformal prediction (CP) provides powerful, distribution-free prediction sets, but its guarantees rely on the exchangeability of training and test data, which is often violated in practice due to covariate shifts. While weighted conformal prediction (WCP) is designed to handle such shifts, it can suffer from significant undercoverage when the density ratio between the distributions is unbounded and/or must be learned. This is because of both overfitting in learning the density ratio, and high variance in estimating the nonconformity score threshold. To address this, we introduce clipped least"
+   }
+  ],
+  "crossref": [],
+  "crossref_error": "HTTP Error 429: Too Many Requests"
+ },
+ "delta learning error prediction quantum chemistry": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2208.02289v1",
+    "title": "Barrier height prediction by machine learning correction of semiempirical calculations",
+    "published": "2022-08-03",
+    "summary": "Different machine learning (ML) models are proposed in the present work to predict DFT-quality barrier heights (BHs) from semiempirical quantum-mechanical (SQM) calculations. The ML models include multi-task deep neural network, gradient boosted trees by means of the XGBoost interface, and Gaussian process regression. The obtained mean absolute errors (MAEs) are similar or slightly better than previous models considering the same number of data points. Unlike other ML models employed to predict BHs, entropic effects are included, which enables the prediction of rate constants at different temp"
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1021/acs.iecr.5c03565.s001",
+    "title": "Accurate Amine pKa Prediction for CO2 Capture Solvents Using Improved Solvation Coupled with Quantum-Informed Delta-Learning",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/b978-0-12-821982-9.00007-1",
+    "title": "Quantum Machine Learning",
+    "year": 2021,
+    "venue": "Quantum Information Processing, Quantum Computing, and Quantum Error Correction"
+   },
+   {
+    "doi": "10.5821/dissertation-2117-457070",
+    "title": "On quantum supervised learning and learning techniques for quantum error mitigation",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/b978-0-44-464246-2.00021-5",
+    "title": "Dirac Delta Function",
+    "year": 2020,
+    "venue": "Ideas of Quantum Chemistry"
+   },
+   {
+    "doi": "10.1021/acs.jpca.3c00823.s001",
+    "title": "Accurate Prediction of Adiabatic Ionization Potentials of Organic Molecules using Quantum Chemistry Assisted Machine Learning",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acs.jcim.0c01224.s001",
+    "title": "Transferable Multilevel Attention Neural Network for Accurate Prediction of Quantum Chemistry Properties via Multitask Learning",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1021/acs.jpca.3c00823.s003",
+    "title": "Accurate Prediction of Adiabatic Ionization Potentials of Organic Molecules using Quantum Chemistry Assisted Machine Learning",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1016/b978-044452227-6/50021-1",
+    "title": "DIRAC DELTA FUNCTION",
+    "year": 2007,
+    "venue": "Ideas of Quantum Chemistry"
+   },
+   {
+    "doi": "10.31234/osf.io/upwt8",
+    "title": "Inhibitory Learning as Prediction Error Feedback Loop",
+    "year": 2021,
+    "venue": ""
+   },
+   {
+    "doi": "10.1039/d5dd00202h/v1/review3",
+    "title": "Review for \"Multireference error mitigation for quantum computation of chemistry\"",
+    "year": 2025,
+    "venue": ""
+   }
+  ]
+ },
+ "false coverage rate selected intervals": {
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1905.01059v1",
+    "title": "Online Control of the False Coverage Rate and False Sign Rate",
+    "published": "2019-05-03",
+    "summary": "The false coverage rate (FCR) is the expected ratio of number of constructed confidence intervals (CIs) that fail to cover their respective parameters to the total number of constructed CIs. Procedures for FCR control exist in the offline setting, but none so far have been designed with the online setting in mind. In the online setting, there is an infinite sequence of fixed unknown parameters $\u03b8_t$ ordered by time. At each step, we see independent data that is informative about $\u03b8_t$, and must immediately make a decision whether to report a CI for $\u03b8_t$ or not. If $\u03b8_t$ is selected for covera"
+   },
+   {
+    "id": "http://arxiv.org/abs/2301.00584v5",
+    "title": "Selective conformal inference with false coverage-statement rate control",
+    "published": "2023-01-02",
+    "summary": "Conformal inference is a popular tool for constructing prediction intervals (PI). We consider here the scenario of post-selection/selective conformal inference, that is PIs are reported only for individuals selected from an unlabeled test data. To account for multiplicity, we develop a general split conformal framework to construct selective PIs with the false coverage-statement rate (FCR) control. We first investigate the Benjamini and Yekutieli (2005)'s FCR-adjusted method in the present setting, and show that it is able to achieve FCR control but yields uniformly inflated PIs. We then propo"
+   },
+   {
+    "id": "http://arxiv.org/abs/2203.12572v4",
+    "title": "Post-selection inference for e-value based confidence intervals",
+    "published": "2022-03-23",
+    "summary": "Suppose that one can construct a valid $(1-\u03b4)$-confidence interval (CI) for each of $K$ parameters of potential interest. If a data analyst uses an arbitrary data-dependent criterion to select some subset $S$ of parameters, then the aforementioned CIs for the selected parameters are no longer valid due to selection bias. We design a new method to adjust the intervals in order to control the false coverage rate (FCR). The main established method is the \"BY procedure\" by Benjamini and Yekutieli (JASA, 2005). The BY guarantees require certain restrictions on the selection criterion and on the dep"
+   },
+   {
+    "id": "http://arxiv.org/abs/2404.00319v2",
+    "title": "Direction Preferring Confidence Intervals",
+    "published": "2024-03-30",
+    "summary": "Confidence intervals (CIs) are instrumental in statistical analysis, providing a range estimate of the parameters. In modern statistics, selective inference is common, where only certain parameters are highlighted. However, this selective approach can bias the inference, leading some to advocate for the use of CIs over p-values. To increase the flexibility of confidence intervals, we introduce direction-preferring CIs, enabling analysts to focus on parameters trending in a particular direction. We present these types of CIs in two settings: First, when there is no selection of parameters; and "
+   },
+   {
+    "id": "http://arxiv.org/abs/2508.10336v3",
+    "title": "Online selective conformal inference: adaptive scores, convergence rates and optimality",
+    "published": "2025-08-14",
+    "summary": "In a supervised online setting, quantifying uncertainty has been proposed in the seminal work of Gibbs and Cand\u00e8s (2021). For any given point-prediction algorithm, their method (ACI) produces a conformal prediction set with an average miscoverage getting close to a prespecified level $\u03b1$ for a long time horizon. We introduce an extended version of this algorithm, called OnlineSCI, allowing the user to additionally select times where such an inference should be made. OnlineSCI encompasses several prominent online selective tasks, such as building prediction intervals for extreme outcomes, class"
+   },
+   {
+    "id": "http://arxiv.org/abs/2503.16809v1",
+    "title": "Online Selective Conformal Prediction: Errors and Solutions",
+    "published": "2025-03-21",
+    "summary": "In online selective conformal inference, data arrives sequentially, and prediction intervals are constructed only when an online selection rule is met. Since online selections may break the exchangeability between the selected test datum and the rest of the data, one must correct for this by suitably selecting the calibration data. In this paper, we evaluate existing calibration selection strategies and pinpoint some fundamental errors in the associated claims that guarantee selection-conditional coverage and control of the false coverage rate (FCR). To address these shortcomings, we propose n"
+   },
+   {
+    "id": "http://arxiv.org/abs/1801.08686v2",
+    "title": "Selection-adjusted inference: an application to confidence intervals for cis-eQTL effect sizes",
+    "published": "2018-01-26",
+    "summary": "The goal of eQTL studies is to identify the genetic variants that influence the expression levels of the genes in an organism. High throughput technology has made such studies possible: in a given tissue sample, it enables us to quantify the expression levels of approximately 20,000 genes and to record the alleles present at millions of genetic polymorphisms. While obtaining this data is relatively cheap once a specimen is at hand, obtaining human tissue remains a costly endeavor. Thus, eQTL studies continue to be based on relatively small sample sizes, with this limitation particularly seriou"
+   },
+   {
+    "id": "http://arxiv.org/abs/2403.07728v5",
+    "title": "CAP: A General Algorithm for Online Selective Conformal Prediction with FCR Control",
+    "published": "2024-03-12",
+    "summary": "We study the problem of post-selection predictive inference in an online fashion. To avoid devoting resources to unimportant units, a preliminary selection of the current individual before reporting its prediction interval is common and meaningful in online predictive tasks. Since the online selection causes a temporal multiplicity in the selected prediction intervals, it is important to control the real-time false coverage-statement rate (FCR) which measures the overall miscoverage level. We develop a general framework named CAP (Calibration after Adaptive Pick) that performs an adaptive pick"
+   },
+   {
+    "id": "http://arxiv.org/abs/2607.12445v1",
+    "title": "Does a Developed Comorbidity Index Really Add Value? A Selection-Aware Bootstrap for Post-Selection Concordance",
+    "published": "2026-07-14",
+    "summary": "Disease-specific comorbidity indices are routinely developed by building several candidate constructions and reporting the best-scoring one, then claiming it adds discriminative value over a fixed off-the-shelf comparator such as the Charlson or Elixhauser score. We show that the optimism correction in standard use does not make that claim valid. Because it corrects the selected model as if it were the only one ever fit, it omits the winner's-curse term from choosing the best of several candidates; so its confidence interval for the incremental concordance is not merely optimistic in small sam"
+   },
+   {
+    "id": "http://arxiv.org/abs/2411.15908v2",
+    "title": "Selective Inference for Time-Varying Moderated Effects",
+    "published": "2024-11-24",
+    "summary": "Causal effect moderation investigates how the effect of interventions (or treatments) on outcome variables changes based on observed characteristics of individuals, known as potential effect moderators. With advances in data collection, datasets containing many observed features as potential moderators have become increasingly common. High-dimensional analyses often lack interpretability, with important moderators masked by noise, while low-dimensional, marginal analyses yield many false positives due to strong correlations with true moderators. In this paper, we propose a two-step method for "
+   }
+  ],
+  "crossref": [
+   {
+    "doi": "10.1093/biomet/asab010",
+    "title": "General ways to improve false coverage rate-adjusted selective confidence intervals",
+    "year": 2021,
+    "venue": "Biometrika"
+   },
+   {
+    "doi": "10.1007/978-3-642-24007-2_17",
+    "title": "Multiple Confidence Intervals for Selected Ratio Parameters Adjusted for the False Coverage-Statement Rate",
+    "year": 2012,
+    "venue": "Modeling Dose-Response Microarray Data in Early Drug Development Experiments Using R"
+   },
+   {
+    "doi": "10.1093/jrsssb/qkaf024",
+    "title": "Improving the false coverage rate adjusted confidence intervals",
+    "year": 2025,
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+   },
+   {
+    "doi": "10.1002/bimj.201500254",
+    "title": "Multiple confidence intervals for selected parameters adjusted for the false coverage rate in monotone dose\u2013response microarray experiments",
+    "year": 2016,
+    "venue": "Biometrical Journal"
+   },
+   {
+    "doi": "10.1111/j.1467-9868.2012.01033.x",
+    "title": "Empirical Bayes False Coverage Rate Controlling Confidence Intervals",
+    "year": 2012,
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+   },
+   {
+    "doi": "10.1198/016214504000001907",
+    "title": "False Discovery Rate\u2013Adjusted Multiple Confidence Intervals for Selected Parameters",
+    "year": 2005,
+    "venue": "Journal of the American Statistical Association"
+   },
+   {
+    "doi": "10.1002/9781119889809.ch10",
+    "title": "An FDR\u2010Based Analogue of the Confidence Interval",
+    "year": 2024,
+    "venue": "The False Discovery Rate"
+   },
+   {
+    "doi": "10.1787/888932599101",
+    "title": "Table 4.3. Coverage rate of private pension plans in selected OECD countries",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1787/516341584143",
+    "title": "Table 4.1. Gross replacement rate and coverage in public and private pension systems in selected OECD and non-OECD countries",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.1787/888932599082",
+    "title": "Coverage rate of private pension plans in selected OECD countries using different reference populations",
+    "year": null,
+    "venue": ""
+   }
+  ]
+ }
+}

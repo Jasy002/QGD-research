@@ -1,0 +1,534 @@
+{
+ "n_checks": 73,
+ "n_pass": 73,
+ "checks": [
+  {
+   "check": "registry: 0 discrepancies",
+   "ok": true,
+   "detail": "134 rows"
+  },
+  {
+   "check": "registry → manuscript: every reported registry number occurs in the manuscript or its tables",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "no untraceable numbers in the manuscript text",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "03 contains the manuscript abstract verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "every abstract number occurs in the body",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "03 keeps the historical draft verbatim with its SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table1_dataset_configuration.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table2_main_certification.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table3_matched_controls.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table4_stage2_repeated_draws.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table4b_stage2_instability.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table5_finite_shot.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table5c_finite_shot_setupC.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table6_robustness_secondary.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table6c_lowdata.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table6d_strata.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table7_claim_evidence_summary.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 1 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 2 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 3 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 4 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 4b referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 5 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 5c referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 6 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 6c referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 6d referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 7 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Figure 1 file exists",
+   "ok": true,
+   "detail": "../QGD_Delta_Reproducibility/figures/fig1_workflow.png"
+  },
+  {
+   "check": "Figure 1 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Figure 2 file exists",
+   "ok": true,
+   "detail": "../QGD_Delta_Reproducibility/figures/fig2_split_certification.png"
+  },
+  {
+   "check": "Figure 2 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Figure 3 file exists",
+   "ok": true,
+   "detail": "../QGD_Delta_Reproducibility/figures/fig3_main_certificates.png"
+  },
+  {
+   "check": "Figure 3 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Figure 4 file exists",
+   "ok": true,
+   "detail": "../QGD_Delta_Reproducibility/figures/fig4_stage2_draws.png"
+  },
+  {
+   "check": "Figure 4 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Figure 5 file exists",
+   "ok": true,
+   "detail": "../QGD_Delta_Reproducibility/figures/fig5_finite_shot_three_setups.png"
+  },
+  {
+   "check": "Figure 5 referenced in the text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure script exists: generate_manuscript_supplement.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure script exists: generate_figures.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed values absent (392, six-draw list, 0.002 kcal/mol, 228/321/307)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "finite-shot value 242.9 always reported with its setup label",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "finite-shot value 19.15 always reported with its setup label",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "finite-shot value 11.6 ± 5.0 always reported with its setup label",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "finite-shot value 19.6 ± 9.7 always reported with its setup label",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "finite-shot setups never pooled",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "historical p = 0.0005 only with 'historical'",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "exact p-values reported (2.2 × 10⁻⁶, 4.39 × 10⁻⁶)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "p-value relationship explained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no 'molecular-pair representation'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "per-molecule representation stated",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "'pair representation' only in negation",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "'electronic G4(MP2) reference' used",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mean-field not described as 'the same dynamics'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mean-field described as approximation of the same Hamiltonian",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no preregistration claim",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "no quantum/hardware-advantage claim",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "no superiority claim",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "'quantum advantage' never asserted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "title is the working title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "title flagged as working title and 'Ranking' disclosed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "claim-discipline scan: every occurrence negated/qualified or reviewed",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "docx contains the abstract",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "docx contains every section heading",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "docx contains every table",
+   "ok": true,
+   "detail": "docx 12 vs md 12"
+  },
+  {
+   "check": "docx contains 5 figures",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "check": "output exists: 01_FINAL_MANUSCRIPT.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 02_FINAL_MANUSCRIPT.docx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 03_FINAL_ABSTRACT.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 04_FINAL_CLAIM_EVIDENCE_MAP.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 05_FINAL_REPRODUCIBILITY_SUMMARY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 06_FINAL_LIMITATIONS.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output exists: 07_FINAL_REFERENCE_AUDIT.md",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "claim_scan": [
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "QGD-Δ improved the original certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution, and classical baselines certified more pairs on this task."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "reviewed",
+   "justification": "limitation/heading: 'No quantum-specific attribution'",
+   "sentence": "Its contributions are: 1. a decision-level evaluation of a quantum-derived graph-dynamics representation inside an unchanged split-conformal certification procedure for isomer energy ordering, with correctness defined relative to an electronic G4(MP2) reference; 2. a matched classical control — a mean-field approximation of the same Hamiltonian with identical features, kernel, training data and de"
+  },
+  {
+   "term": "advantage",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2."
+  },
+  {
+   "term": "superiority",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods. ## 2."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "The pre-specified Stage-2 decision rule returned status E (evidence insufficient for a quantum-specific contribution)."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "**The decision-aligned result is a property of the model-selection rule**, applied identically to all representations; it is not evidence of a quantum-specific improvement."
+  },
+  {
+   "term": "Robustness",
+   "verdict": "reviewed",
+   "justification": "section name 'Robustness and secondary analyses' required by the brief; no robustness claim",
+   "sentence": "Robustness and secondary analyses ### 7.1 Reference-method dependence: secondary low-cost levels Table 6 (panel A) applies the same representations, training subsample, grid and split to the secondary levels, with the Δ-model fitted to each level's error target."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "QGD-Δ − C11 was supported at all three sizes under decision-aligned selection, but because QGD-Δ − MF was not, the pre-specified criterion for a quantum-specific low-data benefit was not met."
+  },
+  {
+   "term": "advantage",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "What does it not establish?** It does not establish a quantum-specific contribution, an improvement that holds across training draws under the pre-specified selection rule, an improvement at every low-cost level, usefulness under finite-shot measurement, or any statement about quantum hardware or quantum computational advantage."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "What does it not establish?** It does not establish a quantum-specific contribution, an improvement that holds across training draws under the pre-specified selection rule, an improvement at every low-cost level, usefulness under finite-shot measurement, or any statement about quantum hardware or quantum computational advantage."
+  },
+  {
+   "term": "quantum-specifically",
+   "verdict": "reviewed",
+   "justification": "contrasted ('is quantum-specifically useful' … 'not supported')",
+   "sentence": "What is the useful scientific contribution?** The evaluation template — a decision-level endpoint, an unchanged certification layer, and matched mean-field and interaction-off controls passed through the identical pipeline, with repeated training draws and separate finite-shot setups — separates \"improves the pipeline\" from \"is quantum-specifically useful\"."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "reviewed",
+   "justification": "Discussion question 8 and Stage-2 criterion 'not met'",
+   "sentence": "What experiment would be required to establish a quantum-specific benefit more convincingly?** At minimum: a pre-specified positive QGD-Δ − MF (and QGD-Δ − U0) contrast with an equivalence margin, in a protocol registered with an external time stamp; replication over repeated training draws and repeated CAL/TEST splits (nested), with the classical baselines re-drawn in the same way and data-matche"
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "**Selection-rule dependence and grid edges.** The decision-aligned result is a pipeline-selection effect, not a quantum-specific improvement."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "**No quantum-specific attribution.** MF, interaction-off and descriptor controls matched or exceeded QGD-Δ; equivalence with MF was not established; the interaction-off control did not meet the coverage gate in Stage 2. 5."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "On this task the study therefore does not support using this quantum representation for selective escalation, and it shows why matched classical controls are needed to separate pipeline improvements from quantum-specific contributions. ## 12."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "The decision-aligned rule is a model-selection effect, not a quantum-specific improvement."
+  },
+  {
+   "term": "better",
+   "verdict": "reviewed",
+   "justification": "descriptive count of formula graphs with more/fewer certificates (Table 2 caption), not a claim",
+   "sentence": "Paired difference QGD-Δ − B0: +65 certificates, 95% graph-cluster bootstrap CI [39, 92]; graphs better/worse 67/23. Exact two-sided sign-flip p = 2.2e-06 (raw), Holm-adjusted over five comparators p = 4.39e-06. Historical value (10⁴ Monte-Carlo permutations, as reported in the historical conference-abstract draft): Holm p = 0.0005, which is the Monte-Carlo resolution floor. Frozen evaluation only "
+  },
+  {
+   "term": "robustness",
+   "verdict": "reviewed",
+   "justification": "section name 'Robustness and secondary analyses' required by the brief; no robustness claim",
+   "sentence": "Paired difference QGD-Δ − B0: +65 certificates, 95% graph-cluster bootstrap CI [39, 92]; graphs better/worse 67/23. Exact two-sided sign-flip p = 2.2e-06 (raw), Holm-adjusted over five comparators p = 4.39e-06. Historical value (10⁴ Monte-Carlo permutations, as reported in the historical conference-abstract draft): Holm p = 0.0005, which is the Monte-Carlo resolution floor. Frozen evaluation only "
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "20 pre-specified training draws (seeds default_rng([20261001, 1, j])), frozen CAL/TEST split, common extended grid. The decision-aligned (PD-CV) criterion changes only model selection and is applied identically to every representation: it is a pipeline-selection result, NOT evidence of a quantum-specific improvement. Under PD-CV the QGD-Δ bandwidth sits on the lower grid edge in 95% of draws. Rows"
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "20 pre-specified training draws (seeds default_rng([20261001, 1, j])), frozen CAL/TEST split, common extended grid. The decision-aligned (PD-CV) criterion changes only model selection and is applied identically to every representation: it is a pipeline-selection result, NOT evidence of a quantum-specific improvement. Under PD-CV the QGD-Δ bandwidth sits on the lower grid edge in 95% of draws. Rows"
+  },
+  {
+   "term": "Robustness",
+   "verdict": "reviewed",
+   "justification": "section name 'Robustness and secondary analyses' required by the brief; no robustness claim",
+   "sentence": "**Table 6. Robustness and secondary energy-level analysis.**"
+  },
+  {
+   "term": "robustness",
+   "verdict": "reviewed",
+   "justification": "section name 'Robustness and secondary analyses' required by the brief; no robustness claim",
+   "sentence": "*Panel B — robustness analyses.*"
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "Pre-specified criterion for a quantum-specific low-data benefit: Q − C11 and Q − MF both supported at ≥ 2 of 3 sizes. Recorded Stage-2 status reasons: \"B: low-data sizes with Q>C11 and Q>MF supported = 0; strata with quantum-specific support = []\". Q − MF is never supported. Source: results/stage2/stage2_supplementary.json (lowdata), re-derived from analysis/STAGE2/results/lowdata/."
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "Pre-specified criterion for a quantum-specific low-data benefit: Q − C11 and Q − MF both supported at ≥ 2 of 3 sizes. Recorded Stage-2 status reasons: \"B: low-data sizes with Q>C11 and Q>MF supported = 0; strata with quantum-specific support = []\". Q − MF is never supported. Source: results/stage2/stage2_supplementary.json (lowdata), re-derived from analysis/STAGE2/results/lowdata/."
+  },
+  {
+   "term": "robust",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "| The improvement over B0 is robust to the training draw                             | NOT SUPPORTED (validation-loss selection) | 257.5 ± 40.3; above B0 in 5/20 draws                                          | PD-CV: 382.9 ± 25.8, 20/20 — selection-rule effect, not quantum-specific |"
+  },
+  {
+   "term": "quantum-specific",
+   "verdict": "qualified",
+   "justification": "negated or qualified in the same sentence",
+   "sentence": "| The improvement over B0 is robust to the training draw                             | NOT SUPPORTED (validation-loss selection) | 257.5 ± 40.3; above B0 in 5/20 draws                                          | PD-CV: 382.9 ± 25.8, 20/20 — selection-rule effect, not quantum-specific |"
+  }
+ ],
+ "claim_scan_counts": {
+  "qualified": 18,
+  "reviewed": 8,
+  "UNREVIEWED": 0
+ }
+}

@@ -1,0 +1,2184 @@
+{
+ "env": {
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pandas": "3.0.6",
+  "sklearn": "1.9.1",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "rdkit": "2026.03.6"
+ },
+ "inputs": {
+  "qm9_table": {
+   "path": "analysis\\E0\\data\\qm9_molecules.csv",
+   "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba"
+  },
+  "frozen_certifier": {
+   "path": "analysis\\S1\\scripts\\s1_qm9.py",
+   "sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f"
+  },
+  "qml_results": {
+   "path": "analysis\\QML\\results\\qml_results.json",
+   "sha256": "9711e696e4a448f2700790308769914638e3150abb4e7ae58d772c2a0d2050d4"
+  },
+  "frozen_certifier_sha256_recorded": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f"
+ },
+ "dataset": {
+  "TRAIN": {
+   "n_formulas": 127,
+   "n_molecules": 34610,
+   "n_p1_graphs": 88,
+   "n_p1_edges": 742,
+   "n_p1_molecules": 1343
+  },
+  "CAL": {
+   "n_formulas": 219,
+   "n_molecules": 52532,
+   "n_p1_graphs": 143,
+   "n_p1_edges": 1197,
+   "n_p1_molecules": 2191
+  },
+  "TEST": {
+   "n_formulas": 271,
+   "n_molecules": 45913,
+   "n_p1_graphs": 181,
+   "n_p1_edges": 1534,
+   "n_p1_molecules": 2749
+  }
+ },
+ "leakage": {
+  "formulas_disjoint": true,
+  "delta_training_rows_all_TRAIN": true,
+  "test_edge_molecules_in_training": 0,
+  "cal_molecules_in_training": 0,
+  "edges_within_portion": true,
+  "test_pairs_same_formula": true,
+  "frozen_leak_flags": {
+   "formulas_disjoint": true,
+   "features_allowed": true,
+   "edges_within_portion": true,
+   "isomer_edges_same_formula": true,
+   "A_halves_disjoint_molecules": true,
+   "arom_graphs_all_aromatic": true
+  }
+ },
+ "models": {
+  "B0": {
+   "GFN2-xTB": {
+    "q_GM": 7.7014924158399145,
+    "n_cert": 287,
+    "n_wrong": 2,
+    "graph_coverage": 0.9337016574585635,
+    "graph_coverage_x": 169,
+    "graph_coverage_cp": [
+     0.8870544415089602,
+     0.9652761887380827
+    ],
+    "edge_coverage": 0.9921773142112125,
+    "median_bound_kcal": 10.561504820720872,
+    "reference_molecules_needed": 2256,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 3.385969935367162,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 7.7014924158399145,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 287,
+     "n_wrong": 2,
+     "graph_coverage": 0.9337016574585635,
+     "graph_cov_x": 169
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 10.474386283619696,
+    "n_cert": 41,
+    "n_wrong": 0,
+    "graph_coverage": 0.9447513812154696,
+    "graph_coverage_x": 171,
+    "graph_coverage_cp": [
+     0.9007447097586159,
+     0.9731913961178472
+    ],
+    "edge_coverage": 0.9928292046936115,
+    "median_bound_kcal": 24.575675672631217,
+    "reference_molecules_needed": 2680,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 5.987452039298274,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 7.01439943200713,
+    "n_cert": 679,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_coverage_x": 175,
+    "graph_coverage_cp": [
+     0.9292476245233102,
+     0.9877394957018004
+    ],
+    "edge_coverage": 0.9947848761408083,
+    "median_bound_kcal": 5.376099716023235,
+    "reference_molecules_needed": 1614,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 1.1844644812326108,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 5.718733859134846,
+    "n_cert": 830,
+    "n_wrong": 0,
+    "graph_coverage": 0.9226519337016574,
+    "graph_coverage_x": 167,
+    "graph_coverage_cp": [
+     0.8736279621199906,
+     0.9570690343510618
+    ],
+    "edge_coverage": 0.9869621903520208,
+    "median_bound_kcal": 3.9370712235669405,
+    "reference_molecules_needed": 1340,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.9961326194800133,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "Q1": {
+   "GFN2-xTB": {
+    "q_GM": 6.6389701419603115,
+    "n_cert": 352,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_coverage_x": 174,
+    "graph_coverage_cp": [
+     0.9219427654606738,
+     0.9843119815522545
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 11.488566397614896,
+    "reference_molecules_needed": 2155,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 2.7195844676140264,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 6.6389701419603115,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 352,
+     "n_wrong": 0,
+     "graph_coverage": 0.9613259668508287,
+     "graph_cov_x": 174
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 8.73837360378156,
+    "n_cert": 66,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_coverage_x": 175,
+    "graph_coverage_cp": [
+     0.9292476245233102,
+     0.9877394957018004
+    ],
+    "edge_coverage": 0.9954367666232073,
+    "median_bound_kcal": 24.328696905972627,
+    "reference_molecules_needed": 2647,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 4.536407349876761,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 7.114049650232031,
+    "n_cert": 731,
+    "n_wrong": 1,
+    "graph_coverage": 0.9558011049723757,
+    "graph_coverage_x": 173,
+    "graph_coverage_cp": [
+     0.9147705694320077,
+     0.9807276789677649
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 5.466984585753255,
+    "reference_molecules_needed": 1521,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 1.039400117809466,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 6.993179432502624,
+    "n_cert": 806,
+    "n_wrong": 1,
+    "graph_coverage": 0.9502762430939227,
+    "graph_coverage_x": 172,
+    "graph_coverage_cp": [
+     0.90770985341834,
+     0.9770141065758773
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 4.575556760361783,
+    "reference_molecules_needed": 1384,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.8574938760602117,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "B5MF": {
+   "GFN2-xTB": {
+    "q_GM": 5.933683936449525,
+    "n_cert": 358,
+    "n_wrong": 0,
+    "graph_coverage": 0.9281767955801105,
+    "graph_coverage_x": 168,
+    "graph_coverage_cp": [
+     0.8803116535862207,
+     0.9612050376678083
+    ],
+    "edge_coverage": 0.9908735332464146,
+    "median_bound_kcal": 10.465497516767272,
+    "reference_molecules_needed": 2145,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 2.794833531821735,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 5.933683936449525,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 358,
+     "n_wrong": 0,
+     "graph_coverage": 0.9281767955801105,
+     "graph_cov_x": 168
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 9.731205807452213,
+    "n_cert": 74,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_coverage_x": 174,
+    "graph_coverage_cp": [
+     0.9219427654606738,
+     0.9843119815522545
+    ],
+    "edge_coverage": 0.9947848761408083,
+    "median_bound_kcal": 25.323235324812835,
+    "reference_molecules_needed": 2638,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 4.568066278121597,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 6.8918262619997686,
+    "n_cert": 750,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_coverage_x": 173,
+    "graph_coverage_cp": [
+     0.9147705694320077,
+     0.9807276789677649
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 5.073051806434934,
+    "reference_molecules_needed": 1486,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 1.085812245771793,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 6.443222335792661,
+    "n_cert": 851,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_coverage_x": 173,
+    "graph_coverage_cp": [
+     0.9147705694320077,
+     0.9807276789677649
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 3.949070696830294,
+    "reference_molecules_needed": 1302,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.7831801282045531,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "B5WL": {
+   "GFN2-xTB": {
+    "q_GM": 5.741577194146403,
+    "n_cert": 523,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_coverage_x": 174,
+    "graph_coverage_cp": [
+     0.9219427654606738,
+     0.9843119815522545
+    ],
+    "edge_coverage": 0.9947848761408083,
+    "median_bound_kcal": 8.454363335452271,
+    "reference_molecules_needed": 1882,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 1.9648258097588427,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 5.741577194146403,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 523,
+     "n_wrong": 0,
+     "graph_coverage": 0.9613259668508287,
+     "graph_cov_x": 174
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 7.785824547775709,
+    "n_cert": 224,
+    "n_wrong": 1,
+    "graph_coverage": 0.9723756906077348,
+    "graph_coverage_x": 176,
+    "graph_coverage_cp": [
+     0.9367144542613403,
+     0.9909708933649686
+    ],
+    "edge_coverage": 0.9967405475880052,
+    "median_bound_kcal": 14.628800472009738,
+    "reference_molecules_needed": 2399,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 2.9566629367861106,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 6.2804328414326385,
+    "n_cert": 874,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_coverage_x": 176,
+    "graph_coverage_cp": [
+     0.9367144542613403,
+     0.9909708933649686
+    ],
+    "edge_coverage": 0.9960886571056062,
+    "median_bound_kcal": 4.055868669938988,
+    "reference_molecules_needed": 1261,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.8181114590448366,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 6.445985384012688,
+    "n_cert": 887,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_coverage_x": 174,
+    "graph_coverage_cp": [
+     0.9219427654606738,
+     0.9843119815522545
+    ],
+    "edge_coverage": 0.9954367666232073,
+    "median_bound_kcal": 3.6408171414260995,
+    "reference_molecules_needed": 1234,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.766908368217981,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "B4": {
+   "GFN2-xTB": {
+    "q_GM": 5.509813114488779,
+    "n_cert": 505,
+    "n_wrong": 1,
+    "graph_coverage": 0.9060773480662984,
+    "graph_coverage_x": 164,
+    "graph_coverage_cp": [
+     0.8538812208645717,
+     0.9443304443523369
+    ],
+    "edge_coverage": 0.9869621903520208,
+    "median_bound_kcal": 8.676238101660758,
+    "reference_molecules_needed": 1912,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 2.5641263324335513,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 5.509813114488779,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 505,
+     "n_wrong": 1,
+     "graph_coverage": 0.9060773480662984,
+     "graph_cov_x": 164
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 7.5043174211943775,
+    "n_cert": 174,
+    "n_wrong": 1,
+    "graph_coverage": 0.9447513812154696,
+    "graph_coverage_x": 171,
+    "graph_coverage_cp": [
+     0.9007447097586159,
+     0.9731913961178472
+    ],
+    "edge_coverage": 0.9895697522816167,
+    "median_bound_kcal": 17.091293597159748,
+    "reference_molecules_needed": 2479,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 4.064249848337857,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 6.304524971674041,
+    "n_cert": 810,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_coverage_x": 176,
+    "graph_coverage_cp": [
+     0.9367144542613403,
+     0.9909708933649686
+    ],
+    "edge_coverage": 0.9960886571056062,
+    "median_bound_kcal": 4.64167279021947,
+    "reference_molecules_needed": 1383,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.935506177306067,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 5.212214181350356,
+    "n_cert": 950,
+    "n_wrong": 0,
+    "graph_coverage": 0.9171270718232044,
+    "graph_coverage_x": 166,
+    "graph_coverage_cp": [
+     0.8669979398016957,
+     0.9528745273158481
+    ],
+    "edge_coverage": 0.9863102998696219,
+    "median_bound_kcal": 3.1946789015141124,
+    "reference_molecules_needed": 1124,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.825697406148356,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "B3": {
+   "GFN2-xTB": {
+    "q_GM": 6.16959343207204,
+    "n_cert": 615,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_coverage_x": 173,
+    "graph_coverage_cp": [
+     0.9147705694320077,
+     0.9807276789677649
+    ],
+    "edge_coverage": 0.9941329856584094,
+    "median_bound_kcal": 6.628688034186327,
+    "reference_molecules_needed": 1719,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 1.4425336929454904,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 6.16959343207204,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 615,
+     "n_wrong": 0,
+     "graph_coverage": 0.9558011049723757,
+     "graph_cov_x": 173
+    }
+   },
+   "PBE/SZ": {
+    "q_GM": 8.993534579987719,
+    "n_cert": 348,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_coverage_x": 175,
+    "graph_coverage_cp": [
+     0.9292476245233102,
+     0.9877394957018004
+    ],
+    "edge_coverage": 0.9954367666232073,
+    "median_bound_kcal": 12.151362846132907,
+    "reference_molecules_needed": 2190,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 2.1360236803618173,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "PBE/DZP": {
+    "q_GM": 6.256502392227233,
+    "n_cert": 960,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_coverage_x": 176,
+    "graph_coverage_cp": [
+     0.9367144542613403,
+     0.9909708933649686
+    ],
+    "edge_coverage": 0.9967405475880052,
+    "median_bound_kcal": 3.1892995449200785,
+    "reference_molecules_needed": 1102,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.5533957491426966,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   },
+   "B3LYP/TZP": {
+    "q_GM": 4.279860717218991,
+    "n_cert": 1140,
+    "n_wrong": 0,
+    "graph_coverage": 0.9060773480662984,
+    "graph_coverage_x": 164,
+    "graph_coverage_cp": [
+     0.8538812208645717,
+     0.9443304443523369
+    ],
+    "edge_coverage": 0.9856584093872229,
+    "median_bound_kcal": 1.827146530686491,
+    "reference_molecules_needed": 757,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 0.4551149096353683,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137
+   }
+  },
+  "CTRL_shuffled": {
+   "GFN2-xTB": {
+    "q_GM": 6.77713120581055,
+    "n_cert": 200,
+    "n_wrong": 3,
+    "graph_coverage": 0.9447513812154696,
+    "graph_coverage_x": 171,
+    "graph_coverage_cp": [
+     0.9007447097586159,
+     0.9731913961178472
+    ],
+    "edge_coverage": 0.9928292046936115,
+    "median_bound_kcal": 15.156492620589304,
+    "reference_molecules_needed": 2400,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 4.354439180713144,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 6.77713120581055,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 200,
+     "n_wrong": 3,
+     "graph_coverage": 0.9447513812154696,
+     "graph_cov_x": 171
+    }
+   }
+  },
+  "CTRL_randfeat": {
+   "GFN2-xTB": {
+    "q_GM": 4.988074576335917,
+    "n_cert": 208,
+    "n_wrong": 2,
+    "graph_coverage": 0.9447513812154696,
+    "graph_coverage_x": 171,
+    "graph_coverage_cp": [
+     0.9007447097586159,
+     0.9731913961178472
+    ],
+    "edge_coverage": 0.9934810951760105,
+    "median_bound_kcal": 18.448328916559124,
+    "reference_molecules_needed": 2394,
+    "reference_molecules_total": 2749,
+    "mae_pair_residual": 6.218174924810401,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cal_graphs": 143,
+    "conformal_rank": 137,
+    "independent_layer": {
+     "q": 4.988074576335917,
+     "n_cal_graphs": 143,
+     "n_test_graphs": 181,
+     "n_test_edges": 1534,
+     "n_cert": 208,
+     "n_wrong": 2,
+     "graph_coverage": 0.9447513812154696,
+     "graph_cov_x": 171
+    }
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "frozen certifier script sha256 == recorded",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "TEST formula graphs",
+   "observed": 181,
+   "expected": 181,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "TEST isomer pairs (P1 edges)",
+   "observed": 1534,
+   "expected": 1534,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "TEST molecules in pairs",
+   "observed": 2749,
+   "expected": 2749,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CAL formula graphs",
+   "observed": 143,
+   "expected": 143,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 GFN2-xTB n_cert",
+   "observed": 287,
+   "expected": 287,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 GFN2-xTB n_wrong",
+   "observed": 2,
+   "expected": 2,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 GFN2-xTB graph coverage",
+   "observed": 0.9337016574585635,
+   "expected": 0.9337016574585635,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B0 independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 GFN2-xTB n_cert",
+   "observed": 352,
+   "expected": 352,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 GFN2-xTB n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 GFN2-xTB graph coverage",
+   "observed": 0.9613259668508287,
+   "expected": 0.9613259668508287,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "Q1 independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF GFN2-xTB n_cert",
+   "observed": 358,
+   "expected": 358,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF GFN2-xTB n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF GFN2-xTB graph coverage",
+   "observed": 0.9281767955801105,
+   "expected": 0.9281767955801105,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5MF independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL GFN2-xTB n_cert",
+   "observed": 523,
+   "expected": 523,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL GFN2-xTB n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL GFN2-xTB graph coverage",
+   "observed": 0.9613259668508287,
+   "expected": 0.9613259668508287,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5WL independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 GFN2-xTB n_cert",
+   "observed": 505,
+   "expected": 505,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 GFN2-xTB n_wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 GFN2-xTB graph coverage",
+   "observed": 0.9060773480662984,
+   "expected": 0.9060773480662984,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B4 independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 GFN2-xTB n_cert",
+   "observed": 615,
+   "expected": 615,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 GFN2-xTB n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 GFN2-xTB graph coverage",
+   "observed": 0.9558011049723757,
+   "expected": 0.9558011049723757,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B3 independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_shuffled GFN2-xTB n_cert",
+   "observed": 200,
+   "expected": 200,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_shuffled GFN2-xTB n_wrong",
+   "observed": 3,
+   "expected": 3,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_shuffled GFN2-xTB graph coverage",
+   "observed": 0.9447513812154696,
+   "expected": 0.9447513812154696,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "CTRL_shuffled independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_randfeat GFN2-xTB n_cert",
+   "observed": 208,
+   "expected": 208,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_randfeat GFN2-xTB n_wrong",
+   "observed": 2,
+   "expected": 2,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "CTRL_randfeat GFN2-xTB graph coverage",
+   "observed": 0.9447513812154696,
+   "expected": 0.9447513812154696,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "CTRL_randfeat independent layer: identical certificate set",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/SZ n_cert",
+   "observed": 41,
+   "expected": 41,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/SZ n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/SZ graph coverage",
+   "observed": 0.9447513812154696,
+   "expected": 0.9447513812154696,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/SZ n_cert",
+   "observed": 66,
+   "expected": 66,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/SZ n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/SZ graph coverage",
+   "observed": 0.9668508287292817,
+   "expected": 0.9668508287292817,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/SZ n_cert",
+   "observed": 74,
+   "expected": 74,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/SZ n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/SZ graph coverage",
+   "observed": 0.9613259668508287,
+   "expected": 0.9613259668508287,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/SZ n_cert",
+   "observed": 224,
+   "expected": 224,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/SZ n_wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/SZ graph coverage",
+   "observed": 0.9723756906077348,
+   "expected": 0.9723756906077348,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/SZ n_cert",
+   "observed": 174,
+   "expected": 174,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/SZ n_wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/SZ graph coverage",
+   "observed": 0.9447513812154696,
+   "expected": 0.9447513812154696,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/SZ n_cert",
+   "observed": 348,
+   "expected": 348,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/SZ n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/SZ graph coverage",
+   "observed": 0.9668508287292817,
+   "expected": 0.9668508287292817,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/DZP n_cert",
+   "observed": 679,
+   "expected": 679,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/DZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 PBE/DZP graph coverage",
+   "observed": 0.9668508287292817,
+   "expected": 0.9668508287292817,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/DZP n_cert",
+   "observed": 731,
+   "expected": 731,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/DZP n_wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 PBE/DZP graph coverage",
+   "observed": 0.9558011049723757,
+   "expected": 0.9558011049723757,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/DZP n_cert",
+   "observed": 750,
+   "expected": 750,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/DZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF PBE/DZP graph coverage",
+   "observed": 0.9558011049723757,
+   "expected": 0.9558011049723757,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/DZP n_cert",
+   "observed": 874,
+   "expected": 874,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/DZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL PBE/DZP graph coverage",
+   "observed": 0.9723756906077348,
+   "expected": 0.9723756906077348,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/DZP n_cert",
+   "observed": 810,
+   "expected": 810,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/DZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 PBE/DZP graph coverage",
+   "observed": 0.9723756906077348,
+   "expected": 0.9723756906077348,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/DZP n_cert",
+   "observed": 960,
+   "expected": 960,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/DZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 PBE/DZP graph coverage",
+   "observed": 0.9723756906077348,
+   "expected": 0.9723756906077348,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B0 B3LYP/TZP n_cert",
+   "observed": 830,
+   "expected": 830,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 B3LYP/TZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B0 B3LYP/TZP graph coverage",
+   "observed": 0.9226519337016574,
+   "expected": 0.9226519337016574,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "Q1 B3LYP/TZP n_cert",
+   "observed": 806,
+   "expected": 806,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 B3LYP/TZP n_wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 B3LYP/TZP graph coverage",
+   "observed": 0.9502762430939227,
+   "expected": 0.9502762430939227,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5MF B3LYP/TZP n_cert",
+   "observed": 851,
+   "expected": 851,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF B3LYP/TZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF B3LYP/TZP graph coverage",
+   "observed": 0.9558011049723757,
+   "expected": 0.9558011049723757,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B5WL B3LYP/TZP n_cert",
+   "observed": 887,
+   "expected": 887,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL B3LYP/TZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL B3LYP/TZP graph coverage",
+   "observed": 0.9613259668508287,
+   "expected": 0.9613259668508287,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B4 B3LYP/TZP n_cert",
+   "observed": 950,
+   "expected": 950,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 B3LYP/TZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 B3LYP/TZP graph coverage",
+   "observed": 0.9171270718232044,
+   "expected": 0.9171270718232044,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "B3 B3LYP/TZP n_cert",
+   "observed": 1140,
+   "expected": 1140,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 B3LYP/TZP n_wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 B3LYP/TZP graph coverage",
+   "observed": 0.9060773480662984,
+   "expected": 0.9060773480662984,
+   "tol": 1e-12,
+   "match": true
+  },
+  {
+   "check": "frozen record B0 certificates",
+   "observed": 287,
+   "expected": 287,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B0 wrong",
+   "observed": 2,
+   "expected": 2,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record Q1 certificates",
+   "observed": 352,
+   "expected": 352,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record Q1 wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B5MF certificates",
+   "observed": 358,
+   "expected": 358,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B5MF wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B5WL certificates",
+   "observed": 523,
+   "expected": 523,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B5WL wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B4 certificates",
+   "observed": 505,
+   "expected": 505,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B4 wrong",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B3 certificates",
+   "observed": 615,
+   "expected": 615,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "frozen record B3 wrong",
+   "observed": 0,
+   "expected": 0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B0 diff",
+   "observed": 65,
+   "expected": 65.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B0 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B0 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B0 bootstrap CI",
+   "observed": [
+    39.0,
+    92.0
+   ],
+   "expected": [
+    39.0,
+    92.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B3 diff",
+   "observed": -263,
+   "expected": -263.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B3 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B3 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B3 bootstrap CI",
+   "observed": [
+    -298.0,
+    -229.0
+   ],
+   "expected": [
+    -298.0,
+    -229.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B4 diff",
+   "observed": -153,
+   "expected": -153.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B4 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B4 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B4 bootstrap CI",
+   "observed": [
+    -181.0,
+    -124.0
+   ],
+   "expected": [
+    -181.0,
+    -124.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5MF diff",
+   "observed": -6,
+   "expected": -6.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5MF MC p (historical procedure)",
+   "observed": 0.6239376062393761,
+   "expected": 0.6239376062393761,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5MF Holm MC p",
+   "observed": 0.6239376062393761,
+   "expected": 0.6239376062393761,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5MF bootstrap CI",
+   "observed": [
+    -26.0,
+    14.0
+   ],
+   "expected": [
+    -26.0,
+    14.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5WL diff",
+   "observed": -171,
+   "expected": -171.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5WL MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5WL Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test GFN2-xTB Q1-B5WL bootstrap CI",
+   "observed": [
+    -201.0,
+    -141.0
+   ],
+   "expected": [
+    -201.0,
+    -141.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B0 diff",
+   "observed": 25,
+   "expected": 25.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B0 MC p (historical procedure)",
+   "observed": 0.005099490050994901,
+   "expected": 0.005099490050994901,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B0 Holm MC p",
+   "observed": 0.010198980101989802,
+   "expected": 0.010198980101989802,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B0 bootstrap CI",
+   "observed": [
+    9.0,
+    42.0
+   ],
+   "expected": [
+    9.0,
+    42.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B3 diff",
+   "observed": -282,
+   "expected": -282.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B3 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B3 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B3 bootstrap CI",
+   "observed": [
+    -323.0,
+    -241.0
+   ],
+   "expected": [
+    -323.0,
+    -241.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B4 diff",
+   "observed": -108,
+   "expected": -108.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B4 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B4 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B4 bootstrap CI",
+   "observed": [
+    -137.0,
+    -80.0
+   ],
+   "expected": [
+    -137.0,
+    -80.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5MF diff",
+   "observed": -8,
+   "expected": -8.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5MF MC p (historical procedure)",
+   "observed": 0.28157184281571845,
+   "expected": 0.28157184281571845,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5MF Holm MC p",
+   "observed": 0.28157184281571845,
+   "expected": 0.28157184281571845,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5MF bootstrap CI",
+   "observed": [
+    -21.0,
+    5.0
+   ],
+   "expected": [
+    -21.0,
+    5.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5WL diff",
+   "observed": -158,
+   "expected": -158.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5WL MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5WL Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/SZ Q1-B5WL bootstrap CI",
+   "observed": [
+    -192.0,
+    -126.0
+   ],
+   "expected": [
+    -192.0,
+    -126.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B0 diff",
+   "observed": 52,
+   "expected": 52.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B0 MC p (historical procedure)",
+   "observed": 0.00019998000199980003,
+   "expected": 0.00019998000199980003,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B0 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B0 bootstrap CI",
+   "observed": [
+    30.0,
+    74.0
+   ],
+   "expected": [
+    30.0,
+    74.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B3 diff",
+   "observed": -229,
+   "expected": -229.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B3 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B3 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B3 bootstrap CI",
+   "observed": [
+    -258.0,
+    -201.0
+   ],
+   "expected": [
+    -258.0,
+    -201.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B4 diff",
+   "observed": -79,
+   "expected": -79.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B4 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B4 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B4 bootstrap CI",
+   "observed": [
+    -103.0,
+    -57.0
+   ],
+   "expected": [
+    -103.0,
+    -57.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5MF diff",
+   "observed": -19,
+   "expected": -19.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5MF MC p (historical procedure)",
+   "observed": 0.045495450454954504,
+   "expected": 0.045495450454954504,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5MF Holm MC p",
+   "observed": 0.045495450454954504,
+   "expected": 0.045495450454954504,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5MF bootstrap CI",
+   "observed": [
+    -37.0,
+    -2.0
+   ],
+   "expected": [
+    -37.0,
+    -2.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5WL diff",
+   "observed": -143,
+   "expected": -143.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5WL MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5WL Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test PBE/DZP Q1-B5WL bootstrap CI",
+   "observed": [
+    -167.0,
+    -119.0
+   ],
+   "expected": [
+    -167.0,
+    -119.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B0 diff",
+   "observed": -24,
+   "expected": -24.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B0 MC p (historical procedure)",
+   "observed": 0.035596440355964404,
+   "expected": 0.035596440355964404,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B0 Holm MC p",
+   "observed": 0.035596440355964404,
+   "expected": 0.035596440355964404,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B0 bootstrap CI",
+   "observed": [
+    -45.0,
+    -3.0
+   ],
+   "expected": [
+    -45.0,
+    -3.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B3 diff",
+   "observed": -334,
+   "expected": -334.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B3 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B3 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B3 bootstrap CI",
+   "observed": [
+    -367.0,
+    -300.0
+   ],
+   "expected": [
+    -367.0,
+    -300.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B4 diff",
+   "observed": -144,
+   "expected": -144.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B4 MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B4 Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B4 bootstrap CI",
+   "observed": [
+    -167.0,
+    -122.0
+   ],
+   "expected": [
+    -167.0,
+    -122.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5MF diff",
+   "observed": -45,
+   "expected": -45.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5MF MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5MF Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5MF bootstrap CI",
+   "observed": [
+    -63.0,
+    -28.0
+   ],
+   "expected": [
+    -63.0,
+    -28.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5WL diff",
+   "observed": -81,
+   "expected": -81.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5WL MC p (historical procedure)",
+   "observed": 9.999000099990002e-05,
+   "expected": 9.999000099990002e-05,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5WL Holm MC p",
+   "observed": 0.0004999500049995,
+   "expected": 0.0004999500049995,
+   "tol": 1e-15,
+   "match": true
+  },
+  {
+   "check": "test B3LYP/TZP Q1-B5WL bootstrap CI",
+   "observed": [
+    -102.0,
+    -61.0
+   ],
+   "expected": [
+    -102.0,
+    -61.0
+   ],
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "exact raw p Q1-B0 (GFN2-xTB) ~ 2.2e-6",
+   "observed": 2.2e-06,
+   "expected": 2.2e-06,
+   "tol": 5e-08,
+   "match": true
+  },
+  {
+   "check": "exact Holm p Q1-B0 (GFN2-xTB) ~ 4.39e-6",
+   "observed": 4.39e-06,
+   "expected": 4.39e-06,
+   "tol": 5e-09,
+   "match": true
+  },
+  {
+   "check": "exact p Q1-B0 == blueprint recomputation",
+   "observed": 2.1954587318174498e-06,
+   "expected": 2.1954587318174498e-06,
+   "tol": 2.1964587318174496e-15,
+   "match": true
+  },
+  {
+   "check": "exact p Q1-B3 == blueprint recomputation",
+   "observed": 6.095248153813094e-36,
+   "expected": 6.095248153813094e-36,
+   "tol": 1e-18,
+   "match": true
+  },
+  {
+   "check": "exact p Q1-B4 == blueprint recomputation",
+   "observed": 6.915359287732492e-21,
+   "expected": 6.915359287732492e-21,
+   "tol": 1.0000000000069155e-18,
+   "match": true
+  },
+  {
+   "check": "exact p Q1-B5MF == blueprint recomputation",
+   "observed": 0.6224108401708023,
+   "expected": 0.6224108401708023,
+   "tol": 6.224108411708023e-10,
+   "match": true
+  },
+  {
+   "check": "exact p Q1-B5WL == blueprint recomputation",
+   "observed": 3.1496718856028702e-24,
+   "expected": 3.1496718856028702e-24,
+   "tol": 1.0000000000000032e-18,
+   "match": true
+  },
+  {
+   "check": "molecule-level correlation Q1-MF rounds to 0.85",
+   "observed": 0.85,
+   "expected": 0.85,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "pair-level correlation Q1-MF rounds to 0.73",
+   "observed": 0.73,
+   "expected": 0.73,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "molecule-level correlation == Stage-1 value",
+   "observed": 0.8546410216603233,
+   "expected": 0.8546410216603233,
+   "tol": 1e-09,
+   "match": true
+  }
+ ],
+ "correlation_Q1_MF": {
+  "molecule_pearson": 0.8546410216603233,
+  "molecule_spearman": 0.8412138244011819,
+  "n_molecules": 2749,
+  "pair_pearson": 0.7257238576198053,
+  "n_pairs": 1534
+ },
+ "selected_hyperparameters_GFN2": {
+  "Q1": [
+   0.25,
+   0.01
+  ],
+  "B5MF": [
+   0.25,
+   0.001
+  ],
+  "B5WL": [
+   0.25,
+   0.01
+  ],
+  "B4": [
+   1.0,
+   0.001
+  ]
+ },
+ "all_checks_pass": true,
+ "n_checks": 193,
+ "seconds": 33.75737905502319
+}

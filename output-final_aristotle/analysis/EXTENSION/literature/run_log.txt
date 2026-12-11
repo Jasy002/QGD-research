@@ -1,0 +1,78 @@
+vovk2005 verified Algorithmic Learning in a Random World 2005
+papadopoulos2002 verified Inductive Confidence Machines for Regression 2002
+lei2018 verified Distribution-Free Predictive Inference For Regression 2016
+tibshirani2019 verified Conformal Prediction Under Covariate Shift 2019
+barber2023 verified Conformal prediction beyond exchangeability 2022
+cauchois2020 verified Robust Validation: Confident Predictions Even When Distributions Shift 2020
+aolaritei2025 verified Conformal Prediction under Levy-Prokhorov Distribution Shifts: Robustness to Local and Global Perturbations 2025
+podkopaev2021 verified Distribution-free uncertainty quantification for classification under label shift 2021
+gibbs2021 verified Adaptive Conformal Inference Under Distribution Shift 2021
+vovk2012 verified Conditional validity of inductive conformal predictors 2012
+lei2014 verified Distribution-free Prediction Bands for Non-parametric Regression 2013
+barber2021limits verified The limits of distribution-free conditional predictive inference 2019
+gibbs2023 verified Conformal prediction with conditional guarantees 2025
+jung2023 verified Batch Multivalid Conformal Prediction 2022
+romano2020 verified With Malice Towards None: Assessing Uncertainty via Equalized Coverage 2019
+angelopoulos2022crc verified Conformal Risk Control 2022
+bates2021rcps verified Distribution-Free, Risk-Controlling Prediction Sets 2021
+angelopoulos2021ltt verified Learn then test: Calibrating predictive algorithms to achieve risk control 2025
+geifman2017 verified Selective Classification for Deep Neural Networks 2017
+elyaniv2010 verified On the Foundations of Noise-free Selective Classification 2010
+madras2018 verified Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer 2017
+mozannar2020 verified Consistent Estimators for Learning to Defer to an Expert 2020
+jin2023 verified Selection by Prediction with Conformal p-values 2022
+bates2023outliers verified Testing for outliers with conformal p-values 2023
+messoudi2021 verified Copula-based conformal prediction for Multi-Target Regression 2021
+stankeviciute2021 verified Conformal Time-series Forecasting 2021
+dunn2022 verified Distribution-Free Prediction Sets for Two-Layer Hierarchical Models 2018
+lee2023hier verified Distribution-free inference with hierarchical data 2026
+huang2023graph verified Uncertainty Quantification over Graph with Conformalized Graph Neural Networks 2023
+marandon2024 verified Conformal link prediction for false discovery rate control 2023
+lekeufack2023 verified Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions 2023
+kiyani2025 verified Decision Theoretic Foundations for Conformal Prediction: Optimal Uncertainty Quantification for Risk-Averse Agents 2025
+genovese2006 verified False discovery control with p-value weighting 2006
+holm1979 verified A Simple Sequentially Rejective Multiple Test Procedure 1979
+cortes2019 verified Concepts and Applications of Conformal Prediction in Computational Drug Discovery 2019
+hirschfeld2020 verified Uncertainty Quantification Using Neural Networks for Molecular Property Prediction 2020
+busk2022 verified Calibrated Uncertainty for Molecular Property Prediction using Ensembles of Message Passing Neural Networks 2021
+pernot2022 verified The long road to calibrated prediction uncertainty in computational chemistry 2022
+pernot2018 verified Probabilistic performance estimators for computational chemistry methods: The empirical cumulative distribution function of absolute errors 2018
+proppe2017 verified Reliable Estimation of Prediction Uncertainty for Physicochemical Property Models 2017
+simm2016 verified Systematic Error Estimation for Chemical Reaction Energies 2016
+ramakrishnan2015 verified Big Data meets Quantum Chemistry Approximations: The $\Delta$-Machine Learning Approach 2015
+zaspel2019 verified Boosting quantum machine learning models with multi-level combination\n technique: Pople diagrams revisited 2018
+hu2022mlip verified Robust and scalable uncertainty estimation with conformal prediction for machine-learned interatomic potentials 2022
+janet2019 verified A quantitative uncertainty metric controls error in neural network-driven chemical discovery 2019
+graff2021 verified Accelerating high-throughput virtual screening through molecular pool-based active learning 2020
+bannwarth2019 verified GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions 2019
+goerigk2017 verified A look at the density functional theory zoo with the advanced GMTKN55 database for general main group thermochemistry, kinetics and noncovalent interactions 2017
+ramakrishnan_qm9 verified Quantum chemistry structures and properties of 134 kilo molecules 2014
+topic conformal prediction
+topic split conformal prediction
+topic group-conditional conformal prediction
+topic conditional conformal prediction
+topic covariate shift conformal prediction
+topic weighted conformal prediction
+topic distributionally robust conformal prediction
+topic conformal risk control
+topic selective prediction abstention
+topic selective classification
+topic learning to defer
+topic cost-sensitive prediction abstain
+topic molecular uncertainty quantification
+topic molecular energy prediction uncertainty
+topic molecular ranking uncertainty
+topic isomer ranking energy
+topic quantum chemistry error estimation
+topic multi-fidelity molecular modelling
+topic reference method uncertainty quantum chemistry benchmark
+topic graph-structured uncertainty conformal
+topic simultaneous prediction intervals conformal
+topic multiple comparisons simultaneous confidence
+topic familywise error graph structured hypotheses
+topic molecular screening computational budget
+topic conformal prediction pairwise differences ordering certification
+topic hierarchical conformal prediction groups max score
+topic conformal prediction isomer energy
+topic conformal prediction semiempirical quantum chemistry
+records 466 unique titles 404

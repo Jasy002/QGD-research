@@ -1,0 +1,87 @@
+{
+  "experiment": "conformal_bound_consistency",
+  "class": "C",
+  "description": "Verification of stored certification indicators against decision rule",
+  "inputs": {},
+  "results": {
+    "B0": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 287,
+      "n_cert_recomputed": 287,
+      "n_wrong_stored": 2,
+      "n_wrong_recomputed": 2,
+      "graph_coverage": 0.9337016574585635,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "Q1": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 352,
+      "n_cert_recomputed": 352,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9613259668508287,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B5MF": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 358,
+      "n_cert_recomputed": 358,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9281767955801105,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B5WL": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 523,
+      "n_cert_recomputed": 523,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9613259668508287,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B4": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 505,
+      "n_cert_recomputed": 505,
+      "n_wrong_stored": 1,
+      "n_wrong_recomputed": 1,
+      "graph_coverage": 0.9060773480662984,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B3": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 615,
+      "n_cert_recomputed": 615,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9558011049723757,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    }
+  },
+  "all_models_exact_match": true
+}

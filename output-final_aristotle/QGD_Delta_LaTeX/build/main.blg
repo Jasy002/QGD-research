@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: build/main.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: unsrtnat.bst
+Reallocating 'name_of_file' (item size: 1) to 10 items.
+Database file #1: qgd_delta.bib
+You've used 31 entries,
+            2481 wiz_defined-function locations,
+            756 strings with 10627 characters,
+and the built_in function-call counts, 13782 in all, are:
+= -- 1121
+> -- 885
+< -- 10
++ -- 329
+- -- 266
+* -- 1212
+:= -- 2304
+add.period$ -- 120
+call.type$ -- 31
+change.case$ -- 61
+chr.to.int$ -- 30
+cite$ -- 31
+duplicate$ -- 595
+empty$ -- 1141
+format.name$ -- 309
+if$ -- 2840
+int.to.chr$ -- 2
+int.to.str$ -- 32
+missing$ -- 31
+newline$ -- 190
+num.names$ -- 93
+pop$ -- 208
+preamble$ -- 1
+purify$ -- 31
+quote$ -- 0
+skip$ -- 333
+stack$ -- 0
+substring$ -- 718
+swap$ -- 75
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 214
+warning$ -- 0
+while$ -- 107
+width$ -- 0
+write$ -- 461

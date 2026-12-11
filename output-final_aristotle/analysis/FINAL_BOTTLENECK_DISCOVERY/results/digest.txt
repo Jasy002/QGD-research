@@ -1,0 +1,871 @@
+## A_drug_discovery [B] quantum computing drug discovery critical assessment realistic  (OA total=4600, CR total=5989384)
+  oa 2023 1307 Computational approaches streamlining drug discovery | Nature
+  oa 2016 652 Computational methods in drug discovery | Beilstein Journal of Organic C
+  oa 2020 674 Molecular Dynamics Simulations in Drug Discovery and Pharmaceutical Development | Processes
+  oa 2021 479 Quantum computing: A taxonomy, systematic review and future directions | Software Practice and Experien
+  oa 2022 1024 The Variational Quantum Eigensolver: A review of methods and best practices | Physics Reports
+  oa 2022 394 Molecular modeling in drug discovery | Informatics in Medicine Unlock
+## A_drug_discovery [B] drug design quantum computers perspective limitations  (OA total=24235, CR total=5498577)
+  ax 1907.07128v2 2019 High-Quality Protein Force Fields with Noisy Quantum Processors
+  oa 2014 4580 A variational eigenvalue solver on a photonic quantum processor | Nature Communications
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2015 2594 Molecular Docking and Structure-Based Drug Design Strategies | Molecules
+  oa 2018 6749 Nano based drug delivery systems: recent developments and future prospects | Journal of Nanobiotechnology
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2023 324 Computer-Aided Drug Design and Drug Discovery: A Prospective Analysis | Pharmaceuticals
+## A_drug_discovery [P] quantum computing drug discovery pipeline end-to-end  (OA total=6579, CR total=3767560)
+  ax 2311.01242v1 2023 Pushing the Limits of Quantum Computing for Simulating PFAS Chemistry
+  ax 2102.07045v3 2021 Optimizing Electronic Structure Simulations on a Trapped-ion Quantum Computer using Problem Decomposition
+  oa 2015 2616 The re-emergence of natural products for drug discovery in the genomics era | Nature Reviews Drug Discovery
+  oa 2023 1307 Computational approaches streamlining drug discovery | Nature
+  oa 2016 652 Computational methods in drug discovery | Beilstein Journal of Organic C
+  oa 2020 513 Quantum computing with neutral atoms | Quantum
+  oa 2022 394 Molecular modeling in drug discovery | Informatics in Medicine Unlock
+  oa 2020 469 Machine Learning Methods in Drug Discovery | Molecules
+## B_property_prediction [B] machine learning interatomic potentials failure multireference open shell  (OA total=57, CR total=5029190)
+  oa 2024 173 Data Generation for Machine Learning Interatomic Potentials and Beyond | Chemical Reviews
+  oa 2020 1494 Recent developments in the general atomic and molecular electronic structure system | The Journal of Chemical Physic
+  oa 2020 41 Machine learning the computational cost of quantum chemistry | Machine Learning Science and T
+  oa 2025 22 Adapting hybrid density functionals with machine learning | Science Advances
+  oa 2024 20 Strategies to Obtain Reliable Energy Landscapes from Embedded Multireference Correlated Wavefunction Methods f | Journal of Chemical Theory and
+  oa 2024 32 MLatom Software Ecosystem for Surface Hopping Dynamics in Python with Quantum Mechanical and Machine Learning  | Journal of Chemical Theory and
+## B_property_prediction [B] molecular property prediction data scarcity strongly correlated  (OA total=17072, CR total=6544320)
+  ax 2408.17076v2 2024 Production potential of hidden-strange molecular pentaquarks through the $π^-p\rightarrow K^{*}Σ$ process
+  oa 2017 3219 MoleculeNet: a benchmark for molecular machine learning | Chemical Science
+  oa 2003 1479 Protein complexes and functional modules in molecular networks | Proceedings of the National Ac
+  oa 2023 210 A systematic study of key elements underlying molecular property prediction | Nature Communications
+  oa 2016 5329 Flavonoids: an overview | Journal of Nutritional Science
+  oa 2011 935 Structural Properties of the Caenorhabditis elegans Neuronal Network | PLoS Computational Biology
+  oa 2001 881 Density, Velocity, and Magnetic Field Structure in Turbulent Molecular Cloud Models | The Astrophysical Journal
+## C_protein_ligand [B] protein ligand interaction energy quantum mechanical accuracy error benchmark  (OA total=3800, CR total=7435696)
+  ax 2410.16818v1 2024 An evaluation of machine learning/molecular mechanics end-state corrections with mechanical embedding to calcu
+  oa 2016 1687 Insights into Protein–Ligand Interactions: Mechanisms, Models, and Methods | International Journal of Molec
+  oa 2019 2570 ff19SB: Amino-Acid-Specific Protein Backbone Parameters Trained against Quantum Mechanics Energy Surfaces in S | Journal of Chemical Theory and
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2017 3219 MoleculeNet: a benchmark for molecular machine learning | Chemical Science
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+## C_protein_ligand [B] covalent inhibitor QM/MM reaction barrier accuracy  (OA total=1580, CR total=1474497)
+  ax 2604.10487v1 2026 CovAngelo: A hybrid quantum-classical computing platform for accurate and scalable drug discovery
+  oa 2018 193 Multiscale modeling of enzymes: QM‐cluster, QM/MM, and QM/MM/MD: A tutorial review | International Journal of Quant
+  oa 2016 216 How Large Should the QM Region Be in QM/MM Calculations? The Case of Catechol O -Methyltransferase | The Journal of Physical Chemis
+  oa 2019 1049 β-Lactamases and β-Lactamase Inhibitors in the 21st Century | Journal of Molecular Biology
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2007 62 Chemical accuracy in QM/MM calculations on enzyme-catalysed reactions | Chemistry Central Journal
+  oa 2021 53 Mechanism of covalent binding of ibrutinib to Bruton's tyrosine kinase revealed by QM/MM calculations | Chemical Science
+## C_protein_ligand [P] quantum computer protein ligand binding energy simulation  (OA total=17126, CR total=8796754)
+  ax 2410.16818v1 2024 An evaluation of machine learning/molecular mechanics end-state corrections with mechanical embedding to calcu
+  ax 2605.01138v2 2026 Crossing the 12,000-atom barrier with heterogeneous quantum-classical supercomputing: quantum chemistry of pro
+  ax 2010.07883v2 2020 Quantum Simulations of SARS-CoV-2 Main Protease Mpro Enable Accurate Scoring of Diverse Ligands
+  ax 2507.18425v1 2025 Quantum Machine Learning for Predicting Binding Free Energies in Structure-Based Virtual Screening
+  ax 2307.07085v4 2023 Machine-learned molecular mechanics force field for the simulation of protein-ligand systems and beyond
+  ax 2606.30551v1 2026 Bridging the NISQ and Fault-Tolerant Regimes: Generative-ML-Assisted Quantum Selected CI for Molecular Simulat
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2018 14097 SWISS-MODEL: homology modelling of protein structures and complexes | Nucleic Acids Research
+  oa 2019 2570 ff19SB: Amino-Acid-Specific Protein Backbone Parameters Trained against Quantum Mechanics Energy Surfaces in S | Journal of Chemical Theory and
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2016 1687 Insights into Protein–Ligand Interactions: Mechanisms, Models, and Methods | International Journal of Molec
+  oa 2011 1436 Molecular dynamics simulations and drug discovery | BMC Biology
+## D_docking [B] molecular docking scoring function failure pose prediction limitations  (OA total=5404, CR total=4807309)
+  oa 2024 16139 Accurate structure prediction of biomolecular interactions with AlphaFold 3 | Nature
+  oa 2017 1550 Software for molecular docking: a review | Biophysical Reviews
+  oa 2021 915 GNINA 1.0: molecular docking with deep learning | Journal of Cheminformatics
+  oa 2013 241 Ligand Pose and Orientational Sampling in Molecular Docking | PLoS ONE
+  oa 2022 284 Benchmarking AlphaFold‐enabled molecular docking predictions for antibiotic discovery | Molecular Systems Biology
+  oa 2009 762 DOCK 6: Combining techniques to model RNA–small molecule complexes | RNA
+## D_docking [P] quantum annealing molecular docking  (OA total=4748, CR total=3226543)
+  ax 2210.11401v1 2022 Multibody molecular docking on a quantum annealer
+  ax 2405.06657v2 2024 Molecular Docking via Weighted Subgraph Isomorphism on Quantum Annealers
+  ax 2604.09540v1 2026 A Physically-Informed Subgraph Isomorphism Approach to Molecular Docking Using Quantum Annealers
+  ax 2404.08265v1 2024 Quantum molecular docking with quantum-inspired algorithm
+  ax 2401.12999v2 2024 Quantum-Inspired Machine Learning for Molecular Docking
+  ax 2403.00507v1 2024 Molecular unfolding formulation with enhanced quantum annealing approach
+  oa 2017 1550 Software for molecular docking: a review | Biophysical Reviews
+  oa 2013 606 Receptor–ligand molecular docking | Biophysical Reviews
+  oa 2018 686 Bridging Molecular Docking to Molecular Dynamics in Exploring Ligand-Protein Recognition Process: An Overview | Frontiers in Pharmacology
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2009 668 Application of the PM6 semi-empirical method to modeling proteins enhances docking accuracy of AutoDock | Journal of Cheminformatics
+## D_docking [P] quantum computing molecular docking  (OA total=19385, CR total=4425729)
+  ax 2607.12060v1 2026 Molecular Docking with Quantum Circuit Evolution
+  ax 2608.19868v1 2026 Resource-Efficient Bio-Molecular Docking on a NISQ-era Digital Quantum Computer
+  ax 2308.04098v2 2023 Molecular docking via quantum approximate optimization algorithm
+  ax 2503.04239v1 2025 Quantum Approximate Optimization Algorithms for Molecular Docking
+  ax 2210.11401v1 2022 Multibody molecular docking on a quantum annealer
+  ax 2508.18147v2 2025 A Scalable Heuristic for Molecular Docking on Neutral-Atom Quantum Processors
+  oa 2015 2594 Molecular Docking and Structure-Based Drug Design Strategies | Molecules
+  oa 2017 1550 Software for molecular docking: a review | Biophysical Reviews
+  oa 2013 606 Receptor–ligand molecular docking | Biophysical Reviews
+  oa 2018 686 Bridging Molecular Docking to Molecular Dynamics in Exploring Ligand-Protein Recognition Process: An Overview | Frontiers in Pharmacology
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+## E_binding_free_energy [B] alchemical free energy perturbation error sources sampling force field  (OA total=1211, CR total=6064899)
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2020 239 Assessment of Binding Affinity via Alchemical Free-Energy Calculations | Journal of Chemical Informatio
+  oa 2015 122 FESetup: Automating Setup for Alchemical Free Energy Simulations | Journal of Chemical Informatio
+  oa 2019 303 Large scale relative protein ligand binding affinities using non-equilibrium alchemy | Chemical Science
+  oa 2019 666 Molecular Dynamics Simulations of Ionic Liquids and Electrolytes Using Polarizable Force Fields | Chemical Reviews
+  oa 2007 326 Predicting Absolute Ligand Binding Free Energies to a Simple Model Site | Journal of Molecular Biology
+## E_binding_free_energy [B] binding free energy prediction accuracy limitations  (OA total=85419, CR total=5203602)
+  ax 2404.14821v1 2024 Molecular simulations to investigate the impact of N6-methylation in RNA recognition: Improving accuracy and p
+  ax 2508.19632v1 2025 TopoBind: Multi-Modal Prediction of Antibody-Antigen Binding Free Energy via Sequence Embeddings and Structura
+  ax 2501.01811v2 2025 QuantumBind-RBFE: Accurate Relative Binding Free Energy Calculations Using Neural Network Potentials
+  ax 2507.18425v1 2025 Quantum Machine Learning for Predicting Binding Free Energies in Structure-Based Virtual Screening
+  ax 2512.17624v3 2025 Dual-LAO for calculating fast and robust relative binding free energies of simple and complex transformations
+  ax 2608.13355v1 2026 Evaluating Electrostatic Embedding MLIP/MM for Relative Binding Free Energy Calculations
+  oa 2015 10441 The Phyre2 web portal for protein modeling, prediction and analysis | Nature Protocols
+  oa 2021 7527 AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings | Journal of Chemical Informatio
+  oa 2021 5978 Accurate prediction of protein structures and interactions using a three-track neural network | Science
+  oa 1981 20951 Self-interaction correction to density-functional approximations for many-electron systems | Physical review. B, Condensed 
+  oa 2010 277 Prediction of protein–ligand binding affinity by free energy simulations: assumptions, pitfalls and expectatio | Journal of Computer-Aided Mole
+  oa 2017 363 Advancing Drug Discovery through Enhanced Free Energy Calculations | Accounts of Chemical Research
+## E_binding_free_energy [P] quantum algorithm free energy estimation molecular  (OA total=40157, CR total=8106352)
+  ax 2511.17821v1 2025 Quantum Algorithm for Estimating Gibbs Free Energy and Entropy via Energy Derivatives
+  ax 2604.15263v1 2026 Computing the free energy of quantum Coulomb gases and molecules via quantum Gibbs sampling
+  ax 2604.19319v1 2026 An Oracle-Free Quantum Algorithm for Nonadiabatic Quantum Molecular Dynamics
+  ax 2304.06070v2 2023 A hybrid quantum algorithm to detect conical intersections
+  ax 2212.11036v4 2022 Algorithmic Shadow Spectroscopy
+  ax 2106.15061v1 2021 Exploration of potential and free energy surfaces of the neutral Be$_4$B$_{8}$ chiral clusters and their stabi
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2019 7794 Quantum supremacy using a programmable superconducting processor | Nature
+  oa 2016 2238 The theory of variational hybrid quantum-classical algorithms | New Journal of Physics
+  oa 1998 15220 Maps of Dust Infrared Emission for Use in Estimation of Reddening and Cosmic Microwave Background Radiation Fo | The Astrophysical Journal
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2016 806 Scalable Quantum Simulation of Molecular Energies | Physical Review X
+## E_binding_free_energy [P] quantum computing binding free energy  (OA total=98267, CR total=6176782)
+  ax 2508.16719v2 2025 Fullqubit alchemist: Quantum algorithm for alchemical free energy calculations
+  ax 2507.18425v1 2025 Quantum Machine Learning for Predicting Binding Free Energies in Structure-Based Virtual Screening
+  ax 2003.13814v1 2020 Quantum transport and utilization of free energy in protein $α$-helices
+  ax 2410.16818v1 2024 An evaluation of machine learning/molecular mechanics end-state corrections with mechanical embedding to calcu
+  ax 2111.12200v1 2021 Quantum harmonic free energies for biomolecules and nanomaterials
+  ax 2311.04277v2 2023 The Complexity of Being Entangled
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2012 2157 Supramolecular Binding Thermodynamics by Dispersion‐Corrected Density Functional Theory | Chemistry - A European Journal
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2005 862 Interacting Quantum Atoms: A Correlated Energy Decomposition Scheme Based on the Quantum Theory of Atoms in Mo | Journal of Chemical Theory and
+  oa 2007 985 Calculation of Protein-Ligand Binding Affinities | Annual Review of Biophysics an
+## F_reaction_prediction [B] reaction outcome prediction failure electronic structure selectivity  (OA total=24950, CR total=5632129)
+  oa 2002 4154 Electronic excitations: density-functional versus many-body Green’s-function approaches | Reviews of Modern Physics
+  oa 2024 2394 Inorganic Chemistry: Principles of Structure and Reactivity | Bright Sky Publications eBooks
+  oa 2022 2216 2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure | European Journal of Heart Fail
+  oa 2016 1538 Scrutiny, Norms, and Selective Disclosure: A Global Study of Greenwashing | Organization Science
+  oa 2017 1234 An updated roadmap for the integration of metal–organic frameworks with electronic devices and chemical sensor | Chemical Society Reviews
+  oa 2018 310 A machine learning model to predict the risk of 30-day readmissions in patients with heart failure: a retrospe | BMC Medical Informatics and De
+## F_reaction_prediction [P] quantum computer reaction selectivity prediction  (OA total=27738, CR total=4605892)
+  ax 2607.27009v1 2026 Embedded quantum computing for many-body surface reaction
+  ax 2503.12084v3 2025 Quantum Simulations of Chemical Reactions: Achieving Accuracy with NISQ Devices
+  ax 2503.10923v2 2025 Scaling active spaces in simulations of surface reactions through sample-based quantum diagonalization
+  ax 2212.06014v2 2022 Reaction profiles for quantum chemistry-computed [3 + 2] cycloaddition reactions
+  ax 2608.04751v1 2026 Computing Reaction and Activation Energies of Pericyclic Reactions using a Symmetry-Adapted VQE Algorithm
+  ax 2312.05426v1 2023 Enhancing the Electron Pair Approximation with Measurements on Trapped Ion Quantum Computers
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+  oa 2022 1024 The Variational Quantum Eigensolver: A review of methods and best practices | Physics Reports
+  oa 2010 914 Control of quantum phenomena: past, present and future | New Journal of Physics
+  oa 2017 893 Quantum information processing with superconducting circuits: a review | Reports on Progress in Physics
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+## G_pathway_selection [B] automated reaction network exploration combinatorial explosion  (OA total=1401, CR total=2704150)
+  oa 2022 76 Autonomous Reaction Network Exploration in Homogeneous and Heterogeneous Catalysis | Topics in Catalysis
+  oa 2021 45 Expansive Quantum Mechanical Exploration of Chemical Reaction Paths | Accounts of Chemical Research
+  oa 2019 62 The electrostatic potential as a descriptor for the protonation propensity in automated exploration of reactio | Faraday Discussions
+  oa 2019 2668 Recent advances and applications of machine learning in solid-state materials science | npj Computational Materials
+  oa 2018 78 Networking chemical robots for reaction multitasking | Nature Communications
+  oa 2018 220 Automated Testing of Android Apps: A Systematic Literature Review | IEEE Transactions on Reliabili
+## G_pathway_selection [P] quantum computing reaction network exploration  (OA total=26471, CR total=4306176)
+  ax 2312.15477v1 2023 Uncertainty-aware First-principles Exploration of Chemical Reaction Networks
+  ax 2504.11933v2 2025 Lifelong Machine Learning Potentials for Chemical Reaction Network Explorations
+  ax 1509.03120v2 2015 Heuristics-Guided Exploration of Reaction Mechanisms
+  ax 2604.10487v1 2026 CovAngelo: A hybrid quantum-classical computing platform for accurate and scalable drug discovery
+  ax 2206.03637v1 2022 Exploring accurate potential energy surfaces via integrating variational quantum eigensovler with machine lear
+  ax 2207.09971v3 2022 NeuralNEB -- Neural Networks can find Reaction Paths Fast
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2008 898 Dephasing-assisted transport: quantum networks and biomolecules | New Journal of Physics
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2020 513 Quantum computing with neutral atoms | Quantum
+  oa 2019 2156 Recent advances in physical reservoir computing: A review | Neural Networks
+## H_transition_state [B] transition state search failure multireference barrier height error  (OA total=60, CR total=4383372)
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+  oa 2015 106 Towards quantifying the role of exact exchange in predictions of transition metal complex properties | The Journal of Chemical Physic
+  oa 2020 359 Prediction of organic homolytic bond dissociation enthalpies at near chemical accuracy with sub-second computa | Nature Communications
+  oa 2019 13 Characterization of the 2-methylvinoxy radical + O2 reaction: A focal point analysis and composite multirefere | The Journal of Chemical Physic
+  oa 2019 84 Intersystem Crossings Drive Atmospheric Gas-Phase Dimer Formation | The Journal of Physical Chemis
+  oa 2018 146 EStokTP: Electronic Structure to Temperature- and Pressure-Dependent Rate Constants—A Code for Automatically P | Journal of Chemical Theory and
+## H_transition_state [P] transition state quantum computer energy barrier  (OA total=62931, CR total=9162939)
+  ax quant-ph/9901062v1 1999 Tunneling of Bound Systems at Finite Energies: Complex Paths Through Potential Barriers
+  ax 2211.07181v1 2022 Using Machine Learning Hamiltonians To Compute Molecular Motor Barrier Heights
+  ax 2602.13187v1 2026 Nuclear gradients from auxiliary-field quantum Monte Carlo and their application in geometry optimization and 
+  ax 0904.2351v1 2009 Molecular architectures based on pi-conjugated block copolymers for global quantum computation
+  ax 2510.07439v3 2025 Quantum Filtering and Analysis of Multiplicities in Eigenvalue Spectra
+  ax 2504.03055v1 2025 Simulation of Atomic Layer Deposition with a Quantum Computer
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 1998 6850 Quantum computation with quantum dots | Physical Review A
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 2019 7794 Quantum supremacy using a programmable superconducting processor | Nature
+  oa 2019 2570 ff19SB: Amino-Acid-Specific Protein Backbone Parameters Trained against Quantum Mechanics Energy Surfaces in S | Journal of Chemical Theory and
+  oa 2002 1824 Electron transport through double quantum dots | Reviews of Modern Physics
+## I_strong_correlation [B] evaluating evidence exponential quantum advantage ground state quantum chemistry  (OA total=16456, CR total=8252480)
+  oa 2023 243 Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry | Nature Communications
+  oa 2016 1068 Quantum algorithms: an overview | npj Quantum Information
+  oa 2022 1024 The Variational Quantum Eigensolver: A review of methods and best practices | Physics Reports
+  oa 2015 1173 Majorana zero modes and topological quantum computation | npj Quantum Information
+  oa 2018 659 Quantum optimization using variational algorithms on near-term quantum devices | Quantum Science and Technology
+  oa 2018 446 Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator | Physical Review X
+## I_strong_correlation [B] classical simulation strongly correlated molecules DMRG limits  (OA total=972, CR total=1838603)
+  ax 2601.06935v2 2026 Extending the Handover-Iterative VQE to Challenging Strongly Correlated Systems: $N_2$ and Fe-S Cluster
+  oa 2005 3347 The density-matrix renormalization group | Reviews of Modern Physics
+  oa 2011 795 Electrodynamics of correlated electron materials | Reviews of Modern Physics
+  oa 2017 109 Quantum simulation of strongly correlated condensed matter systems | Journal of Physics B Atomic Mo
+  oa 2016 221 Quantum simulation with interacting photons | Journal of Optics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2021 169 Low rank representations for quantum simulation of electronic structure | npj Quantum Information
+## I_strong_correlation [Q] quantum phase estimation strongly correlated molecule resource estimate  (OA total=7389, CR total=3366945)
+  ax 2404.18878v2 2024 Spin coupling is all you need: Encoding strong electron correlation in molecules on quantum computers
+  ax 2409.11748v1 2024 Rapid initial state preparation for the quantum simulation of strongly correlated molecules
+  ax 2506.13386v1 2025 Entanglement-minimized orbitals enable faster quantum simulation of molecules
+  ax 2203.02012v1 2022 Localized Quantum Chemistry on Quantum Computers
+  ax 2512.19778v3 2025 Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2011 2033 Quantum repeaters based on atomic ensembles and linear optics | Reviews of Modern Physics
+  oa 2012 1617 The classical-quantum boundary for correlations: Discord and related measures | Reviews of Modern Physics
+  oa 2018 14097 SWISS-MODEL: homology modelling of protein structures and complexes | Nucleic Acids Research
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+## J_transition_metal [B] transition metal catalysis DFT failure multireference benchmark  (OA total=202, CR total=2363127)
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+  oa 2016 173 Spin State Energetics in First-Row Transition Metal Complexes: Contribution of (3s3p) Correlation and Its Desc | Journal of Chemical Theory and
+  oa 2015 106 Towards quantifying the role of exact exchange in predictions of transition metal complex properties | The Journal of Chemical Physic
+  oa 2018 160 Toward Highly Accurate Spin State Energetics in First-Row Transition Metal Complexes: A Combined CASPT2/CC App | Journal of Chemical Theory and
+  oa 2016 331 Perspective: Kohn-Sham density functional theory descending a staircase | The Journal of Chemical Physic
+  oa 2018 269 Combining Wave Function Methods with Density Functional Theory for Excited States | Chemical Reviews
+## J_transition_metal [P] FeMoco quantum computer resource estimate  (OA total=105, CR total=3713609)
+  ax 2604.14921v2 2026 Split-Evolution Quantum Phase Estimation for Particle-Conserving Hamiltonians
+  ax 2404.16351v1 2024 QREChem: Quantum Resource Estimation Software for Chemistry Applications
+  ax 2011.03494v3 2020 Even more efficient quantum computations of chemistry through tensor hypercontraction
+  ax 2601.08533v1 2026 Symmetry-Adapted State Preparation for Quantum Chemistry on Fault-Tolerant Quantum Computers
+  ax 2607.21563v1 2026 Fault-tolerant quantum algorithms for simulating atomic nuclei
+  ax 2412.01338v1 2024 Simultaneously optimizing symmetry shifts and tensor factorizations for cost-efficient Fault-Tolerant Quantum 
+  oa 2021 295 Even More Efficient Quantum Computations of Chemistry Through Tensor Hypercontraction | PRX Quantum
+  oa 2021 253 Quantum computing enhanced computational catalysis | Physical Review Research
+  oa 2019 399 A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery | Quantum
+  oa 2018 105 Fermion-to-qubit mappings with varying resource requirements for quantum simulation | New Journal of Physics
+  oa 2020 217 The prospects of quantum computing in computational molecular biology | Wiley Interdisciplinary Review
+  oa 2020 57 How will quantum computers provide an industrially relevant computational advantage in quantum chemistry? | arXiv (Cornell University)
+## K_spin_state [B] spin state energetics benchmark uncertainty transition metal complexes  (OA total=3424, CR total=4720670)
+  oa 2007 30725 The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent inte | Theoretical Chemistry Accounts
+  oa 2002 481 Spin forbidden chemical reactions of transition metal compounds. New ideas and new computational challenges | Chemical Society Reviews
+  oa 2018 160 Toward Highly Accurate Spin State Energetics in First-Row Transition Metal Complexes: A Combined CASPT2/CC App | Journal of Chemical Theory and
+  oa 2017 199 Predicting electronic structure properties of transition metal complexes with neural networks | Chemical Science
+  oa 2019 2668 Recent advances and applications of machine learning in solid-state materials science | npj Computational Materials
+  oa 2016 817 Charge-Carrier Dynamics in Organic-Inorganic Metal Halide Perovskites | Annual Review of Physical Chem
+## K_spin_state [P] spin state ordering quantum computer  (OA total=113693, CR total=5942643)
+  ax cond-mat/0411755v1 2004 Spin quantum computation in silicon nanostructures
+  ax 2201.09307v1 2022 Some aspects of Affleck-Kennedy-Lieb-Tasaki models: tensor network, physical properties, spectral gap, deforma
+  ax 2012.01219v3 2020 AKLT-states as ZX-diagrams: diagrammatic reasoning for quantum states
+  ax 1911.01949v1 2019 Quantum computation toolbox for decoherence-free qubits using multi-band alkali atoms
+  ax 2102.08991v2 2021 Generalization in Quantum Machine Learning: a Quantum Information Perspective
+  ax 2301.09369v2 2023 Sketching phase diagrams using low-depth variational quantum algorithms
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 1993 13819 Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels | Physical Review Letters
+  oa 1998 6850 Quantum computation with quantum dots | Physical Review A
+  oa 2002 8460 Quantum cryptography | Reviews of Modern Physics
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 2019 7794 Quantum supremacy using a programmable superconducting processor | Nature
+## L_photochemistry [B] prediction challenge cyclobutanone photodissociation ultrafast  (OA total=35, CR total=1021306)
+  oa 2024 16 Prediction challenge: First principles simulation of the ultrafast electron diffraction spectrum of cyclobutan | The Journal of Chemical Physic
+  oa 2024 25 Prediction Challenge: Simulating Rydberg photoexcited cyclobutanone with surface hopping dynamics based on dif | The Journal of Chemical Physic
+  oa 2024 23 A MASH simulation of the photoexcited dynamics of cyclobutanone | The Journal of Chemical Physic
+  oa 2025 16 Imaging the photochemistry of cyclobutanone using ultrafast electron diffraction: Experimental results | The Journal of Chemical Physic
+  oa 2024 16 Using a multistate mapping approach to surface hopping to predict the ultrafast electron diffraction signal of | The Journal of Chemical Physic
+  oa 2024 16 Prediction of photodynamics of 200 nm excited cyclobutanone with linear response electronic structure and ab i | The Journal of Chemical Physic
+## L_photochemistry [B] photochemistry simulation electronic structure method dependence nonadiabatic  (OA total=1437, CR total=6573212)
+  ax 2309.09772v1 2023 On the description of conical intersections between excited electronic states with LR-TDDFT and ADC(2)
+  oa 2015 97 The Requisite Electronic Structure Theory To Describe Photoexcited Nonadiabatic Dynamics: Nonadiabatic Derivat | Accounts of Chemical Research
+  oa 2020 210 Molecular Photochemistry: Recent Developments in Theory | Angewandte Chemie Internationa
+  oa 2016 460 Understanding the Surface Hopping View of Electronic Transitions and Decoherence | Annual Review of Physical Chem
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2016 151 Photochemistry of Transition Metal Hydrides | Chemical Reviews
+  oa 2017 53 Nonadiabatic effects in electronic and nuclear dynamics | Structural Dynamics
+## L_photochemistry [P] photochemistry quantum computer simulation  (OA total=5761, CR total=4170238)
+  ax 2603.19007v1 2026 End-to-End Simulation of Chemical Dynamics on a Quantum Computer
+  ax 2601.12239v1 2026 Inverse Quantum Simulation for Quantum Material Design
+  ax 2012.01852v2 2020 Analog quantum simulation of chemical dynamics
+  ax 2506.19337v2 2025 A Perspective on Quantum Computing Applications in Quantum Chemistry using 25--100 Logical Qubits
+  ax 2511.22324v3 2025 Excited state preparation on a quantum computer through adiabatic light-matter coupling
+  ax 2307.07092v1 2023 Spin-Flip Unitary Coupled Cluster Method: Toward Accurate Description of Strong Electron Correlation on Quantu
+  oa 1998 836 PhotochemCAD‡: A Computer‐Aided Design and Research Tool in Photochemistry | Photochemistry and Photobiolog
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2007 675 An overview of snow photochemistry: evidence, mechanisms and impacts | Atmospheric chemistry and phys
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+## M_nonadiabatic_dynamics [B] multilayer MCTDH limitations anharmonic many states  (OA total=80, CR total=1248518)
+  oa 2023 23 Nonlinear Molecular Electronic Spectroscopy via MCTDH Quantum Dynamics: From Exact to Approximate Expressions | Journal of Chemical Theory and
+  oa 2017 17 Accuracy of Potfit-based potential representations and its impact on the performance of (ML-)MCTDH | Chemical Physics
+  oa 2023 20 Modeling Anharmonic Effects in the Vibrational Spectra of High-Frequency Modes | Annual Review of Physical Chem
+  oa 2023 43 Modeling Excited States of Molecular Organic Aggregates for Optoelectronics | Annual Review of Physical Chem
+  oa 2023 4 Exploring disordered quantum spin models with a multilayer multiconfigurational approach | Physical Review Research
+  oa 2020 17 Extended vibrational coupled cluster: Stationary states and dynamics | The Journal of Chemical Physic
+## M_nonadiabatic_dynamics [B] tensor network quantum dynamics entanglement growth long time vibronic  (OA total=160, CR total=7974790)
+  oa 2019 135 Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement r | Nature Communications
+  oa 2021 528 Quantum guidelines for solid-state spin defects | Nature Reviews Materials
+  oa 2018 119 Tensor Network Simulation of Non-Markovian Dynamics in Organic Polaritons | Physical Review Letters
+  oa 2021 97 Finite temperature quantum dynamics of complex systems: Integrating thermo‐field theories and tensor‐train met | Wiley Interdisciplinary Review
+  oa 2020 221 Integrated Quantum Photonics with Silicon Carbide: Challenges and Prospects | PRX Quantum
+  oa 2018 113 Quantum defects by design | Nanophotonics
+## M_nonadiabatic_dynamics [B] surface hopping accuracy failure decoherence benchmark exact  (OA total=166, CR total=2319961)
+  oa 2016 460 Understanding the Surface Hopping View of Electronic Transitions and Decoherence | Annual Review of Physical Chem
+  oa 2011 131 Communication: Standard surface hopping predicts incorrect scaling for Marcus’ golden-rule rate: The decoheren | The Journal of Chemical Physic
+  oa 2015 27 Surface hopping, transition state theory and decoherence. I. Scattering theory and time-reversibility | The Journal of Chemical Physic
+  oa 2022 53 Fewest switches surface hopping with Baeck-An couplings | Open Research Europe
+  oa 2024 29 Recovering Marcus Theory Rates and Beyond without the Need for Decoherence Corrections: The Mapping Approach t | The Journal of Physical Chemis
+  oa 2021 1432 Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package | The Journal of Chemical Physic
+## M_nonadiabatic_dynamics [Q] quantum algorithm vibronic dynamics resource estimation  (OA total=229, CR total=3746952)
+  ax 2506.08609v3 2025 Quantum Resource Assay for the Grid-Based Simulation of the Photodynamics of Pyrazine
+  ax 2512.15889v1 2025 Quantum Algorithms for Photoreactivity in Cancer-Targeted Photosensitizers
+  oa 2018 446 Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator | Physical Review X
+  oa 2018 669 Photonic quantum information processing: a review | Reports on Progress in Physics
+  oa 2019 226 Generation and sampling of quantum states of light in a silicon chip | Nature Physics
+  oa 2014 230 From transistor to trapped-ion computers for quantum chemistry | Scientific Reports
+  oa 2020 150 Efficient Multiphoton Sampling of Molecular Vibronic Spectra on a Superconducting Bosonic Processor | Physical Review X
+  oa 2017 185 Quantum sampling problems, BosonSampling and quantum supremacy | npj Quantum Information
+## M_nonadiabatic_dynamics [Q] nonadiabatic molecular quantum dynamics quantum computer  (OA total=3626, CR total=6609971)
+  ax 2604.19319v1 2026 An Oracle-Free Quantum Algorithm for Nonadiabatic Quantum Molecular Dynamics
+  ax 2503.07388v1 2025 Multi-set variational quantum dynamics algorithm for simulating nonadiabatic dynamics on quantum computers
+  ax 2306.01671v1 2023 Nonadiabatic nuclear-electron dynamics: a quantum computing approach
+  ax 1206.6299v1 2012 Evaluation of the importance of spin-orbit couplings in the nonadiabatic quantum dynamics with quantum fidelit
+  ax 2211.02302v1 2022 Excited-state molecular dynamics simulation based on variational quantum algorithms
+  ax 2512.20828v1 2025 Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamics
+  oa 2020 80 Nonadiabatic Molecular Quantum Dynamics with Quantum Computers | Physical Review Letters
+  oa 1996 390 Quantum decoherence and the isotope effect in condensed phase nonadiabatic molecular dynamics simulations | The Journal of Chemical Physic
+  oa 2012 43 Large nonadiabatic quantum molecular dynamics simulations on parallel computers | Computer Physics Communication
+  oa 2020 1374 The Molpro quantum chemistry package | ReIn UW (University of Warsaw)
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2013 518 Newton‐ X : a surface‐hopping program for nonadiabatic molecular dynamics | Wiley Interdisciplinary Review
+## M_nonadiabatic_dynamics [Q] analog quantum simulation vibronic coupling bosonic modes  (OA total=220, CR total=2296714)
+  ax 2409.04427v3 2024 Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules
+  oa 2021 148 Quantum information processing with bosonic qubits in circuit QED | Quantum Science and Technology
+  oa 2018 446 Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator | Physical Review X
+  oa 2018 163 Quantum Simulation of the Quantum Rabi Model in a Trapped Ion | Physical Review X
+  oa 2021 64 Analog quantum simulation of chemical dynamics | Chemical Science
+  oa 2014 59 Efficient quantum simulation of fermionic and bosonic models in trapped ions | EPJ Quantum Technology
+  oa 2024 37 Quantum simulation of the bosonic Kitaev chain | Nature Communications
+## N_conical_intersections [B] conical intersection geometric phase dynamics simulation challenge  (OA total=2410, CR total=3744421)
+  ax 2403.08286v2 2024 Optical-cavity manipulation strategies of singlet fission systems mediated by conical intersections: insights 
+  oa 2023 48 Quantum simulation of conical intersections using trapped ions | Nature Chemistry
+  oa 2021 73 Electronic spin separation induced by nuclear motion near conical intersections | Nature Communications
+  oa 2018 80 Conical-intersection dynamics and ground-state chemistry probed by extreme-ultraviolet time-resolved photoelec | Nature Communications
+  oa 2019 53 Conical Intersections at the Nanoscale: Molecular Ideas for Materials | Annual Review of Physical Chem
+  oa 2006 266 Ultrafast dynamics in isolated molecules and molecular clusters | Reports on Progress in Physics
+  oa 2015 177 Challenges in modeling unstable two‐phase flow experiments in porous micromodels | Water Resources Research
+## N_conical_intersections [P] quantum simulation conical intersection trapped ions  (OA total=1271, CR total=2033971)
+  ax 2211.07319v2 2022 Simulating conical intersections with trapped ions
+  ax 2512.04941v1 2025 Exploring vibronic dynamics near a sloped conical intersection with trapped Rydberg ions
+  ax 2012.01834v2 2020 Exploring the many-body dynamics near a conical intersection with trapped Rydberg ions
+  ax 2211.07320v3 2022 Direct observation of geometric phase in dynamics around a conical intersection
+  ax 2012.01852v2 2020 Analog quantum simulation of chemical dynamics
+  ax 2512.08037v2 2025 Observation of a Topological Berry Phase with a Single Phonon in an Ion Microtrap Array
+  oa 2023 48 Quantum simulation of conical intersections using trapped ions | Nature Chemistry
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2020 161 Efficient Far-Red/Near-IR Absorbing BODIPY Photocages by Blocking Unproductive Conical Intersections | Journal of the American Chemic
+  oa 2010 914 Control of quantum phenomena: past, present and future | New Journal of Physics
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+  oa 2021 561 Quantum Simulators: Architectures and Opportunities | PRX Quantum
+## N_conical_intersections [P] conical intersection quantum computer  (OA total=3295, CR total=3262463)
+  ax 2410.18910v1 2024 Characterizing conical intersections of nucleobases on quantum computers
+  ax 2401.15565v1 2024 Quantum Simulation of Conical Intersections
+  ax 2402.12708v2 2024 Quantum computation of conical intersections on a programmable superconducting quantum processor
+  ax 2507.22670v3 2025 On the Simulation of Conical Intersections in Water and Methanimine Molecules Via Variational Quantum Algorith
+  ax 2406.07945v1 2024 Making peace with random phases: Ab initio conical intersection dynamics in random gauges
+  ax 2512.22912v2 2025 Controlling Nonadiabatic Transitions Through Engineered Ultrafast Laser Fields at Conical Intersections
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2020 1374 The Molpro quantum chemistry package | ReIn UW (University of Warsaw)
+  oa 2021 1432 Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package | The Journal of Chemical Physic
+  oa 2025 6 Characterizing Conical Intersections of Nucleobases on Quantum Computers | Journal of Chemical Theory and
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2010 914 Control of quantum phenomena: past, present and future | New Journal of Physics
+## O_excited_states [B] excited state methods failure double excitation charge transfer benchmark  (OA total=2824, CR total=6548804)
+  oa 2013 1429 TD-DFT benchmarks: A review | International Journal of Quant
+  oa 2002 561 Atomistic simulations of complex materials: ground-state and excited-state properties | Journal of Physics Condensed M
+  oa 2004 351 Asymptotic correction of the exchange–correlation kernel of time-dependent density functional theory for long- | The Journal of Chemical Physic
+  oa 2010 2306 Electronic structure calculations with GPAW: a real-space implementation of the projector augmented-wave metho | Journal of Physics Condensed M
+  oa 2017 430 Charge Transport in Molecular Materials: An Assessment of Computational Methods | Chemical Reviews
+  oa 2005 260 Density Functional Methods for Excited States: Equilibrium Structure and Electronic Spectra | Theoretical and computational 
+## O_excited_states [P] excited states quantum phase estimation molecules  (OA total=24920, CR total=3890634)
+  ax 2312.16375v2 2023 Workflow for practical quantum chemical calculations with quantum phase estimation algorithm: electronic groun
+  ax 2204.10741v2 2022 Quantum Davidson Algorithm for Excited States
+  ax 2511.22324v3 2025 Excited state preparation on a quantum computer through adiabatic light-matter coupling
+  ax 2305.04783v2 2023 Folded Spectrum VQE : A quantum computing method for the calculation of molecular excited states
+  ax 1804.05453v3 2018 Quantum computing methods for electronic states of the water molecule
+  ax 2007.08697v1 2020 Evaluating energy differences on a quantum computer with robust phase estimation
+  oa 2014 4580 A variational eigenvalue solver on a photonic quantum processor | Nature Communications
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2019 465 Variational Quantum Computation of Excited States | Quantum
+  oa 2009 24886 The electronic properties of graphene | Reviews of Modern Physics
+  oa 2018 2268 Barren plateaus in quantum neural network training landscapes | Nature Communications
+  oa 2016 2238 The theory of variational hybrid quantum-classical algorithms | New Journal of Physics
+## O_excited_states [P] excited state quantum algorithm photochemistry resource  (OA total=746, CR total=4581897)
+  ax 2002.12925v4 2020 Predicting excited states from ground state wavefunction by supervised quantum machine learning
+  ax 2502.17932v4 2025 Efficient Excited-State Calculations for Molecules Based on Contextual Subspace Method and Symmetry Optimizati
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+  oa 2024 264 Colloquium : Quantum batteries | Reviews of Modern Physics
+  oa 2021 179 Quantum Biology: An Update and Perspective | Quantum Reports
+  oa 2018 135 Sensing with photoluminescent semiconductor quantum dots | Methods and Applications in Fl
+  oa 2010 1950 Improving Photosynthetic Efficiency for Greater Yield | Annual Review of Plant Biology
+## P_charge_transfer [B] hierarchical equations of motion limitation large systems low temperature  (OA total=39044, CR total=8540849)
+  oa 1994 19539 Power System Stability and Control | 
+  oa 1986 2799 Lattice-Gas Automata for the Navier-Stokes Equation | Physical Review Letters
+  oa 2006 1623 The hierarchical formation of the brightest cluster galaxies | Monthly Notices of the Royal A
+  oa 2018 4861 Impact of Particle Size and Polydispersity Index on the Clinical Applications of Lipidic Nanocarrier Systems | Pharmaceutics
+  oa 2014 5735 Cavity optomechanics | Reviews of Modern Physics
+  oa 2013 2687 LOFAR: The LOw-Frequency ARray | Astronomy and Astrophysics
+## P_charge_transfer [B] charge transfer dynamics open quantum system exact simulation cost  (OA total=18284, CR total=9020855)
+  ax 2402.08518v1 2024 Path integral Lindblad master equation through transfer tensor method & the generalized quantum master equatio
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2020 4493 CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate elec | The Journal of Chemical Physic
+  oa 2017 7817 Advanced capabilities for materials modelling with Q uantum ESPRESSO | Journal of Physics Condensed M
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+## P_charge_transfer [Q] quantum algorithm open quantum system dynamics energy transfer  (OA total=78664, CR total=10801804)
+  ax 2101.06879v3 2021 Simulating Energy Transfer in Molecular Systems with Digital Quantum Computers
+  ax 2106.12882v3 2021 Efficient Quantum Simulation of Open Quantum System Dynamics on Noisy Quantum Computers
+  ax 2502.18426v2 2025 Repeated Interaction Scheme for the Quantum Simulation of Non-Markovian Electron Transfer Dynamics
+  ax 2411.12049v2 2024 Simulating Non-Markovian Quantum Dynamics on NISQ Computers Using the Hierarchical Equations of Motion
+  ax 2111.02897v2 2021 Strategies to simulate dephasing-assisted quantum transport on digital quantum computers
+  ax 2206.06287v2 2022 Physics-informed neural networks for quantum control
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2002 8460 Quantum cryptography | Reviews of Modern Physics
+  oa 2008 5977 The quantum internet | Nature
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 1998 1515 The quantum-jump approach to dissipative dynamics in quantum optics | Reviews of Modern Physics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+## P_charge_transfer [Q] quantum simulation electron transfer dynamics  (OA total=141826, CR total=4607237)
+  ax 2405.10368v2 2024 Trapped-Ion Quantum Simulation of Electron Transfer Models with Tunable Dissipation
+  ax 2304.12247v1 2023 Quantum Simulation of Polarized Light-induced Electron Transfer with A Trapped-ion Qutrit System
+  ax 2508.18141v2 2025 Simulating Electron Transfer on Noisy Quantum Computers
+  ax 2502.18426v2 2025 Repeated Interaction Scheme for the Quantum Simulation of Non-Markovian Electron Transfer Dynamics
+  ax 2606.13930v1 2026 Quantum Simulation of Spin-Dependent Electron Transfer in a Synthetic Chiral Lattice with a Trapped Ion
+  ax 2409.04427v3 2024 Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2003 378 Quantum Dynamics Simulations of Interfacial Electron Transfer in Sensitized TiO 2 Semiconductors | Journal of the American Chemic
+  oa 2021 12647 LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum s | Computer Physics Communication
+  oa 2002 11935 First-principles simulation: ideas, illustrations and the CASTEP code | Journal of Physics Condensed M
+  oa 1993 3687 Electron transfer reactions in chemistry. Theory and experiment | Reviews of Modern Physics
+  oa 2011 158 Direct simulation of electron transfer using ring polymer molecular dynamics: Comparison with semiclassical in | The Journal of Chemical Physic
+## Q_proton_electron_transfer [B] proton coupled electron transfer nuclear quantum effects simulation challenges  (OA total=14800, CR total=8406033)
+  ax 2603.12373v2 2026 Nuclear-Electronic Quantum Dynamics in a Plasmonic Nanocavity
+  ax 2407.12458v3 2024 A Machine-Learning Accelerated Grand Canonical Sampling Framework for Nuclear Quantum Effects in Constant Pote
+  oa 2002 11935 First-principles simulation: ideas, illustrations and the CASTEP code | Journal of Physics Condensed M
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2016 725 Nuclear Quantum Effects in Water and Aqueous Systems: Experiment, Theory, and Current Challenges | Chemical Reviews
+  oa 2018 500 Nuclear quantum effects enter the mainstream | Nature Reviews Chemistry
+  oa 2015 816 Quantum Monte Carlo methods for nuclear physics | Reviews of Modern Physics
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+## Q_proton_electron_transfer [P] proton transfer tunneling quantum computer simulation  (OA total=6155, CR total=5088650)
+  ax 2507.08996v1 2025 Approximate quantum circuit compilation for proton-transfer kinetics on quantum processors
+  ax 1703.08189v1 2017 Quantum Monte Carlo tunneling from quantum chemistry to quantum annealing
+  ax 2601.18435v2 2026 The Quantum Cliff: A Critical Proton Tunneling Threshold Determines Clinical Severity in RPE65-Mediated Retina
+  ax 2407.12458v3 2024 A Machine-Learning Accelerated Grand Canonical Sampling Framework for Nuclear Quantum Effects in Constant Pote
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 1993 3687 Electron transfer reactions in chemistry. Theory and experiment | Reviews of Modern Physics
+  oa 1997 308 Molecular Mechanism of HCl Acid Ionization in Water: Ab Initio Potential Energy Surfaces and Monte Carlo Simul | The Journal of Physical Chemis
+  oa 2014 857 Quantum trajectories and open many-body quantum systems | Advances In Physics
+  oa 2021 1432 Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package | The Journal of Chemical Physic
+  oa 2016 725 Nuclear Quantum Effects in Water and Aqueous Systems: Experiment, Theory, and Current Challenges | Chemical Reviews
+## R_catalysis [B] computational catalysis accuracy limitations DFT error activity prediction  (OA total=3323, CR total=3896437)
+  oa 2019 872 From DFT to machine learning: recent approaches to materials science–a review | Journal of Physics Materials
+  oa 2017 648 To address surface reaction network complexity using scaling relations machine learning and DFT calculations | Nature Communications
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+  oa 2018 252 Towards operando computational modeling in heterogeneous catalysis | Chemical Society Reviews
+  oa 2021 273 A review on the use of DFT for the prediction of the properties of nanomaterials | RSC Advances
+  oa 2019 265 Scope and Challenge of Computational Methods for Studying Mechanism and Reactivity in Homogeneous Catalysis | ACS Catalysis
+## R_catalysis [P] quantum computing catalysis resource estimation fault tolerant  (OA total=409, CR total=3666435)
+  ax 2512.19778v3 2025 Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis
+  ax 2601.16264v2 2026 Quantum algorithm for simulating non-adiabatic dynamics at metallic surfaces
+  oa 2021 300 Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer | Quantum
+  oa 2021 253 Quantum computing enhanced computational catalysis | Physical Review Research
+  oa 2022 278 Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes | PRX Quantum
+  oa 2022 143 Ground-State Preparation and Energy Estimation on Early Fault-Tolerant Quantum Computers via Quantum Eigenvalu | PRX Quantum
+  oa 2022 695 Challenges and opportunities in quantum machine learning | Nature Computational Science
+  oa 2021 114 Fault-Tolerant Quantum Simulations of Chemistry in First Quantization | PRX Quantum
+## S_enzyme [B] enzyme reaction mechanism QM/MM accuracy limitations multireference  (OA total=162, CR total=1987318)
+  oa 2022 124 Review on the QM/MM Methodologies and Their Application to Metalloproteins | Molecules
+  oa 2017 281 Methods for exploring reaction space in molecular systems | Wiley Interdisciplinary Review
+  oa 2006 112 QM/MM calculations with DFT for taking into account protein effects on the EPR and optical spectra of metallop | Journal of Computational Chemi
+  oa 2021 233 Mechanism and dynamics of fatty acid photodecarboxylase | Science
+  oa 2009 693 Density functional theory | Photosynthesis Research
+  oa 2013 46 Ab initio simulations of two-dimensional electronic spectra: The SOS//QM/MM approach | International Journal of Quant
+## S_enzyme [P] cytochrome P450 quantum computer  (OA total=3163, CR total=3273609)
+  ax 2202.01244v1 2022 Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and tomorrow's q
+  ax 2607.05786v2 2026 A Quantum-HPC Hybrid Workflow for Reaction-Center Electronic Dynamics: Application to a Cytochrome P450-Inspir
+  ax 2212.07957v3 2022 Accelerating Quantum Computations of Chemistry Through Regularized Compressed Double Factorization
+  ax 2601.00656v1 2026 Quantum Simulation of Protein Fragment Electronic Structure Using Moment-based Adaptive Variational Quantum Al
+  ax 2412.01338v1 2024 Simultaneously optimizing symmetry shifts and tensor factorizations for cost-efficient Fault-Tolerant Quantum 
+  ax 2403.03502v1 2024 Reducing the runtime of fault-tolerant quantum simulations in chemistry through symmetry-compressed double fac
+  oa 2022 133 Reliably assessing the electronic structure of cytochrome P450 on today’s classical computers and tomorrow’s q | Proceedings of the National Ac
+  oa 2013 1830 Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | International Journal of Quant
+  oa 2018 209 Computational methods and tools to predict cytochrome P450 metabolism for drug discovery | Chemical Biology & Drug Design
+  oa 2009 141 Domain Motion in Cytochrome P450 Reductase | Journal of Biological Chemistr
+  oa 2022 7 Data for "Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and to | Zenodo (CERN European Organiza
+  oa 2009 111 Site of metabolism prediction for six biotransformations mediated by cytochromes P450 | Bioinformatics
+## T_molecular_dynamics [B] rare event sampling molecular dynamics timescale bottleneck  (OA total=3525, CR total=4206026)
+  ax 2507.07390v4 2025 Learning Collective Variables from BioEmu with Time-Lagged Generation
+  oa 2020 4493 CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate elec | The Journal of Chemical Physic
+  oa 2021 12647 LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum s | Computer Physics Communication
+  oa 2016 708 Enhancing Important Fluctuations: Rare Events and Metadynamics from a Conceptual Viewpoint | Annual Review of Physical Chem
+  oa 2013 446 Enhanced Sampling in Molecular Dynamics Using Metadynamics, Replica-Exchange, and Temperature-Acceleration | Entropy
+  oa 2019 191 Past–future information bottleneck for sampling molecular reaction coordinate simultaneously with thermodynami | Nature Communications
+  oa 2009 1213 Mitochondrial DNA as a marker of molecular diversity: a reappraisal | Molecular Ecology
+## T_molecular_dynamics [P] quantum algorithm molecular dynamics speedup  (OA total=5565, CR total=4949783)
+  ax 2001.03406v4 2020 Quantum computation of molecular response properties
+  ax 2307.12449v3 2023 DyPP: Dynamic Parameter Prediction to Accelerate Convergence of Variational Quantum Algorithms
+  ax 2305.18025v5 2023 Quadratic Scaling Bosonic Path Integral Molecular Dynamics
+  ax 2607.11217v2 2026 Quantum Multiscale Modeling: A Hierarchy of Algorithms for Complex Chemical Systems
+  ax 1803.05740v3 2018 Using a monomer potential energy surface to perform approximate path integral molecular dynamics simulation of
+  ax 2407.19614v2 2024 Multi-GPU RI-HF Energies and Analytic Gradients $-$ Towards High Throughput Ab Initio Molecular Dynamics
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2020 2471 Automated exploration of the low-energy chemical space with fast quantum chemical methods | Physical Chemistry Chemical Ph
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2018 5046 Machine learning for molecular and materials science | Nature
+  oa 2007 4810 Gaussian basis sets for accurate calculations on molecular systems in gas and condensed phases | The Journal of Chemical Physic
+## T_molecular_dynamics [P] quantum walk Markov chain Monte Carlo molecular sampling  (OA total=1509, CR total=4091084)
+  ax 2603.08395v4 2026 Experimental Realization of the Markov Chain Monte Carlo Algorithm on a Quantum Computer
+  oa 2008 300 The Markov chain Monte Carlo revolution | Bulletin of the American Mathe
+  oa 1997 653 Applications of Monte Carlo methods to statistical physics | Reports on Progress in Physics
+  oa 2017 538 A Conceptual Introduction to Hamiltonian Monte Carlo | arXiv (Cornell University)
+  oa 2011 280 A Short History of Markov Chain Monte Carlo: Subjective Recollections from Incomplete Data | Statistical Science
+  oa 2013 436 On the inner workings of Monte Carlo codes | Molecular Simulation
+  oa 2017 436 The geometric foundations of Hamiltonian Monte Carlo | Bernoulli
+## U_free_energy [B] free energy calculation convergence sampling error  (OA total=212462, CR total=4469390)
+  ax 0910.2858v2 2009 Measuring the convergence of Monte Carlo free energy calculations
+  ax 2608.12691v1 2026 Integrated Alchemical and Conformational Enhanced Sampling for Solvation Free Energy Calculations
+  ax 0911.2090v2 2009 Free energy calculations: An efficient adaptive biasing potential method
+  ax 2509.21808v1 2025 Automated Workflow for Absolute Binding Free Energy Calculations with Implicit Solvent and Double Decoupling
+  ax 2609.10519v1 2026 Optimal Intermediate Hamiltonians for Non-Equilibrium Free Energy Calculations: A Numerical Study of Markov Mo
+  ax 1808.09104v1 2018 Combining Alchemical Transformation with Physical Pathway to Accurately Compute Absolute Binding Free Energy
+  oa 1981 20951 Self-interaction correction to density-functional approximations for many-electron systems | Physical review. B, Condensed 
+  oa 2007 4810 Gaussian basis sets for accurate calculations on molecular systems in gas and condensed phases | The Journal of Chemical Physic
+  oa 1999 7678 User's guide to PHREEQC (Version 2): A computer program for speciation, batch-reaction, one-dimensional transp | 
+  oa 2003 5270 The cosmological constant and dark energy | Reviews of Modern Physics
+  oa 2006 371 Absolute Binding Free Energy Calculations Using Molecular Dynamics Simulations with Restraining Potentials | Biophysical Journal
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+## U_free_energy [Q] quantum amplitude estimation Monte Carlo chemistry thermodynamics  (OA total=1473, CR total=5135344)
+  oa 1997 653 Applications of Monte Carlo methods to statistical physics | Reports on Progress in Physics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2015 196 Molecular Dynamics, Monte Carlo Simulations, and Langevin Dynamics: A Computational Review | BioMed Research International
+  oa 2022 283 DFT exchange: sharing perspectives on the workhorse of quantum chemistry and materials science | Physical Chemistry Chemical Ph
+  oa 2015 163 Accurate Adsorption Thermodynamics of Small Alkanes in Zeolites. Ab initio Theory and Experiment for H-Chabazi | The Journal of Physical Chemis
+  oa 2021 153 Interactions between large molecules pose a puzzle for reference quantum mechanical methods | Nature Communications
+## U_free_energy [Q] focus beyond quadratic speedups error corrected quantum advantage  (OA total=3120, CR total=1821254)
+  ax 2011.04149v2 2020 Focus beyond quadratic speedups for error-corrected quantum advantage
+  oa 2021 150 Focus beyond Quadratic Speedups for Error-Corrected Quantum Advantage | PRX Quantum
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2022 675 Practical quantum advantage in quantum simulation | Nature
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2012 1617 The classical-quantum boundary for correlations: Discord and related measures | Reviews of Modern Physics
+  oa 2021 752 Power of data in quantum machine learning | Nature Communications
+## V_solvation [B] implicit solvation model failure explicit solvent accuracy  (OA total=3896, CR total=4171056)
+  oa 2005 890 AT THE INTERFACE: DYNAMIC INTERACTIONS OF EXPLICIT AND IMPLICIT LANGUAGE KNOWLEDGE | Studies in Second Language Acq
+  oa 2016 129 Solvation free energies for periodic surfaces: comparison of implicit and explicit solvation models | Physical Chemistry Chemical Ph
+  oa 2017 18313 SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of | Scientific Reports
+  oa 2009 762 DOCK 6: Combining techniques to model RNA–small molecule complexes | RNA
+  oa 2016 1687 Insights into Protein–Ligand Interactions: Mechanisms, Models, and Methods | International Journal of Molec
+  oa 2013 141 Critical Evaluation of Implicit Solvent Models for Predicting Aqueous Oxidation Potentials of Neutral Organic  | Journal of Chemical Theory and
+## V_solvation [P] quantum computing solvation model  (OA total=387067, CR total=5147994)
+  ax 2605.05658v3 2026 Quantum-classical solvation hydrodynamics: a Hamiltonian modeling framework
+  ax 2505.22402v3 2025 Machine-Learned Potentials for Solvation Modeling
+  ax 1505.07851v1 2015 Quantum Chemistry for Solvated Molecules on Graphical Processing Units (GPUs)using Polarizable Continuum Model
+  ax 1609.03257v2 2016 Bayesian Model Averaging for Ensemble-Based Estimates of Solvation Free Energies
+  ax 1807.05384v2 2018 A Domain Decomposition Method for the Poisson-Boltzmann Solvation Models
+  ax 1112.5332v1 2011 Revised self-consistent continuum solvation in electronic-structure calculations
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 1998 6850 Quantum computation with quantum dots | Physical Review A
+  oa 2014 4580 A variational eigenvalue solver on a photonic quantum processor | Nature Communications
+  oa 2002 8460 Quantum cryptography | Reviews of Modern Physics
+  oa 1981 3164 Quantum geometry of bosonic strings | Physics Letters B
+## W_electronic_structure [B] ground state energy estimation classical heuristics hardness chemistry  (OA total=233, CR total=9761702)
+  ax 2509.25815v2 2025 Physically-Motivated Guiding States for Local Hamiltonians
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2020 102 Compilation of Fault-Tolerant Quantum Heuristics for Combinatorial Optimization | PRX Quantum
+  oa 2021 745 Noise-induced barren plateaus in variational quantum algorithms | Nature Communications
+  oa 2021 479 Quantum computing: A taxonomy, systematic review and future directions | Software Practice and Experien
+  oa 2023 260 Variational Quantum Linear Solver | Quantum
+## W_electronic_structure [Q] quantum phase estimation initial state overlap orthogonality catastrophe  (OA total=912, CR total=5300511)
+  ax 2504.03465v1 2025 Dividing and Conquering the Van Vleck Catastrophe
+  ax 2607.16857v1 2026 Universal Parent Hamiltonians for Adiabatic Warm Starts
+  oa 2020 98 Orthogonality Catastrophe as a Consequence of the Quantum Speed Limit | Physical Review Letters
+  oa 2021 12647 LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum s | Computer Physics Communication
+  oa 2019 193 Geometry of quantum phase transitions | Physics Reports
+  oa 2023 243 Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry | Nature Communications
+  oa 2022 179 Heisenberg-Limited Ground-State Energy Estimation for Early Fault-Tolerant Quantum Computers | PRX Quantum
+  oa 2018 446 Generalized Unitary Coupled Cluster Wave functions for Quantum Computation | Journal of Chemical Theory and
+## X_multireference [B] multireference perturbation theory intruder state active space limitation  (OA total=213, CR total=6078958)
+  oa 2008 539 The restricted active space followed by second-order perturbation theory method: Theory and application to the | The Journal of Chemical Physic
+  oa 2016 42 State‐specific multireference perturbation theory: development and present status | Wiley Interdisciplinary Review
+  oa 2019 62 Multireference Theories of Electron Correlation Based on the Driven Similarity Renormalization Group | Annual Review of Physical Chem
+  oa 2010 84 Strongly contracted canonical transformation theory | The Journal of Chemical Physic
+  oa 2002 50 State-specific Multi-reference Perturbation Theories with Relaxed Coefficients: Molecular Applications | International Journal of Molec
+  oa 2002 19 Multi-state Multireference Rayleigh–Schrödinger Perturbation Theory for Mixed Electronic States: Second and Th | International Journal of Molec
+## X_multireference [P] multireference quantum computer dynamic correlation  (OA total=1919, CR total=4424743)
+  ax 2605.22394v1 2026 Dynamic electron correlation energy for multireference wavefunction methods from one- and two-electron reduced
+  ax 2506.02201v2 2025 Computing Hydrogen Tunneling Splittings with Nuclear-Electronic Orbital Multireference Configuration Interacti
+  ax 2106.11972v1 2021 Quantum-Classical Hybrid Algorithm for the Simulation of All-Electron Correlation
+  ax 2503.05973v2 2025 Nuclear-Electronic Orbital Multireference Configuration Interaction for Ground and Excited Vibronic States and
+  ax 2202.01244v1 2022 Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and tomorrow's q
+  ax 1801.01057v1 2018 Full configuration interaction quantum Monte Carlo benchmark and multireference coupled cluster studies of tet
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2020 1374 The Molpro quantum chemistry package | ReIn UW (University of Warsaw)
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2013 1524 The D alton quantum chemistry program system | Wiley Interdisciplinary Review
+  oa 2022 4984 Software update: The ORCA program system—Version 5.0 | Wiley Interdisciplinary Review
+  oa 2021 1432 Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package | The Journal of Chemical Physic
+## Y_materials_interfaces [B] surface adsorption energy DFT error strongly correlated oxide  (OA total=10021, CR total=5387725)
+  oa 2019 3931 Present and Future of Surface-Enhanced Raman Scattering | ACS Nano
+  oa 2017 2547 Activating lattice oxygen redox reactions in metal oxides to catalyse oxygen evolution | Nature Chemistry
+  oa 2013 1415 Theoretical Investigation of the Activity of Cobalt Oxides for the Electrochemical Oxidation of Water | Journal of the American Chemic
+  oa 2007 729 Polarity of oxide surfaces and nanostructures | Reports on Progress in Physics
+  oa 2013 653 Silica Surface Features and Their Role in the Adsorption of Biomolecules: Computational Modeling and Experimen | Chemical Reviews
+  oa 2006 285 Oxygen adsorption and stability of surface oxides on Cu ( 111 ) : A first-principles investigation | Physical Review B
+## Y_materials_interfaces [P] quantum embedding periodic system quantum computer  (OA total=36282, CR total=6870291)
+  ax 2209.03202v2 2022 Ab initio Quantum Simulation of Strongly Correlated Materials with Quantum Embedding
+  ax 1812.08865v3 2018 Resonance Energy Transfer and Quantum Entanglement Mediated by Epsilon-Near-Zero and Other Plasmonic Waveguide
+  ax 2412.00951v1 2024 A Quantum Computing Approach to Simulating Corrosion Inhibition
+  ax 2502.17963v2 2025 ByteQC: GPU-Accelerated Quantum Chemistry Package for Large-Scale Systems
+  ax 2607.28554v1 2026 Wavefunction-based periodic quantum chemistry
+  ax 1909.08592v2 2019 Efficient Formulation of Ab Initio Quantum Embedding in Periodic Systems: Dynamical Mean-Field Theory
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 1998 1379 Quantum computing | Reports on Progress in Physics
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2017 1223 Post-quantum cryptography | Nature
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2018 2344 Deep Potential Molecular Dynamics: A Scalable Model with the Accuracy of Quantum Mechanics | Physical Review Letters
+## Z_molecular_optimization [B] molecular design combinatorial optimization chemical space  (OA total=43341, CR total=9401564)
+  ax 2302.11000v1 2023 CHA2: CHemistry Aware Convex Hull Autoencoder Towards Inverse Molecular Design
+  ax 2509.16084v2 2025 Exploring Synthesizable Chemical Space with Iterative Pathway Refinements
+  ax 2302.00587v1 2022 Molecular Graph Generation by Decomposition and Reassembling
+  ax 2609.04735v1 2026 Training Large Language Models for Small-Molecule Design with Synthetic Task Scaling
+  ax 2401.12999v2 2024 Quantum-Inspired Machine Learning for Molecular Docking
+  ax 2404.14101v1 2024 Efficient molecular conformation generation with quantum-inspired algorithm
+  oa 2018 3221 Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules | ACS Central Science
+  oa 2018 5046 Machine learning for molecular and materials science | Nature
+  oa 2015 2594 Molecular Docking and Structure-Based Drug Design Strategies | Molecules
+  oa 2014 568 Combinatorial molecular optimization of cement hydrates | Nature Communications
+  oa 2021 734 Reinforcement learning for combinatorial optimization: A survey | Computers & Operations Researc
+  oa 2004 1035 Chemical space and biology | Nature
+## Z_molecular_optimization [P] quantum optimization molecular design  (OA total=277910, CR total=6599721)
+  ax 2508.15896v1 2025 The Quantum Ensemble Variational Optimization Algorithm: Applications to Molecular Inverse Design
+  ax 2607.10284v1 2026 Rank-Refined Quantum-Behaved Particle Swarm Optimization for Quantum Molecular Generation
+  ax 2202.08908v2 2022 Pulse based Variational Quantum Optimal Control for hybrid quantum computing
+  ax 2008.06449v1 2020 Quantum algorithm for alchemical optimization in material design
+  ax 2310.14775v2 2023 Many-body quantum interference route to the two-channel Kondo effect: Inverse design for molecular junctions a
+  ax 2410.11839v5 2024 Molecular Quantum Control Algorithm Design by Reinforcement Learning
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2019 7794 Quantum supremacy using a programmable superconducting processor | Nature
+  oa 2014 4580 A variational eigenvalue solver on a photonic quantum processor | Nature Communications
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2018 5046 Machine learning for molecular and materials science | Nature
+  oa 2015 2594 Molecular Docking and Structure-Based Drug Design Strategies | Molecules
+## Z_molecular_optimization [P] quantum generative model molecule design  (OA total=13734, CR total=6654565)
+  ax 2506.01177v2 2025 Bridging Quantum and Classical Computing in Drug Design: Architecture Principles for Improved Molecule Generat
+  ax 2402.00014v2 2023 Hybrid quantum cycle generative adversarial network for small molecule generation
+  ax 2207.01476v2 2022 High-throughput property-driven generative design of functional organic molecules
+  ax 2212.07826v2 2022 Hybrid Quantum Generative Adversarial Networks for Molecular Simulation and Drug Discovery
+  ax 2305.12347v2 2023 Learning Joint 2D & 3D Diffusion Models for Complete Molecule Generation
+  ax 2502.19872v2 2025 Designing a Machine Learning-Driven, Cross-Hardware Emulator for Noisy Quantum Computers with Gate-Based Proto
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 2017 4697 Quantum machine learning | Nature
+  oa 2018 3221 Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules | ACS Central Science
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2018 2321 SchNet – A deep learning architecture for molecules and materials | The Journal of Chemical Physic
+  oa 2019 1136 Parameterized quantum circuits as machine learning models | Quantum Science and Technology
+## SP_NMR_spin_dynamics [B] polynomially scaling spin dynamics simulation state space restriction  (OA total=8161, CR total=5977744)
+  ax physics/0701294v1 2007 Polynomially scaling spin dynamics simulation algorithm based on adaptive state space restriction
+  ax 2307.15592v2 2023 A bound on approximating non-Markovian dynamics by tensor networks in the time domain
+  oa 2007 118 Polynomially scaling spin dynamics simulation algorithm based on adaptive state-space restriction | Journal of Magnetic Resonance
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2019 2668 Recent advances and applications of machine learning in solid-state materials science | npj Computational Materials
+  oa 2010 516 Computational Studies of Quantum Spin Systems | AIP conference proceedings
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2007 965 Dynamics Modeling and Loads Analysis of an Offshore Floating Wind Turbine | 
+## SP_NMR_spin_dynamics [B] NMR spectrum simulation strongly coupled spin systems exponential  (OA total=8752, CR total=6616581)
+  oa 2002 11935 First-principles simulation: ideas, illustrations and the CASTEP code | Journal of Physics Condensed M
+  oa 2016 1932 Quantum spin liquids: a review | Reports on Progress in Physics
+  oa 2022 4984 Software update: The ORCA program system—Version 5.0 | Wiley Interdisciplinary Review
+  oa 2007 1087 Spin qubits in graphene quantum dots | Nature Physics
+  oa 2000 539 Theory of the spin bath | Reports on Progress in Physics
+  oa 2016 806 Scalable Quantum Simulation of Molecular Energies | Physical Review X
+## SP_NMR_spin_dynamics [P] NMR spectroscopy quantum simulation digital  (OA total=7557, CR total=3763495)
+  oa 2016 806 Scalable Quantum Simulation of Molecular Energies | Physical Review X
+  oa 1998 1379 Quantum computing | Reports on Progress in Physics
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+  oa 2017 893 Quantum information processing with superconducting circuits: a review | Reports on Progress in Physics
+  oa 2015 364 Facing and Overcoming Sensitivity Challenges in Biomolecular NMR Spectroscopy | Angewandte Chemie Internationa
+  oa 2008 700 Colloquium : Quantum annealing and analog quantum computation | Reviews of Modern Physics
+## SP_NMR_spin_dynamics [P] nuclear spin echoes molecular geometry quantum computer  (OA total=2628, CR total=7032190)
+  ax 2510.19550v1 2025 Quantum computation of molecular geometry via many-body nuclear spin echoes
+  oa 2016 806 Scalable Quantum Simulation of Molecular Energies | Physical Review X
+  oa 2004 11292 Spintronics: Fundamentals and applications | Reviews of Modern Physics
+  oa 2017 1946 Molecular magnetic hysteresis at 60 kelvin in dysprosocenium | Nature
+  oa 2019 545 The Second Quantum Revolution: Role and Challenges of Molecular Chemistry | Journal of the American Chemic
+  oa 2011 1349 Electric-field sensing using single diamond spins | Nature Physics
+  oa 2016 406 Room-Temperature Quantum Coherence and Rabi Oscillations in Vanadyl Phthalocyanine: Toward Multifunctional Mol | Journal of the American Chemic
+## SP_NMR_spin_dynamics [P] zero field NMR quantum simulation  (OA total=26912, CR total=3280218)
+  ax 2109.13298v2 2021 Digital quantum simulation of NMR experiments
+  ax 1708.06324v1 2017 Experimental Benchmarking of Quantum Control in Zero-Field Nuclear Magnetic Resonance
+  ax 2602.13895v1 2026 High-Field NMR Characterization and Indirect $J$-Spectroscopy of a Nuclear Spin Chain [U-$^{13}$C,$^{15}$N]-bu
+  ax 2502.00830v1 2025 Magnetic-Field Dependence of Paramagnetic Properties Investigated by 63/65Cu-NMR on the Yb Zigzag-Chain Semico
+  ax 2406.09340v2 2024 Prospects for NMR Spectral Prediction on Fault-Tolerant Quantum Computers
+  ax 1801.01445v2 2018 Detection of a Disorder-Induced Bose-Einstein Condensate in a Quantum Spin Material at High Magnetic Fields
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2009 9356 CHARMM: The biomolecular simulation program | Journal of Computational Chemi
+  oa 2002 11935 First-principles simulation: ideas, illustrations and the CASTEP code | Journal of Physics Condensed M
+  oa 2010 6503 Improved side‐chain torsion potentials for the Amber ff99SB protein force field | Proteins Structure Function an
+  oa 2015 1173 Majorana zero modes and topological quantum computation | npj Quantum Information
+  oa 2000 2363 The Physical Implementation of Quantum Computation | Fortschritte der Physik
+## SP_vibrational_spectra [P] anharmonic vibrational spectra quantum computer  (OA total=5701, CR total=3474256)
+  ax 1811.03833v1 2018 Anharmonic Vibrational Eigenfunctions and Infrared Spectra from Semiclassical Molecular Dynamics
+  ax 2204.08571v2 2022 Quantum Computation of Hydrogen Bond Dynamics and Vibrational Spectra
+  ax 2604.21158v1 2026 Multidimensional semiclassical single- and double-quantum spectroscopy of anharmonic molecular polaritons
+  ax 2601.20550v2 2026 HEOM-Based Numerical Framework for Quantum Simulation of Two-Dimensional Vibrational Spectra in Molecular Liqu
+  ax 2503.23983v2 2025 Quantum-computing within a bosonic context: Assessing finite basis effects on prototypical vibrational Hamilto
+  ax 2408.11991v2 2024 Capturing anharmonic effects in single vibronic level fluorescence spectra using local harmonic Hagedorn wavep
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2002 555 Quantum chemical calculation of vibrational spectra of large molecules—Raman and IR spectra for Buckminsterful | Journal of Computational Chemi
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2019 298 Breakthrough Potential in Near-Infrared Spectroscopy: Spectra Simulation. A Review of Recent Developments | Frontiers in Chemistry
+  oa 2015 706 Orbitally driven giant phonon anharmonicity in SnSe | Nature Physics
+  oa 2017 7817 Advanced capabilities for materials modelling with Q uantum ESPRESSO | Journal of Physics Condensed M
+## SP_vibrational_spectra [P] vibrational structure quantum algorithm  (OA total=69041, CR total=3827858)
+  ax 2003.12578v1 2020 Hardware Efficient Quantum Algorithms for Vibrational Structure Calculations
+  ax 2009.05066v2 2020 Near- and long-term quantum algorithmic approaches for vibrational spectroscopy
+  ax 1811.04069v3 2018 Digital quantum simulation of molecular vibrations
+  ax 2508.11865v1 2025 Trotter simulation of vibrational Hamiltonians on a quantum computer
+  ax 2607.22850v1 2026 ViBra: Configuration Interaction for Anharmonic Vibrational Spectroscopy and Quantum-Sampled Configuration Spa
+  ax 2306.13126v5 2023 HamLib: A library of Hamiltonians for benchmarking quantum algorithms and hardware
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2008 16222 GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation | Journal of Chemical Theory and
+  oa 2020 89 Hardware efficient quantum algorithms for vibrational structure calculations | Chemical Science
+  oa 2022 1723 Noisy intermediate-scale quantum algorithms | Reviews of Modern Physics
+  oa 2013 1524 The D alton quantum chemistry program system | Wiley Interdisciplinary Review
+  oa 2012 3683 Gaussian quantum information | Reviews of Modern Physics
+## SP_xray_spectroscopy [P] X-ray absorption spectroscopy quantum computer simulation  (OA total=23496, CR total=5680008)
+  ax 2405.11015v1 2024 Simulating X-ray absorption spectroscopy of battery materials on a quantum computer
+  ax 2506.15784v2 2025 Fast simulations of X-ray absorption spectroscopy for battery materials on a quantum computer
+  ax 2505.08612v2 2025 Demonstration of logical quantum phase estimation for X-ray absorption spectra
+  ax 1908.05802v1 2019 Stimulated X-ray Raman and Absorption Spectroscopy of Iron-Sulfur Dimers
+  ax 2606.30738v1 2026 Practical Estimation of Trotter Error for Hamiltonian Simulation
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2004 796 Multiplet effects in X-ray spectroscopy | Coordination Chemistry Reviews
+  oa 2017 7817 Advanced capabilities for materials modelling with Q uantum ESPRESSO | Journal of Physics Condensed M
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2019 281 In Situ X-ray Absorption Spectroscopy Studies of Nanoscale Electrocatalysts | Nano-Micro Letters
+## SP_dynamics_hardness [B] classical simulability chemical quantum dynamics advantage  (OA total=26491, CR total=4881194)
+  ax 2305.03156v5 2023 Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics
+  ax 2012.01852v2 2020 Analog quantum simulation of chemical dynamics
+  ax 2106.11972v1 2021 Quantum-Classical Hybrid Algorithm for the Simulation of All-Electron Correlation
+  ax 2510.26300v2 2025 Fermionic dynamics on a trapped-ion quantum computer beyond exact classical simulation
+  ax 2009.12472v1 2020 How will quantum computers provide an industrially relevant computational advantage in quantum chemistry?
+  ax 2607.11217v2 2026 Quantum Multiscale Modeling: A Hierarchy of Algorithms for Complex Chemical Systems
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2022 675 Practical quantum advantage in quantum simulation | Nature
+  oa 2015 1472 Molcas 8: New capabilities for multiconfigurational quantum chemical calculations across the periodic table | Journal of Computational Chemi
+  oa 2021 12647 LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum s | Computer Physics Communication
+  oa 1998 1379 Quantum computing | Reports on Progress in Physics
+  oa 2014 1383 Quantum principal component analysis | Nature Physics
+## SP_dynamics_hardness [B] real-time quantum dynamics quantum advantage chemistry  (OA total=71189, CR total=7504434)
+  ax 2403.05908v3 2024 Low-Rank Variational Quantum Algorithm for the Dynamics of Open Quantum Systems
+  ax 2001.03685v2 2020 Quantum algorithms for quantum chemistry and quantum materials science
+  ax 2609.29337v1 2026 Nonorthogonal variational quantum simulation for quantum chemistry
+  ax 2312.02265v1 2023 Programmable Simulations of Molecules and Materials with Reconfigurable Quantum Processors
+  ax 2504.11399v2 2025 Practical Scalability of Tensor Network Quantum Emulators for Molecular Hamiltonian Simulation
+  ax 2103.15955v1 2021 Surface NMR using quantum sensors in diamond
+  oa 2009 29369 QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials | Journal of Physics Condensed M
+  oa 2018 8635 Quantum Computing in the NISQ era and beyond | Quantum
+  oa 2017 4697 Quantum machine learning | Nature
+  oa 2020 805 Quantum Algorithms for Quantum Chemistry and Quantum Materials Science | Chemical Reviews
+  oa 2021 3212 Variational quantum algorithms | Nature Reviews Physics
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+## SP_dynamics_hardness [P] quantum advantage chemical dynamics trapped ion condensed phase  (OA total=10705, CR total=6505135)
+  ax 2305.03156v5 2023 Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics
+  oa 2024 31 Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics | Nature Reviews Chemistry
+  oa 2007 2111 Ultracold atomic gases in optical lattices: mimicking condensed matter physics and beyond | Advances In Physics
+  oa 2007 2677 Spins in few-electron quantum dots | Reviews of Modern Physics
+  oa 2016 1932 Quantum spin liquids: a review | Reports on Progress in Physics
+  oa 2002 11935 First-principles simulation: ideas, illustrations and the CASTEP code | Journal of Physics Condensed M
+  oa 2018 680 Dynamical quantum phase transitions: a review | Reports on Progress in Physics
+## KILL_vibronic_branching [P] quantum simulation nonadiabatic branching ratio quantum yield  (OA total=1619, CR total=2290406)
+  oa 1991 1196 Quantum Transport in Semiconductor Nanostructures | Solid state physics
+  oa 2008 700 Colloquium : Quantum annealing and analog quantum computation | Reviews of Modern Physics
+  oa 2015 779 Training Schrödinger’s cat: quantum optimal control | The European Physical Journal 
+  oa 2008 500 Nonequilibrium Quantum Field Theory | Cambridge University Press eBo
+  oa 2022 410 Quantum Optimal Control in Quantum Technologies. Strategic Report on Current Status, Visions and Goals for Res | Archivio istituzionale della r
+  oa 2015 207 Quantum dynamics in open quantum-classical systems | Journal of Physics Condensed M
+## KILL_vibronic_branching [P] singlet fission quantum algorithm  (OA total=1830, CR total=1588077)
+  ax 1510.06798v2 2015 Coherent dynamics of singlet fission controlled by nonlocal electron-phonon coupling
+  ax 2411.13669v3 2024 Quantum Algorithm for Vibronic Dynamics: Case Study on Singlet Fission Solar Cell Design
+  ax 1706.00528v1 2017 Beating maps of singlet fission: Full-quantum simulation of coherent two-dimensional electronic spectroscopy i
+  oa 2015 203 The Nature of Singlet Exciton Fission in Carotenoid Aggregates | Journal of the American Chemic
+  oa 2020 88 Singlet fission for quantum information and quantum computing: the parallel JDE model | Scientific Reports
+  oa 2018 749 Information, Physics, Quantum: The Search for Links | 
+  oa 2017 247 Vibronically coherent ultrafast triplet-pair formation and subsequent thermally activated dissociation control | Nature Chemistry
+  oa 1997 406 Quantum Mechanics in the Light of Quantum Cosmology | Advanced series in applied phy
+  oa 2025 6 Quantum algorithm for vibronic dynamics: case study on singlet fission solar cell design | Quantum Science and Technology
+## KILL_vibronic_branching [P] vibronic model Hamiltonian quantum simulation linear vibronic coupling  (OA total=4044, CR total=5637972)
+  ax 2511.20433v2 2025 A Vibronic Coupling Model to Study the Nonadiabatic Dynamics of Polyenes
+  ax 2305.03156v5 2023 Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics
+  ax 2508.18141v2 2025 Simulating Electron Transfer on Noisy Quantum Computers
+  ax 2610.01771v1 2026 Nonadiabatic Quantum Dynamics of Hexatriene via the Extended Hubbard-Peierls Model and Time-Dependent DMRG
+  ax 2406.17994v2 2024 Computing linear optical spectra in the presence of nonadiabatic effects on Graphics Processing Units using mo
+  ax 2412.03412v3 2024 Wavepacket and Reduced-Density Approaches for High-Dimensional Quantum Dynamics: Application to the Nonlinear 
+  oa 2016 1044 Revealing the spin–vibronic coupling mechanism of thermally activated delayed fluorescence | Nature Communications
+  oa 2016 747 The Importance of Vibronic Coupling for Efficient Reverse Intersystem Crossing in Thermally Activated Delayed  | ChemPhysChem
+  oa 2015 118 Spin-Vibronic Quantum Dynamics for Ultrafast Excited-State Processes | Accounts of Chemical Research
+  oa 2021 1432 Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package | The Journal of Chemical Physic
+  oa 2018 140 Highly efficient surface hopping dynamics using a linear vibronic coupling model | Physical Chemistry Chemical Ph
+  oa 2020 1206 TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations | The Journal of Chemical Physic
+## KILL_vibronic_branching [P] internal conversion rate quantum computer  (OA total=45500, CR total=4661929)
+  ax 2606.14545v1 2026 First-principles calculations of internal conversion processes in spin defects
+  ax 2605.26976v1 2026 Toward Scalable Heterogeneous Quantum Networks: Microwave-Optical Transduction Across Platforms
+  ax 2107.08044v1 2021 Quantum nature of molecular vibrational quenching: Water - molecular hydrogen collisions
+  ax 2309.14789v2 2023 Prediction of Fluorescence Quantum Yields using the Extended Thawed Gaussian Approximation
+  ax 2503.13905v1 2025 Ehrenfest dynamics accelerated with SPEED
+  ax 2404.05917v3 2024 Excited-State Dynamics and Optically Detected Magnetic Resonance of Solid-State Spin Defects from First Princi
+  oa 2020 1939 Advances in quantum cryptography | Advances in Optics and Photoni
+  oa 1998 1379 Quantum computing | Reports on Progress in Physics
+  oa 2019 1532 Advances in Quantum Cryptography | White Rose Research Online (Un
+  oa 2020 1693 Extended tight‐binding quantum chemistry methods | Wiley Interdisciplinary Review
+  oa 2011 510 Spin-to-orbital conversion of the angular momentum of light and its classical and quantum applications | Journal of Optics
+  oa 2013 761 Quantum error correction for beginners | Reports on Progress in Physics
+## KILL_vibronic_branching [P] intersystem crossing quantum simulation qubits  (OA total=638, CR total=1809599)
+  ax 2508.13281v2 2025 Quantum algorithms to detect ODMR-active defects for quantum sensing applications
+  ax 2105.11019v1 2021 Antisite defect qubits in monolayer transition metal dichalcogenides
+  ax 2601.18898v1 2026 Fault-tolerant quantum simulation of the Pauli-Breit Hamiltonian for ab initio hybrid quantum-classical molecu
+  ax 2512.15889v1 2025 Quantum Algorithms for Photoreactivity in Cancer-Targeted Photosensitizers
+  ax 2408.02104v1 2024 Room-temperature optical spin polarization of an electron spin qudit in a vanadyl -- free base porphyrin dimer
+  oa 2021 360 Semiconductor qubits in practice | Nature Reviews Physics
+  oa 2006 540 Processing quantum information in diamond | Journal of Physics Condensed M
+  oa 2021 528 Quantum guidelines for solid-state spin defects | Nature Reviews Materials
+  oa 2020 174 Quantum simulations of materials on near-term quantum computers | npj Computational Materials
+  oa 2019 545 The Second Quantum Revolution: Role and Challenges of Molecular Chemistry | Journal of the American Chemic
+  oa 2022 78 Antisite defect qubits in monolayer transition metal dichalcogenides | Nature Communications
+## KILL_model_error_dynamics [B] vibronic coupling model parameterization error electronic structure dynamics sensitivity  (OA total=316, CR total=8306220)
+  oa 2018 140 Highly efficient surface hopping dynamics using a linear vibronic coupling model | Physical Chemistry Chemical Ph
+  oa 2016 820 Quantum mechanical effects in plasmonic structures with subnanometre gaps | Nature Communications
+  oa 2015 3098 Interpretation of europium(III) spectra | Coordination Chemistry Reviews
+  oa 2019 78 Modeling nonadiabatic dynamics in condensed matter materials: some recent advances and applications | Journal of Physics Condensed M
+  oa 2021 130 Modeling of the spectroscopy of core electrons with density functional theory | Wiley Interdisciplinary Review
+  oa 2017 270 Grain Surface Models and Data for Astrochemistry | Space Science Reviews
+## KILL_model_error_dynamics [B] linear vibronic coupling model accuracy validity  (OA total=2515, CR total=4305790)
+  oa 1974 150 Vibronic spectra in diamond | Journal of Physics C Solid Sta
+  oa 1989 1126 The superposition model of crystal fields | Reports on Progress in Physics
+  oa 2023 23 Mind the GAP: quantifying the breakdown of the linear vibronic coupling Hamiltonian | Physical Chemistry Chemical Ph
+  oa 2020 150 Efficient Multiphoton Sampling of Molecular Vibronic Spectra on a Superconducting Bosonic Processor | Physical Review X
+  oa 2021 73 Vibronic and Environmental Effects in Simulations of Optical Spectroscopy | Annual Review of Physical Chem
+  oa 2000 93 A theoretical study of the 1B2u and 1B1u vibronic bands in benzene | The Journal of Chemical Physic

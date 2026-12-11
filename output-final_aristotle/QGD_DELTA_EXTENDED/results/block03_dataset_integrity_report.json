@@ -1,0 +1,599 @@
+{
+  "block": "QGD_DELTA_EXTENDED_block03_dataset_integrity",
+  "project_root": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle",
+  "repro_package_root": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2",
+  "data_availability": {
+    "available_files": {
+      "qm9_molecules_csv": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\E0\\data\\qm9_molecules.csv",
+        "exists": true,
+        "size_bytes": 48109010
+      },
+      "qm9_xtb_tblite_csv": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\S2\\data\\qm9_xtb_tblite.csv",
+        "exists": true,
+        "size_bytes": 4546349
+      },
+      "obs_B0": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B0.npz",
+        "exists": true,
+        "size_bytes": 52429
+      },
+      "obs_Q1": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_Q1.npz",
+        "exists": true,
+        "size_bytes": 53831
+      },
+      "obs_B5MF": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B5MF.npz",
+        "exists": true,
+        "size_bytes": 53640
+      },
+      "obs_B5WL": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B5WL.npz",
+        "exists": true,
+        "size_bytes": 53665
+      },
+      "obs_B4": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B4.npz",
+        "exists": true,
+        "size_bytes": 54448
+      },
+      "obs_B3": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B3.npz",
+        "exists": true,
+        "size_bytes": 54455
+      },
+      "obs_CTRL_shuffled": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_CTRL_shuffled.npz",
+        "exists": true,
+        "size_bytes": 53643
+      },
+      "obs_CTRL_randfeat": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_CTRL_randfeat.npz",
+        "exists": true,
+        "size_bytes": 53650
+      },
+      "obs_Q1_shots1000": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_Q1_shots1000.npz",
+        "exists": true,
+        "size_bytes": 53852
+      },
+      "obs_Q1_shots10000": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_Q1_shots10000.npz",
+        "exists": true,
+        "size_bytes": 53807
+      },
+      "test_p1_edges_csv": {
+        "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\metadata\\a1_test_p1_edges.csv",
+        "exists": true,
+        "size_bytes": 29196
+      },
+      "features_ideal_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\features_ideal.npz",
+        "exists": true,
+        "size_bytes": 105861799
+      },
+      "preds_Q1_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz",
+        "exists": true,
+        "size_bytes": 1950432
+      },
+      "preds_B3_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_B3.npz",
+        "exists": true,
+        "size_bytes": 1995161
+      },
+      "preds_B4_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_B4.npz",
+        "exists": true,
+        "size_bytes": 1990568
+      },
+      "preds_B5MF_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_B5MF.npz",
+        "exists": true,
+        "size_bytes": 1908497
+      },
+      "preds_B5WL_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_B5WL.npz",
+        "exists": true,
+        "size_bytes": 1961059
+      },
+      "preds_Q1_shots1000_npz": {
+        "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1_shots1000.npz",
+        "exists": true,
+        "size_bytes": 1960698
+      }
+    },
+    "missing_files": []
+  },
+  "schema_results": [
+    {
+      "file": "qm9_molecules.csv",
+      "schema": "qm9_molecules_csv",
+      "rows": 133055,
+      "columns": 37,
+      "expected_columns": 37,
+      "missing_columns": [],
+      "extra_columns": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_B0.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_Q1.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_B5MF.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_B5WL.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_B4.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_B3.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_CTRL_shuffled.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_CTRL_randfeat.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_Q1_shots1000.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a2_cert_Q1_shots10000.npz",
+      "schema": "obs_npz",
+      "rows": 1534,
+      "expected_columns": 11,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "a1_test_p1_edges.csv",
+      "schema": "test_p1_edges_csv",
+      "rows": 1534,
+      "columns": 3,
+      "expected_columns": 3,
+      "missing_columns": [],
+      "extra_columns": [],
+      "schema_match": true
+    },
+    {
+      "file": "features_ideal.npz",
+      "schema": "features_ideal_npz",
+      "rows": 64315,
+      "expected_columns": 8,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_Q1.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_B3.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_B4.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_B5MF.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_B5WL.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    },
+    {
+      "file": "preds_Q1_shots1000.npz",
+      "schema": "preds_npz",
+      "rows": 64315,
+      "expected_columns": 1,
+      "missing_keys": [],
+      "extra_keys": [],
+      "schema_match": true
+    }
+  ],
+  "integrity_results": [
+    {
+      "file": "qm9_molecules.csv",
+      "rows": 133055,
+      "columns": 37,
+      "null_columns": {
+        "scaffold": 13853
+      },
+      "total_null_cells": 13853,
+      "duplicate_index": 0
+    },
+    {
+      "file": "a1_test_p1_edges.csv",
+      "rows": 1534,
+      "null_columns": {},
+      "total_null_cells": 0,
+      "duplicate_edges": 0,
+      "self_loops": 0
+    },
+    {
+      "file": "a2_cert_B0.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_Q1.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_B5MF.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_B5WL.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_B4.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_B3.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_CTRL_shuffled.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_CTRL_randfeat.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_Q1_shots1000.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "a2_cert_Q1_shots10000.npz",
+      "rows": 1534,
+      "null_counts": {
+        "cert": 0,
+        "wrong": 0,
+        "cov": 0,
+        "dhat": 0,
+        "dref": 0,
+        "bound": 0,
+        "s": 0,
+        "i": 0,
+        "k": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "features_ideal.npz",
+      "rows": 64315,
+      "null_counts": {
+        "QGD": 0,
+        "MF": 0,
+        "WL": 0,
+        "MB": 0,
+        "B3": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_Q1.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_B3.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_B4.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_B5MF.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_B5WL.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    },
+    {
+      "file": "preds_Q1_shots1000.npz",
+      "rows": 64315,
+      "columns": 4,
+      "null_counts": {
+        "g": 0
+      },
+      "total_null_cells": 0
+    }
+  ],
+  "split_results": {
+    "qm9_molecules_csv": {
+      "rows": 133055,
+      "split_counts": {
+        "test": 75670,
+        "cal": 57385
+      },
+      "null_split": 0
+    },
+    "formula_disjointness": {
+      "splits": [
+        "cal",
+        "test"
+      ],
+      "formula_counts_per_split": {
+        "cal": 402,
+        "test": 512
+      },
+      "formula_overlaps": {
+        "cal_vs_test": 297
+      },
+      "all_disjoint": false
+    }
+  },
+  "leakage_results": {
+    "molecule_overlap": {
+      "splits": [
+        "test",
+        "cal"
+      ],
+      "molecule_counts_per_split": {
+        "test": 75670,
+        "cal": 57385
+      },
+      "molecule_overlaps": {},
+      "all_disjoint": true
+    },
+    "test_molecule_overlap": {
+      "test_molecules": 2749,
+      "train_molecules": 0,
+      "cal_molecules": 0,
+      "test_molecules_in_qm9_test": 0,
+      "test_mol_in_train": 0,
+      "test_mol_in_cal": 0,
+      "train_leakage": false,
+      "cal_leakage": false
+    }
+  },
+  "checkability": {
+    "checks_possible": [
+      "schema validation of bundled .npz observation files",
+      "schema validation of qm9_molecules.csv",
+      "schema validation of a1_test_p1_edges.csv",
+      "missing value check on bundled CSV/npz files",
+      "duplicate index/edge check",
+      "formula-level split disjointness (from qm9_molecules.csv split column)",
+      "molecule-level overlap between train/cal/test splits",
+      "test edge molecule overlap with train/cal molecules"
+    ],
+    "checks_not_possible": [
+      "raw QM9/MultiXC-QM9 CSV regeneration (not bundled)",
+      "feature cache regeneration (features_ideal.npz is bundled but source code not)",
+      "full Stage-2 pipeline rerun (needs features_s2.npz not bundled)",
+      "conformal bound derivation from scratch (bound values are stored, not derived)",
+      "full end-to-end manuscript regeneration"
+    ],
+    "reason": "Raw upstream datasets and feature/prediction caches required for full reproduction are not bundled in the reproducibility package."
+  }
+}

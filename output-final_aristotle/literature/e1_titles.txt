@@ -1,0 +1,298 @@
+## conformal prediction molecular property
+  [arXiv 2006.05531v4 2020-06-09] GEOM: Energy-annotated molecular conformations for property prediction and molecular generation
+  [arXiv 2608.17678v1 2026-08-18] Conformal Prediction for Molecular Properties under Label Shift
+  [arXiv 2606.08825v1 2026-06-07] When Three-Dimensional Conformer Ensembles Improve Molecular Property Prediction Beyond Two-Dimensional Fingerprints: A Systematic Study
+  [arXiv 2602.22405v1 2026-02-25] MolFM-Lite: Multi-Modal Molecular Property Prediction with Conformer Ensemble Attention and Cross-Modal Fusion
+  [arXiv 2605.10157v2 2026-05-11] MolSight: Molecular Property Prediction with Images
+  [arXiv 2306.07812v2 2023-06-13] Automated 3D Pre-Training for Molecular Property Prediction
+  [arXiv 2511.09564v1 2025-11-10] Mamba-driven multi-perspective structural understanding for molecular ground-state conformation prediction
+  [arXiv 2412.11082v1 2024-12-15] EquiFlow: Equivariant Conditional Flow Matching with Optimal Transport for 3D Molecular Conformation Prediction
+  [arXiv 2106.07273v1 2021-06-14] Flexible dual-branched message passing neural network for quantum mechanical property prediction with molecular conformation
+  [arXiv 2306.11681v2 2023-06-20] MoleCLUEs: Molecular Conformers Maximally In-Distribution for Predictive Models
+  [doi 10.1021/acs.jcim.6c00727.s001 None] Reliable Molecular Retrieval from Mass Spectra Using Conformal Prediction — 
+  [doi 10.26434/chemrxiv-2022-g7mfn 2022] Molecular-Property Prediction with Sparsity — 
+  [doi 10.52202/075280-1641 2023] CoDrug: Conformal Drug Property Prediction with Density Estimation under Covariate Shift — Advances in Neural Information Processing Systems 36
+  [doi 10.26434/chemrxiv-2021-vr43g 2021] Self-Supervised Learning for Molecular Property Prediction — 
+  [doi 10.32614/cran.package.conformalforecast 2025] conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting — CRAN: Contributed Packages
+  [doi 10.1016/b978-0-12-398537-8.00014-6 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00015-8 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00001-8 2014] The Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.18297/etd/2891 None] Enhancing performance of ionic liquid property prediction with molecular dynamics. — 
+  [doi 10.1016/b978-0-12-398537-8.00002-x 2014] Beyond the Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+## conformal prediction quantum chemistry uncertainty
+  [doi 10.1109/tqe.2023.3333224 2024] Quantum Conformal Prediction for Reliable Uncertainty Quantification in Quantum Machine Learning — IEEE Transactions on Quantum Engineering
+  [doi 10.1117/12.2600838.6274947727001 None]  — 
+  [doi 10.1117/12.2600838.6271648997001 None]  — 
+  [doi 10.1177/25152459251380452/v2/review1 2025] Review for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" — 
+  [doi 10.1177/25152459251380452/v2/review2 2025] Review for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" — 
+  [doi 10.32920/24132882 2024] Quantifying Deep Learning Model Uncertainty in Conformal Prediction — 
+  [doi 10.32920/24132882.v1 2024] Quantifying Deep Learning Model Uncertainty in Conformal Prediction — 
+  [doi 10.1177/25152459251380452/v3/review2 2025] Review for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" — 
+  [doi 10.1177/25152459251380452/v3/review1 2025] Review for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" — 
+  [doi 10.1021/acs.jcim.8b00054.s001 None] Conformal Regression for Quantitative StructureActivity Relationship ModelingQuantifying Prediction Uncertainty — 
+## conformal prediction pairwise differences
+  [arXiv 2601.17329v1 2026-01-24] Conformal Feedback Alignment: Quantifying Answer-Level Reliability for Robust LLM Alignment
+  [arXiv 2305.13254v1 2023-04-28] ALMERIA: Boosting pairwise molecular contrasts with scalable methods
+  [arXiv 2608.26962v1 2026-08-27] Packora: Systematic Design for Generative Molecular Crystal Structure Prediction
+  [arXiv 2608.18982v1 2026-08-19] Monroe: A Molecular Foundation Model for In-Context Probabilistic Inference
+  [arXiv 2604.02085v2 2026-04-02] Dynamical mean-field theory of active, self-interacting heteropolymers
+  [arXiv 1906.09342v1 2019-06-21] Gaussian Process-Based Refinement of Dispersion Corrections
+  [doi 10.7717/peerj.11149/fig-3 None] Figure 3: Average pairwise differences-Global populations. — 
+  [doi 10.7717/peerj.11149/supp-3 None] Supplemental Information 3: Average pairwise differences-Pakistan. — 
+  [doi 10.32614/cran.package.conformalforecast 2025] conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting — CRAN: Contributed Packages
+  [doi 10.1016/b978-0-12-398537-8.00014-6 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00015-8 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.7717/peerj.4735/supp-7 None] Supplemental Information 7: Pairwise environmental differences between all sites. — 
+  [doi 10.1016/b978-0-12-398537-8.00001-8 2014] The Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00002-x 2014] Beyond the Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.7717/peerj-cs.2230/table-2 None] Table 2: Pairwise comparisons showing significant differences between backgrounds (Bkg). — 
+  [doi 10.32614/cran.package.clustorus 2021] ClusTorus: Prediction and Clustering on the Torus by Conformal Prediction — CRAN: Contributed Packages
+## conformal prediction ranking certification
+  [arXiv 2606.15217v1 2026-06-13] Conformal Candidate Certification for Offline Model-Based Optimization
+  [arXiv 2512.04016v1 2025-12-03] TARA Test-by-Adaptive-Ranks for Quantum Anomaly Detection with Conformal Prediction Guarantees
+  [arXiv 2506.06228v2 2025-06-06] Statistical Guarantees in Data-Driven Nonlinear Control: Conformal Robustness for Stability and Safety
+  [arXiv 2607.14157v1 2026-07-14] Certified Domain Consistency for Multi-Domain Retrieval: Label-Free Per-Domain Contamination Control with Conformal Risk Guarantees
+  [doi 10.21275/sr24203222016 2018] Re-Ranking Matching Algorithm for Direct Certification Eligibility Determination — International Journal of Science and Research (IJSR)
+  [doi 10.32614/cran.package.conformalforecast 2025] conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting — CRAN: Contributed Packages
+  [doi 10.1016/b978-0-12-398537-8.00014-6 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00015-8 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00001-8 2014] The Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00002-x 2014] Beyond the Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.2139/ssrn.320022 2002] Certification Disclosure and Informational Efficiency: A Case for Ordered Ranking of Levels — 
+  [doi 10.1093/biomet/asac040 2022] Localized conformal prediction: a generalized inference framework for conformal prediction — Biometrika
+  [doi 10.17771/pucrio.acad.71621 None] ENHANCING ASSET PRICE PREDICTION: CONFORMAL PREDICTION ENSEMBLES — 
+  [doi 10.2139/ssrn.7221760 2026] Conformal Kelly: Conformal Prediction Intervals as the Scale in Fractional Kelly Position Sizing — 
+## uncertainty aware ranking molecules
+  [doi 10.21203/rs.3.rs-10415604/v1 2026] Cross-Granularity Ranking Disagreement for Uncertainty-Aware Image-Text Retrieval — 
+  [doi 10.21203/rs.3.rs-8080575/v1 2025] Gaussian Uncertainty-Aware Learn to Ranking — 
+  [doi 10.2139/ssrn.7300705 2026] What equal U-values conceal: uncertainty-aware, climate-resolved dynamic ranking of multilayer walls — 
+  [doi 10.2139/ssrn.7048938 2026] Scoring vs. Ranking in Cold-Start Fraud Detection: A Premature Top K Rate Metric for Uncertainty-Aware Queue Placement — 
+  [doi 10.3390/stats9050087 2026] Score Cloud Analysis for Rule-Aware Ranking Robustness Under Discrete Judgment Uncertainty — Stats
+  [doi 10.2139/ssrn.6740200 2026] Dynamic and Uncertainty‑Aware Risk Ranking in Nuclear Cooling Systems Using a BN‑Driven p‑VIKOR Approach — 
+  [doi 10.20944/preprints202601.1933.v4 2026] Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritization, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking — 
+  [doi 10.20944/preprints202601.1933.v3 2026] Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritisation, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking — 
+  [doi 10.20944/preprints202601.1933.v2 2026] Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritisation, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking — 
+  [doi 10.2139/ssrn.6308960 2026] Decision-grade risk and cost mapping for illegal gold mining at Crucitas, Costa Rica: prioritisation, phased remediation portfolios, and uncertainty-aware policy ranking — 
+## correlated errors computational chemistry uncertainty
+  [arXiv 2003.01572v1 2020-03-03] Probabilistic performance estimators for computational chemistry methods: Systematic Improvement Probability and Ranking Probability Matrix. II. Applications
+  [arXiv 2003.00987v4 2020-03-02] Probabilistic performance estimators for computational chemistry methods: Systematic Improvement Probability and Ranking Probability Matrix. I. Theory
+  [arXiv 1306.4212v1 2013-06-18] Optimized structure and vibrational properties by error affected potential energy surfaces
+  [arXiv 2402.16621v2 2024-02-26] Uncertainty quantification by direct propagation of shallow ensembles
+  [arXiv 2604.26813v2 2026-04-29] Classical simulation of free-fermionic dynamics and quantum chemistry with magic input
+  [arXiv 2506.20635v4 2025-06-25] Reducing Self-Interaction Error in Transition-Metal Oxides with Different Exact-Exchange Fractions for Energy and Density
+  [arXiv 2608.13123v2 2026-08-13] Using Diffusion Models to Estimate Uncertainties in Analytic Continuation
+  [arXiv 2608.16568v1 2026-08-17] Scientific applications of quantum computing: challenges and opportunities
+  [arXiv 2607.14392v1 2026-07-15] Unified Uncertainty Quantification Framework Bridging Noisy Quantum Backends Across Variational Quantum Algorithms and Quantum Signal Processing
+  [arXiv 2412.18350v1 2024-12-24] Learning Generalized Residual Exchange-Correlation-Uncertain Functional for Density Functional Theory
+  [doi 10.2139/ssrn.7484763 2026] From pixel predictions to small-area estimates: Uncertainty estimation from remote-sensing map products with correlated errors — 
+  [doi 10.1007/s001800300143 2003] A note on P-spline additive models with correlated errors — Computational Statistics
+  [doi 10.1016/0167-9473(91)90054-6 1991] Using randomization tests when errors are unequally correlated — Computational Statistics &amp; Data Analysis
+  [doi 10.1016/s0167-9473(96)00081-3 1997] A resampling method for regression models with serially correlated errors — Computational Statistics &amp; Data Analysis
+  [doi 10.1016/0167-9473(90)90074-r 1990] Some results on the Φp-value when errors are correlated — Computational Statistics &amp; Data Analysis
+  [doi 10.1016/j.csda.2006.11.032 2007] Robust balanced measurement designs when errors are serially correlated — Computational Statistics &amp; Data Analysis
+  [doi 10.2514/6.1995-797 1995] Effect of correlated precision errors on the uncertainty of a subsonic venturi calibration — 33rd Aerospace Sciences Meeting and Exhibit
+  [doi 10.1016/j.jocs.2022.101764 2022] A scenario-based desirability function for correlated multi-response optimization problems considering modeling and implementation errors — Journal of Computational Science
+  [doi 10.5089/9781475555523.001.a001 None] Forecast Errors and Uncertainty Shocks — 
+  [doi 10.1016/j.csda.2007.05.030 2007] Optimum experimental designs for dynamic systems in the presence of correlated errors — Computational Statistics &amp; Data Analysis
+## pairwise error bounds energy differences
+  [arXiv 2609.12631v1 2026-09-11] Confusion-Erasure Bounds of Error-Bounded Decoders under QAM
+  [arXiv 2211.12655v1 2022-11-23] Bit-Interleaved Coded Energy-Based Modulation with Iterative Decoding
+  [arXiv 1608.05696v4 2016-08-19] Bounding the costs of quantum simulation of many-body physics in real space
+  [arXiv 2601.21513v2 2026-01-29] Cascaded Transfer: Learning Many Tasks under Budget Constraints
+  [doi 10.1109/sam.2002.1191077 None] Chernoff bounds on pairwise error probabilities of space-time codes — Sensor Array and Multichannel Signal Processing Workshop Proceedings, 2002
+  [doi 10.1109/icc.2005.1494915 None] On the pairwise error probability bounds of STTC over Nakagami-m fading channels — IEEE International Conference on Communications, 2005. ICC 2005. 2005
+  [doi 10.1109/ccwc57344.2023.10099052 2023] Bounds on Pairwise Error Probability for LDPC coded CF-mMIMO System — 2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC)
+  [doi 10.1109/tit.2003.810652 2003] Chernoff bounds on pairwise error probabilities of space-time codes — IEEE Transactions on Information Theory
+  [doi 10.1137/1.9781611974331.ch60 2015] Error Amplification for Pairwise Spanner Lower Bounds — Proceedings of the Twenty-Seventh Annual ACM-SIAM Symposium on Discrete Algorithms
+  [doi 10.1109/lcomm.2005.1413610 2005] New tight bounds on the pairwise error probability for unitary space-time modulations — IEEE Communications Letters
+  [doi 10.2139/ssrn.368960 2003] Hedging with Energy: Simple Error Bounds for Mis-Specified Diffusions — 
+  [doi 10.1109/icupc.1997.627182 None] Bounds on the pairwise error probability of coded DS/SSMA communication systems in Rayleigh fading channels — Proceedings of ICUPC 97 - 6th International Conference on Universal Personal Communications
+  [doi 10.1109/tcomm.2007.902532 2007] New Bounds of Pairwise Error Probability for Space-Time Codes in Rayleigh Fading Channels — IEEE Transactions on Communications
+  [doi 10.1109/wcnc.2002.993469 None] New bounds of pairwise error probability for space-time codes in Rayleigh fading channels — 2002 IEEE Wireless Communications and Networking Conference Record. WCNC 2002 (Cat. No.02TH8609)
+## structured conformal prediction graph
+  [arXiv 2410.06296v2 2024-10-08] Conformal Structured Prediction
+  [arXiv 2603.02460v5 2026-03-02] Conformal Graph Prediction with Z-Gromov-Wasserstein Distances
+  [arXiv 2605.08074v1 2026-05-08] GRAPHLCP: Structure-Aware Localized Conformal Prediction on Graphs
+  [arXiv 2605.04957v1 2026-05-06] Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series
+  [arXiv 2507.02151v1 2025-07-02] Non-exchangeable Conformal Prediction for Temporal Graph Neural Networks
+  [arXiv 2406.18763v2 2024-06-26] Conformalized Link Prediction on Graph Neural Networks
+  [arXiv 2405.14303v2 2024-05-23] Similarity-Navigated Conformal Prediction for Graph Neural Networks
+  [arXiv 2408.13825v2 2024-08-25] RoCP-GNN: Robust Conformal Prediction for Graph Neural Networks in Node-Classification
+  [arXiv 2506.20898v2 2025-06-26] Multi-model Online Conformal Prediction with Graph-Structured Feedback
+  [arXiv 2503.13947v2 2025-03-18] Conformal Prediction and MLLM aided Uncertainty Quantification in Scene Graph Generation
+  [doi 10.2139/ssrn.4934720 2024] Conditional Shift-Robust Conformal Prediction for Graph Neural Network — 
+  [doi 10.2139/ssrn.4862107 2024] Conditional Shift-Robust Conformal Prediction for Graph Neural Network — 
+  [doi 10.2139/ssrn.6185160 2026] Cardinality-Preserving Structured Sparse Graph Transformers for Molecular Property Prediction — 
+  [doi 10.2139/ssrn.6669645 2026] Calibrated uncertainty for computational drug repurposing via conformal prediction on the Open Targets knowledge graph — 
+  [doi 10.1007/978-3-031-64350-7_92 2025] Conformal Inference for Cell Type Prediction with Graph-Structured Constraints — Italian Statistical Society Series on Advances in Statistics
+  [doi 10.1021/acsomega.3c00085.s002 None] SS-GNN: A Simple-Structured Graph Neural Network for Affinity Prediction — 
+  [doi 10.1021/acsomega.3c00085.s001 None] SS-GNN: A Simple-Structured Graph Neural Network for Affinity Prediction — 
+  [doi 10.21203/rs.3.rs-7414543/v1 2025] Graph-structured gravity model enhances transferable pedestrian flow prediction — 
+  [doi 10.54097/0qx9bf49 2026] Graph-Based Uncertainty-Aware Financial Forecasting via Cross-Asset Conformal Prediction — Computer Life
+  [doi 10.1101/2025.11.09.686426 2025] PyrMol: A Knowledge-Structured Pyramid Graph Framework for Generalizable Molecular Property Prediction — 
+## cluster conformal prediction hierarchical exchangeability
+  [doi 10.1214/23-aos2276 2023] Conformal prediction beyond exchangeability — The Annals of Statistics
+  [doi 10.1007/978-3-032-15120-9_6 2026] Randomness, Exchangeability, and Conformal Prediction — Lecture Notes in Computer Science
+  [doi 10.32614/cran.package.hcpclust 2026] HCPclust: Hierarchical Conformal Prediction for Clustered Data with Missing Responses — CRAN: Contributed Packages
+  [doi 10.32614/cran.package.spconform 2026] spconform: Conformal Prediction for Spatially and Spatio-Temporally Dependent Data — CRAN: Contributed Packages
+  [doi 10.2139/ssrn.7132794 2026] Interpretable Hierarchical Transfer and Conformal Interval Forecasting for Small-Sample Electrified Community Load Prediction — 
+  [doi 10.32614/cran.package.conformalinference.multi 2022] conformalInference.multi: Conformal Inference Tools for Regression with Multivariate Response — CRAN: Contributed Packages
+  [doi 10.3102/ip.26.2286254 2026] Towards Robust Prediction and Classification of Cluster-Specific Effects in Hierarchical Linear Modeling — AERA 2026
+  [doi 10.1214/26-aoas2199 2026] Hierarchical probabilistic conformal prediction for distributed energy resources adoption — The Annals of Applied Statistics
+  [doi 10.32614/cran.package.conformalforecast 2025] conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting — CRAN: Contributed Packages
+  [doi 10.1016/b978-0-12-398537-8.00014-6 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+## simultaneous conformal prediction multiple outputs
+  [arXiv 2512.15383v1 2025-12-17] Interpretable Multivariate Conformal Prediction with Fast Transductive Standardization
+  [arXiv 2605.12668v1 2026-05-12] Online Conformal Prediction: Enforcing monotonicity via Online Optimization
+  [arXiv 2306.10193v2 2023-06-16] Conformal Language Modeling
+  [arXiv 2507.02496v2 2025-07-03] Online Conformal Prediction with Efficiency Guarantees
+  [arXiv 2008.13581v1 2020-08-27] An adaptive random experiment design method for engineering experiment
+  [doi 10.31224/7905 2026] Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems. — 
+  [doi 10.21203/rs.3.rs-10555501/v1 2026] Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems — 
+  [doi 10.15180/201405/004 None]  — 
+  [doi 10.32614/cran.package.conformalforecast 2025] conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting — CRAN: Contributed Packages
+  [doi 10.1016/b978-0-12-398537-8.00014-6 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1016/b978-0-12-398537-8.00015-8 2014] Conformal Prediction for Reliable Machine Learning — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1364/ao.27.000932 1988] Polarization-encoded optical shadow-casting programmable logic array: simultaneous generation of multiple outputs — Applied Optics
+  [doi 10.3390/s110606125 2011] Simultaneous Second Harmonic Generation of Multiple Wavelength Laser Outputs for Medical Sensing — Sensors
+  [doi 10.1016/b978-0-12-398537-8.00001-8 2014] The Basic Conformal Prediction Framework — Conformal Prediction for Reliable Machine Learning
+  [doi 10.1101/2024.03.01.24303566 2024] Conformal prediction enables disease course prediction and allows individualized diagnostic uncertainty in multiple sclerosis — 
+## relative energy prediction uncertainty machine learning
+  [arXiv 2503.04956v2 2025-03-06] Foreclassing: A new machine learning perspective on human decision making with temporal data
+  [arXiv 2208.08337v2 2022-08-17] Robust and scalable uncertainty estimation with conformal prediction for machine-learned interatomic potentials
+  [arXiv 2307.00469v1 2023-07-02] Data-Driven Probabilistic Energy Consumption Estimation for Battery Electric Vehicles with Model Uncertainty
+  [arXiv 2110.06381v3 2021-10-12] Meta Learning Low Rank Covariance Factors for Energy-Based Deterministic Uncertainty
+  [arXiv 2604.01308v1 2026-04-01] An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis
+  [arXiv 2509.19417v3 2025-09-23] Analyzing Uncertainty Quantification in Statistical and Deep Learning Models for Probabilistic Electricity Price Forecasting
+  [arXiv 2504.17966v1 2025-04-24] Plug-and-Play Physics-informed Learning using Uncertainty Quantified Port-Hamiltonian Models
+  [arXiv 2604.24607v1 2026-04-27] Errors that matter: Uncertainty-aware universal machine-learning potentials calibrated on experiments
+  [arXiv 2605.29172v1 2026-05-27] Probabilistic bias adjustment of seasonal forecasts using generative machine learning: A case study of Arctic sea ice predictions
+  [arXiv 2607.09456v1 2026-07-10] Active rejection enables reliable generalization of universal machine-learning interatomic potentials
+  [doi 10.5220/0013528700004619 2024] Gold Price Relative Return Prediction with Machine Learning Models — Proceedings of the 2nd International Conference on Data Analysis and Machine Learning
+  [doi 10.2139/ssrn.6331303 2026] Machine Learning and Uncertainty Quantification of Energy-Based Fatigue Crack Growth Life Prediction Model for PRMMCs — 
+  [doi 10.1117/12.2600838.6271648997001 None]  — 
+  [doi 10.1117/12.2600838.6274947727001 None]  — 
+  [doi 10.1201/9781003759904-4 2026] Machine Learning in Prediction of Parameter Uncertainty: MLUE Method — Uncertainty Analysis in Rainfall-Runoff Modelling - Application of Machine Learning Techniques
+  [doi 10.1201/9781003759904-6 2026] Machine Learning in Prediction of Residual Uncertainty: UNEEC Method — Uncertainty Analysis in Rainfall-Runoff Modelling - Application of Machine Learning Techniques
+  [doi 10.31223/x5js6k 2021] Uncertainty analysis in machine learning for lithofacies classification and porosity prediction — 
+  [doi 10.1021/acsomega.1c03752.s001 None] Uncertainty Prediction for Machine Learning Models of Material Properties — 
+  [doi 10.46855/energy-proceedings-1981 2020] Relative Humidity Estimation: Machine Learning Approach–Random Forest-Based Prediction Model — 
+  [doi 10.2172/1888406 2021] Optimizing Machine Learning Decisions with Prediction Uncertainty. — Proposed for presentation at the Machine Learning Deep Learning (MLDL) in ,
+## error correlation density functional theory relative energies
+  [arXiv cond-mat/0506225v1 2005-06-09] Bayesian Error Estimation in Density Functional Theory
+  [arXiv 1610.03308v2 2016-10-11] Exact ensemble density functional theory for excited states in a model system: investigating the weight dependence of the correlation energy
+  [arXiv 0904.3859v2 2009-04-24] Efficacy of surface error corrections to density functional theory calculations of vacancy formation energy in transition metals
+  [arXiv 1811.11473v1 2018-11-28] The propagation of statistical errors in covariant density functional theory: ground state observables and single-particle properties
+  [arXiv 1211.6292v1 2012-11-27] Energy density functional for nuclei and neutron stars
+  [arXiv 2504.14961v1 2025-04-21] Mitigating error cancellation in density functional approximations via machine learning correction
+  [arXiv 2203.06863v1 2022-03-14] Improving results by improving densities: Density-corrected density functional theory
+  [arXiv 2311.01604v4 2023-11-02] Orbital-optimized versus time-dependent density functional calculations of intramolecular charge transfer excited states
+  [arXiv 2605.10331v1 2026-05-11] Constraint-aware functional cloning for stable and transferable machine-learned density functional theory
+  [arXiv 1509.08033v2 2015-09-26] Combining linear interpolation with extrapolation methods in range-separated ensemble density-functional theory
+  [doi 10.1021/acs.jctc.0c00585.s001 None] Unmasking Static Correlation Error in Hybrid KohnSham Density Functional Theory — 
+  [doi 10.1002/3527600043.ch9 2001] Relative Energies and Thermochemistry — A Chemist's Guide to Density Functional Theory
+  [doi 10.1021/acsomega.2c08156.s002 None] Understanding the StructureActivity Relationship through Density Functional Theory: A Simple Method Predicts Relative Binding Free Energies of Metalloenzyme Fragment-like Inhibitors — 
+  [doi 10.1021/acsomega.2c08156.s001 None] Understanding the StructureActivity Relationship through Density Functional Theory: A Simple Method Predicts Relative Binding Free Energies of Metalloenzyme Fragment-like Inhibitors — 
+  [doi 10.1103/physrevb.33.3869 1986] Exchange and correlation energies in density-functional theory: Bounds from available data — Physical Review B
+  [doi 10.1007/s00214-019-2539-6 2020] Scaling exchange and correlation in the on-top density functional of multiconfiguration pair-density functional theory: effect on electronic excitation energies and bond energies — Theoretical Chemistry Accounts
+  [doi 10.70675/902af85aze548z4a71z96cdz5111927d3c83 None] Range-separated density-functional theory for molecular excitation energies — 
+  [doi 10.5772/intechopen.99613 2022] Density Functional Theory Study of the Solvent Effects on Electronic Transition Energies of Porphyrins — Density Functional Theory - Recent Advances, New Perspectives and Applications
+  [doi 10.1007/978-1-4757-0818-9_8 1985] Density-Functional Theory and Excitation Energies — Density Functional Methods In Physics
+  [doi 10.1021/ol062318n.s001 None] A Density Functional That Accounts for Medium-Range Correlation Energies in Organic Chemistry — 
+## systematic error cancellation isodesmic
+  [doi 10.1201/9781482267570-7 1999] REFERENCE AND ERROR SENSING — Understanding Active Noise Cancellation
+  [doi 10.1117/12.2311503 2018] Systematic error cancellation for the PIXIE four-port interferometric polarimeter — Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy IX
+  [doi 10.1117/1.jatis.5.2.024008 2019] Systematic error cancellation for a four-port interferometric polarimeter — Journal of Astronomical Telescopes, Instruments, and Systems
+  [doi 10.22331/q-2025-08-29-1840 2025] Reduced Sampling Overhead for Probabilistic Error Cancellation by Pauli Error Propagation — Quantum
+  [doi 10.4135/9781036215194 2020] Additive Systematic Error — 
+  [doi 10.4135/9781036215156 2020] Introduction to Systematic Error — 
+  [doi 10.1109/icc.2003.1204034 None] Capacity optimization by using cancellation-error-ascending decoding order in multimedia CDMA networks with imperfect successive interference cancellation — IEEE International Conference on Communications, 2003. ICC '03.
+  [doi 10.4135/9781036215217 2020] Patterns of Responses and Systematic and Random Error — 
+  [doi 10.4135/9781036215248 2020] Correlational Systematic Error — 
+  [doi 10.1021/acs.jpca.7b12202.s001 None] Accurate Thermochemistry for Organic Cations via Error Cancellation using Connectivity-Based Hierarchy — 
+## uncertainty bounds reaction energy differences
+  [arXiv 2507.13063v1 2025-07-17] Systematic study of the propagation of uncertainties to transfer observables
+  [arXiv 1911.04673v4 2019-11-12] Kinetic Proofreading and the Limits of Thermodynamic Uncertainty
+  [arXiv hep-ph/0512319v1 2005-12-23] Extending the Regge description of hadronic forward scattering from the multi-TeV down to the GeV region
+  [arXiv 2208.10568v1 2022-08-22] Quantifying uncertainties due to irreducible three-body forces in deuteron-nucleus reactions
+  [arXiv 2605.19927v1 2026-05-19] A new analysis of the "hep" S-factor and the "hen" cross section
+  [arXiv 2305.15849v1 2023-05-25] The electromagnetic fine-structure constant in primordial nucleosynthesis revisited
+  [arXiv 2006.07256v2 2020-06-12] Improved method for the experimental determination of in-medium effects from heavy-ion collisions
+  [arXiv 2112.12838v3 2021-12-23] Performing Bayesian analyses with AZURE2 using BRICK: an application to the ${}^7$Be system
+  [arXiv 2608.26865v1 2026-08-27] Coupled-channel scattering from artificial confinement
+  [arXiv 1508.06935v1 2015-08-27] How well do we understand Beryllium-7 + proton -> Boron-8 + photon? An Effective Field Theory perspective
+  [doi 10.1017/9781009367189.006 2023] Dual Bounds — Model Risk Management
+  [doi 10.1017/9781009367189.009 2023] Improved Standard Bounds — Model Risk Management
+  [doi 10.1016/0306-4549(91)90091-b 1991] Algorithm for evaluation of bounds for covariance-based uncertainty analysis — Annals of Nuclear Energy
+  [doi 10.1007/978-981-19-9673-3 2023] Reaction Kinetics Based on Time-Energy Uncertainty Principle — 
+  [doi 10.1007/978-981-19-9673-3_6 2023] Characteristics of Our Reaction Kinetics — Reaction Kinetics Based on Time-Energy Uncertainty Principle
+  [doi 10.1017/9781009367189.020 2023] Moment Bounds in Neighborhood Models — Model Risk Management
+  [doi 10.1017/9781009367189.016 2023] Risk Bounds under Moment Information — Model Risk Management
+  [doi 10.1017/9781009367189.010 2023] VaR Bounds with Variance Constraints — Model Risk Management
+  [doi 10.1017/9781009367189.004 2023] Risk Bounds with Known Marginal Distributions — Model Risk Management
+  [doi 10.1137/15m1025645 2016] Path-Space Information Bounds for Uncertainty Quantification and Sensitivity Analysis of Stochastic Dynamics — SIAM/ASA Journal on Uncertainty Quantification
+## selective conformal inference selection conditional coverage
+  [arXiv 2301.00584v5 2023-01-02] Selective conformal inference with false coverage-statement rate control
+  [arXiv 2502.20579v1 2025-02-27] Characterizing the Training-Conditional Coverage of Full Conformal Inference in High Dimensions
+  [arXiv 2405.15106v2 2024-05-23] Conformal Classification with Equalized Coverage for Adaptively Selected Groups
+  [arXiv 2503.16809v1 2025-03-21] Online Selective Conformal Prediction: Errors and Solutions
+  [arXiv 2602.10018v1 2026-02-10] Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach
+  [arXiv 2508.10336v3 2025-08-14] Online selective conformal inference: adaptive scores, convergence rates and optimality
+  [arXiv 2403.07728v5 2024-03-12] CAP: A General Algorithm for Online Selective Conformal Prediction with FCR Control
+  [arXiv 2609.28522v1 2026-09-22] Sequential Confidence Sets for Coverage-Constrained Conformal Model Selection
+  [arXiv 2510.17543v3 2025-10-20] Reliable Inference in Edge-Cloud Model Cascades via Conformal Alignment
+  [arXiv 1905.01059v1 2019-05-03] Online Control of the False Coverage Rate and False Sign Rate
+  [doi 10.52202/085713-2903 2025] Sample-Conditional Coverage in Split-Conformal Prediction — Advances in Neural Information Processing Systems 38
+  [doi 10.1093/jrsssb/qkaf016 2025] Confidence on the focal: conformal prediction with selection-conditional coverage — Journal of the Royal Statistical Society Series B: Statistical Methodology
+  [doi 10.2139/ssrn.6868419 2026] Conformal Prediction Sets for Tabular Regression Under Covariate Shift: Finite-Sample Marginal and Conditional Coverage Guarantees for Gradient-Boosted Models — 
+  [doi 10.32469/10355/110119 None] Advanced statistical methods for failure time data : variable selection, subgroup analysis, and conformal inference — 
+  [doi 10.1214/08-aos660 2009] Conditional predictive inference post model selection — The Annals of Statistics
+  [doi 10.2139/ssrn.5585770 2025] Inference on Semiparametric Single-index Conditional Factor Models with Instrument Selection — 
+  [doi 10.1214/23-ejs2145 2023] Training-conditional coverage for distribution-free predictive inference — Electronic Journal of Statistics
+  [doi 10.1093/biomet/asae010 2024] Selective conformal inference with false coverage-statement rate control — Biometrika
+  [doi 10.1609/aaai.v39i20.35397 2025] Conformal Inference of Individual Treatment Effects Using Conditional Density Estimates — Proceedings of the AAAI Conference on Artificial Intelligence
+  [doi 10.1093/imaiai/iaaf013 2025] Conditional validity of heteroskedastic conformal regression — Information and Inference: A Journal of the IMA
+## conformal prediction covariate shift weighted
+  [arXiv 2404.15018v2 2024-04-23] Conformal Predictive Systems Under Covariate Shift
+  [arXiv 2609.11401v1 2026-09-10] Improving the Sensitivity of Gravitational Wave Detection with Weighted Conformal Prediction
+  [arXiv 2607.02722v1 2026-07-02] Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains
+  [arXiv 2512.03738v1 2025-12-03] Weighted Conformal Prediction for Survival Analysis under Covariate Shift
+  [arXiv 2501.11413v1 2025-01-20] Generalization and Informativeness of Weighted Conformal Risk Control Under Covariate Shift
+  [arXiv 1904.06019v3 2019-04-12] Conformal Prediction Under Covariate Shift
+  [arXiv 2603.26415v1 2026-03-27] KMM-CP: Practical Conformal Prediction under Covariate Shift via Selective Kernel Mean Matching
+  [arXiv 2307.09291v2 2023-07-18] Model-free selective inference under covariate shift via weighted conformal p-values
+  [arXiv 2502.17744v1 2025-02-25] Conformal Prediction Under Generalized Covariate Shift with Posterior Drift
+  [arXiv 2605.02072v1 2026-05-03] Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts
+## delta learning error prediction quantum chemistry
+  [arXiv 2208.02289v1 2022-08-03] Barrier height prediction by machine learning correction of semiempirical calculations
+  [doi 10.1021/acs.iecr.5c03565.s001 None] Accurate Amine pKa Prediction for CO2 Capture Solvents Using Improved Solvation Coupled with Quantum-Informed Delta-Learning — 
+  [doi 10.1016/b978-0-12-821982-9.00007-1 2021] Quantum Machine Learning — Quantum Information Processing, Quantum Computing, and Quantum Error Correction
+  [doi 10.5821/dissertation-2117-457070 None] On quantum supervised learning and learning techniques for quantum error mitigation — 
+  [doi 10.1016/b978-0-44-464246-2.00021-5 2020] Dirac Delta Function — Ideas of Quantum Chemistry
+  [doi 10.1021/acs.jpca.3c00823.s001 None] Accurate Prediction of Adiabatic Ionization Potentials of Organic Molecules using Quantum Chemistry Assisted Machine Learning — 
+  [doi 10.1021/acs.jcim.0c01224.s001 None] Transferable Multilevel Attention Neural Network for Accurate Prediction of Quantum Chemistry Properties via Multitask Learning — 
+  [doi 10.1021/acs.jpca.3c00823.s003 None] Accurate Prediction of Adiabatic Ionization Potentials of Organic Molecules using Quantum Chemistry Assisted Machine Learning — 
+  [doi 10.1016/b978-044452227-6/50021-1 2007] DIRAC DELTA FUNCTION — Ideas of Quantum Chemistry
+  [doi 10.31234/osf.io/upwt8 2021] Inhibitory Learning as Prediction Error Feedback Loop — 
+  [doi 10.1039/d5dd00202h/v1/review3 2025] Review for "Multireference error mitigation for quantum computation of chemistry" — 
+## false coverage rate selected intervals
+  [arXiv 1905.01059v1 2019-05-03] Online Control of the False Coverage Rate and False Sign Rate
+  [arXiv 2301.00584v5 2023-01-02] Selective conformal inference with false coverage-statement rate control
+  [arXiv 2203.12572v4 2022-03-23] Post-selection inference for e-value based confidence intervals
+  [arXiv 2404.00319v2 2024-03-30] Direction Preferring Confidence Intervals
+  [arXiv 2508.10336v3 2025-08-14] Online selective conformal inference: adaptive scores, convergence rates and optimality
+  [arXiv 2503.16809v1 2025-03-21] Online Selective Conformal Prediction: Errors and Solutions
+  [arXiv 1801.08686v2 2018-01-26] Selection-adjusted inference: an application to confidence intervals for cis-eQTL effect sizes
+  [arXiv 2403.07728v5 2024-03-12] CAP: A General Algorithm for Online Selective Conformal Prediction with FCR Control
+  [arXiv 2607.12445v1 2026-07-14] Does a Developed Comorbidity Index Really Add Value? A Selection-Aware Bootstrap for Post-Selection Concordance
+  [arXiv 2411.15908v2 2024-11-24] Selective Inference for Time-Varying Moderated Effects
+  [doi 10.1093/biomet/asab010 2021] General ways to improve false coverage rate-adjusted selective confidence intervals — Biometrika
+  [doi 10.1007/978-3-642-24007-2_17 2012] Multiple Confidence Intervals for Selected Ratio Parameters Adjusted for the False Coverage-Statement Rate — Modeling Dose-Response Microarray Data in Early Drug Development Experiments Using R
+  [doi 10.1093/jrsssb/qkaf024 2025] Improving the false coverage rate adjusted confidence intervals — Journal of the Royal Statistical Society Series B: Statistical Methodology
+  [doi 10.1002/bimj.201500254 2016] Multiple confidence intervals for selected parameters adjusted for the false coverage rate in monotone dose–response microarray experiments — Biometrical Journal
+  [doi 10.1111/j.1467-9868.2012.01033.x 2012] Empirical Bayes False Coverage Rate Controlling Confidence Intervals — Journal of the Royal Statistical Society Series B: Statistical Methodology
+  [doi 10.1198/016214504000001907 2005] False Discovery Rate–Adjusted Multiple Confidence Intervals for Selected Parameters — Journal of the American Statistical Association
+  [doi 10.1002/9781119889809.ch10 2024] An FDR‐Based Analogue of the Confidence Interval — The False Discovery Rate
+  [doi 10.1787/888932599101 None] Table 4.3. Coverage rate of private pension plans in selected OECD countries — 
+  [doi 10.1787/516341584143 None] Table 4.1. Gross replacement rate and coverage in public and private pension systems in selected OECD and non-OECD countries — 
+  [doi 10.1787/888932599082 None] Coverage rate of private pension plans in selected OECD countries using different reference populations — 

@@ -1,0 +1,66 @@
+[
+ {
+  "query": "Distribution-Free Predictive Inference for Regression",
+  "doi": "10.1002/cem.3457/v1/review1",
+  "title": "Review for \"Distribution\u2010Free Predictive Inference for PLS Regression with Applications to Molecular Descriptors Datasets\"",
+  "year": 2022,
+  "venue": "",
+  "authors": ""
+ },
+ {
+  "query": "False Discovery Rate-Adjusted Multiple Confidence Intervals for Selected Parameters",
+  "doi": "10.1198/016214504000001907",
+  "title": "False Discovery Rate\u2013Adjusted Multiple Confidence Intervals for Selected Parameters",
+  "year": 2005,
+  "venue": "Journal of the American Statistical Association",
+  "authors": "Benjamini, Yekutieli"
+ },
+ {
+  "query": "Selection by Prediction with Conformal p-values",
+  "doi": "10.1021/acs.jcim.0c01493.s001",
+  "title": "Reliable Model Selection without Reference Values by Utilizing Model Diversity with Prediction Similarity",
+  "year": null,
+  "venue": "",
+  "authors": ""
+ },
+ {
+  "query": "Conformal prediction beyond exchangeability",
+  "doi": "10.1214/23-aos2276",
+  "title": "Conformal prediction beyond exchangeability",
+  "year": 2023,
+  "venue": "The Annals of Statistics",
+  "authors": "Barber, Cand\u00e8s, Ramdas, Tibshirani"
+ },
+ {
+  "query": "Normalized nonconformity measures for regression Conformal Prediction",
+  "doi": "10.7717/peerj-cs.3841/fig-7",
+  "title": "Figure 7: Nonconformity score analysis in split conformal prediction: the left side of each subplot shows the histogram of the nonconformity score distribution, and the right side shows the quantile position plot.",
+  "year": null,
+  "venue": "",
+  "authors": ""
+ },
+ {
+  "query": "Introducing Conformal Prediction in Predictive Modeling. A Transparent and Flexible Alternative to Applicability Domain Determination",
+  "doi": "10.1021/ci5001168",
+  "title": "Introducing Conformal Prediction in Predictive Modeling. A Transparent and Flexible Alternative to Applicability Domain Determination",
+  "year": 2014,
+  "venue": "Journal of Chemical Information and Modeling",
+  "authors": "Norinder, Carlsson, Boyer, Eklund"
+ },
+ {
+  "query": "Molecular orbital theory of the electronic structure of organic compounds. V. Molecular theory of bond separation",
+  "doi": "10.1021/ja00719a006",
+  "title": "Molecular orbital theory of the electronic structure of organic compounds. V. Molecular theory of bond separation",
+  "year": 1970,
+  "venue": "Journal of the American Chemical Society",
+  "authors": "Hehre, Ditchfield, Radom, Pople"
+ },
+ {
+  "query": "Conformal Prediction Under Covariate Shift",
+  "doi": "10.21203/rs.3.rs-9822449/v1",
+  "title": "Conformal Prediction Sets for Tabular Regression Under Covariate Shift",
+  "year": 2026,
+  "venue": "",
+  "authors": "Banerjee"
+ }
+]

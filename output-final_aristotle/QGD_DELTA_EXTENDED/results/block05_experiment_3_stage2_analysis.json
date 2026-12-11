@@ -1,0 +1,73 @@
+{
+  "experiment": "stage2_analysis",
+  "class": "B",
+  "description": "Stage 2 representation analysis using recovered features_s2.npz",
+  "inputs": {
+    "features_s2.npz": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE2\\cache\\features_s2.npz",
+      "size_bytes": 168636960,
+      "sha256_match": true
+    }
+  },
+  "results": {
+    "idx": {
+      "shape": [
+        89891
+      ],
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 133052.0,
+      "mean": 66611.24655416004
+    },
+    "Q": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.1316106915473938
+    },
+    "MF": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.14758972823619843
+    },
+    "U0": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.153861865401268
+    },
+    "ND24": {
+      "shape": [
+        89891,
+        24
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 2.709825277328491
+    },
+    "C11": {
+      "shape": [
+        89891,
+        11
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 3.425980567932129
+    }
+  }
+}

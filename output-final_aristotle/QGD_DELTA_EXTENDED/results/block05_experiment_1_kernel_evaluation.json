@@ -1,0 +1,78 @@
+{
+  "experiment": "kernel_model_evaluation",
+  "class": "B",
+  "description": "Evaluation of kernel models using recovered stored predictions (no retraining)",
+  "inputs": {
+    "Q1": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz",
+      "size_bytes": 1950432,
+      "sha256_match": false
+    },
+    "B5MF": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B5MF.npz",
+      "size_bytes": 1908497,
+      "sha256_match": false
+    },
+    "B5WL": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B5WL.npz",
+      "size_bytes": 1961059,
+      "sha256_match": false
+    },
+    "B4": {
+      "file": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B4.npz",
+      "size_bytes": 1990568,
+      "sha256_match": false
+    }
+  },
+  "results": {
+    "Q1": {
+      "n_edges": 64315,
+      "n_cert": 60022,
+      "n_wrong": 19785,
+      "n_cov": 31335,
+      "coverage": 0.4872113814817694,
+      "wrong_rate": 0.3296291359834727,
+      "frozen_n_cert": 352,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B5MF": {
+      "n_edges": 64315,
+      "n_cert": 60734,
+      "n_wrong": 20119,
+      "n_cov": 34373,
+      "coverage": 0.5344476405193189,
+      "wrong_rate": 0.33126420127111667,
+      "frozen_n_cert": 358,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B5WL": {
+      "n_edges": 64315,
+      "n_cert": 58850,
+      "n_wrong": 20126,
+      "n_cov": 35155,
+      "coverage": 0.5466065459068646,
+      "wrong_rate": 0.34198810535259133,
+      "frozen_n_cert": 523,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B4": {
+      "n_edges": 64315,
+      "n_cert": 58218,
+      "n_wrong": 19122,
+      "n_cov": 35077,
+      "coverage": 0.5453937650625826,
+      "wrong_rate": 0.3284551169741317,
+      "frozen_n_cert": 505,
+      "frozen_n_wrong": 1,
+      "cert_match": false,
+      "wrong_match": false
+    }
+  },
+  "comparison_with_frozen": {}
+}

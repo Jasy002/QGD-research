@@ -1,0 +1,238 @@
+== python3 scripts/verify_frozen.py (start 2026-09-29T18:22:41+00:00)
+fingerprints done
+graphs built 19991
+{"GFN2-xTB": {"M0": true, "BF": true, "GM": true, "qGM": true}, "PBE/SZ": {"M0": true, "BF": true, "GM": true, "qGM": true}, "PBE/DZP": {"M0": true, "BF": true, "GM": true, "qGM": true}, "B3LYP/TZP": {"M0": true, "BF": true, "GM": true, "qGM": true}} True
+== done python3 scripts/verify_frozen.py in 15 s
+== python3 scripts/compute_features.py (start 2026-09-29T18:22:56+00:00)
+fingerprints done
+graphs built 19991
+qgd {'qgd_s': 2655.258364677429}
+mf {'qgd_s': 2655.258364677429, 'mf_s': 896.8048491477966}
+b3 {'qgd_s': 2655.258364677429, 'mf_s': 896.8048491477966, 'wl_s': 6.049426794052124, 'b3_s': 207.3332748413086}
+done {'qgd_s': 2655.258364677429, 'mf_s': 896.8048491477966, 'wl_s': 6.049426794052124, 'b3_s': 207.3332748413086}
+== done python3 scripts/compute_features.py in 3893 s
+== python3 scripts/qml_main.py --stage models (start 2026-09-29T19:27:49+00:00)
+fingerprints done
+graphs built 19991
+saved Q1 183.18382740020752
+saved B5MF 114.49820351600647
+saved B5WL 148.92586708068848
+saved B4 120.04243969917297
+B3 GFN2-xTB 295.6400353908539
+B3 PBE/SZ 588.5721316337585
+B3 PBE/DZP 915.2289566993713
+B3 B3LYP/TZP 1213.5896608829498
+saved B3 1213.5897760391235
+saved CTRL_shuffled 12.731967687606812
+saved CTRL_randfeat 12.65989637374878
+saved Q1_T2 12.519551515579224
+saved B5MF_T2 36.68117642402649
+saved Q1_T4 12.424168109893799
+saved B5MF_T4 38.19268488883972
+saved Q1_n500 7.153224229812622
+saved B5MF_n500 5.590798616409302
+saved B5WL_n500 9.442083358764648
+saved B4_n500 5.835688591003418
+saved Q1_n2000 21.588164567947388
+saved B5MF_n2000 21.59227418899536
+saved B5WL_n2000 32.30782604217529
+saved B4_n2000 23.84366250038147
+== done python3 scripts/qml_main.py --stage models in 2168 s
+== python3 scripts/compute_features.py --noise (start 2026-09-29T20:03:57+00:00)
+fingerprints done
+graphs built 19991
+shots100 58.792511224746704
+shots1000 56.464882135391235
+shots10000 61.77619004249573
+analog 275.41436648368835
+== done python3 scripts/compute_features.py --noise in 469 s
+== python3 scripts/qml_main.py --stage noise (start 2026-09-29T20:11:46+00:00)
+fingerprints done
+graphs built 19991
+saved Q1_shots100 12.470950603485107
+saved Q1_shots1000 12.673494338989258
+saved Q1_shots10000 12.110602140426636
+saved Q1_analog 13.1266610622406
+== done python3 scripts/qml_main.py --stage noise in 188 s
+== python3 scripts/qml_main.py --stage gridcheck (start 2026-09-29T20:14:54+00:00)
+fingerprints done
+graphs built 19991
+saved Q1_gridx 112.34287762641907
+saved B5MF_gridx 111.97688841819763
+saved B5WL_gridx 170.67910528182983
+== done python3 scripts/qml_main.py --stage gridcheck in 528 s
+== python3 scripts/qml_main.py --stage family (start 2026-09-29T20:23:43+00:00)
+fingerprints done
+graphs built 19991
+CHN {'B0': (64, 0, 0.973), 'Q1': (66, 0, 1.0), 'B5MF': (76, 0, 0.946), 'B5WL': (90, 0, 0.892), 'B4': (92, 1, 0.865)}
+CHNO {'B0': (70, 0, 0.967), 'Q1': (152, 1, 0.95), 'B5MF': (142, 0, 0.917), 'B5WL': (129, 1, 0.95), 'B4': (135, 0, 0.85)}
+CHO {'B0': (47, 0, 0.952), 'Q1': (54, 0, 0.976), 'B5MF': (50, 0, 0.881), 'B5WL': (96, 0, 0.976), 'B4': (95, 0, 0.905)}
+F {'B0': (18, 0, 1.0), 'Q1': (34, 0, 1.0), 'B5MF': (27, 2, 0.857), 'B5WL': (42, 0, 0.964), 'B4': (48, 0, 1.0)}
+== done python3 scripts/qml_main.py --stage family in 479 s
+== python3 scripts/qml_external.py (start 2026-09-29T20:31:41+00:00)
+fingerprints done
+graphs built 19991
+fingerprints done
+graphs built 19991
+  diff_b_a = b - a
+  diff_b_a = b - a
+  diff_b_a = b - a
+  diff_b_a = b - a
+  diff_b_a = b - a
+  diff_b_a = b - a
+X1A {'B0': (4, 0, 0.95, 2.47), 'Q1': (3, 0, 0.95, 2.73), 'B3': (11, 0, 0.925, 2.03), 'B4': (7, 0, 0.95, 3.08), 'B5MF': (17, 2, 0.75, 8.34), 'B5WL': (8, 0, 0.95, 2.59)}
+X2ALL {'B0': (180, 2, 0.0, 14.46), 'Q1': (211, 1, 0.0, 9.47), 'B3': (531, 0, 0.0, 5.7), 'B4': (535, 1, 0.0, 7.99), 'B5MF': (403, 8, 0.0, 10.55), 'B5WL': (552, 1, 0.0, 5.67)}
+== done python3 scripts/qml_external.py in 289 s
+== python3 scripts/qml_eval.py (start 2026-09-29T20:36:30+00:00)
+fingerprints done
+graphs built 19991
+GFN2-xTB {'B0': (287, 2, 0.934, 3.39), 'Q1': (352, 0, 0.961, 2.72), 'B5MF': (358, 0, 0.928, 2.79), 'B5WL': (523, 0, 0.961, 1.96), 'B4': (505, 1, 0.906, 2.56), 'B3': (615, 0, 0.956, 1.44), 'CTRL_shuffled': (200, 3, 0.945, 4.35), 'CTRL_randfeat': (208, 2, 0.945, 6.22), 'Q1_T2': (420, 0, 0.895, 2.6), 'B5MF_T2': (385, 0, 0.923, 2.68), 'Q1_T4': (425, 1, 0.917, 2.59), 'B5MF_T4': (335, 0, 0.939, 2.93), 'Q1_n500': (369, 0, 0.939, 3.1), 'B5MF_n500': (343, 0, 0.934, 3.01), 'B5WL_n500': (316, 0, 0.95, 3.12), 'B4_n500': (391, 1, 0.928, 2.93), 'Q1_n2000': (338, 0, 0.956, 2.95), 'B5MF_n2000': (365, 2, 0.923, 2.9), 'B5WL_n2000': (333, 1, 0.95, 2.87), 'B4_n2000': (421, 1, 0.945, 2.76), 'Q1_shots100': (233, 0, 0.912, 5.48), 'Q1_shots1000': (277, 0, 0.989, 4.14), 'Q1_shots10000': (332, 0, 0.989, 3.37), 'Q1_analog': (262, 1, 0.956, 4.35), 'Q1_gridx': (352, 0, 0.961, 2.72), 'B5MF_gridx': (396, 3, 0.901, 2.78), 'B5WL_gridx': (434, 0, 0.972, 1.89)}
+PBE/SZ {'B0': (41, 0, 0.945, 5.99), 'Q1': (66, 0, 0.967, 4.54), 'B5MF': (74, 0, 0.961, 4.57), 'B5WL': (224, 1, 0.972, 2.96), 'B4': (174, 1, 0.945, 4.06), 'B3': (348, 0, 0.967, 2.14), 'CTRL_shuffled': (30, 3, 0.939, 8.19), 'CTRL_randfeat': (55, 2, 0.901, 11.47), 'Q1_T2': (56, 0, 0.945, 4.39), 'B5MF_T2': (50, 0, 0.945, 4.57), 'Q1_T4': (69, 0, 0.956, 4.39), 'B5MF_T4': (64, 2, 0.961, 4.8), 'Q1_n500': (31, 0, 0.994, 5.3), 'B5MF_n500': (48, 0, 0.956, 4.84), 'B5WL_n500': (68, 0, 0.967, 5.04), 'B4_n500': (93, 0, 0.961, 4.54), 'Q1_n2000': (55, 3, 0.967, 4.98), 'B5MF_n2000': (57, 0, 0.961, 4.48), 'B5WL_n2000': (138, 1, 0.961, 4.38), 'B4_n2000': (169, 1, 0.939, 4.43), 'Q1_shots100': (45, 3, 0.934, 8.84), 'Q1_shots1000': (80, 0, 0.956, 6.57), 'Q1_shots10000': (77, 1, 0.961, 5.44), 'Q1_analog': (66, 0, 0.961, 7.36), 'Q1_gridx': (62, 3, 0.967, 4.6), 'B5MF_gridx': (84, 0, 0.945, 4.21), 'B5WL_gridx': (233, 0, 0.967, 2.86)}
+PBE/DZP {'B0': (679, 0, 0.967, 1.18), 'Q1': (731, 1, 0.956, 1.04), 'B5MF': (750, 0, 0.956, 1.09), 'B5WL': (874, 0, 0.972, 0.82), 'B4': (810, 0, 0.972, 0.94), 'B3': (960, 0, 0.972, 0.55), 'CTRL_shuffled': (628, 2, 0.945, 1.55), 'CTRL_randfeat': (664, 1, 0.878, 1.91), 'Q1_T2': (754, 0, 0.95, 1.06), 'B5MF_T2': (739, 0, 0.945, 1.14), 'Q1_T4': (724, 0, 0.967, 1.04), 'B5MF_T4': (743, 0, 0.956, 1.1), 'Q1_n500': (707, 0, 0.956, 1.16), 'B5MF_n500': (710, 0, 0.967, 1.14), 'B5WL_n500': (753, 0, 0.972, 1.17), 'B4_n500': (746, 0, 0.961, 1.05), 'Q1_n2000': (752, 0, 0.961, 1.08), 'B5MF_n2000': (743, 0, 0.961, 1.06), 'B5WL_n2000': (742, 0, 0.978, 1.15), 'B4_n2000': (752, 0, 0.956, 1.02), 'Q1_shots100': (502, 0, 0.978, 1.66), 'Q1_shots1000': (711, 0, 0.939, 1.36), 'Q1_shots10000': (739, 1, 0.934, 1.19), 'Q1_analog': (653, 0, 0.967, 1.44), 'Q1_gridx': (731, 1, 0.956, 1.04), 'B5MF_gridx': (739, 0, 0.967, 1.05), 'B5WL_gridx': (882, 0, 0.967, 0.82)}
+B3LYP/TZP {'B0': (830, 0, 0.923, 1.0), 'Q1': (806, 1, 0.95, 0.86), 'B5MF': (851, 0, 0.956, 0.78), 'B5WL': (887, 0, 0.961, 0.77), 'B4': (950, 0, 0.917, 0.83), 'B3': (1140, 0, 0.906, 0.46), 'CTRL_shuffled': (597, 2, 0.923, 1.25), 'CTRL_randfeat': (691, 0, 0.961, 1.53), 'Q1_T2': (894, 0, 0.912, 0.87), 'B5MF_T2': (862, 0, 0.917, 0.88), 'Q1_T4': (914, 0, 0.906, 0.82), 'B5MF_T4': (893, 0, 0.934, 0.83), 'Q1_n500': (831, 0, 0.956, 0.93), 'B5MF_n500': (895, 0, 0.912, 0.89), 'B5WL_n500': (816, 0, 0.934, 1.09), 'B4_n500': (950, 0, 0.867, 0.91), 'Q1_n2000': (842, 1, 0.928, 0.93), 'B5MF_n2000': (895, 0, 0.923, 0.86), 'B5WL_n2000': (844, 0, 0.945, 0.9), 'B4_n2000': (848, 0, 0.923, 0.89), 'Q1_shots100': (754, 0, 0.928, 1.3), 'Q1_shots1000': (822, 1, 0.928, 1.07), 'Q1_shots10000': (774, 0, 0.956, 0.97), 'Q1_analog': (712, 0, 0.95, 1.14), 'Q1_gridx': (753, 0, 0.95, 0.88), 'B5MF_gridx': (831, 0, 0.972, 0.8), 'B5WL_gridx': (887, 0, 0.961, 0.77)}
+{
+"B0": {
+"diff": 65.0,
+"p_perm": 9.999000099990002e-05,
+"ci95": [
+39.0,
+92.0
+],
+"graphs_better": 67,
+"graphs_worse": 23,
+"p_holm": 0.0004999500049995
+},
+"B3": {
+"diff": -263.0,
+"p_perm": 9.999000099990002e-05,
+"ci95": [
+-298.0,
+-229.0
+],
+"graphs_better": 4,
+"graphs_worse": 133,
+"p_holm": 0.0004999500049995
+},
+"B4": {
+"diff": -153.0,
+"p_perm": 9.999000099990002e-05,
+"ci95": [
+-181.0,
+-124.0
+],
+"graphs_better": 12,
+"graphs_worse": 106,
+"p_holm": 0.0004999500049995
+},
+"B5MF": {
+"diff": -6.0,
+"p_perm": 0.6239376062393761,
+"ci95": [
+-26.0,
+14.0
+],
+"graphs_better": 28,
+"graphs_worse": 33,
+"p_holm": 0.6239376062393761
+},
+"B5WL": {
+"diff": -171.0,
+"p_perm": 9.999000099990002e-05,
+"ci95": [
+-201.0,
+-141.0
+],
+"graphs_better": 10,
+"graphs_worse": 108,
+"p_holm": 0.0004999500049995
+}
+}
+== done python3 scripts/qml_eval.py in 25 s
+== python3 scripts/qml_secondary.py (start 2026-09-29T20:36:55+00:00)
+Q1_T2 vs B5MF_T2              420 vs  385  diff +35 CI [19.0, 51.0]  p=0.0002
+Q1_T4 vs B5MF_T4              425 vs  335  diff +90 CI [70.0, 111.0]  p=0.0001
+Q1_n500 vs B5MF_n500          369 vs  343  diff +26 CI [10.0, 43.0]  p=0.0039
+Q1_n2000 vs B5MF_n2000        338 vs  365  diff -27 CI [-47.0, -7.0]  p=0.0098
+Q1_gridx vs B5MF_gridx        352 vs  396  diff -44 CI [-66.0, -22.0]  p=0.0002
+Q1_T4 vs B3                   425 vs  615  diff -190 CI [-223.0, -158.0]  p=0.0001
+Q1_T4 vs B5WL                 425 vs  523  diff -98 CI [-128.0, -68.0]  p=0.0001
+Q1_T4 vs B4                   425 vs  505  diff -80 CI [-105.0, -56.0]  p=0.0001
+Q1_n500 vs B4_n500            369 vs  391  diff -22 CI [-43.0, -1.0]  p=0.0597
+Q1_shots10000 vs B0           332 vs  287  diff +45 CI [19.0, 72.0]  p=0.0026
+Q1_shots1000 vs B0            277 vs  287  diff -10 CI [-40.0, 20.0]  p=0.5616
+Q1_analog vs B0               262 vs  287  diff -25 CI [-57.0, 8.0]  p=0.1565
+Q1_analog vs B5MF             262 vs  358  diff -96 CI [-125.0, -67.0]  p=0.0001
+CTRL_shuffled vs B0           200 vs  287  diff -87 CI [-116.0, -59.0]  p=0.0001
+CTRL_randfeat vs B0           208 vs  287  diff -79 CI [-110.0, -48.0]  p=0.0001
+B5MF vs B0                    358 vs  287  diff +71 CI [47.0, 96.0]  p=0.0001
+B5WL vs B4                    523 vs  505  diff +18 CI [-7.0, 44.0]  p=0.1958
+B3 vs B5WL                    615 vs  523  diff +92 CI [67.0, 118.0]  p=0.0001
+== done python3 scripts/qml_secondary.py in 1 s
+== python3 scripts/qml_kernel_audit.py (start 2026-09-29T20:36:56+00:00)
+fingerprints done
+graphs built 19991
+{
+ "n": 2000,
+ "alignment": {
+  "Q1": 0.04118796907768165,
+  "B5MF": 0.04268059277142447,
+  "B5WL": 0.043678430220477696,
+  "B4": 0.08910132532274224
+ },
+ "geometric_difference": {
+  "0.001": {
+   "g(B5MF||Q1)": 57.61563454172986,
+   "g(B5WL||Q1)": 48.88843293047106,
+   "g(B4||Q1)": 10.924805029693703,
+   "g(Q1||B5WL)": 60.55805004271526
+  },
+  "0.1": {
+   "g(B5MF||Q1)": 8.001368568224123,
+   "g(B5WL||Q1)": 20.131120421732483,
+   "g(B4||Q1)": 9.994257028965432,
+   "g(Q1||B5WL)": 8.042043444065541
+  }
+ },
+ "pred_corr_test_mols": {
+  "Q1_vs_B5MF": 0.8546410216603233,
+  "Q1_vs_B5WL": 0.8246860373378252
+ }
+}
+== done python3 scripts/qml_kernel_audit.py in 136 s
+OK   L01: frozen B0 reproduction all_match
+OK   L02: 181 graphs / 1534 edges / cal-test disjoint
+OK   L07: B0 certs/wrong = 287/2
+OK   L07: Q1 certs/wrong = 352/0
+OK   L07: B5MF certs/wrong = 358/0
+OK   L07: B5WL certs/wrong = 523/0
+OK   L07: B4 certs/wrong = 505/1
+OK   L07: B3 certs/wrong = 615/0
+OK   L08: Q1-B0 +65 [39,92] p_holm 0.0005
+OK   L09: Q1-B5MF -6 [-26,14] p 0.62
+OK   L10: Q1-B5WL -171 p_holm 0.0005
+OK   L10: Q1-B4 -153 p_holm 0.0005
+OK   L10: Q1-B3 -263 p_holm 0.0005
+OK   L11: Q1 coverage 0.961 [0.922,0.984]
+OK   L11: 0.95 inside CP interval for all models except B4 (B4 upper CP < 0.95)
+OK   L12: B0 needs 2256/2749 references
+OK   L12: Q1 needs 2155/2749 references
+OK   L12: B5MF needs 2145/2749 references
+OK   L12: B3 needs 1719/2749 references
+OK   L13: B0 MAE 3.39
+OK   L13: Q1 MAE 2.72
+OK   L13: B5MF MAE 2.79
+OK   L13: B3 MAE 1.44
+FAIL L14: Q1_shots1000 246
+FAIL L14: Q1_shots10000 321
+FAIL L14: Q1_analog 307
+OK   L14: 1000 shots below B0
+OK   L15: controls 200/208
+OK   L16: X1 B0 4 / Q1 3 (40 graphs, 79 edges)
+OK   L17: X2 B0 180/2, Q1 211/1, B3 531/0, one graph
+OK   L18: post-hoc T2 +35; n2000 -27; gridx -44
+OK   L19: alignment 0.041/0.043/0.044; corr 0.85
+OK   L20: X1 qubits 8-14
+
+3 failures
+LEDGER CHECK FAILED
+TOTAL 8191 s

@@ -1,0 +1,166 @@
+{
+ "table": [
+  {
+   "subsample": "frozen (seed 20260929)",
+   "Q1_cert": 352,
+   "Q1_wrong": 0,
+   "Q1_hp": [
+    0.25,
+    0.01
+   ],
+   "MF_cert": 358,
+   "MF_wrong": 0,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": 65,
+   "MF_minus_B0": 71,
+   "Q1_minus_MF": -6
+  },
+  {
+   "subsample": "audit seed 1",
+   "Q1_cert": 335,
+   "Q1_wrong": 0,
+   "Q1_hp": [
+    0.25,
+    0.01
+   ],
+   "MF_cert": 319,
+   "MF_wrong": 3,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": 48,
+   "MF_minus_B0": 32,
+   "Q1_minus_MF": 16
+  },
+  {
+   "subsample": "audit seed 2",
+   "Q1_cert": 272,
+   "Q1_wrong": 5,
+   "Q1_hp": [
+    0.25,
+    0.001
+   ],
+   "MF_cert": 316,
+   "MF_wrong": 3,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": -15,
+   "MF_minus_B0": 29,
+   "Q1_minus_MF": -44
+  },
+  {
+   "subsample": "audit seed 3",
+   "Q1_cert": 233,
+   "Q1_wrong": 2,
+   "Q1_hp": [
+    0.25,
+    0.001
+   ],
+   "MF_cert": 328,
+   "MF_wrong": 0,
+   "MF_hp": [
+    0.25,
+    0.01
+   ],
+   "Q1_minus_B0": -54,
+   "MF_minus_B0": 41,
+   "Q1_minus_MF": -95
+  },
+  {
+   "subsample": "audit seed 4",
+   "Q1_cert": 136,
+   "Q1_wrong": 1,
+   "Q1_hp": [
+    0.25,
+    0.001
+   ],
+   "MF_cert": 376,
+   "MF_wrong": 0,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": -151,
+   "MF_minus_B0": 89,
+   "Q1_minus_MF": -240
+  },
+  {
+   "subsample": "audit seed 5",
+   "Q1_cert": 257,
+   "Q1_wrong": 0,
+   "Q1_hp": [
+    0.25,
+    0.001
+   ],
+   "MF_cert": 366,
+   "MF_wrong": 0,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": -30,
+   "MF_minus_B0": 79,
+   "Q1_minus_MF": -109
+  },
+  {
+   "subsample": "audit seed 6",
+   "Q1_cert": 252,
+   "Q1_wrong": 1,
+   "Q1_hp": [
+    0.25,
+    0.001
+   ],
+   "MF_cert": 200,
+   "MF_wrong": 2,
+   "MF_hp": [
+    0.25,
+    0.001
+   ],
+   "Q1_minus_B0": -35,
+   "MF_minus_B0": -87,
+   "Q1_minus_MF": 52
+  }
+ ],
+ "summary": {
+  "n_subsamples": 7,
+  "B0": 287,
+  "Q1": {
+   "mean": 262.42857142857144,
+   "sd": 71.14505638214821,
+   "min": 136,
+   "max": 352,
+   "n_above_B0": 2
+  },
+  "MF": {
+   "mean": 323.2857142857143,
+   "sd": 59.3034970461672,
+   "min": 200,
+   "max": 376,
+   "n_above_B0": 6
+  },
+  "Q1_minus_MF": {
+   "mean": -60.857142857142854,
+   "sd": 97.9054451523315,
+   "min": -240,
+   "max": 52,
+   "n_positive": 2
+  },
+  "Q1_lambda_0p001": [
+   272,
+   233,
+   136,
+   257,
+   252
+  ],
+  "Q1_lambda_0p01": [
+   352,
+   335
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+[B1_adaptive_shots_energy] adaptive shot allocation variational quantum eigensolver: arxiv=5/5, openalex=15/449
+[B1_adaptive_shots_energy] shot budget energy estimation quantum chemistry measurement: arxiv=0/0, openalex=15/1358
+[B1_adaptive_shots_energy] variance-aware measurement allocation Hamiltonian terms: arxiv=0/0, openalex=15/861
+[B1_adaptive_shots_energy] optimal measurement allocation Pauli terms energy estimation: arxiv=0/0, openalex=15/1184
+[B1_adaptive_shots_energy] adaptive measurement energy estimation quantum computer stopping: arxiv=0/0, openalex=15/4225
+[B2_energy_difference_estimation] energy difference estimation quantum computer: arxiv=15/404, openalex=15/76942
+[B2_energy_difference_estimation] correlated sampling energy differences quantum computer: arxiv=15/37, openalex=15/74193
+[B2_energy_difference_estimation] quantum phase difference estimation energy gap: arxiv=15/34, openalex=15/63941
+[B2_energy_difference_estimation] robust phase estimation energy differences: arxiv=15/71, openalex=15/448799
+[B2_energy_difference_estimation] estimating energy gaps quantum algorithms: arxiv=15/75, openalex=15/90440
+[B2_energy_difference_estimation] relative energies quantum computer measurement cost: arxiv=15/22, openalex=15/68067
+[B3_sequential_stopping_quantum] sequential hypothesis testing quantum measurement: arxiv=12/12, openalex=15/31713
+[B3_sequential_stopping_quantum] early stopping quantum phase estimation: arxiv=0/0, openalex_error:HTTPError, crossref=15
+[B3_sequential_stopping_quantum] Bayesian phase estimation stopping criterion: arxiv=1/1, openalex=15/13857
+[B3_sequential_stopping_quantum] statistical phase estimation early fault tolerant: arxiv=5/5, openalex=15/11749
+[B3_sequential_stopping_quantum] confidence sequence quantum measurement: arxiv=12/12, openalex=15/42383
+[B3_sequential_stopping_quantum] anytime valid quantum: arxiv=7/7, openalex=15/3203
+[B4_bandits_ranking_quantum] best arm identification quantum: arxiv=4/4, openalex=15/18024
+[B4_bandits_ranking_quantum] ranking and selection quantum computer: arxiv=1/1, openalex=15/21882
+[B4_bandits_ranking_quantum] bandit quantum chemistry measurement: arxiv=0/0, openalex=15/360
+[B4_bandits_ranking_quantum] quantum computing compare energies which is lower: arxiv=0/0, openalex=15/367811
+[B4_bandits_ranking_quantum] decision quantum chemistry precision requirement chemical accuracy: arxiv=0/0, openalex=15/9193
+[B5_quantum_ordering_applications] isomer energies quantum computer: arxiv=15/35, openalex=15/14539
+[B5_quantum_ordering_applications] conformer energies quantum computer: arxiv=15/577, openalex=15/40469
+[B5_quantum_ordering_applications] spin state ordering quantum computer: arxiv=15/1130, openalex=15/115119
+[B5_quantum_ordering_applications] singlet triplet gap quantum computer: arxiv=15/41, openalex=15/8165
+[B5_quantum_ordering_applications] relative stability quantum computer molecules: arxiv=12/12, openalex=15/56757
+[B6_classical_analogues] quantum Monte Carlo adaptive sampling energy difference: arxiv=7/7, openalex=15/31353
+[B6_classical_analogues] auxiliary field quantum Monte Carlo energy differences correlated sampling: arxiv=4/4, openalex=15/6042
+[B6_classical_analogues] multi-fidelity ranking selection molecules uncertainty: arxiv=0/0, openalex=15/1763
+[B6_classical_analogues] optimal computing budget allocation virtual screening: arxiv=1/1, openalex=15/4272
+[C1_spin_state_energetics] spin state energetics transition metal benchmark: arxiv=4/4, openalex=15/12745
+[C1_spin_state_energetics] spin crossover density functional failure multireference: arxiv=0/0, openalex=15/127
+[C1_spin_state_energetics] spin state energetics quantum computing: arxiv=15/32, openalex=15/51427
+[C1_spin_state_energetics] spin-state ordering transition metal complexes uncertainty: arxiv=1/1, openalex=15/41751
+[C1_spin_state_energetics] iron porphyrin spin state quantum computer: arxiv=2/2, openalex=15/1638
+[C2_inverted_singlet_triplet] inverted singlet triplet gap: arxiv=11/11, openalex=15/6912
+[C2_inverted_singlet_triplet] negative singlet triplet gap heptazine: arxiv=2/2, openalex=15/243
+[C2_inverted_singlet_triplet] inverted singlet triplet gap quantum computing: arxiv=2/2, openalex=15/3024
+[C2_inverted_singlet_triplet] inverted singlet triplet gap screening machine learning: arxiv=0/0, openalex=15/212
+[C2_inverted_singlet_triplet] double excitation singlet triplet inversion: arxiv=1/1, openalex=15/6323
+[C3_conical_intersections] conical intersection quantum computer: arxiv=15/63, openalex=15/3319
+[C3_conical_intersections] nonadiabatic dynamics quantum computer: arxiv=15/135, openalex=15/4765
+[C3_conical_intersections] geometric phase conical intersection quantum simulation: arxiv=10/10, openalex=15/2671
+[C3_conical_intersections] state-averaged orbital optimized VQE conical intersection: arxiv=6/6, openalex=15/79
+[C3_conical_intersections] excited state crossing quantum algorithm: arxiv=15/31, openalex=15/16222
+[C4_strong_correlation_triage] multireference diagnostic machine learning screening: arxiv=1/1, openalex=15/132
+[C4_strong_correlation_triage] classical hardness molecules quantum advantage chemistry: arxiv=3/3, openalex=15/4549
+[C4_strong_correlation_triage] where is quantum advantage quantum chemistry evidence: arxiv=0/0, openalex=15/107115
+[C4_strong_correlation_triage] sample-based quantum diagonalization iron sulfur: arxiv=3/3, openalex=15/1636
+[C4_strong_correlation_triage] quantum computing strongly correlated molecules benchmark classical DMRG: arxiv=1/1, openalex=15/705
+[C5_certified_quantum_chemistry] certified error bounds quantum chemistry energy: arxiv=1/1, openalex=15/808
+[C5_certified_quantum_chemistry] rigorous lower bound ground state energy molecules: arxiv=3/3, openalex=15/25246
+[C5_certified_quantum_chemistry] error bars quantum chemistry ranking: arxiv=0/0, openalex=15/4422
+[C5_certified_quantum_chemistry] uncertainty quantification multireference methods: arxiv=0/0, openalex=15/932

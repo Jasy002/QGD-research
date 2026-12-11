@@ -1,0 +1,245 @@
+\begin{thebibliography}{31}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bannwarth et~al.(2019)Bannwarth, Ehlert, and Grimme]{bannwarth2019}
+C.~Bannwarth, S.~Ehlert, and S.~Grimme.
+\newblock Gfn2-xtb---an accurate and broadly parametrized self-consistent
+  tight-binding quantum chemical method with multipole electrostatics and
+  density-dependent dispersion contributions.
+\newblock \emph{Journal of Chemical Theory and Computation}, 15:\penalty0
+  1652--1671, 2019.
+\newblock \doi{10.1021/acs.jctc.8b01176}.
+
+\bibitem[Vovk et~al.(2005)Vovk, Gammerman, and Shafer]{vovk2005}
+V.~Vovk, A.~Gammerman, and G.~Shafer.
+\newblock \emph{Algorithmic Learning in a Random World}.
+\newblock Springer-Verlag, 2005.
+\newblock \doi{10.1007/b106715}.
+
+\bibitem[Papadopoulos et~al.(2002)Papadopoulos, Proedrou, Vovk, and
+  Gammerman]{papadopoulos2002}
+H.~Papadopoulos, K.~Proedrou, V.~Vovk, and A.~Gammerman.
+\newblock Inductive confidence machines for regression.
+\newblock In \emph{Lecture Notes in Computer Science}, pages 345--356, 2002.
+\newblock \doi{10.1007/3-540-36755-1\_29}.
+
+\bibitem[Lei et~al.(2018)Lei, G{\textquoteright}Sell, Rinaldo, Tibshirani, and
+  Wasserman]{lei2018}
+J.~Lei, M.~G{\textquoteright}Sell, A.~Rinaldo, R.~Tibshirani, and L.~Wasserman.
+\newblock Distribution-free predictive inference for regression.
+\newblock \emph{Journal of the American Statistical Association}, 113:\penalty0
+  1094--1111, 2018.
+\newblock \doi{10.1080/01621459.2017.1307116}.
+
+\bibitem[Angelopoulos and Bates(2023)]{angelopoulos2023}
+A.~Angelopoulos and S.~Bates.
+\newblock Conformal prediction: A gentle introduction.
+\newblock \emph{Foundations and Trends\textregistered\ in Machine Learning},
+  16:\penalty0 494--591, 2023.
+\newblock \doi{10.1561/2200000101}.
+
+\bibitem[Ramakrishnan et~al.(2015)Ramakrishnan, Dral, Rupp, and von
+  Lilienfeld]{ramakrishnan2015}
+R.~Ramakrishnan, P.~Dral, M.~Rupp, and O.~von Lilienfeld.
+\newblock Big data meets quantum chemistry approximations: The $\delta$-machine
+  learning approach.
+\newblock \emph{Journal of Chemical Theory and Computation}, 11:\penalty0
+  2087--2096, 2015.
+\newblock \doi{10.1021/acs.jctc.5b00099}.
+
+\bibitem[Henry et~al.(2021)Henry, Thabet, Dalyac, and Henriet]{henry2021qek}
+L.~Henry, S.~Thabet, C.~Dalyac, and L.~Henriet.
+\newblock Quantum evolution kernel: Machine learning on graphs with
+  programmable arrays of qubits.
+\newblock \emph{Physical Review A}, 104:\penalty0 032416, 2021.
+\newblock \doi{10.1103/PhysRevA.104.032416}.
+
+\bibitem[Albrecht et~al.(2023)Albrecht, Dalyac, Leclerc, Ortiz-Guti{\'e}rrez,
+  Thabet, D'Arcangelo, Cline, Elfving, Lassabli{\`e}re, Silv{\'e}rio, Ximenez,
+  Henry, Signoles, and Henriet]{albrecht2023}
+B.~Albrecht, C.~Dalyac, L.~Leclerc, L.~Ortiz-Guti{\'e}rrez, S.~Thabet,
+  M.~D'Arcangelo, J.~Cline, V.~Elfving, L.~Lassabli{\`e}re, H.~Silv{\'e}rio,
+  B.~Ximenez, L.~Henry, A.~Signoles, and L.~Henriet.
+\newblock Quantum feature maps for graph machine learning on a neutral atom
+  quantum processor.
+\newblock \emph{Physical Review A}, 107:\penalty0 042615, 2023.
+\newblock \doi{10.1103/PhysRevA.107.042615}.
+
+\bibitem[Huang et~al.(2021)Huang, Broughton, Mohseni, Babbush, Boixo, Neven,
+  and McClean]{huang2021power}
+H.~Huang, M.~Broughton, M.~Mohseni, R.~Babbush, S.~Boixo, H.~Neven, and
+  J.~McClean.
+\newblock Power of data in quantum machine learning.
+\newblock \emph{Nature Communications}, 12:\penalty0 2631, 2021.
+\newblock \doi{10.1038/s41467-021-22539-9}.
+
+\bibitem[Thanasilp et~al.(2024)Thanasilp, Wang, Cerezo, and
+  Holmes]{thanasilp2024}
+S.~Thanasilp, S.~Wang, M.~Cerezo, and Z.~Holmes.
+\newblock Exponential concentration in quantum kernel methods.
+\newblock \emph{Nature Communications}, 15:\penalty0 5200, 2024.
+\newblock \doi{10.1038/s41467-024-49287-w}.
+
+\bibitem[Bowles et~al.(2024)Bowles, Ahmed, and Schuld]{bowles2024}
+J.~Bowles, S.~Ahmed, and M.~Schuld.
+\newblock Better than classical? the subtle art of benchmarking quantum machine
+  learning models.
+\newblock \emph{Preprint}, 2024.
+
+\bibitem[Ramakrishnan et~al.(2014)Ramakrishnan, Dral, Rupp, and von
+  Lilienfeld]{ramakrishnan2014}
+R.~Ramakrishnan, P.~Dral, M.~Rupp, and O.~von Lilienfeld.
+\newblock Quantum chemistry structures and properties of 134 kilo molecules.
+\newblock \emph{Scientific Data}, 1:\penalty0 140022, 2014.
+\newblock \doi{10.1038/sdata.2014.22}.
+
+\bibitem[Narayanan et~al.(2019)Narayanan, Redfern, Assary, and
+  Curtiss]{narayanan2019chemsci}
+B.~Narayanan, P.~Redfern, R.~Assary, and L.~Curtiss.
+\newblock Accurate quantum chemical energies for 133 000 organic molecules.
+\newblock \emph{Chemical Science}, 10:\penalty0 7449--7455, 2019.
+\newblock \doi{10.1039/c9sc02834j}.
+
+\bibitem[Curtiss et~al.(2007)Curtiss, Redfern, and
+  Raghavachari]{curtiss2007g4mp2}
+L.~Curtiss, P.~Redfern, and K.~Raghavachari.
+\newblock Gaussian-4 theory using reduced order perturbation theory.
+\newblock \emph{The Journal of Chemical Physics}, 127:\penalty0 124105, 2007.
+\newblock \doi{10.1063/1.2770701}.
+
+\bibitem[Nandi et~al.(2023)Nandi, Vegge, and Bhowmik]{nandi2023}
+S.~Nandi, T.~Vegge, and A.~Bhowmik.
+\newblock Multixc-qm9: Large dataset of molecular and reaction energies from
+  multi-level quantum chemical methods.
+\newblock \emph{Scientific Data}, 10:\penalty0 783, 2023.
+\newblock \doi{10.1038/s41597-023-02690-2}.
+
+\bibitem[Hirschfeld et~al.(2020)Hirschfeld, Swanson, Yang, Barzilay, and
+  Coley]{hirschfeld2020}
+L.~Hirschfeld, K.~Swanson, K.~Yang, R.~Barzilay, and C.~Coley.
+\newblock Uncertainty quantification using neural networks for molecular
+  property prediction.
+\newblock \emph{Journal of Chemical Information and Modeling}, 60:\penalty0
+  3770--3780, 2020.
+\newblock \doi{10.1021/acs.jcim.0c00502}.
+
+\bibitem[Pernot(2022)]{pernot2022}
+P.~Pernot.
+\newblock The long road to calibrated prediction uncertainty in computational
+  chemistry.
+\newblock \emph{The Journal of Chemical Physics}, 156:\penalty0 114109, 2022.
+\newblock \doi{10.1063/5.0084302}.
+
+\bibitem[Dunn et~al.(2022)Dunn, Wasserman, and Ramdas]{dunn2023}
+R.~Dunn, L.~Wasserman, and A.~Ramdas.
+\newblock Distribution-free prediction sets for two-layer hierarchical models.
+\newblock \emph{Journal of the American Statistical Association}, 118:\penalty0
+  2491--2502, 2022.
+\newblock \doi{10.1080/01621459.2022.2060112}.
+
+\bibitem[Djellabi et~al.(2026)Djellabi, Hecker, and Acheche]{rydbergattr2025}
+M.~Djellabi, M.~Hecker, and S.~Acheche.
+\newblock Attributed-graph kernel implementation using local detuning of a
+  neutral-atom rydberg hamiltonian.
+\newblock \emph{Physical Review A}, 113\penalty0 (6):\penalty0 062608, 2026.
+\newblock \doi{10.1103/xybw-6sch}.
+
+\bibitem[Beaulieu et~al.(2025)Beaulieu, Kornja{\v c}a, Krunic, Stivaktakis,
+  Chen, Ehmer, Wang, and Pham]{qrc2024}
+D.~Beaulieu, M.~Kornja{\v c}a, Z.~Krunic, M.~Stivaktakis, J.~Chen, T.~Ehmer,
+  S.-T. Wang, and A.~Pham.
+\newblock Robust quantum reservoir learning for molecular property prediction.
+\newblock \emph{Journal of Chemical Information and Modeling}, 65\penalty0
+  (16):\penalty0 8475--8485, 2025.
+\newblock \doi{10.1021/acs.jcim.5c00958}.
+
+\bibitem[Schuld and Killoran(2019)]{schuld2019}
+M.~Schuld and N.~Killoran.
+\newblock Quantum machine learning in feature hilbert spaces.
+\newblock \emph{Physical Review Letters}, 122:\penalty0 040504, 2019.
+\newblock \doi{10.1103/PhysRevLett.122.040504}.
+
+\bibitem[Havl{\'\i}\v{c}ek et~al.(2019)Havl{\'\i}\v{c}ek, C{\'o}rcoles, Temme,
+  Harrow, Kandala, Chow, and Gambetta]{havlicek2019}
+V.~Havl{\'\i}\v{c}ek, A.~C{\'o}rcoles, K.~Temme, A.~Harrow, A.~Kandala,
+  J.~Chow, and J.~Gambetta.
+\newblock Supervised learning with quantum-enhanced feature spaces.
+\newblock \emph{Nature}, 567:\penalty0 209--212, 2019.
+\newblock \doi{10.1038/s41586-019-0980-2}.
+
+\bibitem[Kautish et~al.(2026)Kautish, Sivakumar, and Prasad]{kautish2026}
+A.~Kautish, A.~Sivakumar, and V.~Prasad.
+\newblock Quantum kernel-based delta ($\delta$)-learning for correcting a
+  semiempirical method in the prediction of reaction barrier heights.
+\newblock \emph{The Journal of Chemical Physics}, 165:\penalty0 034110, 2026.
+\newblock \doi{10.1063/5.0336022}.
+
+\bibitem[Karton and Martin(2012{\natexlab{a}})]{karton2012c8h8}
+A.~Karton and J.~Martin.
+\newblock Explicitly correlated benchmark calculations on c8h8 isomer energy
+  separations: how accurate are dft, double-hybrid, and composite ab initio
+  procedures?
+\newblock \emph{Molecular Physics}, 110:\penalty0 2477--2491,
+  2012{\natexlab{a}}.
+\newblock \doi{10.1080/00268976.2012.698316}.
+
+\bibitem[Karton and Martin(2012{\natexlab{b}})]{karton2012w1f12}
+A.~Karton and J.~Martin.
+\newblock Explicitly correlated wn theory: W1-f12 and w2-f12.
+\newblock \emph{The Journal of Chemical Physics}, 136:\penalty0 124114,
+  2012{\natexlab{b}}.
+\newblock \doi{10.1063/1.3697678}.
+
+\bibitem[Shervashidze et~al.(2011)Shervashidze, Schweitzer, van Leeuwen,
+  Mehlhorn, and Borgwardt]{shervashidze2011}
+N.~Shervashidze, P.~Schweitzer, E.~van Leeuwen, K.~Mehlhorn, and K.~Borgwardt.
+\newblock Weisfeiler-lehman graph kernels.
+\newblock \emph{Journal of Machine Learning Research}, 12:\penalty0 2539--2561,
+  2011.
+
+\bibitem[Rogers and Hahn(2010)]{rogers2010}
+D.~Rogers and M.~Hahn.
+\newblock Extended-connectivity fingerprints.
+\newblock \emph{Journal of Chemical Information and Modeling}, 50:\penalty0
+  742--754, 2010.
+\newblock \doi{10.1021/ci100050t}.
+
+\bibitem[Pedregosa et~al.(2011)Pedregosa, Varoquaux, Gramfort, Michel, Thirion,
+  Grisel, Blondel, M{\\"u}ller, Nothman, Louppe, Prettenhofer, Weiss, Dubourg,
+  Vanderplas, Passos, Cournapeau, Brucher, Perrot, and
+  Duchesnay]{pedregosa2011}
+F.~Pedregosa, G.~Varoquaux, A.~Gramfort, V.~Michel, B.~Thirion, O.~Grisel,
+  M.~Blondel, A.~M{\\"u}ller, J.~Nothman, G.~Louppe, P.~Prettenhofer, R.~Weiss,
+  V.~Dubourg, J.~Vanderplas, A.~Passos, D.~Cournapeau, M.~Brucher, M.~Perrot,
+  and {\'E}douard Duchesnay.
+\newblock Scikit-learn: Machine learning in python.
+\newblock \emph{Journal of Machine Learning Research}, 12:\penalty0 2825--2830,
+  2011.
+
+\bibitem[{scikit-learn developers}(2026)]{scikit-learn191}
+{scikit-learn developers}.
+\newblock scikit-learn documentation, version 1.9.1.
+\newblock
+  \url{https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html},
+  09 2026.
+\newblock HistGradientBoostingRegressor estimator documentation. Release
+  history: \url{https://scikit-learn.org/stable/whats_new/v1.9.html}.
+
+\bibitem[Clopper and Pearson(1934)]{clopper1934}
+C.~Clopper and E.~Pearson.
+\newblock The use of confidence or fiducial limits illustrated in the case of
+  the binomial.
+\newblock \emph{Biometrika}, 26:\penalty0 404--413, 1934.
+\newblock \doi{10.1093/biomet/26.4.404}.
+
+\bibitem[Holm(1979)]{holm1979}
+S.~Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\end{thebibliography}

@@ -1,0 +1,20 @@
+{
+ "multixc_csv_md5": "6696711db58a450f17bb4d3071be54e0",
+ "multixc_md5_matches_figshare": true,
+ "n_multixc_rows": 133055,
+ "n_g4mp2_rows": 133858,
+ "n_inner_join": 133055,
+ "n_committed": 133055,
+ "committed_all_found_in_rebuild": true,
+ "max_abs_diff_ref_AE_kcal": 4.547473508864641e-13,
+ "max_abs_diff_b_GFN2xTB_kcal": 6.085222162255377e-05,
+ "max_abs_diff_b_PBE_SZ_kcal": 5.9974087662340025e-05,
+ "max_abs_diff_b_B3LYP_TZP_kcal": 2.8804254327496892e-05,
+ "formula_agreement": 1.0,
+ "GFN2_raw_error_stats_kcal": {
+  "mean": 586.2518380974749,
+  "sd": 64.62142068991818,
+  "note": "b = AE(GFN2-xTB, MultiXC, eV x 23.0605) - [AE(G4MP2, 0 K) + 0.9854 ZPE] x 627.5095"
+ },
+ "rows_dropped_by_join": 0
+}

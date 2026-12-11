@@ -1,0 +1,885 @@
+[
+ {
+  "key": "ramakrishnan2015",
+  "doi": "10.1021/acs.jctc.5b00099",
+  "arxiv": "1503.04987",
+  "expected_title": "Big Data Meets Quantum Chemistry Approximations",
+  "claim": "Δ-learning: a model learns the difference between a low-level and a high-level quantum-chemical property.",
+  "metadata": {
+   "title": "Big Data Meets Quantum Chemistry Approximations: The Δ-Machine Learning Approach",
+   "year": 2015,
+   "first_author": "Ramakrishnan",
+   "container": "Journal of Chemical Theory and Computation",
+   "authors": [
+    "Ramakrishnan R.",
+    "Dral P.",
+    "Rupp M.",
+    "von Lilienfeld O."
+   ],
+   "volume": "11",
+   "page": "2087-2096",
+   "publisher": "American Chemical Society (ACS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "baseline": true,
+   "(difference|correct)": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/1503.04987",
+  "fulltext_chars": 53286
+ },
+ {
+  "key": "ramakrishnan2014",
+  "doi": "10.1038/sdata.2014.22",
+  "arxiv": null,
+  "expected_title": "Quantum chemistry structures and properties of 134 kilo molecules",
+  "claim": "QM9: ~134k small organic molecules with up to nine heavy atoms (C, N, O, F).",
+  "metadata": {
+   "title": "Quantum chemistry structures and properties of 134 kilo molecules",
+   "year": 2014,
+   "first_author": "Ramakrishnan",
+   "container": "Scientific Data",
+   "authors": [
+    "Ramakrishnan R.",
+    "Dral P.",
+    "Rupp M.",
+    "von Lilienfeld O."
+   ],
+   "volume": "1",
+   "page": "140022",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "134": true,
+   "nine heavy atoms": true
+  },
+  "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://www.nature.com/articles/sdata201422",
+  "fulltext_chars": 101570
+ },
+ {
+  "key": "narayanan2019chemsci",
+  "doi": "10.1039/c9sc02834j",
+  "arxiv": null,
+  "expected_title": "Accurate quantum chemical energies for 133",
+  "claim": "G4(MP2) energies for the QM9 molecules.",
+  "metadata": {
+   "title": "Accurate quantum chemical energies for 133 000 organic molecules",
+   "year": 2019,
+   "first_author": "Narayanan",
+   "container": "Chemical Science",
+   "authors": [
+    "Narayanan B.",
+    "Redfern P.",
+    "Assary R.",
+    "Curtiss L."
+   ],
+   "volume": "10",
+   "page": "7449-7455",
+   "publisher": "Royal Society of Chemistry (RSC)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "curtiss2007g4mp2",
+  "doi": "10.1063/1.2770701",
+  "arxiv": null,
+  "expected_title": "Gaussian-4 theory using reduced order perturbation theory",
+  "claim": "Definition of the G4(MP2) composite method.",
+  "metadata": {
+   "title": "Gaussian-4 theory using reduced order perturbation theory",
+   "year": 2007,
+   "first_author": "Curtiss",
+   "container": "The Journal of Chemical Physics",
+   "authors": [
+    "Curtiss L.",
+    "Redfern P.",
+    "Raghavachari K."
+   ],
+   "volume": "127",
+   "page": "124105",
+   "publisher": "AIP Publishing"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "nandi2023",
+  "doi": "10.1038/s41597-023-02690-2",
+  "arxiv": null,
+  "expected_title": "MultiXC-QM9",
+  "claim": "MultiXC-QM9: QM9 energies at many approximate levels including GFN2-xTB and DFT functional/basis combinations.",
+  "metadata": {
+   "title": "MultiXC-QM9: Large dataset of molecular and reaction energies from multi-level quantum chemical methods",
+   "year": 2023,
+   "first_author": "Nandi",
+   "container": "Scientific Data",
+   "authors": [
+    "Nandi S.",
+    "Vegge T.",
+    "Bhowmik A."
+   ],
+   "volume": "10",
+   "page": "783",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "GFN2": true,
+   "B3LYP": true,
+   "PBE": true,
+   "TZP": true
+  },
+  "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://www.nature.com/articles/s41597-023-02690-2",
+  "fulltext_chars": 99870
+ },
+ {
+  "key": "bannwarth2019",
+  "doi": "10.1021/acs.jctc.8b01176",
+  "arxiv": null,
+  "expected_title": "GFN2-xTB",
+  "claim": "Definition of the GFN2-xTB tight-binding method.",
+  "metadata": {
+   "title": "GFN2-xTB─An Accurate and Broadly Parametrized\nSelf-Consistent Tight-Binding Quantum Chemical Method with Multipole\nElectrostatics and Density-Dependent Dispersion Contributions",
+   "year": 2019,
+   "first_author": "Bannwarth",
+   "container": "Journal of Chemical Theory and Computation",
+   "authors": [
+    "Bannwarth C.",
+    "Ehlert S.",
+    "Grimme S."
+   ],
+   "volume": "15",
+   "page": "1652-1671",
+   "publisher": "American Chemical Society (ACS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "vovk2005",
+  "doi": "10.1007/b106715",
+  "arxiv": null,
+  "expected_title": "Algorithmic Learning in a Random World",
+  "claim": "Conformal prediction (monograph).",
+  "metadata": {
+   "title": "Algorithmic Learning in a Random World",
+   "year": 2005,
+   "first_author": null,
+   "container": "",
+   "authors": [],
+   "volume": null,
+   "page": null,
+   "publisher": "Springer-Verlag"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "papadopoulos2002",
+  "doi": "10.1007/3-540-36755-1_29",
+  "arxiv": null,
+  "expected_title": "Inductive Confidence Machines for Regression",
+  "claim": "Inductive (split) conformal prediction for regression.",
+  "metadata": {
+   "title": "Inductive Confidence Machines for Regression",
+   "year": 2002,
+   "first_author": "Papadopoulos",
+   "container": "Lecture Notes in Computer Science",
+   "authors": [
+    "Papadopoulos H.",
+    "Proedrou K.",
+    "Vovk V.",
+    "Gammerman A."
+   ],
+   "volume": null,
+   "page": "345-356",
+   "publisher": "Springer Berlin Heidelberg"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "lei2018",
+  "doi": "10.1080/01621459.2017.1307116",
+  "arxiv": "1604.04173",
+  "expected_title": "Distribution-Free Predictive Inference for Regression",
+  "claim": "Split conformal prediction gives finite-sample marginal coverage at least 1-α under exchangeability.",
+  "metadata": {
+   "title": "Distribution-Free Predictive Inference for Regression",
+   "year": 2018,
+   "first_author": "Lei",
+   "container": "Journal of the American Statistical Association",
+   "authors": [
+    "Lei J.",
+    "G’Sell M.",
+    "Rinaldo A.",
+    "Tibshirani R.",
+    "Wasserman L."
+   ],
+   "volume": "113",
+   "page": "1094-1111",
+   "publisher": "Informa UK Limited"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "split conformal": true,
+   "exchangeab|i\\.i\\.d|iid": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/1604.04173",
+  "fulltext_chars": 118496
+ },
+ {
+  "key": "angelopoulos2023",
+  "doi": "10.1561/2200000101",
+  "arxiv": "2107.07511",
+  "expected_title": "Conformal Prediction: A Gentle Introduction",
+  "claim": "Tutorial reference for split conformal; quantile at rank ceil((n+1)(1-α)).",
+  "metadata": {
+   "title": "Conformal Prediction: A Gentle Introduction",
+   "year": 2023,
+   "first_author": "Angelopoulos",
+   "container": "Foundations and Trends® in Machine Learning",
+   "authors": [
+    "Angelopoulos A.",
+    "Bates S."
+   ],
+   "volume": "16",
+   "page": "494-591",
+   "publisher": "Emerald"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "\\(n\\s*\\+\\s*1\\)\\s*\\(1\\s*[−-]\\s*α\\)|n\\+1": true,
+   "exchangeab": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2107.07511",
+  "fulltext_chars": 152937
+ },
+ {
+  "key": "dunn2023",
+  "doi": "10.1080/01621459.2022.2060112",
+  "arxiv": null,
+  "expected_title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+  "claim": "Conformal prediction with grouped / hierarchical data (exchangeability at the group level).",
+  "metadata": {
+   "title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+   "year": 2022,
+   "first_author": "Dunn",
+   "container": "Journal of the American Statistical Association",
+   "authors": [
+    "Dunn R.",
+    "Wasserman L.",
+    "Ramdas A."
+   ],
+   "volume": "118",
+   "page": "2491-2502",
+   "publisher": "Informa UK Limited"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "clopper1934",
+  "doi": "10.1093/biomet/26.4.404",
+  "arxiv": null,
+  "expected_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS",
+  "claim": "Exact (Clopper-Pearson) binomial confidence interval.",
+  "metadata": {
+   "title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+   "year": 1934,
+   "first_author": "CLOPPER",
+   "container": "Biometrika",
+   "authors": [
+    "CLOPPER C.",
+    "PEARSON E."
+   ],
+   "volume": "26",
+   "page": "404-413",
+   "publisher": "Oxford University Press (OUP)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "holm1979",
+  "doi": null,
+  "arxiv": null,
+  "expected_title": "A simple sequentially rejective multiple test procedure",
+  "claim": "Holm step-down adjustment for multiple comparisons.",
+  "metadata": null,
+  "metadata_ok": false,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "NOT VERIFIED",
+  "notes": "Holm (1979), Scand. J. Statist. 6, 65-70 has no DOI and is not indexed by Crossref; bibliographic details could not be registry-verified here and must be checked by the authors."
+ },
+ {
+  "key": "henry2021qek",
+  "doi": "10.1103/PhysRevA.104.032416",
+  "arxiv": "2107.03247",
+  "expected_title": "Quantum evolution kernel",
+  "claim": "Graph-dependent Hamiltonian time evolution with measured observables used to build a graph kernel.",
+  "metadata": {
+   "title": "Quantum evolution kernel: Machine learning on graphs with programmable arrays of qubits",
+   "year": 2021,
+   "first_author": "Henry",
+   "container": "Physical Review A",
+   "authors": [
+    "Henry L.",
+    "Thabet S.",
+    "Dalyac C.",
+    "Henriet L."
+   ],
+   "volume": "104",
+   "page": "032416",
+   "publisher": "American Physical Society (APS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "time evolution|evolution": true,
+   "kernel": true,
+   "graph": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2107.03247",
+  "fulltext_chars": 83694
+ },
+ {
+  "key": "albrecht2023",
+  "doi": "10.1103/PhysRevA.107.042615",
+  "arxiv": "2211.16337",
+  "expected_title": "Quantum feature maps for graph machine learning on a neutral atom quantum processor",
+  "claim": "Graph-encoded Hamiltonian dynamics run on a neutral-atom processor as a graph feature map.",
+  "metadata": {
+   "title": "Quantum feature maps for graph machine learning on a neutral atom quantum processor",
+   "year": 2023,
+   "first_author": "Albrecht",
+   "container": "Physical Review A",
+   "authors": [
+    "Albrecht B.",
+    "Dalyac C.",
+    "Leclerc L.",
+    "Ortiz-Gutiérrez L.",
+    "Thabet S.",
+    "D'Arcangelo M.",
+    "Cline J.",
+    "Elfving V.",
+    "Lassablière L.",
+    "Silvério H.",
+    "Ximenez B.",
+    "Henry L.",
+    "Signoles A.",
+    "Henriet L."
+   ],
+   "volume": "107",
+   "page": "042615",
+   "publisher": "American Physical Society (APS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "neutral[- ]atom": true,
+   "graph": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2211.16337",
+  "fulltext_chars": 80035
+ },
+ {
+  "key": "kautish2026",
+  "doi": "10.1063/5.0336022",
+  "arxiv": null,
+  "expected_title": "Quantum kernel-based delta",
+  "claim": "Quantum-kernel Δ-learning has been used to correct a semiempirical method (PM7 reaction barrier heights).",
+  "metadata": {
+   "title": "Quantum kernel-based delta (Δ)-learning for correcting a semiempirical method in the prediction of reaction barrier heights",
+   "year": 2026,
+   "first_author": "Kautish",
+   "container": "The Journal of Chemical Physics",
+   "authors": [
+    "Kautish A.",
+    "Sivakumar A.",
+    "Prasad V."
+   ],
+   "volume": "165",
+   "page": "034110",
+   "publisher": "AIP Publishing"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "rydbergattr2025",
+  "doi": null,
+  "arxiv": "2509.09421",
+  "expected_title": "Attributed-graphs kernel implementation using local detuning",
+  "claim": "Quantum evolution kernel with node attributes as local detunings and observables from multiple times.",
+  "metadata": {
+   "title": "Attributed-graphs kernel implementation using local detuning of neutral-atoms Rydberg Hamiltonian",
+   "year": 2025,
+   "first_author": "Mehdi Djellabi",
+   "authors": [
+    "Mehdi Djellabi",
+    "Matthias Hecker",
+    "Shaheen Acheche"
+   ]
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "detuning": true,
+   "kernel": true,
+   "time": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2509.09421",
+  "fulltext_chars": 113583
+ },
+ {
+  "key": "qrc2024",
+  "doi": null,
+  "arxiv": "2412.06758",
+  "expected_title": "Robust quantum reservoir computing for molecular property prediction",
+  "claim": "Fixed quantum (reservoir) dynamics used as a molecular representation with a classical readout.",
+  "metadata": {
+   "title": "Robust Quantum Reservoir Computing for Molecular Property Prediction",
+   "year": 2024,
+   "first_author": "Daniel Beaulieu",
+   "authors": [
+    "Daniel Beaulieu",
+    "Milan Kornjaca",
+    "Zoran Krunic",
+    "Michael Stivaktakis",
+    "Thomas Ehmer",
+    "Sheng-Tao Wang",
+    "Anh Pham"
+   ]
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "reservoir": true,
+   "molecul": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2412.06758",
+  "fulltext_chars": 46376
+ },
+ {
+  "key": "schuld2019",
+  "doi": "10.1103/PhysRevLett.122.040504",
+  "arxiv": "1803.07128",
+  "expected_title": "Quantum Machine Learning in Feature Hilbert Spaces",
+  "claim": "Quantum states as feature maps for kernel methods.",
+  "metadata": {
+   "title": "Quantum Machine Learning in Feature Hilbert Spaces",
+   "year": 2019,
+   "first_author": "Schuld",
+   "container": "Physical Review Letters",
+   "authors": [
+    "Schuld M.",
+    "Killoran N."
+   ],
+   "volume": "122",
+   "page": "040504",
+   "publisher": "American Physical Society (APS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "feature map": true,
+   "kernel": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/1803.07128",
+  "fulltext_chars": 52729
+ },
+ {
+  "key": "havlicek2019",
+  "doi": "10.1038/s41586-019-0980-2",
+  "arxiv": "1804.11326",
+  "expected_title": "Supervised learning with quantum-enhanced feature spaces",
+  "claim": "Quantum-enhanced feature spaces / quantum kernel estimation.",
+  "metadata": {
+   "title": "Supervised learning with quantum-enhanced feature spaces",
+   "year": 2019,
+   "first_author": "Havlíček",
+   "container": "Nature",
+   "authors": [
+    "Havlíček V.",
+    "Córcoles A.",
+    "Temme K.",
+    "Harrow A.",
+    "Kandala A.",
+    "Chow J.",
+    "Gambetta J."
+   ],
+   "volume": "567",
+   "page": "209-212",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "feature": true,
+   "kernel": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/1804.11326",
+  "fulltext_chars": 88015
+ },
+ {
+  "key": "huang2021power",
+  "doi": "10.1038/s41467-021-22539-9",
+  "arxiv": "2011.01938",
+  "expected_title": "Power of data in quantum machine learning",
+  "claim": "Classical models trained on data can match quantum models; projected quantum kernels; advantage requires specific conditions.",
+  "metadata": {
+   "title": "Power of data in quantum machine learning",
+   "year": 2021,
+   "first_author": "Huang",
+   "container": "Nature Communications",
+   "authors": [
+    "Huang H.",
+    "Broughton M.",
+    "Mohseni M.",
+    "Babbush R.",
+    "Boixo S.",
+    "Neven H.",
+    "McClean J."
+   ],
+   "volume": "12",
+   "page": "2631",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "projected quantum kernel": true,
+   "classical": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2011.01938",
+  "fulltext_chars": 137491
+ },
+ {
+  "key": "thanasilp2024",
+  "doi": null,
+  "arxiv": "2208.11060",
+  "expected_title": "Exponential concentration",
+  "claim": "Quantum kernel values can concentrate exponentially, limiting trainability with finite shots.",
+  "metadata": {
+   "title": "Exponential concentration in quantum kernel methods",
+   "year": 2022,
+   "first_author": "Supanut Thanasilp",
+   "authors": [
+    "Supanut Thanasilp",
+    "Samson Wang",
+    "M. Cerezo",
+    "Zoë Holmes"
+   ]
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "concentrat": true,
+   "shot": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2208.11060",
+  "fulltext_chars": 242113
+ },
+ {
+  "key": "bowles2024",
+  "doi": null,
+  "arxiv": "2403.07059",
+  "expected_title": "Better than classical",
+  "claim": "Large-scale QML benchmarks: tuned classical baselines are generally not outperformed.",
+  "metadata": {
+   "title": "Better than classical? The subtle art of benchmarking quantum machine learning models",
+   "year": 2024,
+   "first_author": "Joseph Bowles",
+   "authors": [
+    "Joseph Bowles",
+    "Shahnawaz Ahmed",
+    "Maria Schuld"
+   ]
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "benchmark": true,
+   "classical": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2403.07059",
+  "fulltext_chars": 147601
+ },
+ {
+  "key": "shervashidze2011",
+  "doi": null,
+  "arxiv": null,
+  "expected_title": "Weisfeiler-Lehman Graph Kernels",
+  "claim": "Weisfeiler-Lehman subtree graph kernel.",
+  "metadata": {
+   "title": "Weisfeiler-Lehman Graph Kernels",
+   "year": 2011,
+   "first_author": "Shervashidze",
+   "authors": [
+    "Shervashidze N.",
+    "Schweitzer P.",
+    "van Leeuwen E.",
+    "Mehlhorn K.",
+    "Borgwardt K."
+   ],
+   "container": "Journal of Machine Learning Research",
+   "volume": "12",
+   "page": "2539-2561",
+   "source": "full-text header"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "Weisfeiler-Lehman Graph Kernels": true,
+   "subtree": true
+  },
+  "status": "FULL-TEXT VERIFIED (open publisher full text; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://www.jmlr.org/papers/volume12/shervashidze11a/shervashidze11a.pdf",
+  "fulltext_chars": 66595,
+  "fulltext_header_found": true
+ },
+ {
+  "key": "rogers2010",
+  "doi": "10.1021/ci100050t",
+  "arxiv": null,
+  "expected_title": "Extended-Connectivity Fingerprints",
+  "claim": "Extended-connectivity (Morgan) fingerprints.",
+  "metadata": {
+   "title": "Extended-Connectivity Fingerprints",
+   "year": 2010,
+   "first_author": "Rogers",
+   "container": "Journal of Chemical Information and Modeling",
+   "authors": [
+    "Rogers D.",
+    "Hahn M."
+   ],
+   "volume": "50",
+   "page": "742-754",
+   "publisher": "American Chemical Society (ACS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "pedregosa2011",
+  "doi": null,
+  "arxiv": "1201.0490",
+  "expected_title": "Scikit-learn: Machine Learning in Python",
+  "claim": "scikit-learn library.",
+  "metadata": {
+   "title": "Scikit-learn: Machine Learning in Python",
+   "year": 2011,
+   "first_author": "Fabian Pedregosa",
+   "authors": [
+    "Fabian Pedregosa",
+    "Gaël Varoquaux",
+    "Alexandre Gramfort",
+    "Vincent Michel",
+    "Bertrand Thirion",
+    "Olivier Grisel",
+    "Mathieu Blondel",
+    "Andreas Müller",
+    "Joel Nothman",
+    "Gilles Louppe",
+    "Peter Prettenhofer",
+    "Ron Weiss",
+    "Vincent Dubourg",
+    "Jake Vanderplas",
+    "Alexandre Passos",
+    "David Cournapeau",
+    "Matthieu Brucher",
+    "Matthieu Perrot",
+    "Édouard Duchesnay"
+   ],
+   "container": "Journal of Machine Learning Research",
+   "volume": "12",
+   "page": "2825-2830",
+   "source": "arXiv registry + full-text header"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "scikit-learn": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/1201.0490",
+  "fulltext_chars": 15283,
+  "fulltext_header_found": true
+ },
+ {
+  "key": "hirschfeld2020",
+  "doi": "10.1021/acs.jcim.0c00502",
+  "arxiv": "2005.10036",
+  "expected_title": "Uncertainty Quantification Using Neural Networks for",
+  "claim": "Uncertainty quantification for molecular property prediction.",
+  "metadata": {
+   "title": "Uncertainty Quantification Using Neural Networks for\nMolecular Property Prediction",
+   "year": 2020,
+   "first_author": "Hirschfeld",
+   "container": "Journal of Chemical Information and Modeling",
+   "authors": [
+    "Hirschfeld L.",
+    "Swanson K.",
+    "Yang K.",
+    "Barzilay R.",
+    "Coley C."
+   ],
+   "volume": "60",
+   "page": "3770-3780",
+   "publisher": "American Chemical Society (ACS)"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "uncertainty": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2005.10036",
+  "fulltext_chars": 58680
+ },
+ {
+  "key": "pernot2022",
+  "doi": "10.1063/5.0084302",
+  "arxiv": "2201.01511",
+  "expected_title": "The long road to calibrated prediction uncertainty in computational chemistry",
+  "claim": "Calibration of prediction uncertainty in computational chemistry.",
+  "metadata": {
+   "title": "The long road to calibrated prediction uncertainty in computational chemistry",
+   "year": 2022,
+   "first_author": "Pernot",
+   "container": "The Journal of Chemical Physics",
+   "authors": [
+    "Pernot P."
+   ],
+   "volume": "156",
+   "page": "114109",
+   "publisher": "AIP Publishing"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": true,
+  "phrases": {
+   "calibrat": true
+  },
+  "status": "FULL-TEXT VERIFIED (arXiv version; claim phrases found)",
+  "notes": "",
+  "fulltext_source": "https://arxiv.org/pdf/2201.01511",
+  "fulltext_chars": 95069
+ },
+ {
+  "key": "karton2012c8h8",
+  "doi": "10.1080/00268976.2012.698316",
+  "arxiv": null,
+  "expected_title": "Explicitly correlated benchmark calculations on C",
+  "claim": "W1-F12 reference energies for C8H8 isomers (external set X2).",
+  "metadata": {
+   "title": "Explicitly correlated benchmark calculations on C<sub>8</sub>H<sub>8</sub> isomer energy separations: how accurate are DFT, double-hybrid, and composite <i>ab initio</i> procedures?",
+   "year": 2012,
+   "first_author": "Karton",
+   "container": "Molecular Physics",
+   "authors": [
+    "Karton A.",
+    "Martin J."
+   ],
+   "volume": "110",
+   "page": "2477-2491",
+   "publisher": "Informa UK Limited"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ },
+ {
+  "key": "karton2012w1f12",
+  "doi": "10.1063/1.3697678",
+  "arxiv": null,
+  "expected_title": "Explicitly correlated W",
+  "claim": "W1-F12 composite method.",
+  "metadata": {
+   "title": "Explicitly correlated W<i>n</i> theory: W1-F12 and W2-F12",
+   "year": 2012,
+   "first_author": "Karton",
+   "container": "The Journal of Chemical Physics",
+   "authors": [
+    "Karton A.",
+    "Martin J."
+   ],
+   "volume": "136",
+   "page": "124114",
+   "publisher": "AIP Publishing"
+  },
+  "metadata_ok": true,
+  "fulltext_checked": false,
+  "phrases": {},
+  "status": "METADATA VERIFIED; claim NOT full-text verified",
+  "notes": ""
+ }
+]

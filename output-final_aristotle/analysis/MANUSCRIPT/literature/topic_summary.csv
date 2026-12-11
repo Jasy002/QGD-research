@@ -1,0 +1,25 @@
+query,openalex,arxiv
+conformal prediction molecular property,15,15
+conformal prediction quantum chemistry energy,15,15
+uncertainty quantification molecular energy differences,15,15
+isomer energy ranking benchmark error cancellation,15,15
+isomerization energies benchmark G4(MP2),15,15
+selective prediction abstention regression guarantee,15,15
+certified ranking uncertainty pairwise order,15,15
+conformal prediction ranking pairwise comparisons,15,15
+graph-level conformal prediction simultaneous coverage,15,15
+structured conformal prediction joint coverage multiple outputs,15,15
+group-conditional Mondrian conformal prediction,15,15
+uncertainty-aware virtual screening decision,15,15
+multi-fidelity quantum chemistry active learning cost,15,15
+delta machine learning uncertainty high-level correction G4MP2,12,15
+G4(MP2) error estimation uncertainty,15,15
+DFT error correction semiempirical to high level uncertainty,15,15
+molecular ranking under uncertainty conformer energy,15,15
+conformal prediction distribution shift chemistry,15,15
+chemical space calibration uncertainty applicability domain,15,15
+conformal prediction conformer ranking,15,15
+uncertainty quantification relative energies DFT reaction,15,15
+calibrated error bars isomer stability ordering,15,15
+conformal prediction GFN2-xTB,15,15
+resource allocation expensive quantum chemistry calculations uncertainty,15,15

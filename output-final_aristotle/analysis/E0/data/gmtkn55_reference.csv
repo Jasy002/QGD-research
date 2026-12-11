@@ -1,0 +1,1505 @@
+subset,rxn,systems,stoich,ref,ref_source
+ACONF,1,B_T B_G,-1 1,0.598,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,2,P_TT P_TG,-1 1,0.614,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,3,P_TT P_GG,-1 1,0.961,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,4,P_TT P_GX,-1 1,2.813,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,5,H_ttt H_gtt,-1 1,0.595,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,6,H_ttt H_tgt,-1 1,0.604,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,7,H_ttt H_tgg,-1 1,0.934,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,8,H_ttt H_gtg,-1 1,1.178,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,9,H_ttt H_g+t+g-,-1 1,1.302,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,10,H_ttt H_ggg,-1 1,1.25,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,11,H_ttt H_g+x-t+,-1 1,2.632,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,12,H_ttt H_t+g+x-,-1 1,2.74,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,13,H_ttt H_g+x-g-,-1 1,3.283,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,14,H_ttt H_x+g-g-,-1 1,3.083,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ACONF,15,H_ttt H_x+g-x+,-1 1,4.925,"Gruzman, D.; Karton, A.; Martin J. M. L. J. Phys. Chem. A 2009, 113, 11974-11983."
+ADIM6,1,AM2 AD2,2 -1,1.34,(this work).
+ADIM6,2,AM3 AD3,2 -1,1.99,(this work).
+ADIM6,3,AM4 AD4,2 -1,2.89,(this work).
+ADIM6,4,AM5 AD5,2 -1,3.78,(this work).
+ADIM6,5,AM6 AD6,2 -1,4.6,(this work).
+ADIM6,6,AM7 AD7,2 -1,5.55,(this work).
+AHB21,1,1 1A 1B,1 -1 -1,-17.79,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,2,2 2A 2B,1 -1 -1,-32.5,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,3,3 3A 3B,1 -1 -1,-65.68,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,4,4 4A 4B,1 -1 -1,-8.98,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,5,5 5A 5B,1 -1 -1,-15.61,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,6,6 6A 6B,1 -1 -1,-25.52,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,7,7 7A 7B,1 -1 -1,-14.35,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,8,8 8A 8B,1 -1 -1,-41.79,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,9,9 9A 9B,1 -1 -1,-17.03,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,10,10 10A 10B,1 -1 -1,-37.31,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,11,11 11A 11B,1 -1 -1,-7.97,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,12,12 12A 12B,1 -1 -1,-14.13,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,13,13 13A 13B,1 -1 -1,-26.01,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,14,14 14A 14B,1 -1 -1,-11.07,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,15,15 15A 15B,1 -1 -1,-8.62,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,16,16 16A 16B,1 -1 -1,-15.73,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,17,17 17A 17B,1 -1 -1,-26.24,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,18,18 18A 18B,1 -1 -1,-12.8,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,19,19 19A 19B,1 -1 -1,-20.65,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,20,20 20A 20B,1 -1 -1,-21.03,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AHB21,21,21 21A 21B,1 -1 -1,-31.4,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+AL2X6,1,al2h6 alh3 ,-1 2 ,38.5,(this work).
+AL2X6,2,al2f6 alf3 ,-1 2 ,51.6,(this work).
+AL2X6,3,al2cl6 alcl3 ,-1 2 ,32.5,(this work).
+AL2X6,4,al2me4 alme2 ,-1 2 ,38.4,(this work).
+AL2X6,5,al2me5 alme2 alme3,-1 1 1,31.2,(this work).
+AL2X6,6,al2me6 alme3 ,-1 2 ,23.1,(this work).
+ALK8,1,li8 li2  ,-1 4  ,86.47,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,2,na8 na2  ,-1 4  ,53.15,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,3,li4_me4 li_me  ,-1 4  ,131.13,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,4,li3_me li_me li2 ,-1 1 1 ,34.51,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,5,li2_ch4 li_me li_h ,-1 1 1 ,47.42,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,6,li5_ch li4_c li_h ,-1 1 1 ,66.28,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,7,li2_ch2n_2 li_ch2n  ,-1 2  ,56.55,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALK8,8,na+ li_na_h2 li+ na2_h2,-1 -1 1 1,25.3,"S. Grimme, J. Antony, S. Ehrlich and H. Krieg, J. Chem. Phys., 2010, 132, 154104."
+ALKBDE10,1,bef be f,-1 1 1,138.7,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,2,beo be o,-1 1 1,106.6,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,3,cao ca o,-1 1 1,96.2,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,4,hf h f,-1 1 1,142.1,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,5,kf k f,-1 1 1,117.5,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,6,lif li f,-1 1 1,139.2,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,7,lio li o,-1 1 1,82.5,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,8,mgo mg o,-1 1 1,62.2,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,9,mgs mg s,-1 1 1,56.7,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+ALKBDE10,10,nao na o,-1 1 1,65.2,"H. Yu and D. G. Truhlar, J. Chem. Theory Comput., 2015, 11, 2968-2983."
+Amino20x4,1,ALA_xag ALA_xac,-1 1,1.169,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,2,ALA_xag ALA_xak,-1 1,3.049,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,3,ALA_xag ALA_xai,-1 1,3.319,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,4,ALA_xag ALA_xab,-1 1,5.044,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,5,ARG_xci ARG_xak,-1 1,1.576,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,6,ARG_xci ARG_xbv,-1 1,2.529,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,7,ARG_xci ARG_xbx,-1 1,2.8,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,8,ARG_xci ARG_xby,-1 1,6.459,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,9,ASN_xaf ASN_xaj,-1 1,0.388,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,10,ASN_xaf ASN_xae,-1 1,4.109,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,11,ASN_xaf ASN_xab,-1 1,4.76,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,12,ASN_xaf ASN_xah,-1 1,6.532,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,13,ASP_xaz ASP_xad,-1 1,0.157,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,14,ASP_xaz ASP_xay,-1 1,1.974,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,15,ASP_xaz ASP_xau,-1 1,2.897,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,16,ASP_xaz ASP_xbc,-1 1,3.113,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,17,CYS_xai CYS_xah,-1 1,0.277,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,18,CYS_xai CYS_xag,-1 1,0.979,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,19,CYS_xai CYS_xao,-1 1,0.992,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,20,CYS_xai CYS_xal,-1 1,2.373,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,21,GLN_xai GLN_xan,-1 1,0.424,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,22,GLN_xai GLN_xat,-1 1,3.272,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,23,GLN_xai GLN_xap,-1 1,4.045,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,24,GLN_xai GLN_xal,-1 1,4.152,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,25,GLU_xbi GLU_xav,-1 1,1.335,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,26,GLU_xbi GLU_xal,-1 1,1.545,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,27,GLU_xbi GLU_xar,-1 1,2.939,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,28,GLU_xbi GLU_xad,-1 1,5.216,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,29,GLY_xac GLY_xae,-1 1,1.091,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,30,GLY_xac GLY_xad,-1 1,2.627,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,31,GLY_xac GLY_xab,-1 1,2.743,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,32,GLY_xac GLY_xag,-1 1,4.086,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,33,HIS_xaq HIS_xam,-1 1,2.769,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,34,HIS_xaq HIS_xah,-1 1,2.992,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,35,HIS_xaq HIS_xau,-1 1,7.318,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,36,HIS_xaq HIS_xav,-1 1,7.37,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,37,ILE_xae ILE_xaj,-1 1,0.187,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,38,ILE_xae ILE_xaq,-1 1,0.595,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,39,ILE_xae ILE_xag,-1 1,0.963,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,40,ILE_xae ILE_xak,-1 1,0.995,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,41,LEU_xap LEU_xad,-1 1,0.338,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,42,LEU_xap LEU_xae,-1 1,1.524,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,43,LEU_xap LEU_xbb,-1 1,1.686,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,44,LEU_xap LEU_xaq,-1 1,1.952,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,45,LYS_xap LYS_xao,-1 1,0.058,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,46,LYS_xap LYS_xan,-1 1,0.199,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,47,LYS_xap LYS_xas,-1 1,0.456,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,48,LYS_xap LYS_xat,-1 1,0.54,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,49,MET_xbf MET_xag,-1 1,1.814,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,50,MET_xbf MET_xbm,-1 1,2.459,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,51,MET_xbf MET_xav,-1 1,2.466,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,52,MET_xbf MET_xbo,-1 1,2.896,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,53,PHE_xaw PHE_xab,-1 1,0.872,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,54,PHE_xaw PHE_xar,-1 1,1.719,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,55,PHE_xaw PHE_xan,-1 1,1.84,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,56,PHE_xaw PHE_xal,-1 1,1.889,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,57,PRO_xae PRO_xad,-1 1,1.396,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,58,PRO_xae PRO_xac,-1 1,3.211,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,59,PRO_xae PRO_xaf,-1 1,4.187,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,60,PRO_xae PRO_xab,-1 1,6.014,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,61,SER_xad SER_xah,-1 1,3.026,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,62,SER_xad SER_xaf,-1 1,3.103,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,63,SER_xad SER_xak,-1 1,3.513,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,64,SER_xad SER_xar,-1 1,4.183,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,65,THR_xaq THR_xab,-1 1,1.339,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,66,THR_xaq THR_xag,-1 1,3.08,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,67,THR_xaq THR_xah,-1 1,3.506,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,68,THR_xaq THR_xal,-1 1,4.224,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,69,TRP_xao TRP_xag,-1 1,1.293,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,70,TRP_xao TRP_xah,-1 1,2.828,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,71,TRP_xao TRP_xaf,-1 1,3.244,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,72,TRP_xao TRP_xac,-1 1,4.057,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,73,TYR_xag TYR_xar,-1 1,0.093,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,74,TYR_xag TYR_xab,-1 1,0.903,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,75,TYR_xag TYR_xah,-1 1,1.707,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,76,TYR_xag TYR_xan,-1 1,1.772,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,77,VAL_xad VAL_xaj,-1 1,0.849,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,78,VAL_xad VAL_xah,-1 1,0.86,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,79,VAL_xad VAL_xaf,-1 1,1.355,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+Amino20x4,80,VAL_xad VAL_xak,-1 1,1.484,"M. K. Kesharwani, A. Karton and J. M. L. Martin, J. Chem.  Theory Comput., 2016, 12, 444-454."
+BH76RC,1,h n2o oh n2,-1 -1 1 1,-64.91,(this work)
+BH76RC,2,h ch3f hf ch3,-1 -1 1 1,-26.32,(this work)
+BH76RC,3,h f2 hf f,-1 -1 1 1,-103.28,(this work)
+BH76RC,4,ch3 clf ch3f cl,-1 -1 1 1,-52.64,(this work)
+BH76RC,5,f- ch3cl cl- ch3f,-1 -1 1 1,-32.16,(this work)
+BH76RC,6,fch3clcomp1 fch3clcomp2  ,-1 1  ,-26.12,(this work)
+BH76RC,7,oh- ch3f ch3oh f-,-1 -1 1 1,-20.32,(this work)
+BH76RC,8,hoch3fcomp2 hoch3fcomp1  ,-1 1  ,-36.71,(this work)
+BH76RC,9,h n2 hn2 ,-1 -1 1 ,3.69,(this work)
+BH76RC,10,h co hco ,-1 -1 1 ,-19.55,(this work)
+BH76RC,11,h c2h4 c2h5 ,-1 -1 1 ,-40.02,(this work)
+BH76RC,12,ch3 c2h4 c3h7 ,-1 -1 1 ,-26.56,(this work)
+BH76RC,13,hnc hcn  ,-1 1  ,-15.06,(this work)
+BH76RC,14,h hcl H2 cl,-1 -1 1 1,-1.9,(this work)
+BH76RC,15,oh H2 H2O h,-1 -1 1 1,-16.39,(this work)
+BH76RC,16,ch3 H2 CH4 h,-1 -1 1 1,-3.11,(this work)
+BH76RC,17,oh CH4 H2O ch3,-1 -1 1 1,-13.28,(this work)
+BH76RC,18,oh NH3 H2O NH2,-1 -1 1 1,-10.32,(this work)
+BH76RC,19,hcl ch3 cl CH4,-1 -1 1 1,-5.01,(this work)
+BH76RC,20,oh C2H6 H2O C2H5,-1 -1 1 1,-16.84,(this work)
+BH76RC,21,f H2 hf h,-1 -1 1 1,-32.22,(this work)
+BH76RC,22,O CH4 oh ch3,-1 -1 1 1,5.44,(this work)
+BH76RC,23,h PH3 H2 PH2,-1 -1 1 1,-21.74,(this work)
+BH76RC,24,h oh H2 O,-1 -1 1 1,-2.32,(this work)
+BH76RC,25,h H2S H2 HS,-1 -1 1 1,-13.26,(this work)
+BH76RC,26,O hcl oh cl,-1 -1 1 1,0.42,(this work)
+BH76RC,27,NH2 ch3 NH CH4,-1 -1 1 1,-13.12,(this work)
+BH76RC,28,NH2 C2H5 NH C2H6,-1 -1 1 1,-9.56,(this work)
+BH76RC,29,C2H6 NH2 C2H5 NH3,-1 -1 1 1,-6.52,(this work)
+BH76RC,30,NH2 CH4 NH3 ch3,-1 -1 1 1,-2.96,(this work)
+BH76,1,h n2o n2ohts,-1 -1 1,17.7,(this work)
+BH76,2,oh n2 n2ohts,-1 -1 1,82.6,(this work)
+BH76,3,h hf hfhts,-1 -1 1,42.1,(this work)
+BH76,4,hf h hfhts,-1 -1 1,42.1,(this work)
+BH76,5,h hcl hclhts,-1 -1 1,17.8,(this work)
+BH76,6,hcl h hclhts,-1 -1 1,17.8,(this work)
+BH76,7,h ch3f hfch3ts,-1 -1 1,30.5,(this work)
+BH76,8,hf ch3 hfch3ts,-1 -1 1,56.9,(this work)
+BH76,9,h f2 hf2ts,-1 -1 1,1.5,(this work)
+BH76,10,hf f hf2ts,-1 -1 1,104.8,(this work)
+BH76,11,ch3 clf ch3fclts,-1 -1 1,7.1,(this work)
+BH76,12,ch3f cl ch3fclts,-1 -1 1,59.8,(this work)
+BH76,13,f- ch3f fch3fts,-1 -1 1,-0.6,(this work)
+BH76,14,ch3f f- fch3fts,-1 -1 1,-0.6,(this work)
+BH76,15,fch3fcomp fch3fts ,-1 1 ,13.4,(this work)
+BH76,16,fch3fcomp fch3fts ,-1 1 ,13.4,(this work)
+BH76,17,cl- ch3cl clch3clts,-1 -1 1,2.5,(this work)
+BH76,18,ch3cl cl- clch3clts,-1 -1 1,2.5,(this work)
+BH76,19,clch3clcomp clch3clts ,-1 1 ,13.5,(this work)
+BH76,20,clch3clcomp clch3clts ,-1 1 ,13.5,(this work)
+BH76,21,f- ch3cl fch3clts,-1 -1 1,-12.3,(this work)
+BH76,22,cl- ch3f fch3clts,-1 -1 1,19.8,(this work)
+BH76,23,fch3clcomp1 fch3clts ,-1 1 ,3.5,(this work)
+BH76,24,fch3clcomp2 fch3clts ,-1 1 ,29.6,(this work)
+BH76,25,oh- ch3f hoch3fts,-1 -1 1,-2.7,(this work)
+BH76,26,ch3oh f- hoch3fts,-1 -1 1,17.6,(this work)
+BH76,27,hoch3fcomp2 hoch3fts ,-1 1 ,11.0,(this work)
+BH76,28,hoch3fcomp1 hoch3fts ,-1 1 ,47.7,(this work)
+BH76,29,h n2 hn2ts,-1 -1 1,14.6,(this work)
+BH76,30,hn2 hn2ts ,-1 1 ,10.9,(this work)
+BH76,31,h co hcots,-1 -1 1,3.2,(this work)
+BH76,32,hco hcots ,-1 1 ,22.8,(this work)
+BH76,33,h c2h4 c2h5ts,-1 -1 1,2.0,(this work)
+BH76,34,c2h5 c2h5ts ,-1 1 ,42.0,(this work)
+BH76,35,ch3 c2h4 c3h7ts,-1 -1 1,6.4,(this work)
+BH76,36,c3h7 c3h7ts ,-1 1 ,33.0,(this work)
+BH76,37,hcn hcnts ,-1 1 ,48.1,(this work)
+BH76,38,hnc hcnts ,-1 1 ,33.0,(this work)
+BH76,39,h hcl RKT01,-1 -1 1,6.1,(this work)
+BH76,40,H2 cl RKT01,-1 -1 1,8.0,(this work)
+BH76,41,oh H2 RKT02,-1 -1 1,5.2,(this work)
+BH76,42,H2O h RKT02,-1 -1 1,21.6,(this work)
+BH76,43,ch3 H2 RKT03,-1 -1 1,11.9,(this work)
+BH76,44,CH4 h RKT03,-1 -1 1,15.0,(this work)
+BH76,45,oh CH4 RKT04,-1 -1 1,6.3,(this work)
+BH76,46,H2O ch3 RKT04,-1 -1 1,19.5,(this work)
+BH76,47,h H2 RKT06,-1 -1 1,9.7,(this work)
+BH76,48,h H2 RKT06,-1 -1 1,9.7,(this work)
+BH76,49,oh NH3 RKT07,-1 -1 1,3.4,(this work)
+BH76,50,H2O NH2 RKT07,-1 -1 1,13.7,(this work)
+BH76,51,hcl ch3 RKT08,-1 -1 1,1.8,(this work)
+BH76,52,cl CH4 RKT08,-1 -1 1,6.8,(this work)
+BH76,53,oh C2H6 RKT09,-1 -1 1,3.5,(this work)
+BH76,54,H2O C2H5 RKT09,-1 -1 1,20.4,(this work)
+BH76,55,f H2 RKT10,-1 -1 1,1.6,(this work)
+BH76,56,hf h RKT10,-1 -1 1,33.8,(this work)
+BH76,57,O CH4 RKT11,-1 -1 1,14.4,(this work)
+BH76,58,oh ch3 RKT11,-1 -1 1,8.9,(this work)
+BH76,59,h PH3 RKT12,-1 -1 1,2.9,(this work)
+BH76,60,H2 PH2 RKT12,-1 -1 1,24.7,(this work)
+BH76,61,h oh RKT14,-1 -1 1,10.9,(this work)
+BH76,62,H2 O RKT14,-1 -1 1,13.2,(this work)
+BH76,63,h H2S RKT16,-1 -1 1,3.9,(this work)
+BH76,64,H2 HS RKT16,-1 -1 1,17.2,(this work)
+BH76,65,O hcl RKT17,-1 -1 1,10.4,(this work)
+BH76,66,oh cl RKT17,-1 -1 1,9.9,(this work)
+BH76,67,NH2 ch3 RKT18,-1 -1 1,8.9,(this work)
+BH76,68,NH CH4 RKT18,-1 -1 1,22.0,(this work)
+BH76,69,NH2 C2H5 RKT19,-1 -1 1,9.8,(this work)
+BH76,70,NH C2H6 RKT19,-1 -1 1,19.4,(this work)
+BH76,71,C2H6 NH2 RKT20,-1 -1 1,11.3,(this work)
+BH76,72,C2H5 NH3 RKT20,-1 -1 1,17.8,(this work)
+BH76,73,NH2 CH4 RKT21,-1 -1 1,13.9,(this work)
+BH76,74,NH3 ch3 RKT21,-1 -1 1,16.9,(this work)
+BH76,75,C5H8 RKT22 ,-1 1 ,39.7,(this work)
+BH76,76,C5H8 RKT22 ,-1 1 ,39.7,(this work)
+BHDIV10,1,ed1 ts1,-1 1,25.65,
+BHDIV10,2,ed2 ts2,-1 1,56.9,
+BHDIV10,3,ed3 ts3,-1 1,36.53,
+BHDIV10,4,ed4 ts4,-1 1,96.17,
+BHDIV10,5,ed5 ts5,-1 1,15.94,
+BHDIV10,6,ed6 ts6,-1 1,13.64,
+BHDIV10,7,ed7 ts7,-1 1,27.49,
+BHDIV10,8,ed8 ts8,-1 1,50.24,
+BHDIV10,9,ed9 ts9,-1 1,65.84,
+BHDIV10,10,ed10 ts10,-1 1,64.93,
+BHPERI,1,Cyclobutene TS1 ,-1 1 ,35.3,
+BHPERI,2,"cis-1,3,5-Hexatriene TS2 ",-1 1 ,30.8,
+BHPERI,3,ortho-xylylene TS3 ,-1 1 ,28.1,
+BHPERI,4,"1,3-Pentadiene TS4 ",-1 1 ,39.7,
+BHPERI,5,"1,3-Cyclopentadiene TS5 ",-1 1 ,28.3,
+BHPERI,6,"1,5-Hexadiene TS6 ",-1 1 ,35.8,
+BHPERI,7,"1,3-Butadiene Ethylene TS7",-1 -1 1,22.3,
+BHPERI,8,"1,3-Cyclopentadiene Ethylene TS8",-1 -1 1,18.0,
+BHPERI,9,"1,3-Cyclopentadiene TS11 ",-2 1 ,14.5,
+BHPERI,10,Cis-triscyclopropacyclohexane TS9 ,-1 1 ,26.4,
+BHPERI,11,13r_1 13_c2h4 13ts_1a ,-1 -1 1,27.6,
+BHPERI,12,13r_2 13_c2h4 13ts_2a ,-1 -1 1,20.0,
+BHPERI,13,13r_3 13_c2h4 13ts_3a ,-1 -1 1,13.8,
+BHPERI,14,13r_4 13_c2h4 13ts_4a ,-1 -1 1,11.8,
+BHPERI,15,13r_5 13_c2h4 13ts_5a ,-1 -1 1,6.5,
+BHPERI,16,13r_6 13_c2h4 13ts_6a ,-1 -1 1,4.7,
+BHPERI,17,13r_7 13_c2h4 13ts_7a ,-1 -1 1,13.1,
+BHPERI,18,13r_8 13_c2h4 13ts_8a ,-1 -1 1,5.9,
+BHPERI,19,13r_9 13_c2h4 13ts_9a ,-1 -1 1,0.5,
+BHPERI,20,02r 00r 02ts,-1 -1 1,18.1,
+BHPERI,21,03r 00r 03ts,-1 -1 1,16.6,
+BHPERI,22,04r 00r 04ts,-1 -1 1,22.9,
+BHPERI,23,05r 00r 06ts,-1 -1 1,27.8,
+BHPERI,24,07r 00r 07ts,-1 -1 1,21.3,
+BHPERI,25,07r 00r 08ts,-1 -1 1,21.6,
+BHPERI,26,09r 00r 09ts,-1 -1 1,31.3,
+BHROT27,1,ethane_st ethane_ecl,-1 1,2.73,
+BHROT27,2,tmethane_60 tmethane_0,-1 1,7.01,
+BHROT27,3,tmethane_60 tmethane_120,-1 1,3.46,
+BHROT27,4,tmethane_180 tmethane_120,-1 1,3.72,
+BHROT27,5,methanol_st methanol_ecl,-1 1,1.01,
+BHROT27,6,methylamine_st methylamine_ecl,-1 1,2.28,
+BHROT27,7,h2o2 h2o2_trans,-1 1,1.01,
+BHROT27,8,h2o2 h2o2_cis,-1 1,7.17,
+BHROT27,9,h2s2 h2s2_trans,-1 1,5.79,
+BHROT27,10,h2s2 h2s2_cis,-1 1,8.03,
+BHROT27,11,n2h4_st1 n2h4_ecl1,-1 1,1.62,
+BHROT27,12,n2h4_st1 n2h4_ecl2,-1 1,8.41,
+BHROT27,13,nh2oh_st1 nh2oh_ecl,-1 1,6.91,
+BHROT27,14,nh2oh_st2 nh2oh_ecl,-1 1,2.68,
+BHROT27,15,acetamide_RC acetamide_TS1,-1 1,17.24,
+BHROT27,16,acetamide_RC acetamide_TS2,-1 1,14.52,
+BHROT27,17,biphenyl biphenyl_TS,-1 1,2.1,
+BHROT27,18,bifuran_anti bifuran_TS,-1 1,3.89,
+BHROT27,19,bifuran_syn bifuran_TS,-1 1,2.09,
+BHROT27,20,bithiophene_anti bithiophene_TS,-1 1,1.78,
+BHROT27,21,bithiophene_syn bithiophene_TS,-1 1,1.39,
+BHROT27,22,butadiene_strans butadiene_TS,-1 1,6.3,
+BHROT27,23,butadiene_scis butadiene_TS,-1 1,3.35,
+BHROT27,24,ethylthiourea_180 ethylthiourea_TS1,-1 1,10.36,
+BHROT27,25,ethylthiourea_0 ethylthiourea_TS1,-1 1,10.24,
+BHROT27,26,ethylthiourea_180 ethylthiourea_TS2,-1 1,17.2,
+BHROT27,27,ethylthiourea_0 ethylthiourea_TS2,-1 1,17.08,
+BSR36,1,c2h6 h1 ch4,5 -1 -4,9.54,(this work).
+BSR36,2,c2h6 h2 ch4,5 -1 -4,9.5,(this work).
+BSR36,3,c2h6 h3 ch4,5 -1 -4,11.09,(this work).
+BSR36,4,c2h6 h4 ch4,5 -1 -4,8.85,(this work).
+BSR36,5,c2h6 h5 ch4,5 -1 -4,8.64,(this work).
+BSR36,6,c2h6 h6 ch4,6 -1 -5,10.81,(this work).
+BSR36,7,c2h6 h7 ch4,6 -1 -5,12.74,(this work).
+BSR36,8,c2h6 h8 ch4,6 -1 -5,11.7,(this work).
+BSR36,9,c2h6 h9 ch4,6 -1 -5,13.2,(this work).
+BSR36,10,c2h6 h10 ch4,6 -1 -5,11.07,(this work).
+BSR36,11,c2h6 h11 ch4,6 -1 -5,12.49,(this work).
+BSR36,12,c2h6 h12 ch4,6 -1 -5,12.35,(this work).
+BSR36,13,c2h6 h13 ch4,6 -1 -5,10.99,(this work).
+BSR36,14,c2h6 h14 ch4,6 -1 -5,9.83,(this work).
+BSR36,15,c2h6 h15 ch4,7 -1 -6,14.27,(this work).
+BSR36,16,c2h6 r1 ch4,5 -1 -5,2.24,(this work).
+BSR36,17,c2h6 r2 ch4,6 -1 -6,10.56,(this work).
+BSR36,18,c2h6 r3 ch4,6 -1 -6,6.11,(this work).
+BSR36,19,c2h6 r4 ch4,7 -1 -7,14.67,(this work).
+BSR36,20,c2h6 r5 ch4,7 -1 -7,10.21,(this work).
+BSR36,21,c2h6 r6 ch4,7 -1 -7,9.78,(this work).
+BSR36,22,c2h6 r7 ch4,7 -1 -7,8.72,(this work).
+BSR36,23,c2h6 r8 ch4,7 -1 -7,10.1,(this work).
+BSR36,24,c2h6 r9 ch4,7 -1 -7,9.47,(this work).
+BSR36,25,c2h6 r10 ch4,11 -1 -12,18.55,(this work).
+BSR36,26,c2h6 r11 ch4,11 -1 -12,8.93,(this work).
+BSR36,27,c2h6 r12 ch4,11 -1 -12,14.56,(this work).
+BSR36,28,c2h6 r13 ch4,11 -1 -12,25.52,(this work).
+BSR36,29,c2h6 r14 ch4,11 -1 -12,22.86,(this work).
+BSR36,30,c2h6 r15 ch4,13 -1 -14,27.25,(this work).
+BSR36,31,c2h6 r16 ch4,12 -1 -12,24.96,(this work).
+BSR36,32,c2h6 c1 ch4,12 -1 -14,26.82,(this work).
+BSR36,33,c2h6 c2 ch4,14 -1 -16,38.34,(this work).
+BSR36,34,c2h6 c3 ch4,14 -1 -16,31.09,(this work).
+BSR36,35,c2h6 c4 ch4,16 -1 -18,49.82,(this work).
+BSR36,36,c2h6 c5 ch4,18 -1 -22,45.46,(this work).
+BUT14DIOL,1,B1 B2,-1 1,0.15,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,2,B1 B3,-1 1,0.3,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,3,B1 B4,-1 1,1.31,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,4,B1 B5,-1 1,1.44,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,5,B1 B6,-1 1,1.72,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,6,B1 B7,-1 1,2.07,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,7,B1 B8,-1 1,1.77,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,8,B1 B9,-1 1,2.25,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,9,B1 B10,-1 1,2.03,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,10,B1 B11,-1 1,2.1,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,11,B1 B12,-1 1,2.0,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,12,B1 B13,-1 1,2.15,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,13,B1 B14,-1 1,2.22,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,14,B1 B15,-1 1,2.42,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,15,B1 B16,-1 1,2.23,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,16,B1 B17,-1 1,2.25,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,17,B1 B18,-1 1,2.58,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,18,B1 B19,-1 1,2.59,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,19,B1 B20,-1 1,2.63,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,20,B1 B21,-1 1,2.48,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,21,B1 B22,-1 1,2.74,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,22,B1 B23,-1 1,2.55,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,23,B1 B24,-1 1,2.53,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,24,B1 B25,-1 1,2.72,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,25,B1 B26,-1 1,2.69,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,26,B1 B27,-1 1,2.49,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,27,B1 B28,-1 1,2.72,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,28,B1 B29,-1 1,2.83,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,29,B1 B30,-1 1,2.85,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,30,B1 B31,-1 1,2.85,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,31,B1 B32,-1 1,2.52,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,32,B1 B33,-1 1,2.63,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,33,B1 B34,-1 1,3.1,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,34,B1 B35,-1 1,2.72,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,35,B1 B36,-1 1,2.83,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,36,B1 B37,-1 1,2.79,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,37,B1 B38,-1 1,2.79,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,38,B1 B39,-1 1,3.06,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,39,B1 B40,-1 1,3.1,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,40,B1 B41,-1 1,3.3,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,41,B1 B42,-1 1,3.15,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,42,B1 B43,-1 1,3.29,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,43,B1 B44,-1 1,3.59,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,44,B1 B45,-1 1,3.18,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,45,B1 B46,-1 1,3.18,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,46,B1 B47,-1 1,3.37,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,47,B1 B48,-1 1,3.45,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,48,B1 B49,-1 1,3.33,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,49,B1 B50,-1 1,3.33,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,50,B1 B51,-1 1,3.37,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,51,B1 B52,-1 1,3.61,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,52,B1 B53,-1 1,3.42,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,53,B1 B54,-1 1,3.15,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,54,B1 B55,-1 1,3.31,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,55,B1 B56,-1 1,3.45,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,56,B1 B57,-1 1,3.32,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,57,B1 B58,-1 1,3.57,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,58,B1 B59,-1 1,3.52,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,59,B1 B60,-1 1,3.5,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,60,B1 B61,-1 1,3.65,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,61,B1 B62,-1 1,3.78,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,62,B1 B63,-1 1,4.15,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,63,B1 B64,-1 1,4.31,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+BUT14DIOL,64,B1 B65,-1 1,4.7,"S. Kozuch, S. M. Bachrach and J. M. Martin, J. Phys. Chem. A, 2014, 118, 293-303"
+C60ISO,1,1 2,-1 1,37.4,(this work).
+C60ISO,2,1 3,-1 1,56.87,(this work).
+C60ISO,3,1 4,-1 1,56.89,(this work).
+C60ISO,4,1 5,-1 1,69.89,(this work).
+C60ISO,5,1 6,-1 1,100.48,(this work).
+C60ISO,6,1 7,-1 1,111.72,(this work).
+C60ISO,7,1 8,-1 1,142.18,(this work).
+C60ISO,8,1 9,-1 1,143.96,(this work).
+C60ISO,9,1 10,-1 1,164.88,(this work).
+CARBHB12,1,1O 1O_A 1O_B,-1 1 1,5.37,(this work).
+CARBHB12,2,2O 2O_A 2O_B,-1 1 1,6.047,(this work).
+CARBHB12,3,3O 3O_A 3O_B,-1 1 1,2.421,(this work).
+CARBHB12,4,4O 4O_A 4O_B,-1 1 1,9.967,(this work).
+CARBHB12,5,1N 1N_A 1N_B,-1 1 1,2.357,(this work).
+CARBHB12,6,2N 2N_A 2N_B,-1 1 1,3.021,(this work).
+CARBHB12,7,3N 3N_A 3N_B,-1 1 1,1.205,(this work).
+CARBHB12,8,4N 4N_A 4N_B,-1 1 1,4.177,(this work).
+CARBHB12,9,1CL 1CL_A 1CL_B,-1 1 1,7.839,(this work).
+CARBHB12,10,2CL 2CL_A 2CL_B,-1 1 1,10.483,(this work).
+CARBHB12,11,3CL 3CL_A 3CL_B,-1 1 1,3.241,(this work).
+CARBHB12,12,4CL 4CL_A 4CL_B,-1 1 1,16.296,(this work).
+CDIE20,1,R20 P20,-1 1,-3.3,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,2,R21 P20,-1 1,4.4,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,3,R22 P22,-1 1,-5.9,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,4,R25 P25,-1 1,-4.8,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,5,R26 P26,-1 1,-2.5,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,6,R28 P26,-1 1,4.0,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,7,R29 P25,-1 1,4.5,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,8,R40 P40,-1 1,1.7,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,9,R43 P43,-1 1,2.9,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,10,R44 P44,-1 1,3.7,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,11,R45 P45,-1 1,1.2,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,12,R46 P46,-1 1,3.7,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,13,R47 P47,-1 1,3.8,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,14,R48 P48,-1 1,4.4,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,15,R49 P49,-1 1,4.2,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,16,R51 P51,-1 1,1.6,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,17,R52 P52,-1 1,4.2,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,18,R56 P56,-1 1,5.9,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,19,R57 P51,-1 1,5.8,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CDIE20,20,R60 P60,-1 1,8.6,"L.-J. Yu and A. Karton, Chem. Phys., 2014, 441, 166 - 177."
+CHB6,1,22 22A 22B,1 -1 -1,-34.43,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+CHB6,2,23 23A 23B,1 -1 -1,-23.83,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+CHB6,3,24 24A 24B,1 -1 -1,-17.83,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+CHB6,4,25 25A 25B,1 -1 -1,-39.09,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+CHB6,5,26 26A 26B,1 -1 -1,-25.63,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+CHB6,6,27 27A 27B,1 -1 -1,-19.9,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+DARC,1,ethene butadiene P1,-1 -1 1,-45.4,"A. Karton, private communication."
+DARC,2,ethine butadiene P2,-1 -1 1,-60.8,"A. Karton, private communication."
+DARC,3,ethene cpdiene P3,-1 -1 1,-29.9,"A. Karton, private communication."
+DARC,4,ethine cpdiene P4,-1 -1 1,-33.6,"A. Karton, private communication."
+DARC,5,ethene chdiene P5,-1 -1 1,-37.6,"A. Karton, private communication."
+DARC,6,ethine chdiene P6,-1 -1 1,-49.0,"A. Karton, private communication."
+DARC,7,furane malein P7,-1 -1 1,-14.0,"A. Karton, private communication."
+DARC,8,furane malein P7X,-1 -1 1,-15.9,"A. Karton, private communication."
+DARC,9,furane maleinNH P8,-1 -1 1,-16.8,"A. Karton, private communication."
+DARC,10,furane maleinNH P8X,-1 -1 1,-18.9,"A. Karton, private communication."
+DARC,11,cpdiene malein P9,-1 -1 1,-31.7,"A. Karton, private communication."
+DARC,12,cpdiene malein P9X,-1 -1 1,-32.2,"A. Karton, private communication."
+DARC,13,cpdiene maleinNH P10,-1 -1 1,-34.2,"A. Karton, private communication."
+DARC,14,cpdiene maleinNH P10X,-1 -1 1,-34.6,"A. Karton, private communication."
+DC13,1,ISO_E36 ISO_P36  ,1 -1  ,-1.0,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,2,c20cage c20bowl  ,-1 1  ,-7.7,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,3,heptatriyne heptahexaene  ,1 -1  ,-15.2,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,4,tmethen omcb  ,-2 1  ,-18.8,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,5,ISO_E35 ISO_P35  ,1 -1  ,-22.9,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,6,carbooxo2 carbooxo1  ,-1 1  ,-25.7,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,7,ethen ch2n2 13dip ,-1 -1 1 ,-38.9,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,8,be4 be  ,1 -4  ,-92.0,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,9,s2 s8  ,-4 1  ,-106.0,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,10,ISO_C8H8_1 ISO_C8H8_41  ,-1 1  ,109.92,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,11,o3 c2h2 o3_c2h2_add ,-1 -1 1 ,-65.3,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,12,o3 c2h4 o3_c2h4_add ,-1 -1 1 ,-58.7,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DC13,13,C6Cl6 HCL C6H6 CL2,-1 -6 1 6,152.6,"Goerigk, L.; Grimme, S. J. Chem. Theory Comput. 2010, 6, 107-126"
+DIPCS10,1,c4h4 c4h4_2+,-1 1,529.2,
+DIPCS10,2,c2h6 c2h6_2+,-1 1,667.1,
+DIPCS10,3,c2h4 c2h4_2+,-1 1,655.8,
+DIPCS10,4,n2h2 n2h2_2+,-1 1,626.9,
+DIPCS10,5,nh3 nh3_2+,-1 1,776.5,
+DIPCS10,6,ch2o ch2o_2+,-1 1,747.6,
+DIPCS10,7,h2s h2s_2+,-1 1,733.0,
+DIPCS10,8,ph3 ph3_2+,-1 1,649.6,
+DIPCS10,9,mg mg_2+,-1 1,522.1,
+DIPCS10,10,be be_2+,-1 1,634.8,
+FH51,1,C6H12O H2O2 ethyl-g-butyrolactone H2O,-1 -2 1 3,-150.81,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,2,C4H9NH2 H2O2 C4H9NO2 H2O,-1 -3 1 4,-144.38,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,3,C4H9CHO H2O2 C4H9CO2H H2O,-1 -1 1 1,-89.35,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,4,C4H9SO2H H2O2 C4H9SO3H H2O,-1 -1 1 1,-82.55,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,5,trans-2-pentene H2O2 pentanediol ,-1 -1 1 ,-78.51,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,6,toluene H2 methylcyclohexane ,-1 -3 1 ,-66.96,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,7,pentanol H2O2 C4H9CHO H2O,-1 -1 1 2,-63.89,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,8,C2H5O_2 C2H4OH_2  ,-1 1  ,-58.53,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,9,3-hexene H2O2 diethyloxirane H2O,-1 -1 1 1,-56.64,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,10,S_C2H5_2 H2O2 OS_C2H5_2 H2O,-1 -1 1 1,-52.85,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,11,ax-methylcyclohexene eq-methylcyclohexene  ,-1 1  ,-52.6,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,12,hexyne H2 1-hexene ,-1 -1 1 ,-46.72,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,13,2-pentyne H2 trans-2-pentene ,-1 -1 1 ,-44.82,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,14,2-pentyne H2 cis-2-pentene ,-1 -1 1 ,-43.67,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,15,2-pentyne HCN C2H5CCNCHCH3 ,-1 -1 1 ,-42.89,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,16,1-hexene H2 n-hexane ,-1 -1 1 ,-37.08,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,17,1-pentyne H2O C4H9CHO ,-1 -1 1 ,-34.93,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,18,C3H7NH2 COCl2 CO_2NHC3H7_2 HCl,-2 -1 1 2,-32.47,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,19,eq-methylcyclohexene H2 methylcyclohexane ,-1 -1 1 ,-32.1,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,20,trans-2-pentene Cl2 C2H5CClCHCH3 HCl,-1 -1 1 1,-31.22,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,21,2-pentyne HCl C2H5CClCHCH3 ,-1 -1 1 ,-29.98,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,22,1-pentene ethene Heptene ,-1 -1 1 ,-25.84,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,23,C4H9CHO H2 pentanol ,-1 -1 1 ,-23.47,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,24,dimethyloxirane H2O butanediol ,-1 -1 1 ,-22.45,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,25,methylpyridine H2 dimethylpyrrole ,-1 -1 1 ,-20.27,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,26,C4H9NCO NH3 C4H9NHCONH2 ,-1 -1 1 ,-19.72,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,27,C3H7CN H2O C3H7CONH2 ,-1 -1 1 ,-19.34,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,28,propylfuran H2S propylthiophene H2O ,-1 -1 1 1,-19.45,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,29,diethylamine CO HCON_C2H5_2 ,-1 -1 1 ,-17.39,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,30,C3H7NCO H2O C3H7NH2 CO2,-1 -1 1 1,-16.98,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,31,C3H7CO2C2H3 ethyl-g-butyrolactone  ,-1 1  ,-16.14,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,32,H2C-C5-CH2 heptatriyne  ,-1 1  ,-14.3,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,33,methylpyrazole methylimidazole  ,-1 1  ,-13.14,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,34,1-pentene H2O pentanol ,-1 -1 1 ,-11.68,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,35,methylfuran NH3 methylpyrrole H2O,-1 -1 1 1,-10.7,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,36,C3H7CHCO H2CO propyloxirane CO,-1 -1 1 1,-9.39,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,37,pentanol CO HCO2C5H11 ,-1 -1 1 ,-8.53,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,38,C3H7S_2 H2 C3H7SH ,-1 -1 2 ,-6.63,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,39,pentadiene ethene ax-methylcyclohexene ,1 1 -1 ,-6.65,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,40,hexandione methyl-d-valerolactone  ,-1 1  ,-6.45,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,41,C2H5CO2H methanol C2H5CO2CH3 H2O,-1 -1 1 1,-5.11,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,42,C4H9ONO C4H9NO2  ,-1 1  ,-3.25,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,43,n-hexane neo-hexane  ,-1 1  ,-2.64,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,44,"methylcyclohexa-1,4-diene methylcyclohexa-1,3-diene  ",-1 1  ,-2.48,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,45,1-pentene trans-2-pentene  ,-1 1  ,-2.11,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,46,"toluene H2 methylcyclohexa-1,3-diene ",-1 -1 1 ,-1.47,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,47,cis-2-pentene trans-2-pentene  ,-1 1  ,-1.15,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,48,3-methylpentane dimethylbutane  ,-1 1  ,-0.86,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,49,C2H5CO2H NH3 C2H5CONH2 H2O,-1 -1 1 1,-0.43,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,50,n-nonane tetramethylpentane  ,-1 1  ,-0.41,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+FH51,51,C3H7CO2H NH3 C3H7CONH2 H2O,-1 -1 1 1,-0.18,"Y. Zhao, N. Gonz&aacute;lez-Garc&iacute;a and D. G. Truhlar, J. Phys. Chem.  A, 2005, 109, 2012-2018."
+G21EA,1,EA_c EA_c-,1 -1,29.2,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,2,EA_o EA_o-,1 -1,33.7,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,3,EA_f EA_f-,1 -1,78.4,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,4,EA_si EA_si-,1 -1,32.1,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,5,EA_p EA_p-,1 -1,17.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,6,EA_s EA_s-,1 -1,48.0,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,7,EA_cl EA_cl-,1 -1,83.5,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,8,EA_8n EA_8,1 -1,27.9,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,9,EA_9n EA_9,1 -1,13.4,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,10,EA_10n EA_10,1 -1,1.2,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,11,EA_11n EA_11,1 -1,8.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,12,EA_12n EA_12,1 -1,16.8,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,13,EA_13n EA_13,1 -1,41.7,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,14,EA_14n EA_14,1 -1,29.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,15,EA_15n EA_15,1 -1,25.1,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,16,EA_16n EA_16,1 -1,31.4,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,17,EA_17n EA_17,1 -1,23.5,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,18,EA_18n EA_18,1 -1,28.8,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,19,EA_19n EA_19,1 -1,54.2,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,20,EA_20n EA_20,1 -1,9.5,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,21,EA_21n EA_21,1 -1,-0.2,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,22,EA_22n EA_22,1 -1,89.5,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,23,EA_23n EA_23,1 -1,24.9,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,24,EA_24n EA_24,1 -1,38.0,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21EA,25,EA_25n EA_25,1 -1,54.7,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,1,h ,-1 ,314.9,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,2,li+ li,1 -1,123.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,3,be+ be,1 -1,214.9,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,4,b+ b,1 -1,190.4,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,5,c+ c,1 -1,259.6,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,6,n+ n,1 -1,335.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,7,o+ o,1 -1,313.8,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,8,f+ f,1 -1,401.7,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,9,na+ na,1 -1,118.5,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,10,mg+ mg,1 -1,176.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,11,al+ al,1 -1,138.0,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,12,si+ si,1 -1,188.0,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,13,p+ p,1 -1,241.9,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,14,s+ s,1 -1,239.0,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,15,cl+ cl,1 -1,299.1,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,16,IP_59 8,1 -1,296.339,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,17,IP_60 11,1 -1,235.69,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,18,IP_61 12,1 -1,300.917,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,19,IP_62 13,1 -1,292.648,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,20,IP_63 14,1 -1,371.311,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,21,IP_64 18,1 -1,255.387,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,22,IP_65 IP_n65,1 -1,234.107,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,23,IP_66 19,1 -1,226.367,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,24,IP_67 20,1 -1,227.822,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,25,IP_68 137,1 -1,239.3,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,26,IP_70 22,1 -1,294.459,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,27,IP_71 25,1 -1,264.585,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,28,IP_72 26,1 -1,243.709,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,29,IP_73 30,1 -1,322.986,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,30,IP_74 34,1 -1,359.365,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,31,IP_75 37,1 -1,277.727,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,32,IP_76 43,1 -1,242.854,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,33,IP_77 44,1 -1,215.737,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,34,IP_78 45,1 -1,265.083,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,35,IP_79 51,1 -1,291.699,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G21IP,36,IP_80 48,1 -1,261.153,"Curtiss, L. A..; Raghavachari, K.; Trucks G. W.; Pople, J. A. J. Chem. Phys. 1991, 94, 7221-7230."
+G2RC,1,118 117 13 ,-1 1 1 ,-2.23,(this work)
+G2RC,2,40 1 104 ,-1 -1 1 ,-2.26,(this work)
+G2RC,3,113 30 8 ,-1 1 1 ,-2.18,(this work)
+G2RC,4,52 1 18 ,-1 -1 2 ,-4.1,(this work)
+G2RC,5,30 13 40 1,-1 -1 1 1,-7.1,(this work)
+G2RC,6,128 13 126 22,-1 -1 1 1,-10.7,(this work)
+G2RC,7,100 13 106 ,-1 -1 1 ,-19.47,(this work)
+G2RC,8,25 14 121 ,-1 -1 1 ,-26.97,(this work)
+G2RC,9,39 45 51 ,-1 -1 2 ,-27.3,(this work)
+G2RC,10,58 59 57 60,-1 -1 1 1,-27.15,(this work)
+G2RC,11,67 61 66 62,-1 -1 1 1,-24.89,(this work)
+G2RC,12,32 1 33 ,-1 -1 1 ,-29.46,(this work)
+G2RC,13,25 26 88 ,-1 -1 1 ,-32.71,(this work)
+G2RC,14,47 1 18 13,-1 -3 1 1,-36.32,(this work)
+G2RC,15,34 1 11 ,-1 -3 2 ,-39.43,(this work)
+G2RC,16,8 45 97 22,-1 -2 1 2,-48.52,(this work)
+G2RC,17,25 1 26 ,-1 -1 1 ,-49.2,(this work)
+G2RC,18,56 1 21 13,-1 -3 1 2,-61.67,(this work)
+G2RC,19,30 1 13 8,-1 -3 1 1,-65.15,(this work)
+G2RC,20,73 1 39 13,-1 -1 1 1,-68.9,(this work)
+G2RC,21,68 1 34 13,-1 -1 1 1,-81.21,(this work)
+G2RC,22,26 6 82 ,-1 -1 1 ,-109.11,(this work)
+G2RC,23,1 39 14 ,-1 -1 2 ,-135.4,(this work)
+G2RC,24,25 94  ,-3 1  ,-154.04,(this work)
+G2RC,25,23 39 24 ,-1 -1 2 ,-216.11,(this work)
+HAL59,1,PCH_PhBr PCH PhBr,-1 1 1,0.85,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,2,NCH_PhBr NCH PhBr,-1 1 1,1.15,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,3,NH3_PhBr NH3 PhBr,-1 1 1,2.02,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,4,MeI_PCH MeI PCH,-1 1 1,0.85,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,5,MeI_NCH MeI NCH,-1 1 1,1.42,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,6,MeI_NH3 MeI NH3,-1 1 1,2.73,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,7,PCH_PhI PCH PhI,-1 1 1,0.92,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,8,NCH_PhI NCH PhI,-1 1 1,1.87,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,9,NH3_PhI NH3 PhI,-1 1 1,3.33,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,10,PCH_F3CI PCH F3CI,-1 1 1,0.89,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,11,NCH_F3CI NCH F3CI,-1 1 1,3.61,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,12,NH3_F3CI NH3 F3CI,-1 1 1,5.88,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,13,BrBr_PCH BrBr PCH,-1 1 1,1.18,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,14,BrBr_NCH BrBr NCH,-1 1 1,3.61,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,15,BrBr_NH3 BrBr NH3,-1 1 1,7.29,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,16,PCH_NBS PCH NBS,-1 1 1,1.19,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,17,NCH_NBS NCH NBS,-1 1 1,4.32,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,18,NH3_NBS NH3 NBS,-1 1 1,8.02,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,19,PCH_FCl PCH FCl,-1 1 1,1.16,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,20,NCH_FCl NCH FCl,-1 1 1,4.81,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,21,NH3_FCl NH3 FCl,-1 1 1,10.54,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,22,PCH_NIS PCH NIS,-1 1 1,1.53,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,23,NCH_NIS NCH NIS,-1 1 1,5.91,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,24,NH3_NIS NH3 NIS,-1 1 1,10.99,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,25,PCH_FBr PCH FBr,-1 1 1,2.07,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,26,NCH_FBr NCH FBr,-1 1 1,7.53,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,27,NH3_FBr NH3 FBr,-1 1 1,15.3,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,28,FI_PCH FI PCH,-1 1 1,2.74,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,29,FI_NCH FI NCH,-1 1 1,9.33,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,30,FI_NH3 FI NH3,-1 1 1,17.11,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,31,MeI_FCCH MeI FCCH,-1 1 1,0.5,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,32,BrBr_FCCH BrBr FCCH,-1 1 1,0.74,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,33,FI_FCCH FI FCCH,-1 1 1,0.29,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,34,MeI_FMe MeI FMe,-1 1 1,1.7,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,35,BrBr_FMe BrBr FMe,-1 1 1,2.87,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,36,FI_FMe FI FMe,-1 1 1,5.97,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,37,MeI_OCH2 MeI OCH2,-1 1 1,2.39,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,38,BrBr_OCH2 BrBr OCH2,-1 1 1,4.41,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,39,FI_OCH2 FI OCH2,-1 1 1,9.94,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,40,MeI_OPH3 MeI OPH3,-1 1 1,3.34,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,41,BrBr_OPH3 BrBr OPH3,-1 1 1,5.95,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,42,FI_OPH3 FI OPH3,-1 1 1,13.36,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,43,MeI_pyr MeI pyr,-1 1 1,3.61,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,44,BrBr_pyr BrBr pyr,-1 1 1,9.07,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,45,FI_pyr FI pyr,-1 1 1,20.34,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,46,11_benF3-benA 11_benF3-benB 11_benF3-benAB,1 1 -1,4.4,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,47,12_benF6-benA 12_benF6-benB 12_benF6-benAB,1 1 -1,6.12,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,48,19_benCl-acetoneA 19_benCl-acetoneB 19_benCl-acetoneAB,1 1 -1,1.49,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,49,20_benBr-acetoneA 20_benBr-acetoneB 20_benBr-acetoneAB,1 1 -1,2.43,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,50,21_benI-acetoneA 21_benI-acetoneB 21_benI-acetoneAB,1 1 -1,3.46,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,51,22_benCl-Nm3A 22_benCl-Nm3B 22_benCl-Nm3AB,1 1 -1,2.11,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,52,23_benBr-Nm3A 23_benBr-Nm3B 23_benBr-Nm3AB,1 1 -1,3.78,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,53,24_benI-Nm3A 24_benI-Nm3B 24_benI-Nm3AB,1 1 -1,5.81,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,54,25_benBr-mSHA 25_benBr-mSHB 25_benBr-mSHAB,1 1 -1,2.32,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,55,26_benI-mSHA 26_benI-mSHB 26_benI-mSHAB,1 1 -1,3.08,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,56,27_CH3Br-benA 27_CH3Br-benB 27_CH3Br-benAB,1 1 -1,1.81,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,57,28_CH3I-benA 28_CH3I-benB 28_CH3I-benAB,1 1 -1,2.48,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,58,29_CF3Br-benA 29_CF3Br-benB 29_CF3Br-benAB,1 1 -1,3.11,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HAL59,59,30_CF3I-benA 30_CF3I-benB 30_CF3I-benAB,1 1 -1,3.91,"S. Kozuch and J. M. L. Martin, J. Chem. Theory Comput., 2013, 9, 1918-1931."
+HEAVY28,1,bih3_2 bih3 ,-1 2 ,1.16,(this work).
+HEAVY28,2,bih3_h2o bih3 h2o,-1 1 1,2.49,(this work).
+HEAVY28,3,bih3_h2s bih3 h2s,-1 1 1,1.36,(this work).
+HEAVY28,4,bih3_hcl bih3 hcl,-1 1 1,0.77,(this work).
+HEAVY28,5,bih3_hbr bih3 hbr,-1 1 1,0.98,(this work).
+HEAVY28,6,bih3_hi bih3 hi,-1 1 1,1.3,(this work).
+HEAVY28,7,bih3_nh3 bih3 nh3,-1 1 1,0.6,(this work).
+HEAVY28,8,pbh4_2 pbh4 ,-1 2 ,1.25,(this work).
+HEAVY28,9,pbh4_bih3 pbh4 bih3,-1 1 1,0.55,(this work).
+HEAVY28,10,pbh4_h2o pbh4 h2o,-1 1 1,0.36,(this work).
+HEAVY28,11,pbh4_hcl pbh4 hcl,-1 1 1,0.75,(this work).
+HEAVY28,12,pbh4_hbr pbh4 hbr,-1 1 1,0.93,(this work).
+HEAVY28,13,pbh4_hi pbh4 hi,-1 1 1,1.18,(this work).
+HEAVY28,14,pbh4_teh2 pbh4 teh2,-1 1 1,0.65,(this work).
+HEAVY28,15,sbh3_2 sbh3 ,-1 2 ,1.28,(this work).
+HEAVY28,16,sbh3_h2o sbh3 h2o,-1 1 1,1.57,(this work).
+HEAVY28,17,sbh3_h2s sbh3 h2s,-1 1 1,1.06,(this work).
+HEAVY28,18,sbh3_hcl sbh3 hcl,-1 1 1,2.02,(this work).
+HEAVY28,19,sbh3_hbr sbh3 hbr,-1 1 1,1.89,(this work).
+HEAVY28,20,sbh3_hi sbh3 hi,-1 1 1,1.49,(this work).
+HEAVY28,21,sbh3_nh3 sbh3 nh3,-1 1 1,2.84,(this work).
+HEAVY28,22,teh2_2 teh2 ,-1 2 ,0.52,(this work).
+HEAVY28,23,teh2_h2o teh2 h2o,-1 1 1,0.68,(this work).
+HEAVY28,24,teh2_h2s teh2 h2s,-1 1 1,0.48,(this work).
+HEAVY28,25,teh2_hcl teh2 hcl,-1 1 1,1.23,(this work).
+HEAVY28,26,teh2_hbr teh2 hbr,-1 1 1,1.22,(this work).
+HEAVY28,27,teh2_hi teh2 hi,-1 1 1,0.8,(this work).
+HEAVY28,28,teh2_nh3 teh2 nh3,-1 1 1,3.35,(this work).
+HEAVYSB11,1,geh3 ge2h6,2 -1,73.82,(this work).
+HEAVYSB11,2,snme3 sn2me6,2 -1,61.74,(this work).
+HEAVYSB11,3,pbme3 pb2me6,2 -1,52.92,(this work).
+HEAVYSB11,4,sh h2s2,2 -1,67.85,(this work).
+HEAVYSB11,5,seh h2se2,2 -1,58.37,(this work).
+HEAVYSB11,6,teme te2me2,2 -1,52.91,(this work).
+HEAVYSB11,7,pme2 p2me4,2 -1,61.85,(this work).
+HEAVYSB11,8,asme2 as2me4,2 -1,52.18,(this work).
+HEAVYSB11,9,sbme2 sb2me4,2 -1,43.79,(this work).
+HEAVYSB11,10,cl cl2,2 -1,59.65,(this work).
+HEAVYSB11,11,br br2,2 -1,53.17,(this work).
+ICONF,1,N3H5_1 N3H5_2,-1 1,0.9,
+ICONF,2,N3H5_1 N3H5_3,-1 1,5.29,
+ICONF,3,N4H6_1 N4H6_2,-1 1,0.13,
+ICONF,4,N4H6_1 N4H6_3,-1 1,2.33,
+ICONF,5,N3P3H12_1 N3P3H12_2,-1 1,12.16,
+ICONF,6,SI5H12_1 SI5H12_2,-1 1,0.1,
+ICONF,7,SI5H12_1 SI5H12_3,-1 1,1.03,
+ICONF,8,SI5H12_1 SI5H12_4,-1 1,3.51,
+ICONF,9,SI6H12_1 SI6H12_2,-1 1,1.69,
+ICONF,10,P7H7_1 P7H7_2,-1 1,1.4,
+ICONF,11,S4O4_1 S4O4_2,-1 1,4.39,
+ICONF,12,S8_1 S8_2,-1 1,9.16,
+ICONF,13,H2S2O7_1 H2S2O7_2,-1 1,0.55,
+ICONF,14,H2S2O7_1 H2S2O7_3,-1 1,3.55,
+ICONF,15,H4P2O7_1 H4P2O7_2,-1 1,1.33,
+ICONF,16,H4P2O7_1 H4P2O7_3,-1 1,3.66,
+ICONF,17,H4P2O7_1 H4P2O7_4,-1 1,4.35,
+IDISP,1,antdimer ant ,1 -2 ,-9.15,
+IDISP,2,pxylene pc22 h2,2 -1 -2,-60.28,
+IDISP,3,octane1 octane2 ,1 -1 ,-1.21,
+IDISP,4,undecan1 undecan2 ,1 -1 ,9.1,
+IDISP,5,F14f F14l ,-1 1 ,-3.64,
+IDISP,6,F22f F22l ,-1 1 ,-1.96,
+IL16,1,008 008A 008B,1 -1 -1,-100.41,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,2,144 144A 144B,1 -1 -1,-120.8,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,3,147 147A 147B,1 -1 -1,-116.91,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,4,148 148A 148B,1 -1 -1,-105.01,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,5,150 150A 150B,1 -1 -1,-104.44,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,6,152 152A 152B,1 -1 -1,-87.42,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,7,187 187A 187B,1 -1 -1,-114.0,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,8,202 202A 202B,1 -1 -1,-113.51,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,9,212 212A 212B,1 -1 -1,-114.91,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,10,213 213A 213B,1 -1 -1,-112.75,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,11,214 214A 214B,1 -1 -1,-104.47,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,12,227 227A 227B,1 -1 -1,-118.19,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,13,228 228A 228B,1 -1 -1,-112.02,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,14,229 229A 229B,1 -1 -1,-106.53,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,15,230 230A 230B,1 -1 -1,-110.98,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+IL16,16,231 231A 231B,1 -1 -1,-102.37,"K. U. Lao, R. Sch&auml;ffer, G. Jansen and J. M. Herbert, J. Chem.  Theory Comput., 2015, 11, 2473-2486."
+INV24,1,H2O H2O_TS,-1 1,31.7,
+INV24,2,H2S H2S_TS,-1 1,69.3,
+INV24,3,SO2 SO2_TS,-1 1,60.6,
+INV24,4,Ether Ether_TS,-1 1,37.0,
+INV24,5,Thioether Thioether_TS,-1 1,74.2,
+INV24,6,NMe3 NMe3_TS,-1 1,9.7,
+INV24,7,NCl3 NCl3_TS,-1 1,18.9,
+INV24,8,PMe3 PMe3_TS,-1 1,43.2,
+INV24,9,PCl3 PCl3_TS,-1 1,79.7,
+INV24,10,PH2Ph PH2Ph_TS,-1 1,31.2,
+INV24,11,PPh3 PPh3_TS,-1 1,29.3,
+INV24,12,Dibenzocycloheptene Dibenzocycloheptene_TS,-1 1,10.3,
+INV24,13,Tetrahelicene Tetrahelicene_TS,-1 1,4.5,
+INV24,14,Pentahelicene Pentahelicene_TS,-1 1,24.7,
+INV24,15,Hexahelicene Hexahelicene_TS,-1 1,37.6,
+INV24,16,Dibenzocarbazole Dibenzocarbazole_TS,-1 1,4.1,
+INV24,17,Methinecyanine Methinecyanine_TS,-1 1,13.1,
+INV24,18,Corannulene Corannulene_TS,-1 1,11.2,
+INV24,19,BN_Corannulene BN_Corannulene_TS,-1 1,6.2,
+INV24,20,Sumanene Sumanene_TS,-1 1,21.3,
+INV24,21,Triazasumanene Triazasumanene_TS,-1 1,42.3,
+INV24,22,BN_Sumanene BN_Sumanene_TS,-1 1,27.2,
+INV24,23,Tetrabenzopyracylene Tetrabenzopyracylene_TS,-1 1,8.4,
+INV24,24,Triindenotriphenylene Triindenotriphenylene_TS,-1 1,68.6,
+ISO34,1,E1 P1,-1 1,1.49,(this work).
+ISO34,2,E1 P2,-1 1,23.36,(this work).
+ISO34,3,E3 P3,-1 1,7.27,(this work).
+ISO34,4,E4 P4,-1 1,1.06,(this work).
+ISO34,5,E5 E4,-1 1,1.23,(this work).
+ISO34,6,E4 P6,-1 1,2.49,(this work).
+ISO34,7,E7 P7,-1 1,11.15,(this work).
+ISO34,8,E8 P8,-1 1,22.59,(this work).
+ISO34,9,E9 P9,-1 1,6.54,(this work).
+ISO34,10,E10 P10,-1 1,3.8,(this work).
+ISO34,11,E11 P11,-1 1,1.58,(this work).
+ISO34,12,E12 P12,-1 1,45.65,(this work).
+ISO34,13,E13 P13,-1 1,36.85,(this work).
+ISO34,14,E14 P14,-1 1,24.58,(this work).
+ISO34,15,E15 P15,-1 1,8.25,(this work).
+ISO34,16,E16 P16,-1 1,10.02,(this work).
+ISO34,17,E17 P17,-1 1,28.51,(this work).
+ISO34,18,E18 P18,-1 1,11.68,(this work).
+ISO34,19,E19 E20,-1 1,4.58,(this work).
+ISO34,20,E20 P20,-1 1,18.12,(this work).
+ISO34,21,E21 P21,-1 1,1.16,(this work).
+ISO34,22,E22 E21,-1 1,4.65,(this work).
+ISO34,23,E23 P23,-1 1,5.54,(this work).
+ISO34,24,E24 P24,-1 1,12.26,(this work).
+ISO34,25,E25 P25,-1 1,26.14,(this work).
+ISO34,26,E26 P26,-1 1,17.14,(this work).
+ISO34,27,E27 P27,-1 1,66.06,(this work).
+ISO34,28,E28 P28,-1 1,31.26,(this work).
+ISO34,29,E29 P29,-1 1,13.05,(this work).
+ISO34,30,E30 P30,-1 1,9.98,(this work).
+ISO34,31,E31 P31,-1 1,15.23,(this work).
+ISO34,32,E32 P32,-1 1,6.64,(this work).
+ISO34,33,E33 P33,-1 1,8.7,(this work).
+ISO34,34,E34 P34,-1 1,6.77,(this work).
+ISOL24,1,i1e i1p,-1 1,71.01,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,2,i2e i2p,-1 1,38.5,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,3,i3e i3p,-1 1,10.69,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,4,i4e i4p,-1 1,69.03,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,5,i5e i5p,-1 1,33.08,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,6,i6e i6p,-1 1,24.41,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,7,i7e i7p,-1 1,17.88,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,8,i8e i8p,-1 1,22.04,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,9,i9e i9p,-1 1,21.09,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,10,i10e i10p,-1 1,6.49,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,11,i11e i11p,-1 1,36.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,12,i12e i12p,-1 1,0.42,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,13,i13e i13p,-1 1,33.02,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,14,i14e i14p,-1 1,5.32,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,15,i15e i15p,-1 1,4.14,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,16,i16e i16p,-1 1,23.0,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,17,i17e i17p,-1 1,9.83,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,18,i18e i18p,-1 1,24.14,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,19,i19e i19p,-1 1,18.04,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,20,i20e i20p,-1 1,4.97,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,21,i21e i21p,-1 1,11.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,22,i22e i22p,1 -1,0.14,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,23,i23e i23p,-1 1,24.61,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+ISOL24,24,i24e i24p,-1 1,15.4,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2011, 7, 291-309"
+MB16-43,1,01 H2 BH3 N2 O2 F2 NaH AlH3 Cl2  ,-2 -4 4 2 2 1 2 2 1  ,869.5971,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,2,02 H2 LiH BH3 O2 F2 MgH2 SiH4 S2  ,-2 -6 2 4 1 1 2 2 2  ,737.7865,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,3,03 H2 LiH CH4 O2 F2 NaH MgH2 AlH3 S2 ,-2 -13 2 6 1 1 2 2 2 1 ,518.6576,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,4,04 H2 BH3 CH4 O2 F2 AlH3 SiH4   ,-2 -17 6 2 1 1 2 4   ,356.8481,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,5,05 H2 BH3 N2 SiH4 P2 Cl2    ,-2 -4 4 2 2 4 1    ,147.6828,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,6,06 H2 BH3 CH4 N2 O2 MgH2 AlH3   ,-2 -10 6 2 1 1 2 2   ,368.4941,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,7,07 H2 BH3 CH4 N2 O2 F2 MgH2 S2 Cl2 ,-2 -7 2 4 1 1 2 2 1 1 ,557.9836,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,8,08 H2 BeH2 BH3 CH4 O2 F2 AlH3   ,-2 -17 2 6 4 2 2 2   ,681.9598,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,9,09 H2 LiH BH3 CH4 F2 SiH4 Cl2   ,-2 -6 2 4 2 1 2 1   ,381.4301,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,10,10 H2 BH3 CH4 N2 F2 MgH2 SiH4 Cl2  ,-2 -14 2 6 1 1 2 2 1  ,46.3073,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,11,11 H2 BH3 CH4 N2 O2 F2 MgH2 AlH3  ,-2 -12 4 4 1 1 1 2 2  ,294.4058,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,12,12 H2 BH3 CH4 N2 O2 F2 AlH3 P2 Cl2 ,-2 -11 4 2 2 1 1 4 1 1 ,453.0647,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,13,13 H2 CH4 N2 O2 MgH2 S2    ,-2 -5 4 4 2 2 2    ,19.8751,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,14,14 H2 LiH BH3 O2 AlH3 SiH4 Cl2   ,-2 -9 2 4 1 4 2 1   ,384.8895,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,15,15 H2 BH3 CH4 NaH AlH3 SiH4 S2 Cl2  ,-2 -15 4 2 2 2 4 1 1  ,216.0961,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,16,16 H2 LiH BH3 O2 MgH2 AlH3 SiH4   ,-2 -19 2 6 1 4 2 4   ,326.7567,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,17,17 H2 BH3 CH4 O2 F2 MgH2 SiH4   ,-2 -9 4 2 1 3 2 2   ,653.5931,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,18,18 H2 BH3 N2 O2 F2 AlH3 Cl2   ,-2 -4 6 1 1 1 2 1   ,580.861,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,19,19 H2 LiH BH3 O2 F2 AlH3 P2 S2  ,-2 -7 2 4 1 1 4 2 1  ,664.56,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,20,20 H2 BH3 CH4 N2 F2 P2    ,-2 -11 6 4 2 2 1    ,242.8055,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,21,21 H2 BH3 O2 NaH MgH2 AlH3 Cl2   ,-2 -7 2 2 2 4 4 1   ,806.2253,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,22,22 H2 BH3 O2 F2 MgH2 P2    ,-2 -3 6 2 1 2 1    ,706.2037,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,23,23 H2 BH3 CH4 F2 MgH2 SiH4 Cl2   ,-2 -20 8 2 1 2 4 1   ,215.3928,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,24,24 H2 BH3 O2 F2 AlH3 SiH4 S2   ,-2 -8 2 1 4 2 4 1   ,1070.6395,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,25,25 H2 BH3 O2 F2 AlH3 SiH4    ,-1 -5 2 1 1 1 2    ,322.4904,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,26,26 H2 BH3 CH4 O2 MgH2 AlH3 SiH4 P2  ,-2 -8 2 2 2 2 2 2 1  ,373.668,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,27,27 H2 BH3 CH4 N2 O2 AlH3 S2 Cl2  ,-2 -12 2 6 2 1 2 1 1  ,114.9666,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,28,28 BH3 N2 O2 F2 AlH3     ,-2 4 2 1 1 2     ,325.1213,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,29,29 H2 LiH BH3 CH4 N2 F2 SiH4 S2  ,-2 -9 2 4 2 1 3 2 1  ,695.1032,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,30,30 H2 LiH BH3 CH4 F2 AlH3 SiH4 S2  ,-2 -12 4 2 2 5 2 2 1  ,1290.7358,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,31,31 H2 BH3 CH4 O2 F2 AlH3 P2 Cl2  ,-2 -8 4 2 1 1 2 4 1  ,534.9003,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,32,32 H2 LiH BH3 N2 F2 AlH3 SiH4 S2  ,-2 -11 2 6 1 2 2 2 1  ,685.5818,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,33,33 H2 BH3 CH4 N2 F2 AlH3 S2   ,-2 -6 4 2 2 1 2 2   ,312.6925,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,34,34 H2 BH3 CH4 N2 O2 F2 MgH2 AlH3 SiH4 P2,-2 -10 2 2 1 2 1 2 2 2 1,538.2642,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,35,35 H2 LiH BH3 CH4 O2 AlH3 SiH4 P2 Cl2 ,-2 -20 2 4 4 1 4 2 1 1 ,228.1748,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,36,36 H2 LiH CH4 N2 O2 F2 P2 Cl2  ,-2 3 2 2 1 2 1 1 1  ,552.85,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,37,37 H2 BH3 CH4 O2 F2 AlH3 SiH4 S2  ,-2 -19 8 2 2 1 2 2 2  ,629.7842,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,38,38 H2 BH3 CH4 N2 F2 AlH3 SiH4 P2 S2 ,-2 -12 2 2 2 1 2 4 1 1 ,98.1943,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,39,39 H2 LiH BH3 CH4 F2 NaH Cl2   ,-2 -5 2 2 4 2 2 1   ,436.4044,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,40,40 H2 BH3 CH4 N2 AlH3 SiH4    ,-2 -26 6 6 1 2 4    ,-362.9806,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,41,41 H2 BH3 CH4 F2 NaH AlH3 S2   ,-2 -16 4 6 1 2 2 2   ,160.2909,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,42,42 H2 BH3 CH4 N2 O2 F2 AlH3 P2  ,-2 -11 4 2 1 2 2 4 1  ,754.6458,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MB16-43,43,43 H2 BH3 N2 O2 F2 AlH3 SiH4   ,-2 -7 2 3 1 1 2 4   ,421.9683,"Korth, M.; Grimme, S. J. Chem. Theory Comput. 2009, 5, 993-1003."
+MCONF,1,1 2,-1 1,0.39,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,2,1 3,-1 1,1.74,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,3,1 4,-1 1,1.16,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,4,1 5,-1 1,2.2,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,5,1 6,-1 1,2.2,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,6,1 7,-1 1,2.68,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,7,1 8,-1 1,2.92,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,8,1 9,-1 1,2.23,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,9,1 10,-1 1,2.84,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,10,1 11,-1 1,4.24,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,11,1 12,-1 1,4.45,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,12,1 13,-1 1,3.6,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,13,1 14,-1 1,2.25,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,14,1 15,-1 1,3.74,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,15,1 16,-1 1,5.0,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,16,1 17,-1 1,5.11,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,17,1 18,-1 1,3.18,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,18,1 19,-1 1,3.83,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,19,1 20,-1 1,3.8,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,20,1 21,-1 1,3.11,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,21,1 22,-1 1,5.27,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,22,1 23,-1 1,5.31,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,23,1 24,-1 1,4.5,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,24,1 25,-1 1,3.85,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,25,1 26,-1 1,4.55,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,26,1 27,-1 1,4.76,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,27,1 28,-1 1,4.37,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,28,1 29,-1 1,5.27,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,29,1 30,-1 1,5.67,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,30,1 31,-1 1,4.86,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,31,1 32,-1 1,6.24,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,32,1 33,-1 1,6.26,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,33,1 34,-1 1,5.85,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,34,1 35,-1 1,5.37,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,35,1 36,-1 1,5.53,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,36,1 37,-1 1,7.53,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,37,1 38,-1 1,5.88,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,38,1 39,-1 1,5.58,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,39,1 40,-1 1,6.98,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,40,1 41,-1 1,7.07,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,41,1 42,-1 1,6.39,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,42,1 43,-1 1,7.32,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,43,1 44,-1 1,7.39,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,44,1 45,-1 1,6.18,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,45,1 46,-1 1,7.82,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,46,1 47,-1 1,7.89,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,47,1 48,-1 1,6.74,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,48,1 49,-1 1,8.19,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,49,1 50,-1 1,8.2,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,50,1 51,-1 1,7.28,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+MCONF,51,1 52,-1 1,8.75,"U. R. Fogueri, S. Kozuch, A. Karton and J. M. L. Martin, J.  Phys. Chem. A, 2013, 117, 2269-2277."
+NBPRC,1,nh3 bh3 nh3-bh3,-1 -1 1,-32.1,"A. Karton, private communication."
+NBPRC,2,nh3-bh3 nh2-bh2 h2,-1 1 1,-0.2,"A. Karton, private communication."
+NBPRC,3,nh2-bh2 nh-bh h2,-1 1 1,37.6,"A. Karton, private communication."
+NBPRC,4,nh2-bh2 cbut ,-2 1 ,-19.5,"A. Karton, private communication."
+NBPRC,5,nh2-bh2 bz h2 ,-3 1 3,-48.9,"A. Karton, private communication."
+NBPRC,6,nh2-bh2 ch ,-3 1 ,-46.1,"A. Karton, private communication."
+NBPRC,7,BH3PH3 BH3 PH3,1 -1 -1,-25.2,"A. Karton, private communication."
+NBPRC,8,K_H BH3PH3 H2,1 -1 -1,40.4,"A. Karton, private communication."
+NBPRC,9,BF3PMe3 BF3 PMe3,1 -1 -1,-15.2,"A. Karton, private communication."
+NBPRC,10,K_F BF3PMe3 H2,1 -1 -1,18.5,"A. Karton, private communication."
+NBPRC,11,BCl3PMe3 BCl3 PMe3,1 -1 -1,-31.2,"A. Karton, private communication."
+NBPRC,12,K_Cl BCl3PMe3 H2,1 -1 -1,17.6,"A. Karton, private communication."
+PA26,1,p2 p2p,1 -1,167.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,2,p4 p4p,1 -1,192.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,3,p6 p6p,1 -1,209.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,4,p8 p8p,1 -1,219.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,5,nh3 nh3p,1 -1,211.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,6,h2o h2op,1 -1,171.4,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,7,c2h2 c2h2p,1 -1,157.4,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,8,sih4 sih4p,1 -1,156.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,9,ph3 ph3p,1 -1,192.8,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,10,h2s h2sp,1 -1,174.3,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,11,hcl hclp,1 -1,137.8,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,12,h2 h2p,1 -1,106.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,13,c2f6 c2f6p,1 -1,120.8,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,14,ethanol ethanolp,1 -1,191.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,15,ch3cooh ch3coohp,1 -1,190.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,16,gly glyp,1 -1,218.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,17,phenol phenolp,1 -1,200.4,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,18,ass assp,1 -1,210.2,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,19,ch2s ch2sp,1 -1,188.3,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,20,si2h6 si2h6p,1 -1,181.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,21,cys cysp,1 -1,221.3,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,22,phosphapyrrol phosphapyrrolp,1 -1,219.6,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,23,A Ap,1 -1,192.9,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,24,T Tp,1 -1,210.7,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,25,G Gp,1 -1,236.0,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PA26,26,C Cp,1 -1,235.1,"L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126;"
+PArel,1,A0 A1,-1 1,1.61,(this work).
+PArel,2,A0 A2,-1 1,8.5,(this work).
+PArel,3,T1 T0,-1 1,2.94,(this work).
+PArel,4,T1 T2,-1 1,6.22,(this work).
+PArel,5,T1 T3,-1 1,7.19,(this work).
+PArel,6,arg2 arg0,-1 1,2.38,(this work).
+PArel,7,his1 his2,-1 1,1.19,(this work).
+PArel,8,his1 his0,-1 1,0.79,(this work).
+PArel,9,his1 his3,-1 1,7.05,(this work).
+PArel,10,sugar0 sugar2,-1 1,2.98,(this work).
+PArel,11,sugar0 sugar4,-1 1,3.41,(this work).
+PArel,12,sugar0 sugar3,-1 1,3.21,(this work).
+PArel,13,aminocoohbz2 aminocoohbz1,-1 1,0.6,(this work).
+PArel,14,aminocoohbz2 aminocoohbz3,-1 1,7.21,(this work).
+PArel,15,h4p2o71 h4p2o72,-1 1,2.36,(this work).
+PArel,16,h2s2o71 h2s2o72,-1 1,17.88,(this work).
+PArel,17,s4o42 s4o41,-1 1,11.2,(this work).
+PArel,18,c2h2f41 c2h2f42,-1 1,1.27,(this work).
+PArel,19,c2cl43 c2cl42,-1 1,2.47,(this work).
+PArel,20,c2cl43 c2cl41,-1 1,2.15,(this work).
+PCONF21,1,99 444,-1 1,0.02,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,2,99 357,-1 1,1.01,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,3,99 366,-1 1,0.7,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,4,99 215,-1 1,0.85,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,5,99 300,-1 1,0.78,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,6,99 114,-1 1,1.92,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,7,99 412,-1 1,2.18,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,8,99 691,-1 1,1.61,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,9,99 470,-1 1,1.89,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,10,99 224,-1 1,2.07,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,11,GLY_ab GLY_aR,-1 1,1.07,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,12,GLY_ab GLY_pII,-1 1,1.23,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,13,GLY_ab GLY_aL,-1 1,2.44,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,14,GLY_ab GLY_b,-1 1,2.14,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,15,SER_ab SER_aR,-1 1,1.47,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,16,SER_ab SER_pII,-1 1,2.8,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,17,SER_ab SER_aL,-1 1,2.27,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PCONF21,18,SER_ab SER_b,-1 1,2.74,"A L. Goerigk and S. Grimme, J. Chem. Theory Comput., 2010, 6, 107-126."
+PNICO23,1,1 1a 1b,-1 1 1,1.43,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,2,2 2a 2b,-1 1 1,8.02,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,3,3 3a 3b,-1 1 1,0.64,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,4,4 4a 4b,-1 1 1,4.26,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,5,5 5a 5b,-1 1 1,2.86,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,6,6 6a 6b,-1 1 1,1.32,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,7,7 7a 7b,-1 1 1,4.29,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,8,8 8a 8b,-1 1 1,2.63,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,9,9 9a 9b,-1 1 1,4.91,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,10,10 10a 10b,-1 1 1,2.21,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,11,11 11a 11b,-1 1 1,1.4,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,12,12 12a 12b,-1 1 1,2.62,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,13,13 13a 13b,-1 1 1,3.98,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,14,14 14a 14b,-1 1 1,4.1,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,15,15 15a 15b,-1 1 1,4.34,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,16,16 16a 16b,-1 1 1,1.78,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,17,17 17a 17b,-1 1 1,7.1,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,18,18 18a 18b,-1 1 1,2.35,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,19,19 19a 19b,-1 1 1,5.95,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,20,20 20a 20b,-1 1 1,8.18,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,21,21 21a 21b,-1 1 1,4.92,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,22,22 22a 22b,-1 1 1,8.03,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PNICO23,23,23 23a 23b,-1 1 1,10.97,"D. Setiawan, E. Kraka and D. Cremer, J. Phys. Chem. A, 2015, 119, 1642-1656."
+PX13,1,nh3_2 nh3_2_ts,-1 1,59.3,
+PX13,2,nh3_3 nh3_3_ts,-1 1,46.9,
+PX13,3,nh3_4 nh3_4_ts,-1 1,48.4,
+PX13,4,h2o_2 h2o_2_ts,-1 1,48.6,
+PX13,5,h2o_3 h2o_3_ts,-1 1,29.8,
+PX13,6,h2o_4 h2o_4_ts,-1 1,26.6,
+PX13,7,h2o_5 h2o_5_ts,-1 1,30.1,
+PX13,8,h2o_6 h2o_6_ts,-1 1,35.1,
+PX13,9,hf_2 hf_2_ts,-1 1,42.3,
+PX13,10,hf_3 hf_3_ts,-1 1,20.7,
+PX13,11,hf_4 hf_4_ts,-1 1,14.7,
+PX13,12,hf_5 hf_5_ts,-1 1,14.6,
+PX13,13,hf_6 hf_6_ts,-1 1,16.6,
+RC21,1,1e 1p1 me,-1 1 1,23.43,(this work).
+RC21,2,1e 1p2 1p3,-1 1 1,26.66,(this work).
+RC21,3,2e 2p1 me,-1 1 1,24.74,(this work).
+RC21,4,2e 2p2 2p3,-1 1 1,59.44,(this work).
+RC21,5,3e 3p1 3p2,-1 1 1,57.93,(this work).
+RC21,6,3e 3int1 ,-1 1 ,36.56,(this work).
+RC21,7,3e 3int2 ,-1 1 ,17.91,(this work).
+RC21,8,3e 3int3 ,-1 1 ,16.8,(this work).
+RC21,9,3e 3p2 3p3,-1 1 1,49.85,(this work).
+RC21,10,4e 4p me,-1 1 1,45.16,(this work).
+RC21,11,5e 5p me,-1 1 1,22.24,(this work).
+RC21,12,6e 6int ,-1 1 ,-6.72,(this work).
+RC21,13,6e 6p1 ethylene,-1 1 1,21.21,(this work).
+RC21,14,6e 6p3 me,-1 1 1,22.03,(this work).
+RC21,15,6e 1p2 pr,-1 1 1,28.12,(this work).
+RC21,16,7e 7p1 7p2,-1 1 1,-0.73,(this work).
+RC21,17,7e 7p3 7p4,-1 1 1,50.66,(this work).
+RC21,18,7e 7p5 7p6,-1 1 1,30.38,(this work).
+RC21,19,8e 8p1 ethylene,-1 1 1,49.73,(this work).
+RC21,20,9e 9p1 9p2,-1 1 1,32.81,(this work).
+RC21,21,10e 10p1 10p2,-1 1 1,126.56,(this work).
+RG18,1,ne2 ne ,-1 2 ,0.08,
+RG18,2,ar2 ar ,-1 2 ,0.27,
+RG18,3,kr2 kr ,-1 2 ,0.4,
+RG18,4,ne3 ne ,-1 3 ,0.27,
+RG18,5,ar3 ar ,-1 3 ,0.77,
+RG18,6,kr3 kr ,-1 3 ,1.18,
+RG18,7,ne4 ne ,-1 4 ,0.54,
+RG18,8,ar4 ar ,-1 4 ,1.51,
+RG18,9,ne6 ne ,-1 6 ,1.13,
+RG18,10,hfNe ne hf,-1 1 1,0.23,
+RG18,11,hfAr ar hf,-1 1 1,0.59,
+RG18,12,hfKr kr hf,-1 1 1,0.72,
+RG18,13,c2h2Ne ne c2h2,-1 1 1,0.12,
+RG18,14,c2h2Ar ar c2h2,-1 1 1,0.33,
+RG18,15,c2h6Ne ne c2h6,-1 1 1,0.24,
+RG18,16,c2h6Ar ar c2h6,-1 1 1,0.54,
+RG18,17,bzNe ne bz,-1 1 1,0.4,
+RG18,18,bzAr ar bz,-1 1 1,1.12,
+RSE43,1,E2 P1 E1 P2,-1 -1 1 1,-15.3,(this work).
+RSE43,2,E3 P1 E1 P3,-1 -1 1 1,2.0,(this work).
+RSE43,3,E4 P1 E1 P4,-1 -1 1 1,6.9,(this work).
+RSE43,4,E5 P1 E1 P5,-1 -1 1 1,-0.7,(this work).
+RSE43,5,E6 P1 E1 P6,-1 -1 1 1,0.1,(this work).
+RSE43,6,E7 P1 E1 P7,-1 -1 1 1,1.4,(this work).
+RSE43,7,E8 P1 E1 P8,-1 -1 1 1,-3.0,(this work).
+RSE43,8,E9 P1 E1 P9,-1 -1 1 1,-1.5,(this work).
+RSE43,9,E10 P1 E1 P10,-1 -1 1 1,-2.0,(this work).
+RSE43,10,E11 P1 E1 P11,-1 -1 1 1,-17.7,(this work).
+RSE43,11,E12 P1 E1 P12,-1 -1 1 1,-10.1,(this work).
+RSE43,12,E13 P1 E1 P13,-1 -1 1 1,-8.4,(this work).
+RSE43,13,E15 P1 E1 P15,-1 -1 1 1,-6.4,(this work).
+RSE43,14,E16 P1 E1 P16,-1 -1 1 1,-6.5,(this work).
+RSE43,15,E17 P1 E1 P17,-1 -1 1 1,-6.6,(this work).
+RSE43,16,E18 P1 E1 P18,-1 -1 1 1,-6.5,(this work).
+RSE43,17,E19 P1 E1 P19,-1 -1 1 1,-3.1,(this work).
+RSE43,18,E20 P1 E1 P20,-1 -1 1 1,-3.8,(this work).
+RSE43,19,E21 P1 E1 P21,-1 -1 1 1,-12.5,(this work).
+RSE43,20,E22 P1 E1 P22,-1 -1 1 1,4.7,(this work).
+RSE43,21,E23 P1 E1 P23,-1 -1 1 1,-13.1,(this work).
+RSE43,22,E24 P1 E1 P24,-1 -1 1 1,-11.2,(this work).
+RSE43,23,E25 P1 E1 P25,-1 -1 1 1,-8.9,(this work).
+RSE43,24,E26 P1 E1 P26,-1 -1 1 1,-13.3,(this work).
+RSE43,25,E27 P1 E1 P27,-1 -1 1 1,-3.5,(this work).
+RSE43,26,E28 P1 E1 P28,-1 -1 1 1,-3.8,(this work).
+RSE43,27,E29 P1 E1 P29,-1 -1 1 1,-2.9,(this work).
+RSE43,28,E30 P1 E1 P30,-1 -1 1 1,-6.0,(this work).
+RSE43,29,E31 P1 E1 P31,-1 -1 1 1,-6.4,(this work).
+RSE43,30,E32 P1 E1 P32,-1 -1 1 1,-4.3,(this work).
+RSE43,31,E33 P1 E1 P33,-1 -1 1 1,0.6,(this work).
+RSE43,32,E34 P1 E1 P34,-1 -1 1 1,-11.5,(this work).
+RSE43,33,E35 P1 E1 P35,-1 -1 1 1,-9.1,(this work).
+RSE43,34,E36 P1 E1 P36,-1 -1 1 1,2.4,(this work).
+RSE43,35,E37 P1 E1 P37,-1 -1 1 1,-10.1,(this work).
+RSE43,36,E38 P1 E1 P38,-1 -1 1 1,-0.4,(this work).
+RSE43,37,E39 P1 E1 P39,-1 -1 1 1,-3.5,(this work).
+RSE43,38,E40 P1 E1 P40,-1 -1 1 1,-23.1,(this work).
+RSE43,39,E41 P1 E1 P41,-1 -1 1 1,-25.1,(this work).
+RSE43,40,E42 P1 E1 P42,-1 -1 1 1,-26.4,(this work).
+RSE43,41,E43 P1 E1 P43,-1 -1 1 1,-13.1,(this work).
+RSE43,42,E44 P1 E1 P44,-1 -1 1 1,-6.7,(this work).
+RSE43,43,E45 P1 E1 P45,-1 -1 1 1,-2.3,(this work).
+S22,1,01 01a ,-1 2 ,3.133,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,2,02 02a ,-1 2 ,4.989,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,3,03 03a ,-1 2 ,18.753,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,4,04 04a ,-1 2 ,16.062,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,5,05 05a ,-1 2 ,20.641,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,6,06 06a 06b,-1 1 1,16.934,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,7,07 07a 07b,-1 1 1,16.66,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,8,08 08a ,-1 2 ,0.527,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,9,09 09a ,-1 2 ,1.472,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,10,10 10a 10b,-1 1 1,1.448,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,11,11 11a ,-1 2 ,2.654,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,12,12 12a ,-1 2 ,4.255,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,13,13 13a ,-1 2 ,9.805,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,14,14 14a 14b,-1 1 1,4.524,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,15,15 15a 15b,-1 1 1,11.73,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,16,16 16a 16b,-1 1 1,1.496,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,17,17 17a 17b,-1 1 1,3.275,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,18,18 18a 18b,-1 1 1,2.312,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,19,19 19a 19b,-1 1 1,4.541,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,20,20 20a 20b,-1 1 1,2.717,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,21,21 21a 21b,-1 1 1,5.627,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S22,22,22 22a 22b,-1 1 1,7.097,"M. S. Marshall, L. A. Burns and C. D. Sherrill, J. Chem. Phys., 2011, 135, 194102."
+S66,1,01A 01B 01,1 1 -1,4.92,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,2,02A 02B 02,1 1 -1,5.59,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,3,03A 03B 03,1 1 -1,6.91,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,4,04A 04B 04,1 1 -1,8.1,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,5,05A 05B 05,1 1 -1,5.76,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,6,06A 06B 06,1 1 -1,7.55,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,7,07A 07B 07,1 1 -1,8.23,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,8,08A 08B 08,1 1 -1,5.01,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,9,09A 09B 09,1 1 -1,3.06,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,10,10A 10B 10,1 1 -1,4.16,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,11,11A 11B 11,1 1 -1,5.42,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,12,12A 12B 12,1 1 -1,7.27,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,13,13A 13B 13,1 1 -1,6.19,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,14,14A 14B 14,1 1 -1,7.45,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,15,15A 15B 15,1 1 -1,8.63,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,16,16A 16B 16,1 1 -1,5.12,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,17,17A 17B 17,1 1 -1,17.18,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,18,18A 18B 18,1 1 -1,6.86,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,19,19A 19B 19,1 1 -1,7.41,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,20,20A 20B 20,1 1 -1,19.09,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,21,21A 21B 21,1 1 -1,16.26,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,22,22A 22B 22,1 1 -1,19.49,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,23,23A 23B 23,1 1 -1,19.19,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,24,24A 24B 24,1 1 -1,2.82,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,25,25A 25B 25,1 1 -1,3.9,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,26,26A 26B 26,1 1 -1,9.83,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,27,27A 27B 27,1 1 -1,3.44,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,28,28A 28B 28,1 1 -1,5.71,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,29,29A 29B 29,1 1 -1,6.82,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,30,30A 30B 30,1 1 -1,1.43,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,31,31A 31B 31,1 1 -1,3.38,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,32,32A 32B 32,1 1 -1,3.74,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,33,33A 33B 33,1 1 -1,1.87,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,34,34A 34B 34,1 1 -1,3.78,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,35,35A 35B 35,1 1 -1,2.61,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,36,36A 36B 36,1 1 -1,1.78,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,37,37A 37B 37,1 1 -1,2.4,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,38,38A 38B 38,1 1 -1,3.0,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,39,39A 39B 39,1 1 -1,3.58,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,40,40A 40B 40,1 1 -1,2.9,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,41,41A 41B 41,1 1 -1,4.85,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,42,42A 42B 42,1 1 -1,4.14,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,43,43A 43B 43,1 1 -1,3.71,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,44,44A 44B 44,1 1 -1,2.01,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,45,45A 45B 45,1 1 -1,1.75,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,46,46A 46B 46,1 1 -1,4.26,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,47,47A 47B 47,1 1 -1,2.88,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,48,48A 48B 48,1 1 -1,3.54,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,49,49A 49B 49,1 1 -1,3.33,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,50,50A 50B 50,1 1 -1,2.87,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,51,51A 51B 51,1 1 -1,1.52,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,52,52A 52B 52,1 1 -1,4.71,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,53,53A 53B 53,1 1 -1,4.36,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,54,54A 54B 54,1 1 -1,3.28,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,55,55A 55B 55,1 1 -1,4.19,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,56,56A 56B 56,1 1 -1,3.23,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,57,57A 57B 57,1 1 -1,5.28,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,58,58A 58B 58,1 1 -1,4.15,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,59,59A 59B 59,1 1 -1,2.85,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,60,60A 60B 60,1 1 -1,4.87,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,61,61A 61B 61,1 1 -1,2.91,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,62,62A 62B 62,1 1 -1,3.53,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,63,63A 63B 63,1 1 -1,3.8,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,64,64A 64B 64,1 1 -1,3.0,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,65,65A 65B 65,1 1 -1,3.99,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+S66,66,66A 66B 66,1 1 -1,3.97,"J. &Rcaron;ez&aacute;&ccaron;, K. E. Riley and P. Hobza, J. Chem. Theory Comput., 2011, 7, 2427-2438."
+SCONF,1,C1 C2,-1 1,0.86,(this work)
+SCONF,2,C1 C3,-1 1,2.28,(this work)
+SCONF,3,C1 C4,-1 1,3.08,(this work)
+SCONF,4,C1 C5,-1 1,4.6,(this work)
+SCONF,5,C1 C6,-1 1,4.87,(this work)
+SCONF,6,C1 C7,-1 1,4.16,(this work)
+SCONF,7,C1 C8,-1 1,4.38,(this work)
+SCONF,8,C1 C9,-1 1,6.19,(this work)
+SCONF,9,C1 C10,-1 1,6.18,(this work)
+SCONF,10,C1 C11,-1 1,5.65,(this work)
+SCONF,11,C1 C12,-1 1,5.59,(this work)
+SCONF,12,C1 C13,-1 1,5.93,(this work)
+SCONF,13,C1 C14,-1 1,6.31,(this work)
+SCONF,14,C1 C15,-1 1,6.22,(this work)
+SCONF,15,G1 G2,-1 1,0.2,(this work)
+SCONF,16,G1 G3,-1 1,6.16,(this work)
+SCONF,17,G1 G4,-1 1,5.54,(this work)
+SIE4x4,1,h h2+_1.0 ,1 -1 ,64.4,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,2,h h2+_1.25 ,1 -1 ,58.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,3,h h2+_1.5 ,1 -1 ,48.7,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,4,h h2+_1.75 ,1 -1 ,38.3,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,5,he he+ he2+_1.0,1 1 -1,56.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,6,he he+ he2+_1.25,1 1 -1,46.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,7,he he+ he2+_1.5,1 1 -1,31.3,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,8,he he+ he2+_1.75,1 1 -1,19.1,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,9,nh3 nh3+ nh32+_1.0,1 1 -1,35.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,10,nh3 nh3+ nh32+_1.25,1 1 -1,25.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,11,nh3 nh3+ nh32+_1.5,1 1 -1,13.4,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,12,nh3 nh3+ nh32+_1.75,1 1 -1,4.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,13,h2o h2o+ h2o2+_1.0,1 1 -1,39.7,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,14,h2o h2o+ h2o2+_1.25,1 1 -1,29.1,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,15,h2o h2o+ h2o2+_1.5,1 1 -1,16.9,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+SIE4x4,16,h2o h2o+ h2o2+_1.75,1 1 -1,9.3,"L. Goerigk; S. Grimme, J. Chem. Theory Comput.,  2010, 6, 107-126."
+TAUT15,1,1a 1b,-1 1,4.3,(this work).
+TAUT15,2,2a 2b,-1 1,6.56,(this work).
+TAUT15,3,3a 3b,-1 1,-5.44,(this work).
+TAUT15,4,3a 3c,-1 1,5.25,(this work).
+TAUT15,5,3a 3d,-1 1,13.03,(this work).
+TAUT15,6,4a 4b,-1 1,0.93,(this work).
+TAUT15,7,5a 5b,-1 1,0.74,(this work).
+TAUT15,8,5a 5c,-1 1,1.45,(this work).
+TAUT15,9,6a 6b,-1 1,-0.17,(this work).
+TAUT15,10,6a 6c,-1 1,-0.87,(this work).
+TAUT15,11,6a 6d,-1 1,2.85,(this work).
+TAUT15,13,8a 8b,-1 1,0.55,(this work).
+TAUT15,14,9a 9b,-1 1,0.95,(this work).
+TAUT15,15,10a 10b,-1 1,-0.45,(this work).
+UPU23,1,2p 1a,-1 1,4.87,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,2,2p 1b,-1 1,2.97,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,3,2p 1c,-1 1,8.9,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,4,2p 1g,-1 1,2.22,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,5,2p 1p,-1 1,2.02,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,6,2p 2a,-1 1,3.14,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,7,2p 5z,-1 1,0.57,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,8,2p 6p,-1 1,3.32,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,9,2p 7a,-1 1,7.26,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,10,2p aa,-1 1,3.96,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,11,2p 1e,-1 1,11.13,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,12,2p 0a,-1 1,4.82,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,13,2p 1f,-1 1,14.41,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,14,2p 9a,-1 1,5.15,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,15,2p 4b,-1 1,5.48,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,16,2p 3a,-1 1,6.84,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,17,2p 7p,-1 1,3.9,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,18,2p 8d,-1 1,6.43,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,19,2p 3d,-1 1,5.42,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,20,2p 0b,-1 1,6.7,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,21,2p 1m,-1 1,5.6,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,22,2p 2h,-1 1,10.42,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+UPU23,23,2p 3b,-1 1,6.09,"H. Kruse, A. Mladek, K. Gkionis, A. Hansen, S. Grimme and J. Sponer, J. Chem. Theory Comput., 2015, 11, 4972-4991"
+W4-11,1,h2 h   ,-1 2   ,109.493,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,2,alh3 al h  ,-1 1 3  ,213.169,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,3,alh al h  ,-1 1 1  ,73.57,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,4,sih4 si h  ,-1 1 4  ,324.945,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,5,bh3 b h  ,-1 1 3  ,281.287,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,6,bh b h  ,-1 1 1  ,84.995,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,7,ch2-trip c h  ,-1 1 2  ,190.745,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,8,sih si h  ,-1 1 1  ,73.921,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,9,si2h6 si h  ,-1 2 6  ,535.885,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,10,ch3 c h  ,-1 1 3  ,307.87,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,11,ch4 c h  ,-1 1 4  ,420.42,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,12,b2h6 b h  ,-1 2 6  ,607.023,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,13,sih3f si h f ,-1 1 3 1 ,382.753,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,14,ph3 p h  ,-1 1 3  ,242.267,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,15,c2h6 c h  ,-1 2 6  ,713.08,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,16,propane c h  ,-1 3 8  ,1007.909,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,17,ch2-sing c h  ,-1 1 2  ,181.456,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,18,ch c h  ,-1 1 1  ,84.221,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,19,h2s h s  ,-1 2 1  ,183.913,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,20,hs h s  ,-1 1 1  ,87.731,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,21,c2h5f c h f ,-1 2 5 1 ,721.502,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,22,ch3nh2 c n h ,-1 1 1 5 ,582.301,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,23,ch3f c f h ,-1 1 1 3 ,422.959,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,24,propene c h  ,-1 3 6  ,861.578,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,25,nh3 n h  ,-1 1 3  ,298.018,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,26,ethanol c o h ,-1 2 1 6 ,811.241,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,27,ch3nh c n h ,-1 1 1 4 ,474.629,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,28,c2h4 c h  ,-1 2 4  ,564.095,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,29,methanol c o h ,-1 1 1 4 ,513.501,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,30,hcl h cl  ,-1 1 1  ,107.499,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,31,nh2 n h  ,-1 1 2  ,182.591,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,32,nh n h  ,-1 1 1  ,83.096,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,33,ch2nh2 c n h ,-1 1 1 4 ,482.276,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,34,bhf2 b h f ,-1 1 1 2 ,410.973,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,35,h2o h o  ,-1 2 1  ,232.974,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,36,hf h f  ,-1 1 1  ,141.64,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,37,ch2ch c h  ,-1 2 3  ,446.081,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,38,oh o h  ,-1 1 1  ,107.208,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,39,propyne c h  ,-1 3 4  ,705.605,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,40,acetaldehyde c o h ,-1 2 1 4 ,677.864,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,41,allene c h  ,-1 3 4  ,704.1,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,42,sif4 si f  ,-1 1 4  ,577.78,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,43,bf3 b f  ,-1 1 3  ,470.973,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,44,c2h3f c f h ,-1 2 1 3 ,573.892,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,45,oxirane c o h ,-1 2 1 4 ,651.526,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,46,ch2f2 c f h ,-1 1 2 2 ,437.668,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,47,alf3 al f  ,-1 1 3  ,430.967,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,48,bef2 be f  ,-1 1 2  ,309.099,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,49,ch2c c h  ,-1 2 2  ,359.934,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,50,n2h4 h n  ,-1 4 2  ,438.281,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,51,ch2nh c n h ,-1 1 1 3 ,439.441,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,52,alf al f  ,-1 1 1  ,163.78,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,53,acetic c o h ,-1 2 2 4 ,804.017,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,54,c2h2 c h  ,-1 2 2  ,405.525,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,55,h2co h c o ,-1 2 1 1 ,374.658,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,56,h2cn h c n ,-1 2 1 1 ,343.749,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,57,bf b f  ,-1 1 1  ,182.517,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,58,becl2 be cl  ,-1 1 2  ,225.274,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,59,t-hcoh c o h ,-1 1 1 2 ,322.477,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,60,alcl3 al cl  ,-1 1 3  ,312.651,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,61,c-hcoh c o h ,-1 1 1 2 ,317.647,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,62,alcl al cl  ,-1 1 1  ,122.618,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,63,ketene c o h ,-1 2 1 2 ,533.462,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,64,sif si f  ,-1 1 1  ,142.71,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,65,formic c o h ,-1 1 2 2 ,501.899,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,66,hcnh c n h ,-1 1 1 2 ,336.249,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,67,glyoxal c o h ,-1 2 2 2 ,635.101,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,68,hcof c o f h,-1 1 1 1 1,403.743,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,69,nh2cl n cl h ,-1 1 1 2 ,248.059,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,70,cf4 c f  ,-1 1 4  ,478.76,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,71,hccf c f h ,-1 2 1 1 ,398.472,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,72,hcn h c n ,-1 1 1 1 ,313.418,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,73,hnc h c n ,-1 1 1 1 ,298.203,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,74,cch c h  ,-1 2 1  ,266.163,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,75,hco h c o ,-1 1 1 1 ,279.422,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,76,co c o  ,-1 1 1  ,259.727,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,77,oxirene c o h ,-1 2 1 2 ,456.072,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,78,f2co c o f ,-1 1 1 2 ,420.636,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,79,hocn c o n h,-1 1 1 1 1,410.066,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,80,hooh h o  ,-1 2 2  ,269.089,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,81,t-n2h2 h n  ,-1 2 2  ,296.534,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,82,hnco c o n h,-1 1 1 1 1,434.737,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,83,c-n2h2 h n  ,-1 2 2  ,291.135,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,84,cf2 c f  ,-1 1 2  ,258.782,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,85,co2 c o  ,-1 1 2  ,390.141,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,86,fccf c f  ,-1 2 2  ,386.087,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,87,dioxirane c o h ,-1 1 2 2 ,410.029,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,88,cf c f  ,-1 1 1  ,132.721,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,89,ssh s h  ,-1 2 1  ,165.128,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,90,hocl h o cl ,-1 1 1 1 ,166.229,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,91,nccn n c  ,-1 2 2  ,502.037,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,92,n2 n   ,-1 2   ,228.485,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,93,n2h n h  ,-1 2 1  ,224.864,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,94,ocs o c s ,-1 1 1 1 ,335.747,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,95,sio si o  ,-1 1 1  ,193.052,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,96,clcn cl c n ,-1 1 1 1 ,285.447,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,97,hoo h o  ,-1 1 2  ,175.533,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,98,hcno c o n h,-1 1 1 1 1,364.971,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,99,honc c o n h,-1 1 1 1 1,350.149,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,100,hno h n o ,-1 1 1 1 ,205.89,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,101,hof h o f ,-1 1 1 1 ,158.653,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,102,c-hono h n o ,-1 1 1 2 ,312.219,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,103,t-hono h n o ,-1 1 1 2 ,312.649,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,104,cs2 c s  ,-1 1 2  ,280.778,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,105,hnnn h n  ,-1 1 3  ,331.785,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,106,cs c s  ,-1 1 1  ,172.218,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,107,cn c n  ,-1 1 1  ,181.35,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,108,so3 s o  ,-1 1 3  ,346.943,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,109,ccl2 c cl  ,-1 1 2  ,177.357,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,110,bn3pi b n  ,-1 1 1  ,105.815,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,111,so2 s o  ,-1 1 2  ,260.621,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,112,no n o  ,-1 1 1  ,152.745,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,113,so s o  ,-1 1 1  ,126.465,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,114,n2o n o  ,-1 2 1  ,270.849,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,115,c-hooo h o  ,-1 1 3  ,233.089,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,116,s2 s   ,-1 2   ,104.251,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,117,p4 p   ,-1 4   ,290.578,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,118,cl2 cl   ,-1 2   ,59.75,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,119,o2 o   ,-1 2   ,120.824,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,120,f2 f   ,-1 2   ,39.042,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,121,t-hooo h o  ,-1 1 3  ,233.297,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,122,s2o s o  ,-1 2 1  ,208.781,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,123,p2 p   ,-1 2   ,117.593,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,124,clf cl f  ,-1 1 1  ,62.8,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,125,no2 n o  ,-1 1 2  ,227.882,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,126,clo cl o  ,-1 1 1  ,65.447,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,127,s3 s   ,-1 3   ,168.364,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,128,cl2o cl o  ,-1 2 1  ,101.457,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,129,s4-c2v s   ,-1 4   ,234.348,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,130,of o f  ,-1 1 1  ,53.075,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,131,c2 c   ,-1 2   ,147.023,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,132,oclo o cl  ,-1 2 1  ,128.12,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,133,f2o f o  ,-1 2 1  ,93.78,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,134,b2 b   ,-1 2   ,67.459,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,135,fo2 f o  ,-1 1 2  ,134.721,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,136,cloo cl o  ,-1 1 2  ,126.385,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,137,foof f o  ,-1 2 2  ,152.369,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,138,o3 o   ,-1 3   ,147.428,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,139,bn b n  ,-1 1 1  ,105.239,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+W4-11,140,be2 be   ,-1 2   ,2.669,"A. Karton, S. Daon, J. M. L. Martin and B. Ruscic, Chem. Phys. Lett., 2011, 510, 165-178, DOI."
+WATER27,1,H2O2 H2O ,-1 2 ,4.974,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,2,H2O3 H2O ,-1 3 ,15.708,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,3,H2O4 H2O ,-1 4 ,27.353,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,4,H2O5 H2O ,-1 5 ,35.879,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,5,H2O6 H2O ,-1 6 ,45.988,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,6,H2O6c H2O ,-1 6 ,45.733,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,7,H2O6b H2O ,-1 6 ,45.292,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,8,H2O6c2 H2O ,-1 6 ,44.296,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,9,H2O8d2d H2O ,-1 8 ,72.49,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,10,H2O8s4 H2O ,-1 8 ,72.454,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,11,H2O20 H2O ,-1 20 ,197.804,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,12,H2O20fc H2O ,-1 20 ,207.534,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,13,H2O20fs H2O ,-1 20 ,207.763,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,14,H2O20es H2O ,-1 20 ,209.081,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,15,H3OpH2O H3Op H2O,-1 1 1,33.738,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,16,H3OpH2O2 H3Op H2O,-1 1 2,57.114,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,17,H3OpH2O3 H3Op H2O,-1 1 3,76.755,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,18,H3OpH2O63d H3Op H2O,-1 1 6,117.683,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,19,H3OpH2O62d H3Op H2O,-1 1 6,114.819,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,20,OHmH2O OHm H2O,-1 1 1,26.687,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,21,OHmH2O2 OHm H2O,-1 1 2,48.688,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,22,OHmH2O3 OHm H2O,-1 1 3,67.525,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,23,OHmH2O4c4 OHm H2O,-1 1 4,84.351,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,24,OHmH2O4cs OHm H2O,-1 1 4,85.015,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,25,OHmH2O5 OHm H2O,-1 1 5,100.782,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,26,OHmH2O6 OHm H2O,-1 1 6,115.672,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WATER27,27,H3OpH2O6OHm H2O8s4 ,1 -1 ,29.605,"Bryantsev, V. S.; Diallo, M. S.; van Duin, A. C. T.; Goddard III, W. A. J. Chem. Theory Comput. 2009, 5, 1016-1026."
+WCPT18,1,reac1 ts1 ,-1 1 ,36.76,
+WCPT18,2,reac2 ts2 ,-1 1 ,36.21,
+WCPT18,3,reac3 ts3 ,-1 1 ,60.95,
+WCPT18,4,reac4 ts4 ,-1 1 ,47.52,
+WCPT18,5,reac5 ts5 ,-1 1 ,65.68,
+WCPT18,6,reac6 ts6 ,-1 1 ,81.24,
+WCPT18,7,reac7 ts7 ,-1 1 ,32.0,
+WCPT18,8,reac8 ts8 ,-1 1 ,28.97,
+WCPT18,9,reac9 ts9 ,-1 1 ,58.8,
+WCPT18,10,reac1 h2o ts1h2o,-1 -1 1,5.4,
+WCPT18,11,reac2 h2o ts2h2o,-1 -1 1,2.68,
+WCPT18,12,reac3 h2o ts3h2o,-1 -1 1,28.78,
+WCPT18,13,reac4 h2o ts4h2o,-1 -1 1,8.68,
+WCPT18,14,reac5 h2o ts5h2o,-1 -1 1,33.89,
+WCPT18,15,reac6 h2o ts6h2o,-1 -1 1,59.63,
+WCPT18,16,reac7 h2o ts7h2o,-1 -1 1,5.83,
+WCPT18,17,reac8 h2o ts8h2o,-1 -1 1,3.54,
+WCPT18,18,reac9 h2o ts9h2o,-1 -1 1,33.22,
+YBDE18,1,f2s-cbh22 f2s cbh22 -1,1 1  ,57.17,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,2,f2s-ch2 f2s ch2 -1,1 1  ,91.14,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,3,h2s-cbh22 h2s cbh22 -1,1 1  ,20.96,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,4,h2s-ch2 h2s ch2 -1,1 1  ,36.4,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,5,me2s-cbh22 me2s cbh22 -1,1 1  ,38.99,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,6,me2s-ch2 me2s ch2 -1,1 1  ,51.74,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,7,nf3-cbh22 nf3 cbh22 -1,1 1  ,12.31,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,8,nf3-ch2 nf3 ch2 -1,1 1  ,53.73,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,9,nh3-cbh22 nh3 cbh22 -1,1 1  ,32.58,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,10,nh3-ch2 nh3 ch2 -1,1 1  ,28.87,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,11,nme3-cbh22 nme3 cbh22 -1,1 1  ,42.11,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,12,nme3-ch2 nme3 ch2 -1,1 1  ,42.81,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,13,pf3-cbh22 pf3 cbh22 -1,1 1  ,52.28,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,14,pf3-ch2 pf3 ch2 -1,1 1  ,76.37,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,15,ph3-cbh22 ph3 cbh22 -1,1 1  ,44.8,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,16,ph3-ch2 ph3 ch2 -1,1 1  ,60.11,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,17,pme3-cbh22 pme3 cbh22 -1,1 1  ,66.59,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."
+YBDE18,18,pme3-ch2 pme3 ch2 -1,1 1  ,78.0,"Y. Zhao, H. T. Ng, R. Peverati and D. G. Truhlar, J. Chem.  Theory Comput., 2012, 8, 2824-2834."

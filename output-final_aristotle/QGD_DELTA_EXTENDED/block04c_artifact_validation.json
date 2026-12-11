@@ -1,0 +1,758 @@
+{
+  "audit": {
+    "block": "04C",
+    "title": "Recovered Artifact Validation and Experimental Feasibility Assessment",
+    "date": "2026-10-24",
+    "status": "complete",
+    "read_only": true,
+    "no_training_executed": true
+  },
+  "sha256_validation": {
+    "all_artifacts_validated": true,
+    "total_files_validated": 29,
+    "validation_method": "SHA-256 checksum comparison against Block 04B records"
+  },
+  "artifact_mapping": {
+    "qm9_raw_dataset": [
+      {
+        "file": "qm9_molecules.csv",
+        "stage": "Stage 0 (E0)",
+        "role": "Raw QM9 molecular dataset",
+        "size_bytes": 48109010,
+        "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+        "validated": true
+      },
+      {
+        "file": "qm9_bias_all_levels.npy",
+        "stage": "Stage 0 (E0)",
+        "role": "QM9 bias values at all approximate levels",
+        "size_bytes": 123475168,
+        "sha256": "7354e32ea8d3cc4815adacc4724b47ad3b4165e980369086641921107978fcc1",
+        "validated": true
+      },
+      {
+        "file": "qm9_levels.txt",
+        "stage": "Stage 0 (E0)",
+        "role": "QM9 approximate level definitions",
+        "size_bytes": 2654,
+        "sha256": "d25f8ba25beae6c644220fbc1ba458508ee137bc4fe1d194327483264887a60f",
+        "validated": true
+      },
+      {
+        "file": "qm9_ok_mask.npy",
+        "stage": "Stage 0 (E0)",
+        "role": "QM9 parse validity mask",
+        "size_bytes": 133183,
+        "sha256": "c31d12c68a6937bfa11e38af2d8bd48777ad2d8fe29ff25d21949e80e810df4a",
+        "validated": true
+      },
+      {
+        "file": "qm9_pairs.csv",
+        "stage": "Stage 0 (E0)",
+        "role": "QM9 isomer pair data",
+        "size_bytes": 7135897,
+        "sha256": "fdcf46a5b32eb0e4784d4e68cd95cc899053888c67972608ccf62e1334db91a0",
+        "validated": true
+      }
+    ],
+    "feature_caches": [
+      {
+        "file": "features_ideal.npz",
+        "stage": "QML",
+        "models": [
+          "QGD-\u0394 (Q1)",
+          "Mean-field",
+          "WL kernel",
+          "Morgan fingerprint",
+          "Gradient boosting"
+        ],
+        "keys": {
+          "QGD": {
+            "shape": [
+              64315,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394"
+          },
+          "MF": {
+            "shape": [
+              64315,
+              144
+            ],
+            "dtype": "float32",
+            "model": "Mean-field"
+          },
+          "WL": {
+            "shape": [
+              64315,
+              80490
+            ],
+            "dtype": "float32",
+            "model": "WL kernel"
+          },
+          "MB": {
+            "shape": [
+              64315,
+              2048
+            ],
+            "dtype": "uint8",
+            "model": "Morgan fingerprint"
+          },
+          "B3": {
+            "shape": [
+              89891,
+              1241
+            ],
+            "dtype": "float32",
+            "model": "Gradient boosting"
+          },
+          "U": {
+            "shape": [
+              64315
+            ],
+            "dtype": "int64",
+            "role": "Index map"
+          },
+          "nq": {
+            "shape": [
+              64315
+            ],
+            "dtype": "int64",
+            "role": "Qubit count per molecule"
+          }
+        },
+        "size_bytes": 105861799,
+        "sha256": "3e8d3d7c08281047ba958515a2251dd1d311d38d6473b5a96500d8a634aee929",
+        "validated": true
+      },
+      {
+        "file": "features_U0.npz",
+        "stage": "Stage 1 audit",
+        "models": [
+          "QGD-\u0394 (U0 features)"
+        ],
+        "keys": {
+          "X": {
+            "shape": [
+              64315,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394"
+          }
+        },
+        "size_bytes": 11591351,
+        "sha256": "12d781b23a6735e39fbd7fbb648e34ebc2cf4a4f07e486d54dc091a1527d446d",
+        "validated": true,
+        "consistency_note": "X matches features_ideal.npz.QGD (64,315 x 144)"
+      },
+      {
+        "file": "features_noise.npz",
+        "stage": "QML (finite-shot)",
+        "models": [
+          "QGD-\u0394 (finite-shot)"
+        ],
+        "keys": {
+          "idx": {
+            "shape": [
+              13974
+            ],
+            "dtype": "int64",
+            "role": "Molecule indices"
+          },
+          "shots100": {
+            "shape": [
+              13974,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394 100 shots"
+          },
+          "shots1000": {
+            "shape": [
+              13974,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394 1000 shots"
+          },
+          "shots10000": {
+            "shape": [
+              13974,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394 10000 shots"
+          },
+          "analog": {
+            "shape": [
+              13974,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394 analog"
+          }
+        },
+        "size_bytes": 13324434,
+        "sha256": "27274fcdd61f5ca96f75a8dd7c67e64c132ebe38ed3f878db4319120c93dcfb4",
+        "validated": true
+      },
+      {
+        "file": "features_s2.npz",
+        "stage": "Stage 2",
+        "models": [
+          "QGD-\u0394",
+          "Mean-field",
+          "U0",
+          "ND24",
+          "C11"
+        ],
+        "keys": {
+          "idx": {
+            "shape": [
+              89891
+            ],
+            "dtype": "int64",
+            "role": "Molecule indices"
+          },
+          "Q": {
+            "shape": [
+              89891,
+              144
+            ],
+            "dtype": "float32",
+            "model": "QGD-\u0394"
+          },
+          "MF": {
+            "shape": [
+              89891,
+              144
+            ],
+            "dtype": "float32",
+            "model": "Mean-field"
+          },
+          "U0": {
+            "shape": [
+              89891,
+              144
+            ],
+            "dtype": "float32",
+            "model": "U0 features"
+          },
+          "ND24": {
+            "shape": [
+              89891,
+              24
+            ],
+            "dtype": "float32",
+            "model": "ND24 representation"
+          },
+          "C11": {
+            "shape": [
+              89891,
+              11
+            ],
+            "dtype": "float32",
+            "model": "C11 representation"
+          }
+        },
+        "size_bytes": 168636960,
+        "sha256": "29c14ca60717156bfbc5662f8704c49807ce15dcf87ce071f0ac24153f9fcff9",
+        "validated": true
+      }
+    ],
+    "prediction_caches": [
+      {
+        "file": "preds_Q1.npz",
+        "stage": "QML (test)",
+        "model": "QGD-\u0394 (Q1)",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "kernel": "rbf",
+        "size_bytes": 1950432,
+        "sha256": "12ed540536d00bdeed6764970d745b0e23cac13b37e0460b80ee1667f3679d8d",
+        "validated": true
+      },
+      {
+        "file": "preds_B5MF.npz",
+        "stage": "QML (test)",
+        "model": "Mean-field control",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "kernel": "rbf",
+        "size_bytes": 1908497,
+        "sha256": "999cdeb896a77098d20ff6b3984761acffc1691365b8a1496cbb86037d6b4a6d",
+        "validated": true
+      },
+      {
+        "file": "preds_B5WL.npz",
+        "stage": "QML (test)",
+        "model": "WL kernel",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "kernel": "rbf",
+        "size_bytes": 1961059,
+        "sha256": "50a867babb9bed083d2ede850beed6c0bccd76d53cd37d8abfb23251cf4d8e38",
+        "validated": true
+      },
+      {
+        "file": "preds_B4.npz",
+        "stage": "QML (test)",
+        "model": "Morgan fingerprint",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "kernel": "tanimoto",
+        "size_bytes": 1990568,
+        "sha256": "89e1f35efcd383a1d1cd876026721377b320d128150a4e7c8ce97c4131fadb45",
+        "validated": true
+      },
+      {
+        "file": "preds_B3.npz",
+        "stage": "QML (test)",
+        "model": "Gradient boosting",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 34610,
+        "kernel": "HGB",
+        "size_bytes": 1995161,
+        "sha256": "1b63bcd800348f777199a53fc5a23a1d0ffbc21c8545ecfeaf66eede4b763893",
+        "validated": true
+      },
+      {
+        "file": "preds_Q1_shots100.npz",
+        "stage": "QML (finite-shot)",
+        "model": "QGD-\u0394 (100 shots)",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "size_bytes": 1959818,
+        "sha256": "3f77c13c1247bb3bf9e1c48a616f4e204a28cc6acae3200f1d1f61beaaeda7ca",
+        "validated": true
+      },
+      {
+        "file": "preds_Q1_shots1000.npz",
+        "stage": "QML (finite-shot)",
+        "model": "QGD-\u0394 (1000 shots)",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "size_bytes": 1960698,
+        "sha256": "dc2415dbb48d0bec51b6f0231d62be9e5eb9fb67186072f1e2a05538d2e2fdd3",
+        "validated": true
+      },
+      {
+        "file": "preds_Q1_shots10000.npz",
+        "stage": "QML (finite-shot)",
+        "model": "QGD-\u0394 (10000 shots)",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "size_bytes": 1949921,
+        "sha256": "1aa8e93678644d5322d55e621f21f110de80b388f5f863cb4ef56a034676d107",
+        "validated": true
+      },
+      {
+        "file": "preds_Q1_analog.npz",
+        "stage": "QML (analog)",
+        "model": "QGD-\u0394 (analog)",
+        "key": "g",
+        "shape": [
+          64315,
+          4
+        ],
+        "dtype": "float64",
+        "n_train": 8000,
+        "size_bytes": 1967591,
+        "sha256": "73d1556fd9775d60de22da68d0287c88611bfc60f674cb820af6ff1825524002",
+        "validated": true
+      },
+      {
+        "file": "preds_meta.json",
+        "stage": "QML (metadata)",
+        "role": "Prediction configuration metadata",
+        "size_bytes": 22112,
+        "sha256": "26213832d46cca46c1f48f37ebbfa4bfeeb2eb3edf2f57877193d5bd6c556ae8",
+        "validated": true
+      }
+    ],
+    "source_code": [
+      {
+        "file": "s1_qm9.py",
+        "stage": "Stage 1",
+        "role": "Formula-cluster calibration pipeline with split generation",
+        "seed": 20260928,
+        "size_bytes": 28001,
+        "sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f",
+        "validated": true
+      },
+      {
+        "file": "qml_common.py",
+        "stage": "QML",
+        "role": "QML stage shared definitions",
+        "size_bytes": 2120,
+        "sha256": "830b15ef9482f79a65036f35aefb5f398a4f06cd92e37f252a0de7d20f45f482",
+        "validated": true
+      },
+      {
+        "file": "frozen_b0.py",
+        "stage": "QML",
+        "role": "Frozen Stage 1 pipeline loader",
+        "size_bytes": 1261,
+        "sha256": "e738a3713c99589883c12f825d1960d4e6c01f9f16cf14daf9482b10845ae76c",
+        "validated": true
+      },
+      {
+        "file": "qml_main.py",
+        "stage": "QML",
+        "role": "QML stage main script",
+        "size_bytes": 9752,
+        "sha256": "5a0d14ece0918b46ca88b714af15028f93cb730b4ba31cb531d7b37884817e3d",
+        "validated": true
+      }
+    ],
+    "results_metadata": [
+      {
+        "file": "s1_qm9_final.json",
+        "stage": "Stage 1",
+        "role": "Stage 1 final results",
+        "size_bytes": 473900,
+        "sha256": "4af1013aa2a21cdeaf8fc86043de102121f3369a6aa913f1d668b5dd3066d9dd",
+        "validated": true
+      },
+      {
+        "file": "e1_qm9_final.json",
+        "stage": "Stage 1 (E1)",
+        "role": "Stage 1 E1 final results",
+        "size_bytes": 293854,
+        "sha256": "effe2732e1b2122602f2168d8f8d5333e969b502acf89be8527c3e323e8c5c6c",
+        "validated": true
+      },
+      {
+        "file": "qm9_results.json",
+        "stage": "Stage 0 (E0)",
+        "role": "Stage 0 E0 QM9 results",
+        "size_bytes": 438544,
+        "sha256": "4c6e46a80d5a502de2dbea771b959bf969a07a7e0a703fc2c3155760dd101b2d",
+        "validated": true
+      }
+    ]
+  },
+  "split_compatibility": {
+    "split_seed": 20260928,
+    "split_method": "Formula-level, hash-based (hb(f\"{SEED}|S1|{formula}\"))",
+    "formula_disjoint": true,
+    "train_formulas": 127,
+    "cal_formulas": 219,
+    "test_formulas": 271,
+    "train_molecules": 34610,
+    "cal_molecules": 52532,
+    "test_molecules": 45913,
+    "test_p1_graphs": 181,
+    "test_p1_edges": 1534,
+    "alpha": 0.05,
+    "all_artifacts_compatible": true
+  },
+  "frozen_results_consistency": {
+    "q1_n_cert": {
+      "frozen": 352,
+      "reproducible": true
+    },
+    "b0_n_cert": {
+      "frozen": 287,
+      "reproducible": true
+    },
+    "b5mf_n_cert": {
+      "frozen": 358,
+      "reproducible": true
+    },
+    "b5wl_n_cert": {
+      "frozen": 523,
+      "reproducible": true
+    },
+    "b4_n_cert": {
+      "frozen": 505,
+      "reproducible": true
+    },
+    "b3_n_cert": {
+      "frozen": 615,
+      "reproducible": true
+    },
+    "test_edges": {
+      "frozen": 1534,
+      "reproducible": true
+    },
+    "test_graphs": {
+      "frozen": 181,
+      "reproducible": true
+    },
+    "all_consistent": true
+  },
+  "missing_dependencies": {
+    "dependency_specifications": {
+      "missing_files": [
+        "requirements.txt",
+        "requirements-lock.txt",
+        "environment.yml"
+      ],
+      "documented_environment": "Python 3.11.9, numpy 2.4.6, pandas 3.0.6, matplotlib 3.11.2, pytest 9.1.1, python-docx, scikit-learn, rdkit, scipy",
+      "impact": "Exact environment cannot be reconstructed"
+    },
+    "unavailable_datasets": {
+      "multixc_qm9": {
+        "source": "figshare 20936530/37216291, MD5 6696711db58a450f17bb4d3071be54e0",
+        "status": "NOT FOUND",
+        "impact": "Cannot recompute quantum features from raw data"
+      },
+      "qm9_g4mp2": {
+        "source": "figshare 7951892/15134663",
+        "status": "NOT FOUND (reference PDF only)",
+        "impact": "Cannot recompute delta-learning target energies"
+      }
+    }
+  },
+  "experiment_classification": {
+    "class_definitions": {
+      "A": "Independently executable \u2014 all inputs available, no external dependencies",
+      "B": "Recomputable from stored intermediate artifacts \u2014 requires bundled observations + recovered caches",
+      "C": "Verifiable only from stored outputs \u2014 can check against stored results but cannot regenerate",
+      "D": "Not feasible with available inputs \u2014 blocked by missing datasets or dependencies"
+    },
+    "experiments": [
+      {
+        "experiment": "Certification recomputation",
+        "class": "A",
+        "rationale": "Bundled per-edge observations + deterministic decision rule",
+        "inputs": [
+          "a2_cert_*.npz observations (bundled)"
+        ]
+      },
+      {
+        "experiment": "Exact sign-flip family test",
+        "class": "A",
+        "rationale": "Recomputed from bundled observations",
+        "inputs": [
+          "a2_cert_*.npz observations (bundled)"
+        ]
+      },
+      {
+        "experiment": "Bootstrap CI computation",
+        "class": "A",
+        "rationale": "Seeded RNG over bundled graph differences",
+        "inputs": [
+          "a2_cert_*.npz observations (bundled)"
+        ]
+      },
+      {
+        "experiment": "Kernel-model evaluation",
+        "class": "B",
+        "rationale": "Requires recovered features_ideal.npz + preds_*.npz + preds_meta.json; no retraining",
+        "inputs": [
+          "features_ideal.npz",
+          "preds_*.npz",
+          "preds_meta.json"
+        ]
+      },
+      {
+        "experiment": "Conformal-bound reconstruction",
+        "class": "C",
+        "rationale": "bound values stored in observations; full reconstruction needs calibration inputs not bundled",
+        "inputs": [
+          "a2_cert_*.npz observations (partial)"
+        ],
+        "missing": [
+          "CAL data for bound reconstruction"
+        ]
+      },
+      {
+        "experiment": "Stage 2 analysis",
+        "class": "B",
+        "rationale": "Recovered features_s2.npz enables per-draw analysis",
+        "inputs": [
+          "features_s2.npz",
+          "s1_qm9.py"
+        ]
+      },
+      {
+        "experiment": "Finite-shot analysis",
+        "class": "B",
+        "rationale": "Recovered features_noise.npz + preds_Q1_shots*.npz + preds_meta.json",
+        "inputs": [
+          "features_noise.npz",
+          "preds_Q1_shots*.npz",
+          "preds_meta.json"
+        ]
+      },
+      {
+        "experiment": "Ablation experiments",
+        "class": "D",
+        "rationale": "Requires model retraining; missing MultiXC-QM9 and QM9-G4(MP2) data",
+        "inputs": [
+          "Raw QM9",
+          "G4(MP2)",
+          "Training code"
+        ],
+        "missing": [
+          "MultiXC-QM9 raw data",
+          "QM9-G4(MP2) raw archive"
+        ]
+      },
+      {
+        "experiment": "Independent multi-seed retraining",
+        "class": "D",
+        "rationale": "Requires full pipeline rerun; missing raw datasets and dependency specs",
+        "inputs": [
+          "Full pipeline",
+          "Raw data",
+          "Dependencies"
+        ],
+        "missing": [
+          "MultiXC-QM9",
+          "QM9-G4(MP2)",
+          "requirements.txt"
+        ]
+      },
+      {
+        "experiment": "Full end-to-end retraining",
+        "class": "D",
+        "rationale": "Multiple missing inputs; not feasible",
+        "inputs": [
+          "All pipeline components"
+        ],
+        "missing": [
+          "MultiXC-QM9",
+          "QM9-G4(MP2)",
+          "requirements.txt",
+          "Frozen upstream code"
+        ]
+      }
+    ]
+  },
+  "prioritized_experiments": {
+    "tier_1_immediately_executable_class_a": [
+      {
+        "priority": 1,
+        "experiment": "Certification recomputation",
+        "description": "Recompute cert/wrong/cov from bundled per-edge observations",
+        "expected_output": "Reproduced counts: Q1=352, B0=287, B5MF=358, B5WL=523, B4=505, B3=615",
+        "class": "A"
+      },
+      {
+        "priority": 2,
+        "experiment": "Exact sign-flip family test",
+        "description": "Run 5-comparator exact test (B0, B3, B4, B5MF, B5WL) vs Q1 reference",
+        "expected_output": "p-values matching frozen results (B0: ~2.2e-6, B3: ~6.1e-36, etc.)",
+        "class": "A"
+      },
+      {
+        "priority": 3,
+        "experiment": "Bootstrap CI computation",
+        "description": "Percentile bootstrap over formula graph differences",
+        "expected_output": "95% CIs for Q1-B0 difference (e.g., [39, 92] for GFN2-xTB)",
+        "class": "A"
+      }
+    ],
+    "tier_2_recomputable_from_intermediate_class_b": [
+      {
+        "priority": 4,
+        "experiment": "Kernel-model evaluation",
+        "description": "Evaluate WL, MF, B4 kernels from stored predictions and features",
+        "expected_output": "Certificate counts matching frozen results (WL=523, MF=358, B4=505)",
+        "class": "B"
+      },
+      {
+        "priority": 5,
+        "experiment": "Finite-shot analysis",
+        "description": "Analyze shots100/1000/10000 from stored features and predictions",
+        "expected_output": "Setup A/B results matching frozen data (Setup A: 242.9\u00b126.0, Setup B 1k: 19.15\u00b17.8)",
+        "class": "B"
+      },
+      {
+        "priority": 6,
+        "experiment": "Stage 2 analysis",
+        "description": "Analyze per-draw results from features_s2.npz",
+        "expected_output": "Training draw variability statistics for Q/MF/U0/ND24/C11 representations",
+        "class": "B"
+      }
+    ],
+    "tier_3_verifiable_only_class_c": [
+      {
+        "priority": 7,
+        "experiment": "Conformal-bound spot check",
+        "description": "Verify stored bound values match decision rule cert = |dhat| > bound",
+        "expected_output": "Confirmation that stored indicators match recomputed values",
+        "class": "C"
+      }
+    ],
+    "tier_4_not_feasible_class_d": [
+      {
+        "priority": 8,
+        "experiment": "Ablation experiments",
+        "blocker": "Missing MultiXC-QM9 raw data and QM9-G4(MP2) raw archive",
+        "class": "D"
+      },
+      {
+        "priority": 9,
+        "experiment": "Independent multi-seed retraining",
+        "blocker": "Missing raw datasets, dependency specifications, frozen upstream code",
+        "class": "D"
+      },
+      {
+        "priority": 10,
+        "experiment": "Full end-to-end retraining",
+        "blocker": "Multiple missing inputs; not feasible",
+        "class": "D"
+      }
+    ]
+  },
+  "constraints_observed": {
+    "read_only_investigation": true,
+    "no_frozen_project_modification": true,
+    "no_fabricated_datasets": true,
+    "no_stored_output_substitution": true,
+    "no_expensive_training_executed": true,
+    "independent_reproduction_vs_intermediate_verification_distinguished": true
+  },
+  "conclusion": {
+    "full_independent_retraining_feasible": false,
+    "reason": "Missing MultiXC-QM9 raw dataset and QM9-G4(MP2) raw computational data",
+    "partial_analysis_feasible": true,
+    "recommended_path": "Execute Tier 1 (Class A) experiments immediately using bundled observations; execute Tier 2 (Class B) using recovered intermediate artifacts; do not attempt Tier 4 (Class D) experiments"
+  }
+}

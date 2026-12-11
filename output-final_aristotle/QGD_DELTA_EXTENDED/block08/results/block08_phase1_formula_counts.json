@@ -1,0 +1,44 @@
+{
+  "phase": "block08_phase1_formula_certification",
+  "n_edges": 1534,
+  "n_graphs": 181,
+  "models": [
+    "Q1",
+    "B0"
+  ],
+  "input_files": {
+    "Q1": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_Q1.npz",
+    "B0": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B0.npz"
+  },
+  "edge_ordering_verified": true,
+  "all_graph_ids_present": true,
+  "cert_arrays_boolean": true,
+  "total_certificates": {
+    "Q1": 352,
+    "B0": 287
+  },
+  "total_difference": 65,
+  "mean_paired_graph_difference": 0.35911602209944754,
+  "median_paired_graph_difference": 0.0,
+  "std_dev_differences": 0.9878637405014021,
+  "graphs_q1_better": 67,
+  "graphs_q1_worse": 23,
+  "graphs_q1_equal": 91,
+  "bootstrap": {
+    "n_replicates": 20000,
+    "seed": 12345,
+    "method": "percentile",
+    "mean": 0.35984944751381215,
+    "standard_error": 0.07359742313774031,
+    "ci_lower": 0.2154696132596685,
+    "ci_upper": 0.5027624309392266,
+    "ci_excludes_zero": true
+  },
+  "limitations": [
+    "Graph-level exchangeability assumption for bootstrap",
+    "Does not account for cross-graph dependence through shared features",
+    "No formal conformal coverage guarantee",
+    "No claim of quantum advantage",
+    "Bootstrap CI is not a p-value"
+  ]
+}

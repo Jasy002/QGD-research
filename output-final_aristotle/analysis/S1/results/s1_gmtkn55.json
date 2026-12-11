@@ -1,0 +1,71 @@
+{
+ "note": "descriptive only; unit = GMTKN55 subset; theta fitted on E1 TRAIN items (other items of the same subsets)",
+ "n_graphs": 55,
+ "levels": {
+  "PBE-D3(BJ)": {
+   "n_graphs": 55,
+   "loso_graph_coverage": 0.9636363636363636,
+   "cp": [
+    0.8747357429028499,
+    0.9955654526814093
+   ],
+   "median_R_fullcal": 0.4614177712972807,
+   "failed_subsets": [
+    "DC13",
+    "ISOL24"
+   ]
+  },
+  "TPSS-D3(BJ)": {
+   "n_graphs": 55,
+   "loso_graph_coverage": 0.9636363636363636,
+   "cp": [
+    0.8747357429028499,
+    0.9955654526814093
+   ],
+   "median_R_fullcal": 0.5350685055043634,
+   "failed_subsets": [
+    "FH51",
+    "ISOL24"
+   ]
+  },
+  "B3LYP-D3(BJ)": {
+   "n_graphs": 55,
+   "loso_graph_coverage": 0.9636363636363636,
+   "cp": [
+    0.8747357429028499,
+    0.9955654526814093
+   ],
+   "median_R_fullcal": 0.5024058018987456,
+   "failed_subsets": [
+    "DC13",
+    "ISOL24"
+   ]
+  },
+  "PBE0-D3(BJ)": {
+   "n_graphs": 55,
+   "loso_graph_coverage": 0.9636363636363636,
+   "cp": [
+    0.8747357429028499,
+    0.9955654526814093
+   ],
+   "median_R_fullcal": 0.46080385457705086,
+   "failed_subsets": [
+    "G2RC",
+    "MB16-43"
+   ]
+  },
+  "B2PLYP-D3(BJ)": {
+   "n_graphs": 55,
+   "loso_graph_coverage": 0.9636363636363636,
+   "cp": [
+    0.8747357429028499,
+    0.9955654526814093
+   ],
+   "median_R_fullcal": 0.4711069737710687,
+   "failed_subsets": [
+    "DC13",
+    "ISOL24"
+   ]
+  }
+ }
+}

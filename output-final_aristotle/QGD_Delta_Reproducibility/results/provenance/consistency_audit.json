@@ -1,0 +1,331 @@
+{
+ "all_pass": true,
+ "n_checks": 65,
+ "checks": [
+  {
+   "check": "number in manuscript: TEST graphs",
+   "ok": true,
+   "detail": "181 formula"
+  },
+  {
+   "check": "number in manuscript: TEST pairs",
+   "ok": true,
+   "detail": "1,534 isomer pairs"
+  },
+  {
+   "check": "number in manuscript: TEST molecules",
+   "ok": true,
+   "detail": "2,749 distinct molecules"
+  },
+  {
+   "check": "number in manuscript: CAL graphs/pairs",
+   "ok": true,
+   "detail": "143 CAL graphs (1,197 pairs)"
+  },
+  {
+   "check": "number in manuscript: TRAIN molecules",
+   "ok": true,
+   "detail": "34,610"
+  },
+  {
+   "check": "number in manuscript: B0 count",
+   "ok": true,
+   "detail": "B0 certified 287 pairs (2 incorrect)"
+  },
+  {
+   "check": "number in manuscript: Q1 count",
+   "ok": true,
+   "detail": "QGD-Δ 352 (0 incorrect)"
+  },
+  {
+   "check": "number in manuscript: Q1-B0 diff/CI",
+   "ok": true,
+   "detail": "+65 certificates (95% graph-cluster bootstrap CI [39, 92]"
+  },
+  {
+   "check": "number in manuscript: exact raw p",
+   "ok": true,
+   "detail": "p = 2.2 × 10⁻⁶"
+  },
+  {
+   "check": "number in manuscript: exact Holm p (2 s.f.)",
+   "ok": true,
+   "detail": "p = 4.4 × 10⁻⁶"
+  },
+  {
+   "check": "number in manuscript: exact Holm p (3 s.f.)",
+   "ok": true,
+   "detail": "4.39 × 10⁻⁶"
+  },
+  {
+   "check": "number in manuscript: MF count",
+   "ok": true,
+   "detail": "certified 358 pairs"
+  },
+  {
+   "check": "number in manuscript: Q1-MF",
+   "ok": true,
+   "detail": "−6, 95% CI [−26, 14], exact Holm p = 0.622"
+  },
+  {
+   "check": "number in manuscript: corr molecule",
+   "ok": true,
+   "detail": "0.85"
+  },
+  {
+   "check": "number in manuscript: corr pair",
+   "ok": true,
+   "detail": "r = 0.73"
+  },
+  {
+   "check": "number in manuscript: WL",
+   "ok": true,
+   "detail": "Weisfeiler–Lehman kernel 523"
+  },
+  {
+   "check": "number in manuscript: FP",
+   "ok": true,
+   "detail": "fingerprint kernel 505"
+  },
+  {
+   "check": "number in manuscript: GB",
+   "ok": true,
+   "detail": "gradient boosting 615"
+  },
+  {
+   "check": "number in manuscript: B4 coverage",
+   "ok": true,
+   "detail": "0.906"
+  },
+  {
+   "check": "number in manuscript: B3 ratio",
+   "ok": true,
+   "detail": "4.3 times"
+  },
+  {
+   "check": "number in manuscript: S2 MSE",
+   "ok": true,
+   "detail": "257.5 ± 40.3"
+  },
+  {
+   "check": "number in manuscript: S2 MSE above",
+   "ok": true,
+   "detail": "5 of 20"
+  },
+  {
+   "check": "number in manuscript: S2 PD",
+   "ok": true,
+   "detail": "382.9 ± 25.8"
+  },
+  {
+   "check": "number in manuscript: S2 MF MSE→PD",
+   "ok": true,
+   "detail": "275.3 ± 75.4"
+  },
+  {
+   "check": "number in manuscript: setup A",
+   "ok": true,
+   "detail": "242.9 ± 26.0"
+  },
+  {
+   "check": "number in manuscript: setup A range",
+   "ok": true,
+   "detail": "196–281"
+  },
+  {
+   "check": "number in manuscript: setup B 1000",
+   "ok": true,
+   "detail": "19.15 ± 7.8"
+  },
+  {
+   "check": "number in manuscript: setup B wrong",
+   "ok": true,
+   "detail": "15.1%"
+  },
+  {
+   "check": "number in manuscript: setup B 10000",
+   "ok": true,
+   "detail": "39.9 ± 15.4"
+  },
+  {
+   "check": "number in manuscript: B3LYP reversal",
+   "ok": true,
+   "detail": "−24 [−45, −3]"
+  },
+  {
+   "check": "number in manuscript: PBE/DZP",
+   "ok": true,
+   "detail": "+52 [30, 74]"
+  },
+  {
+   "check": "number in manuscript: PBE/SZ",
+   "ok": true,
+   "detail": "+25 [9, 42]"
+  },
+  {
+   "check": "number in manuscript: molecules needed",
+   "ok": true,
+   "detail": "2,256 to 2,155"
+  },
+  {
+   "check": "number in manuscript: xTB level check",
+   "ok": true,
+   "detail": "0.0016 kcal/mol"
+  },
+  {
+   "check": "every abstract number also occurs in the body",
+   "ok": true,
+   "detail": "missing: []"
+  },
+  {
+   "check": "table embedded verbatim: table1_dataset_configuration.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table2_main_certification.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table3_matched_controls.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table4_stage2_repeated_draws.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table5_finite_shot.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table6_robustness_secondary.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "table embedded verbatim: table7_claim_evidence_summary.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure exists: ../QGD_Delta_Reproducibility/figures/fig1_workflow.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure exists: ../QGD_Delta_Reproducibility/figures/fig2_split_certification.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure exists: ../QGD_Delta_Reproducibility/figures/fig3_main_certificates.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure exists: ../QGD_Delta_Reproducibility/figures/fig4_stage2_draws.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "figure exists: ../QGD_Delta_Reproducibility/figures/fig5_finite_shot.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "01 manuscript: no 'quantum advantage'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "01 manuscript: no 'molecular-pair representation'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "01 manuscript: 'preregistered' only negated",
+   "ok": true,
+   "detail": "positions []"
+  },
+  {
+   "check": "03 final abstract: no 'quantum advantage'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "03 final abstract: no 'molecular-pair representation'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "03 final abstract: 'preregistered' only negated",
+   "ok": true,
+   "detail": "positions []"
+  },
+  {
+   "check": "p = 0.0005 only with explanation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: \\b392\\b",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: 291, 277",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: 0\\.002 kcal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: \\b228\\b",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: \\b321\\b",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "removed value absent: \\b307\\b certificates? at",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "setups A and B not mixed in one sentence without labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "docx contains: B0 certified 287 pairs (2 incorrect) and QGD-Δ 352 (0 incorrect)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "docx contains: status E",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "docx contains: Setup B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "docx has 7+ tables and 5 figures",
+   "ok": true,
+   "detail": "8 tables, 5 figures"
+  }
+ ]
+}

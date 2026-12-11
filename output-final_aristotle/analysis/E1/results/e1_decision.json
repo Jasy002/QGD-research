@@ -1,0 +1,95 @@
+{
+ "criteria": {
+  "A": true,
+  "B": true,
+  "C": true,
+  "D": true,
+  "E": true,
+  "F": false,
+  "G": true,
+  "H": false,
+  "I": true
+ },
+ "decision": "REFORMULATE",
+ "gmtkn55_criteria": {
+  "cov": true,
+  "gain": true,
+  "safe": true,
+  "tight": true
+ },
+ "gmtkn55_pass": true,
+ "gmtkn55_per_level": {
+  "B2PLYP-D3(BJ)": {
+   "cov": true,
+   "gain": true,
+   "safe": true,
+   "tight": true
+  },
+  "B3LYP-D3(BJ)": {
+   "cov": true,
+   "gain": true,
+   "safe": true,
+   "tight": true
+  },
+  "PBE-D3(BJ)": {
+   "cov": true,
+   "gain": true,
+   "safe": true,
+   "tight": true
+  },
+  "PBE0-D3(BJ)": {
+   "cov": true,
+   "gain": true,
+   "safe": true,
+   "tight": true
+  },
+  "TPSS-D3(BJ)": {
+   "cov": true,
+   "gain": true,
+   "safe": true,
+   "tight": true
+  }
+ },
+ "n_final_runs": {
+  "gmtkn55": 2,
+  "qm9": 2
+ },
+ "per_level": {
+  "B3LYP/TZP": {
+   "A": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false,
+   "G": true,
+   "H": false
+  },
+  "GFN2-xTB": {
+   "A": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": true,
+   "G": true,
+   "H": false
+  },
+  "PBE/DZP": {
+   "A": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false,
+   "G": true,
+   "H": false
+  },
+  "PBE/SZ": {
+   "A": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false,
+   "G": true,
+   "H": false
+  }
+ }
+}

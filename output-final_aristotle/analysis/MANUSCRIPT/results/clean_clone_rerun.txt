@@ -1,0 +1,12 @@
+# Clean-clone re-execution performed during manuscript finalisation (git clone of the committed tree)
+# date: 2026-09-28  python 3.11.14, numpy 2.4.6, pandas 3.0.6, scipy 1.17.1, rdkit 2026.03.6, tblite 0.7.0
+FINAL/results/final.json committed a6416b7759ea53c0 rerun a6416b7759ea53c0 IDENTICAL
+EXTENSION/results/ext_results.json committed ab367dae024b932f rerun fa2d46fd06176fcc DIFFERS
+EXTENSION/results/ext_edges.csv committed dea22a08d12a4af2 rerun dea22a08d12a4af2 IDENTICAL
+EXTENSION/results/ext_method_metrics.csv committed e3fd09258cadfaf0 rerun e3fd09258cadfaf0 IDENTICAL
+EXTENSION/results/ext_group_metrics.csv committed 72f347e490abc69a rerun 72f347e490abc69a IDENTICAL
+EXTENSION/results/ext_slices.csv committed 6143d66b245e0924 rerun 6143d66b245e0924 IDENTICAL
+ext_results.json: differing leaves = 73 ; non-float differences = 0 ; max relative float difference = 1.08e-13
+All counts, coverages, certificate numbers and verdicts identical; differences are floating-point round-off in thresholds/ratios (last 2-4 digits).
+S2/results/s2_final.json rerun (clean clone, s2_main.py) sha256 9c27a3158357611ece8a4dfa81cb4ead2388d311ce7a9042700634fa322b83de IDENTICAL to committed
+S1 (s1_qm9.py --final, clean clone): s1_qm9_final.json sha256 4af1013aa2a21cdeaf8fc86043de102121f3369a6aa913f1d668b5dd3066d9dd — IDENTICAL to committed file (EXIT 0).

@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.14, pytest-9.1.1, pluggy-1.6.0
+rootdir: /workspace/request-project/QGD_Delta_Reproducibility
+plugins: anyio-4.14.2
+collected 42 items
+
+tests/test_certification.py .....                                        [ 11%]
+tests/test_data_split.py ....                                            [ 21%]
+tests/test_reproducibility.py .......                                    [ 38%]
+tests/test_statistics.py ..........................                      [100%]
+
+============================= 42 passed in 14.75s ==============================

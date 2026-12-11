@@ -1,0 +1,453 @@
+# Local Manuscript Comparison Report
+
+## Privacy and safety
+- Processed locally; this script contains no network or upload code.
+- Original DOCX files were read only and were not modified.
+
+## File inventory
+- A: `C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_Manuscript\02_FINAL_MANUSCRIPT.docx`
+- B: `C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_Final\02_FINAL_MANUSCRIPT.docx`
+- A: 237 paragraphs, 12 tables, 11921 words
+- B: 184 paragraphs, 8 tables, 8787 words
+- Rough whole-text similarity: 0.425
+
+## Heading-like lines (heuristic)
+### Manuscript A
+- Abstract
+- 1. Introduction
+- 2. Related work
+- 3. Methods
+- 3.1 Dataset
+- 3.2 Molecular graph representation
+- 3.3 Reference electronic-structure calculations
+- 3.4 GFN2-xTB error target
+- 3.5 QGD representation
+- 3.6 Hamiltonian and dynamics
+- 3.7 Feature extraction
+- 3.8 Δ-learning
+- 3.9 Mean-field control
+- 3.10 Classical baselines
+- 3.11 Conformal certification
+- 1. bond-corrected low-cost gap d̂⁰_e = [AE_level(i) − AE_level(k)] − ĉᵀ[z(i) − z(k)];
+- 2. corrected gap d̂_e = d̂⁰_e − Δĝ_e and residual ε_e = d̂_e − d_ref,e;
+- 5. bound b_e = q̂ σ_e; certify e if and only if |d̂_e| > b_e. The decision uses no reference value of a TEST molecule.
+- 3.12 Data splitting
+- 3.13 Hyperparameter selection
+- 3.14 Statistical analysis
+- 3.15 Finite-shot evaluation
+- 4. Results
+- 4.1 Primary certification results
+- 4.2 Matched mean-field result and quantum-attribution controls
+- 4.3 Classical controls and methodological asymmetries
+- 4.4 Feature-block ablations
+- 5. Training-draw analysis
+- 1. Original (frozen) evaluation. One training subsample (seed 20260929), frozen grid, MSE-CV selection: QGD-Δ 352, MF 358 (Section 4).
+- 6. Finite-shot analysis
+- 7. Robustness and secondary analyses
+- 7.1 Reference-method dependence: secondary low-cost levels
+- 7.2 Split and calibration resampling and external sets
+- 7.3 Low-data regime and molecular strata (pre-specified)
+- 7.4 Dataset and feature-map scope
+- 8. Discussion
+- 9. Limitations
+- 3. Calibration variance. Resampling the 143 calibration graphs produced at least as much variance in the certificate count as the training draw.
+- 6. Secondary-level reversal. At B3LYP/TZP the gain over B0 reversed (−24).
+- 8. Dataset. QM9 molecules have at most nine heavy atoms (C, H, N, O, F); the test pairs are similarity-selected; the external sets are small.
+- 10. Reproducibility
+- 11. Conclusion
+- 12. Data and code availability
+- 13. References
+- 2. Vovk V., Gammerman A., Shafer G. Algorithmic Learning in a Random World. Springer (2005). doi:10.1007/b106715.
+- 10. Thanasilp S., Wang S., Cerezo M., Holmes Z. Exponential concentration in quantum kernel methods. Preprint (2022). arXiv:2208.11060.
+- 27. Rogers D., Hahn M. Extended-Connectivity Fingerprints. Journal of Chemical Information and Modeling 50, 742–754 (2010). doi:10.1021/ci100050t.
+- Supplementary Information (outline)
+- results/stage2/stage2_supplementary.json).
+- results/stage2/stage2_supplementary.json).
+### Manuscript B
+- 2. Abstract
+- 3. Introduction
+- 4. a reproducibility package that regenerates every number, table and figure and records the provenance of each value.
+- 4. Related work
+- 5. Problem formulation
+- 6. Methods
+- 6.1 Molecular dataset
+- 6.2 Reference energies
+- 6.3 GFN2-xTB error target
+- 6.4 QGD representation
+- 6.5 Classical mean-field control
+- 6.6 Classical baseline models
+- 6.7 Δ-learning
+- 6.8 Conformal certification
+- 1. bond-corrected low-cost gap d̂⁰_e = [AE_level(i) − AE_level(k)] − ĉᵀ[z(i) − z(k)];
+- 2. corrected gap d̂_e = d̂⁰_e − Δĝ_e and residual ε_e = d̂_e − d_ref,e;
+- 5. bound b_e = q̂ σ_e; certify e if and only if |d̂_e| > b_e. The decision uses no reference value of a TEST molecule.
+- 6.9 Evaluation protocol
+- 6.10 Statistical analysis
+- 6.11 Finite-shot analysis
+- 7. Results
+- 7.1 Frozen main evaluation
+- 7.2 Matched-control comparison
+- 7.3 Stage-2 repeated-draw analysis
+- 7.4 Finite-shot results
+- 7.5 Robustness analysis
+- 7.6 Secondary energy-level analysis
+- 8. Discussion
+- 9. Limitations
+- 3. No quantum-specific attribution. MF, interaction-off and descriptor controls matched or exceeded QGD-Δ; equivalence with MF was not established.
+- 5. Secondary-level reversal. At B3LYP/TZP the gain over B0 reversed (−24).
+- 7. Dataset. QM9 molecules have at most nine heavy atoms (C, H, N, O, F); the test pairs are similarity-selected; the external sets are small.
+- 9. Finite shots. Performance fell below B0 at 1,000 shots in both setups.
+- 10. Reproducibility
+- 11. Conclusion
+- 12. Data and code availability
+- 13. References
+- 11. Vovk V., Gammerman A., Shafer G. Algorithmic Learning in a Random World. Springer (2005). doi:10.1007/b106715.
+- 22. Thanasilp S., Wang S., Cerezo M., Holmes Z. Exponential concentration in quantum kernel methods. Preprint (2022). arXiv:2208.11060.
+- 25. Rogers D., Hahn M. Extended-Connectivity Fingerprints. Journal of Chemical Information and Modeling 50, 742–754 (2010). doi:10.1021/ci100050t.
+- 14. Supplementary Information (outline)
+
+## Exact paragraph overlap
+- Shared: 49
+- A-only: 188
+- B-only: 135
+- See the three paragraph text files in this folder.
+
+## Numeric-token differences
+- Literal text-token counts only; this is not a numerical correctness audit.
+### Tokens appearing more often in A
+- `+125.4`: 1
+- `+13.80`: 1
+- `+18.30`: 1
+- `+4.15`: 1
+- `+4.2`: 1
+- `+4.5`: 1
+- `+41.7`: 1
+- `+47.3`: 1
+- `+53.6`: 1
+- `+59.5`: 1
+- `0`: 10
+- `0%`: 1
+- `0.0005`: 1
+- `0.00053`: 1
+- `0.00091`: 1
+- `0.001`: 5
+- `0.003`: 1
+- `0.004`: 1
+- `0.005`: 1
+- `0.0093`: 1
+- `0.01`: 1
+- `0.013`: 1
+- `0.032`: 2
+- `0.057`: 1
+- `0.064`: 1
+- `0.067`: 1
+- `0.078`: 2
+- `0.082`: 1
+- `0.089`: 1
+- `0.096`: 1
+- `0.108`: 1
+- `0.139`: 1
+- `0.152`: 1
+- `0.2%`: 1
+- `0.243`: 1
+- `0.404`: 1
+- `0.42`: 1
+- `0.5`: 2
+- `0.622`: 1
+- `0.64`: 1
+- `0.73`: 2
+- `0.85`: 1
+- `0.854`: 1
+- `0.91`: 2
+- `0.910`: 2
+- `0.928`: 2
+- `0.946`: 1
+- `0.951`: 4
+- `0.954`: 1
+- `0.96`: 1
+- `0.960`: 1
+- `0.967`: 1
+- `0.99`: 1
+- `04`: 1
+- `05`: 1
+- `06`: 1
+- `07`: 2
+- `1`: 32
+- `1%`: 1
+- `1,000`: 4
+- `1.000`: 3
+- `1.03`: 2
+- `1.5`: 2
+- `10`: 5
+- `10,000`: 1
+- `100,000`: 1
+- `1000`: 8
+- `103.9`: 1
+- `104.8`: 1
+- `109`: 1
+- `109.5`: 1
+- `11`: 2
+- `11.6`: 2
+- `11.7`: 2
+- `110.1`: 1
+- `111`: 1
+- `115`: 1
+- `12`: 3
+- `12.2%`: 3
+- `120.5`: 1
+- `124`: 1
+- `13`: 2
+- `13.0`: 1
+- `13.25`: 1
+- `131`: 1
+- `137`: 1
+- `138.8`: 1
+- `14`: 2
+- `14.15`: 1
+- `14.6%`: 2
+- `141`: 1
+- `143`: 2
+- `144`: 1
+- `146.9`: 1
+- `15`: 2
+- `15.1%`: 1
+- `15.65`: 1
+- `153`: 1
+- `16`: 1
+- `16.8`: 2
+- `171`: 1
+- `18.6`: 1
+- `18.70`: 1
+- `181`: 1
+- `19`: 2
+- `19.6`: 2
+- `2`: 32
+- `2,000`: 3
+- `2,048`: 1
+- `2,155`: 1
+- `2,256`: 1
+- `2,429`: 1
+- `2.5`: 2
+- `20`: 22
+- `20.2%`: 2
+- `200`: 3
+- `201`: 1
+- `20260929`: 1
+- `20261001`: 2
+- `21`: 5
+- `21.6`: 1
+- `218`: 1
+- `22`: 2
+- `229`: 1
+- `23`: 1
+- `23.4`: 1
+- `232.2`: 1
+- `24`: 1
+- `255.3`: 1
+- `257.5`: 1
+- `26`: 5
+- `26.4`: 1
+- `26.6`: 1
+- `262.4`: 1
+- `263`: 1
+- `265.8`: 1
+- `27.4`: 1
+- `286.8`: 1
+- `287`: 2
+- `287.4`: 1
+- `29`: 1
+- `291.9`: 1
+- `296.4`: 1
+- `298`: 1
+- `3`: 10
+- `3.00`: 1
+- `3.1`: 2
+- `3.10`: 1
+- `3.11`: 3
+- `3.12`: 2
+- `3.13`: 2
+- `3.14`: 2
+- `3.15`: 3
+- `3.2`: 1
+- `3.20`: 1
+- `3.3`: 1
+- `3.4`: 1
+- `3.5`: 1
+- `3.6`: 1
+- `3.7`: 1
+- `3.75`: 1
+- `3.8`: 2
+- `3.9`: 1
+- `30.2`: 1
+- `30.2%`: 3
+- `300.5`: 1
+- `301.8`: 1
+- `305`: 1
+- `307.8`: 1
+- `307.9`: 1
+- `308.6`: 1
+- `31.5`: 1
+- `313.0`: 1
+- `313.8`: 1
+- `314.6`: 1
+- `315.4`: 1
+- `317`: 1
+- `32`: 1
+- `321.8`: 1
+- `323.1`: 1
+- `339.2`: 1
+- `34`: 3
+- `343.7`: 1
+- `344.9`: 1
+- `35`: 2
+- `35.1`: 1
+- `352`: 3
+- `358`: 2
+- `359`: 3
+- `36.6`: 1
+- `36.9`: 1
+- `363.2`: 1
+- `367.4`: 1
+- `375.4`: 1
+- `38`: 1
+- `380.1`: 1
+- `382.9`: 1
+- `396`: 1
+- `4`: 11
+- `4,000`: 4
+- `4.1`: 2
+- `4.2`: 1
+- `4.3`: 5
+- `4.39`: 1
+- `4.70`: 1
+- `4.8`: 1
+- `40.3`: 2
+- `403.4`: 2
+- `41`: 1
+- `418.8`: 1
+- `42`: 1
+- `42.0`: 1
+- `45`: 1
+- `47`: 1
+- `48`: 3
+- `482.6`: 1
+- `49`: 1
+- `5`: 13
+- `5%`: 1
+- `5.0`: 2
+- `5.35`: 1
+- `5.8`: 1
+- `500`: 1
+- `51`: 1
+- `51.0`: 1
+- `52`: 1
+- `525`: 1
+- `53`: 1
+- `53.4`: 2
+- `536.6`: 1
+- `54.0`: 1
+- `55.6`: 1
+- `57.8`: 1
+- `58`: 1
+- `58.8`: 1
+- `59.2`: 2
+- `59.8`: 2
+- `6`: 12
+- `6.0`: 1
+- `6.1`: 1
+- `6.40`: 1
+- `60`: 1
+- `61.0`: 1
+- `614.1`: 1
+- `65.1`: 1
+- `66`: 1
+- `67.10`: 1
+- `69`: 2
+- `69.7`: 1
+- `7`: 4
+- `7.0`: 1
+- `7.2`: 1
+- `7.4`: 2
+- `70`: 2
+- `71`: 2
+- `71.1`: 1
+- `742`: 1
+- `75`: 2
+- `8`: 2
+- `8.2`: 1
+- `80`: 1
+- `800`: 3
+- `81.5`: 1
+- `83.5`: 1
+- `87`: 1
+- `88`: 1
+- `9`: 4
+- `9.0`: 1
+- `9.50`: 1
+- `9.7`: 2
+- `95%`: 4
+- `97`: 2
+- `97.5%`: 1
+### Tokens appearing more often in B
+- `0.009`: 1
+- `0.62`: 1
+- `01`: 1
+- `15%`: 1
+- `15.0`: 1
+- `19.15`: 1
+- `294`: 1
+- `33.2`: 1
+- `42.85`: 1
+- `50.4`: 1
+- `6.10`: 1
+- `6.11`: 1
+- `6.2`: 1
+- `6.3`: 1
+- `6.4`: 1
+- `6.5`: 1
+- `6.6`: 1
+- `6.7`: 1
+- `6.8`: 1
+- `6.9`: 1
+- `67.8`: 1
+- `7.3`: 1
+- `7.5`: 2
+- `7.6`: 1
+- `7.8`: 1
+
+## Table inventory
+- A tables: 12
+- B tables: 8
+### A
+- Table 1: 15 rows
+- Table 2: 3 rows
+- Table 3: 10 rows
+- Table 4: 17 rows
+- Table 5: 5 rows
+- Table 6: 4 rows
+- Table 7: 5 rows
+- Table 8: 5 rows
+- Table 9: 8 rows
+- Table 10: 7 rows
+- Table 11: 6 rows
+- Table 12: 8 rows
+### B
+- Table 1: 15 rows
+- Table 2: 3 rows
+- Table 3: 10 rows
+- Table 4: 17 rows
+- Table 5: 4 rows
+- Table 6: 5 rows
+- Table 7: 8 rows
+- Table 8: 8 rows
+
+## Limitations
+- Heading detection is heuristic and needs manual review.
+- Exact paragraph matching will treat rewritten equivalents as different.
+- Similarity is not a measure of scientific quality or correctness.
+- Numeric differences may come from tables, references, formatting, or revisions.
+- This script does not verify calculations, citations, methods, statistics, or scientific validity.
+- Do not automatically merge based on th is report; review the extracted text and claim-evidence matrix.
+
+## Output folder
+`C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_DELTA_EXTENDED\block09\manuscript_comparison`

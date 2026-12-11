@@ -1,0 +1,8 @@
+fingerprints done
+graphs built 19991
+A {'rep': 0, 'n_cert': 252, 'n_wrong': 1, 'recorded': 252}
+fingerprints done
+graphs built 19991
+B {'rep': 0, 'n_cert': 32, 'n_wrong': 9, 'recorded': 32}
+A: 242.9 +/- 26.0 | B(1000): 19.15 +/- 7.8 wrong rate 0.151
+checks A: 6 / 6 B: 8 / 8 []

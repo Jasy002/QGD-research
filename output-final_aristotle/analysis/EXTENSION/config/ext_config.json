@@ -1,0 +1,39 @@
+{
+  "version": "EXT-1.0",
+  "protocol": "EXTENSION_PROTOCOL.md",
+  "frozen_inputs_read_only": ["../E0/data/qm9_molecules.csv", "../S2/data/x1_molecules.csv", "../S2/data/x2_molecules.csv",
+                              "../FINAL/data/x3_molecules.csv", "../S1/scripts/s1_qm9.py", "../FINAL/scripts/final_main.py",
+                              "../S2/results/s2_x2_reference_pairs.csv"],
+  "alpha": 0.05,
+  "seed": 20260928,
+  "level_external": "GFN2-xTB",
+  "evaluation_sets": {
+    "QM9T": "frozen S1 mainTEST P1 graphs (reference G4(MP2); in distribution)",
+    "X1A": "frozen FINAL/S2 X1 P1 graphs (reference G4(MP2); 10-14 heavy atoms)",
+    "X2G": "frozen S2 X2 P1 graph (reference W1-F12; C8H8)",
+    "X3A": "frozen FINAL X3 P1 graphs (reference G4(MP2); PAH/PAF 16-35 heavy atoms)"
+  },
+  "B_weighted": {
+    "graph_covariates": ["heavy", "n_edges", "frac_aromatic", "mean_rings", "mean_tanimoto", "frac_smallring",
+                         "eclass_CH", "eclass_CHN", "eclass_CHO", "eclass_CHNO", "eclass_F"],
+    "classifier": "L2 logistic regression, standardized covariates (CAL-graph mean/sd), lambda=1.0, Newton, 100 iterations",
+    "weights": "w = p/(1-p) * n_cal/n_dep (odds ratio), per graph",
+    "quantile": "Tibshirani et al. 2019 weighted conformal quantile with point mass at +inf carrying the test-graph weight"
+  },
+  "B_tv": {"rho": 0.025, "calibration_level": 0.025},
+  "C_groups": {"C_comp": "eclass of the formula graph (CH, CHN, CHO, CHNO, F)",
+               "C_size": "heavy-atom count of the formula: {<=7, 8, 9}; any other size has no calibration group"},
+  "E_groups": {"E_flag": "edge flagged if either molecule has a 3- or 4-membered ring (RDKit SSSR); Mondrian over {flagged, unflagged}, alpha/2 each",
+               "E_sigma": "edge flagged if sigma_e > median sigma of QM9 CAL P1 edges; Mondrian over {high, low}, alpha/2 each",
+               "E_support": "abstain on every edge whose molecules have more heavy atoms than the QM9 calibration maximum (9) or whose composition class has < 19 calibration graphs; otherwise frozen bound"},
+  "D_reference": {"alpha_model": 0.025, "alpha_ref": 0.025, "ref_pairs": "../S2/results/s2_x2_reference_pairs.csv (15 pairs)",
+                  "D_emp_u_kcal": 1.686, "D_emp_status": "uncalibrated sensitivity only"},
+  "F_decision": {"F_bf": "cost-weighted Bonferroni with weights fixed from reference costs (equal within a formula graph -> equals Bonferroni)",
+                 "F_adaptive": "greedy data-adaptive allocation of alpha by conformal p-values of |dhat|/sigma (known invalid; adversarial demonstration only)"},
+  "G_combined": "certify only if certified by B_weighted, C_comp and E_flag simultaneously",
+  "slices": {"low_similarity": "tanimoto < 0.3", "high_similarity": "tanimoto >= 0.7", "large": "heavy >= 20",
+             "strained": "3/4-membered ring in either molecule", "polycyclic": ">= 3 SSSR rings in either molecule",
+             "unusual_pi": "triple bond, cumulene (C=C=C), or double bond inside a 3/4-membered ring in either molecule",
+             "high_energy": "higher-reference-energy molecule of the edge is in the top quartile of its formula (evaluation-only stratification)",
+             "sparse_formula": "graph with a single edge", "rare_family": "composition class with < 10 percent of the set's edges"}
+}

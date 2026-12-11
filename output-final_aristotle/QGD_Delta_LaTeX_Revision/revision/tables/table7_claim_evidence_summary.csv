@@ -1,0 +1,8 @@
+Claim,Status,Evidence,Qualification
+QGD-Δ certified more pairs than the original certifier B0 in the frozen evaluation,VERIFIED (frozen draw),"352 vs 287, +65 [39, 92], exact Holm p 4.4×10⁻⁶",single training subsample and split
+The improvement over B0 is robust to the training draw,NOT SUPPORTED (validation-loss selection),257.5 ± 40.3; above B0 in 5/20 draws,"PD-CV: 382.9 ± 25.8, 20/20 — selection-rule effect, not quantum-specific"
+The improvement over B0 holds at other approximate levels,QUALIFIED,"PBE/SZ +25, PBE/DZP +52; B3LYP/TZP −24 (reversal)",level dependent
+QGD-Δ outperforms classical baselines,NOT SUPPORTED,"MF 358, WL 523, fingerprint 505, GB 615",B4 under-covers; B3 has 4.3× data
+The gain is attributable to the quantum (interacting) component,NOT SUPPORTED,Q1 − MF = −6 (exact p 0.62); U0 418 > Q1 on the frozen draw; Stage-2 status E,equivalence with MF not established
+QGD-Δ remains useful under finite shots,NOT SUPPORTED,setup A 242.9 ± 26.0 (< 287 in 10/10); setup B 19.15 ± 7.8 (15.1% wrong),"separate setups, never pooled"
+"Performance benefit over classical computation, or on quantum hardware",NOT CLAIMED,no hardware experiment; exact classical simulation of ≤ 9 qubits (QM9),—

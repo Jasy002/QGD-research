@@ -1,0 +1,115 @@
+{
+ "shots": 1000,
+ "n_molecules_sampled": 13974,
+ "reproduce_stored": {
+  "n_cert": 246,
+  "n_wrong": 1,
+  "max_abs_pred_diff": 2.1168489183764905e-10
+ },
+ "B0_n_cert": 287,
+ "repeats": [
+  {
+   "rep": 0,
+   "n_cert": 252,
+   "n_wrong": 1,
+   "graph_coverage": 0.9668508287292817,
+   "q": 6.3951521152544855,
+   "sim_seconds": 52.443336486816406,
+   "total_seconds": 75.5323703289032
+  },
+  {
+   "rep": 1,
+   "n_cert": 248,
+   "n_wrong": 0,
+   "graph_coverage": 0.988950276243094,
+   "q": 5.82410294575061,
+   "sim_seconds": 55.09303855895996,
+   "total_seconds": 78.63408422470093
+  },
+  {
+   "rep": 2,
+   "n_cert": 224,
+   "n_wrong": 0,
+   "graph_coverage": 0.9779005524861878,
+   "q": 5.770812143534775,
+   "sim_seconds": 54.93915295600891,
+   "total_seconds": 77.82310223579407
+  },
+  {
+   "rep": 3,
+   "n_cert": 196,
+   "n_wrong": 1,
+   "graph_coverage": 0.9779005524861878,
+   "q": 6.663424978590909,
+   "sim_seconds": 53.419445514678955,
+   "total_seconds": 77.51828241348267
+  },
+  {
+   "rep": 4,
+   "n_cert": 220,
+   "n_wrong": 0,
+   "graph_coverage": 0.9613259668508287,
+   "q": 6.199906923233902,
+   "sim_seconds": 54.933255672454834,
+   "total_seconds": 78.05966854095459
+  },
+  {
+   "rep": 5,
+   "n_cert": 281,
+   "n_wrong": 1,
+   "graph_coverage": 0.9502762430939227,
+   "q": 5.300603071936174,
+   "sim_seconds": 53.68839740753174,
+   "total_seconds": 76.2977864742279
+  },
+  {
+   "rep": 6,
+   "n_cert": 225,
+   "n_wrong": 0,
+   "graph_coverage": 0.9723756906077348,
+   "q": 6.693215759584321,
+   "sim_seconds": 53.06035900115967,
+   "total_seconds": 75.55411553382874
+  },
+  {
+   "rep": 7,
+   "n_cert": 257,
+   "n_wrong": 1,
+   "graph_coverage": 0.9723756906077348,
+   "q": 5.788843668143349,
+   "sim_seconds": 54.483102560043335,
+   "total_seconds": 77.77517485618591
+  },
+  {
+   "rep": 8,
+   "n_cert": 256,
+   "n_wrong": 0,
+   "graph_coverage": 0.9723756906077348,
+   "q": 5.46670708082337,
+   "sim_seconds": 56.978010177612305,
+   "total_seconds": 81.00124931335449
+  },
+  {
+   "rep": 9,
+   "n_cert": 270,
+   "n_wrong": 2,
+   "graph_coverage": 0.9613259668508287,
+   "q": 5.510350850108618,
+   "sim_seconds": 56.39390325546265,
+   "total_seconds": 79.95328426361084
+  }
+ ],
+ "summary": {
+  "n": 10,
+  "mean": 242.9,
+  "sd": 25.963435828102565,
+  "min": 196,
+  "max": 281,
+  "t_ci95_mean": [
+   224.32816724068408,
+   261.47183275931593
+  ],
+  "wrong_total": 6,
+  "frac_reps_below_B0_287": 1.0
+ }
+}

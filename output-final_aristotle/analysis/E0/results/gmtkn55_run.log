@@ -1,0 +1,13 @@
+PBE D3(BJ) done
+TPSS D3(BJ) done
+B3LYP D3(BJ) done
+PBE0 D3(BJ) done
+B2PLYP D3(BJ) done
+PBE without done
+TPSS without done
+B3LYP without done
+PBE0 without done
+B2PLYP without done
+/workspace/request-project/analysis/E0/scripts/analyze_gmtkn55.py:66: RuntimeWarning: All-NaN slice encountered
+  Bf[s] = float(np.nanmax(ab[m])) if m.sum() < 20 else q(ab[m], .99)
+sweep 216

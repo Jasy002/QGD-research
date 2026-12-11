@@ -1,0 +1,309 @@
+# A_drug_discove
+10.1002/spe.3039|2021|Quantum computing: A taxonomy, systematic review and future directions
+10.1016/j.physrep.2022.08.003|2022|The Variational Quantum Eigensolver: A review of methods and best practices
+10.1038/s41598-024-67897-8|2024|A hybrid quantum computing pipeline for real world drug discovery
+# A_drug_discove
+1907.07128v2|2019|High-Quality Protein Force Fields with Noisy Quantum Processors
+10.1038/ncomms5213|2014|A variational eigenvalue solver on a photonic quantum processor
+10.1038/s42254-021-00348-9|2021|Variational quantum algorithms
+# A_drug_discove
+2311.01242v1|2023|Pushing the Limits of Quantum Computing for Simulating PFAS Chemistry
+2102.07045v3|2021|Optimizing Electronic Structure Simulations on a Trapped-ion Quantum Computer using Problem Dec
+10.22331/q-2020-09-21-327|2020|Quantum computing with neutral atoms
+# B_property_pre
+10.1002/wcms.1481|2020|The prospects of quantum computing in computational molecular biology
+# C_protein_liga
+2010.07883v2|2020|Quantum Simulations of SARS-CoV-2 Main Protease Mpro Enable Accurate Scoring of Diverse Ligands
+# D_docking
+2403.00507v1|2024|Molecular unfolding formulation with enhanced quantum annealing approach
+10.1103/revmodphys.94.015004|2022|Noisy intermediate-scale quantum algorithms
+# D_docking
+2608.19868v1|2026|Resource-Efficient Bio-Molecular Docking on a NISQ-era Digital Quantum Computer
+2508.18147v2|2025|A Scalable Heuristic for Molecular Docking on Neutral-Atom Quantum Processors
+10.1038/s41586-022-04725-x|2022|Quantum computational advantage with a programmable photonic processor
+# E_binding_free
+2511.17821v1|2025|Quantum Algorithm for Estimating Gibbs Free Energy and Entropy via Energy Derivatives
+2604.19319v1|2026|An Oracle-Free Quantum Algorithm for Nonadiabatic Quantum Molecular Dynamics
+2304.06070v2|2023|A hybrid quantum algorithm to detect conical intersections
+2606.30402v1|2026|Quantum Computations on Fusion Blanket Molten Salts
+10.1088/1367-2630/18/2/023023|2016|The theory of variational hybrid quantum-classical algorithms
+10.1103/physrevx.6.031007|2016|Scalable Quantum Simulation of Molecular Energies
+10.1038/s41467-019-10988-2|2019|An adaptive variational algorithm for exact molecular simulations on a quantum computer
+10.1038/npjqi.2015.23|2016|Quantum algorithms: an overview
+10.1088/2058-9565/aad3e4|2018|Strategies for quantum computing molecular energies using the unitary coupled cluster ansatz
+10.1088/2058-9565/aab822|2018|Quantum optimization using variational algorithms on near-term quantum devices
+# E_binding_free
+2508.16719v2|2025|Fullqubit alchemist: Quantum algorithm for alchemical free energy calculations
+2512.06141v1|2025|Synergistic Computational Approaches for Accelerated Drug Discovery: Integrating Quantum Mechan
+2509.08948v3|2025|Estimation of deuteron binding energy with renormalization group-based effective interactions u
+10.1088/0953-8984/21/39/395502|2009|QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materia
+# F_reaction_pre
+2607.27009v1|2026|Embedded quantum computing for many-body surface reaction
+2503.12084v3|2025|Quantum Simulations of Chemical Reactions: Achieving Accuracy with NISQ Devices
+2312.05426v1|2023|Enhancing the Electron Pair Approximation with Measurements on Trapped Ion Quantum Computers
+2312.07617v1|2023|Quantum Computing for Nuclear Physics
+# G_pathway_sele
+2206.03637v1|2022|Exploring accurate potential energy surfaces via integrating variational quantum eigensovler wi
+2501.00575v1|2024|AI and Quantum Computing in Binary Photocatalytic Hydrogen Production
+2108.12371v3|2021|The Impact of Hardware Specifications on Reaching Quantum Advantage in the Fault Tolerant Regim
+10.22331/q-2018-08-06-79|2018|Quantum Computing in the NISQ era and beyond
+# H_transition_s
+0904.2351v1|2009|Molecular architectures based on pi-conjugated block copolymers for global quantum computation
+2504.03055v1|2025|Simulation of Atomic Layer Deposition with a Quantum Computer
+2412.08422v2|2024|Commercial CMOS Process for Quantum Computing: Quantum Dots and Charge Sensing in a 22 nm Fully
+10.1103/physreva.57.120|1998|Quantum computation with quantum dots
+10.1038/s41557-019-0232-y|2019|Molecular spins for quantum computation
+# I_strong_corre
+10.1038/s41467-023-37587-6|2023|Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry
+10.1038/npjqi.2015.1|2015|Majorana zero modes and topological quantum computation
+10.1103/physrevx.8.031022|2018|Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator
+10.1038/s41467-021-27045-6|2021|Noise-induced barren plateaus in variational quantum algorithms
+10.1038/s41534-020-0259-3|2020|Ground-state energy estimation of the water molecule on a trapped-ion quantum computer
+10.1038/s41534-020-00341-7|2021|Efficient and noise resilient measurements for quantum chemistry on near-term quantum computers
+# I_strong_corre
+10.1088/1361-6455/aaa31b|2017|Quantum simulation of strongly correlated condensed matter systems
+10.1088/2040-8978/18/10/104005|2016|Quantum simulation with interacting photons
+10.1038/s41534-021-00416-z|2021|Low rank representations for quantum simulation of electronic structure
+10.1038/s41567-024-02738-z|2025|Programmable simulations of molecules and materials with reconfigurable quantum processors
+10.1103/physrevx.8.011032|2018|Towards Quantum Simulation with Circular Rydberg Atoms
+# I_strong_corre
+2404.18878v2|2024|Spin coupling is all you need: Encoding strong electron correlation in molecules on quantum com
+2409.11748v1|2024|Rapid initial state preparation for the quantum simulation of strongly correlated molecules
+2506.13386v1|2025|Entanglement-minimized orbitals enable faster quantum simulation of molecules
+2203.02012v1|2022|Localized Quantum Chemistry on Quantum Computers
+2512.19778v3|2025|Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis
+10.1103/prxquantum.2.017003|2021|Quantum Simulators: Architectures and Opportunities
+10.1103/physrevx.7.021050|2017|Efficient Variational Quantum Simulator Incorporating Active Error Minimization
+# J_transition_m
+2604.14921v2|2026|Split-Evolution Quantum Phase Estimation for Particle-Conserving Hamiltonians
+2011.03494v3|2020|Even more efficient quantum computations of chemistry through tensor hypercontraction
+2601.08533v1|2026|Symmetry-Adapted State Preparation for Quantum Chemistry on Fault-Tolerant Quantum Computers
+2607.21563v1|2026|Fault-tolerant quantum algorithms for simulating atomic nuclei
+2412.01338v1|2024|Simultaneously optimizing symmetry shifts and tensor factorizations for cost-efficient Fault-To
+10.1103/physrevresearch.3.033055|2021|Quantum computing enhanced computational catalysis
+10.22331/q-2019-03-05-128|2019|A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery
+10.1088/1367-2630/aac54f|2018|Fermion-to-qubit mappings with varying resource requirements for quantum simulation
+10.48550/arxiv.2009.12472|2020|How will quantum computers provide an industrially relevant computational advantage in quantum 
+10.1103/prxquantum.2.040332|2021|Fault-Tolerant Quantum Simulations of Chemistry in First Quantization
+10.48550/arxiv.2107.12769|2021|Lattice Quantum Chromodynamics and Electrodynamics on a Universal Quantum Computer
+10.1103/yngp-5fpm|2025|Faster Quantum Chemistry Simulations on a Quantum Computer with Improved Tensor Factorization a
+10.1103/prxquantum.6.020327|2025|Rapid Initial-State Preparation for the Quantum Simulation of Strongly Correlated Molecules
+10.48550/arxiv.2203.17181|2022|Quantum computing at the quantum advantage threshold: a down-to-business review
+# K_spin_state
+cond-mat/0411755v1|2004|Spin quantum computation in silicon nanostructures
+2201.09307v1|2022|Some aspects of Affleck-Kennedy-Lieb-Tasaki models: tensor network, physical properties, spectr
+1911.01949v1|2019|Quantum computation toolbox for decoherence-free qubits using multi-band alkali atoms
+2301.09369v2|2023|Sketching phase diagrams using low-depth variational quantum algorithms
+quant-ph/0003031v1|2000|Silicon-based Quantum Computation
+1501.01298v3|2015|Magic State Distillation and Gate Compilation in Quantum Algorithms for Quantum Chemistry
+2407.10555v2|2024|Encoded probabilistic imaginary-time evolution on a trapped-ion quantum computer for ground and
+quant-ph/0008112v1|2000|Analogical Modeling and Quantum Computing
+cond-mat/0606627v2|2006|Universal quantum computing with correlated spin-charge states
+1103.5076v3|2011|Holonomic quantum computing in symmetry-protected ground states of spin chains
+10.1038/35071024|2001|Quantum computing in molecular magnets
+# L_photochemist
+2603.19007v1|2026|End-to-End Simulation of Chemical Dynamics on a Quantum Computer
+2601.12239v1|2026|Inverse Quantum Simulation for Quantum Material Design
+2012.01852v2|2020|Analog quantum simulation of chemical dynamics
+2506.19337v2|2025|A Perspective on Quantum Computing Applications in Quantum Chemistry using 25--100 Logical Qubi
+2511.22324v3|2025|Excited state preparation on a quantum computer through adiabatic light-matter coupling
+2307.07092v1|2023|Spin-Flip Unitary Coupled Cluster Method: Toward Accurate Description of Strong Electron Correl
+10.1021/acs.accounts.1c00514|2021|Molecular Quantum Dynamics: A Quantum Computing Perspective
+10.1021/acs.jpclett.3c00330|2023|Quantum Embedding Method for the Simulation of Strongly Correlated Systems on Quantum Computers
+# M_nonadiabatic
+10.1007/s11467-022-1249-z|2023|Noisy intermediate-scale quantum computers
+10.1103/physrevb.104.214302|2021|Efficient bond-adaptive approach for finite-temperature open quantum dynamics using the one-sit
+10.1002/cbic.202300120|2023|Quantum Computing for Molecular Biology**
+10.1103/physrevresearch.4.033154|2022|Measurements as a roadblock to near-term practical quantum advantage in chemistry: Resource ana
+# M_nonadiabatic
+2512.15889v1|2025|Quantum Algorithms for Photoreactivity in Cancer-Targeted Photosensitizers
+10.1038/srep03589|2014|From transistor to trapped-ion computers for quantum chemistry
+10.1038/s41534-020-0278-0|2020|Resource-efficient digital quantum simulation of d-level systems for photonic, vibrational, and
+10.1039/d0sc01908a|2020|Hardware efficient quantum algorithms for vibrational structure calculations
+10.1103/physreva.105.032418|2022|Quantum simulation of quantum field theory in the light-front formulation
+10.1088/2058-9565/abe989|2021|Quantum information processing with bosonic qubits in circuit QED
+# M_nonadiabatic
+2503.07388v1|2025|Multi-set variational quantum dynamics algorithm for simulating nonadiabatic dynamics on quantu
+2306.01671v1|2023|Nonadiabatic nuclear-electron dynamics: a quantum computing approach
+2211.02302v1|2022|Excited-state molecular dynamics simulation based on variational quantum algorithms
+2512.20828v1|2025|Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamic
+2409.04427v3|2024|Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules
+2401.15565v1|2024|Quantum Simulation of Conical Intersections
+10.1103/physrevlett.125.260511|2020|Nonadiabatic Molecular Quantum Dynamics with Quantum Computers
+# M_nonadiabatic
+10.1103/physrevx.8.021027|2018|Quantum Simulation of the Quantum Rabi Model in a Trapped Ion
+10.1140/epjqt9|2014|Efficient quantum simulation of fermionic and bosonic models in trapped ions
+10.1038/s41467-024-47186-8|2024|Quantum simulation of the bosonic Kitaev chain
+10.1039/d3sc02453a|2023|Predicting molecular vibronic spectra using time-domain analog quantum simulation
+10.1021/acs.jctc.4c00544|2024|Simulating Chemistry on Bosonic Quantum Devices
+10.1039/c9sc01313j|2019|Digital quantum simulation of molecular vibrations
+10.1038/s41467-025-59296-y|2025|Quantum simulation of spin-boson models with structured bath
+# N_conical_inte
+2403.08286v2|2024|Optical-cavity manipulation strategies of singlet fission systems mediated by conical intersect
+10.1038/s41557-023-01303-0|2023|Quantum simulation of conical intersections using trapped ions
+# N_conical_inte
+2211.07319v2|2022|Simulating conical intersections with trapped ions
+10.1103/physrevd.104.l051501|2021|Quantum simulation of open quantum systems in heavy-ion collisions
+# N_conical_inte
+2410.18910v1|2024|Characterizing conical intersections of nucleobases on quantum computers
+2402.12708v2|2024|Quantum computation of conical intersections on a programmable superconducting quantum processo
+2507.22670v3|2025|On the Simulation of Conical Intersections in Water and Methanimine Molecules Via Variational Q
+# O_excited_stat
+2312.16375v2|2023|Workflow for practical quantum chemical calculations with quantum phase estimation algorithm: e
+2305.04783v2|2023|Folded Spectrum VQE : A quantum computing method for the calculation of molecular excited state
+1804.05453v3|2018|Quantum computing methods for electronic states of the water molecule
+2007.08697v1|2020|Evaluating energy differences on a quantum computer with robust phase estimation
+2211.16097v3|2022|Variational Phase Estimation with Variational Fast Forwarding
+2307.09825v1|2023|Projective Quantum Phase Difference Estimation Algorithm for the Direct Computation of Eigenene
+2404.19554v2|2024|Entanglement-assisted phase estimation algorithm for calculating dynamical response functions
+0706.3051v1|2007|Molecular Dipolar Crystals as High Fidelity Quantum Memory for Hybrid Quantum Computing
+2605.00745v2|2026|Quantum simulation of nanographenes and Trotter error cancellation
+10.22331/q-2019-07-01-156|2019|Variational Quantum Computation of Excited States
+10.1103/physrevresearch.1.033062|2019|Subspace-search variational quantum eigensolver for excited states
+# O_excited_stat
+10.1186/s41313-021-00039-z|2022|Prospects of quantum computing for molecular sciences
+10.1109/access.2024.3376408|2024|Recent Advances in Quantum Computing for Drug Discovery and Development
+# P_charge_trans
+2101.06879v3|2021|Simulating Energy Transfer in Molecular Systems with Digital Quantum Computers
+2106.12882v3|2021|Efficient Quantum Simulation of Open Quantum System Dynamics on Noisy Quantum Computers
+2502.18426v2|2025|Repeated Interaction Scheme for the Quantum Simulation of Non-Markovian Electron Transfer Dynam
+2111.02897v2|2021|Strategies to simulate dephasing-assisted quantum transport on digital quantum computers
+10.1088/0034-4885/61/2/002|1998|Quantum computing
+# P_charge_trans
+2405.10368v2|2024|Trapped-Ion Quantum Simulation of Electron Transfer Models with Tunable Dissipation
+2304.12247v1|2023|Quantum Simulation of Polarized Light-induced Electron Transfer with A Trapped-ion Qutrit Syste
+2508.18141v2|2025|Simulating Electron Transfer on Noisy Quantum Computers
+2606.13930v1|2026|Quantum Simulation of Spin-Dependent Electron Transfer in a Synthetic Chiral Lattice with a Tra
+2505.22729v3|2025|Quantum Simulation of Charge and Exciton Transfer in Multi-mode Models using Engineered Reservo
+1709.04064v2|2017|Engineering vibrationally-assisted energy transfer in a trapped-ion quantum simulator
+# Q_proton_elect
+2507.08996v1|2025|Approximate quantum circuit compilation for proton-transfer kinetics on quantum processors
+1703.08189v1|2017|Quantum Monte Carlo tunneling from quantum chemistry to quantum annealing
+# R_catalysis
+2601.16264v2|2026|Quantum algorithm for simulating non-adiabatic dynamics at metallic surfaces
+10.22331/q-2021-02-04-392|2021|Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer
+10.1103/prxquantum.3.010329|2022|Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes
+10.1103/prxquantum.3.040305|2022|Ground-State Preparation and Energy Estimation on Early Fault-Tolerant Quantum Computers via Qu
+10.1103/prxquantum.2.030325|2021|Fault-Tolerant Continuous-Variable Measurement-based Quantum Computation Architecture
+10.1038/s41467-023-42482-1|2023|Parallel window decoding enables scalable fault tolerant quantum computation
+10.1103/physrevx.10.011058|2020|Quantum Computing with Rotation-Symmetric Bosonic Codes
+10.1103/prxquantum.4.010301|2023|Scalable Measures of Magic Resource for Quantum Computers
+# S_enzyme
+2202.01244v1|2022|Reliably assessing the electronic structure of cytochrome P450 on today's classical computers a
+2212.07957v3|2022|Accelerating Quantum Computations of Chemistry Through Regularized Compressed Double Factorizat
+2601.00656v1|2026|Quantum Simulation of Protein Fragment Electronic Structure Using Moment-based Adaptive Variati
+2403.03502v1|2024|Reducing the runtime of fault-tolerant quantum simulations in chemistry through symmetry-compre
+2603.22778v2|2026|Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tolerant Regime
+10.1073/pnas.2203533119|2022|Reliably assessing the electronic structure of cytochrome P450 on today’s classical computers a
+10.5281/zenodo.5941130|2022|Data for "Reliably assessing the electronic structure of cytochrome P450 on today's classical c
+# T_molecular_dy
+2001.03406v4|2020|Quantum computation of molecular response properties
+2307.12449v3|2023|DyPP: Dynamic Parameter Prediction to Accelerate Convergence of Variational Quantum Algorithms
+2508.11865v1|2025|Trotter simulation of vibrational Hamiltonians on a quantum computer
+2607.27571v1|2026|Exploring the use of quantum computing for facilitating spatially and temporally resolved model
+2512.23183v2|2025|LogosQ: A High-Performance and Type-Safe Quantum Computing Library in Rust
+10.1038/nchem.483|2010|Towards quantum chemistry on a quantum computer
+# T_molecular_dy
+2603.08395v4|2026|Experimental Realization of the Markov Chain Monte Carlo Algorithm on a Quantum Computer
+10.1088/0305-4470/39/36/r01|2006|Optimization using quantum mechanics: quantum annealing through adiabatic evolution
+# U_free_energy
+10.3389/frqst.2024.1422257|2024|Quantum computers, quantum computing, and quantum thermodynamics
+# U_free_energy
+2011.04149v2|2020|Focus beyond quadratic speedups for error-corrected quantum advantage
+10.1038/s41586-022-04940-6|2022|Practical quantum advantage in quantum simulation
+10.1103/prxquantum.3.030101|2022|Is Quantum Advantage the Right Goal for Quantum Machine Learning?
+10.1103/physrevx.8.021010|2018|Architectures for Quantum Simulation Showing a Quantum Speedup
+# V_solvation
+2111.13458v2|2021|Quantum simulation of molecules in solution
+10.1038/nature23879|2017|Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets
+# W_electronic_s
+10.22331/q-2023-11-22-1188|2023|Variational Quantum Linear Solver
+10.1103/prxquantum.2.020329|2021|Meta-Variational Quantum Eigensolver: Learning Energy Profiles of Parameterized Hamiltonians fo
+10.1109/tqe.2020.3035814|2020|$O(N^3)$ Measurement Cost for Variational Quantum Eigensolver on Molecular Hamiltonians
+10.1103/physrevx.12.041022|2022|Training Variational Quantum Circuits with CoVaR: Covariance Root Finding with Classical Shadow
+10.48550/arxiv.2208.02199|2022|Is there evidence for exponential quantum advantage in quantum chemistry?
+10.1088/1361-6633/ab85b8|2020|Perspectives of quantum annealing: methods and implementations
+10.1103/physrevresearch.3.033002|2021|Holographic quantum algorithms for simulating correlated spin systems
+# W_electronic_s
+10.1103/prxquantum.3.010318|2022|Heisenberg-Limited Ground-State Energy Estimation for Early Fault-Tolerant Quantum Computers
+10.1021/acs.jctc.8b01004|2018|Generalized Unitary Coupled Cluster Wave functions for Quantum Computation
+10.1103/physrevx.10.011004|2020|Increasing the Representation Accuracy of Quantum Simulations of Chemistry without Extra Quantu
+# X_multireferen
+2602.10435v2|2026|Multiconfiguration Pair-Density Functional Theory Calculations of Low-lying States of Complex C
+2603.02715v2|2026|Correction scheme for molecular total energies from quantum phase estimation under limited qubi
+# Y_materials_in
+2209.03202v2|2022|Ab initio Quantum Simulation of Strongly Correlated Materials with Quantum Embedding
+2412.00951v1|2024|A Quantum Computing Approach to Simulating Corrosion Inhibition
+10.1103/revmodphys.80.1061|2008|Colloquium : Quantum annealing and analog quantum computation
+10.1109/access.2020.2968985|2020|Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Compu
+# Z_molecular_op
+2508.15896v1|2025|The Quantum Ensemble Variational Optimization Algorithm: Applications to Molecular Inverse Desi
+2202.08908v2|2022|Pulse based Variational Quantum Optimal Control for hybrid quantum computing
+2008.06449v1|2020|Quantum algorithm for alchemical optimization in material design
+2603.21300v1|2026|The Average Relative Entropy and Transpilation Depth determines the noise robustness in Variati
+2011.01279v1|2020|Benchmarking adaptive variational quantum eigensolvers
+2002.12497v3|2020|Digital quantum simulation of molecular dynamics and control
+2602.15451v3|2026|Molecular Design beyond Training Data with Novel Extended Objective Functionals of Generative A
+1910.05168v4|2019|Generalized unitary coupled cluster excitations for multireference molecular states optimized b
+2506.03995v1|2025|Limitations of Quantum Hardware for Molecular Energy Estimation Using VQE
+# Z_molecular_op
+2502.19872v2|2025|Designing a Machine Learning-Driven, Cross-Hardware Emulator for Noisy Quantum Computers with G
+2606.13380v1|2026|An LLM System for Autonomous Variational Quantum Circuit Design
+# SP_NMR_spin_dy
+10.1038/nphys544|2007|Spin qubits in graphene quantum dots
+# SP_NMR_spin_dy
+10.1002/andp.201300124|2013|Quantum Dot Systems: a versatile platform for quantum simulations
+10.1103/prxquantum.2.020321|2021|Algorithms for Quantum Simulation at Finite Energies
+10.1126/sciadv.adh2594|2023|Digital quantum simulation of NMR experiments
+# SP_NMR_spin_dy
+2510.19550v1|2025|Quantum computation of molecular geometry via many-body nuclear spin echoes
+10.1021/jacs.5b13408|2016|Room-Temperature Quantum Coherence and Rabi Oscillations in Vanadyl Phthalocyanine: Toward Mult
+10.1038/ncomms6304|2014|Room temperature quantum coherence in a potential molecular qubit
+10.1126/sciadv.1500707|2015|A surface code quantum computer in silicon
+10.1088/0957-4484/16/4/r01|2005|Recipes for spin-based quantum computing
+# SP_NMR_spin_dy
+2406.09340v2|2024|Prospects for NMR Spectral Prediction on Fault-Tolerant Quantum Computers
+10.1002/1521-3978(200009)48:9/11<771::aid-prop771>3.0.co;2-e|2000|The Physical Implementation of Quantum Computation
+# SP_vibrational
+2204.08571v2|2022|Quantum Computation of Hydrogen Bond Dynamics and Vibrational Spectra
+2601.20550v2|2026|HEOM-Based Numerical Framework for Quantum Simulation of Two-Dimensional Vibrational Spectra in
+# SP_vibrational
+2009.05066v2|2020|Near- and long-term quantum algorithmic approaches for vibrational spectroscopy
+2306.13126v5|2023|HamLib: A library of Hamiltonians for benchmarking quantum algorithms and hardware
+2303.09822v3|2023|Advantage of discrete variable representation in variational quantum eigensolvers for vibration
+2602.02695v1|2026|Integration of Variational Quantum Algorithms into Atomistic Simulation Workflows
+2604.13457v3|2026|Excited-State Quantum Chemistry on Qumode-Based Processors via Variational Quantum Deflation
+2307.07478v2|2023|Modal analysis on quantum computers via qubitization
+2411.03972v2|2024|Toward end-to-end quantum simulation for protein dynamics
+# SP_xray_spectr
+2405.11015v1|2024|Simulating X-ray absorption spectroscopy of battery materials on a quantum computer
+2506.15784v2|2025|Fast simulations of X-ray absorption spectroscopy for battery materials on a quantum computer
+2505.08612v2|2025|Demonstration of logical quantum phase estimation for X-ray absorption spectra
+# SP_dynamics_ha
+2305.03156v5|2023|Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dy
+2510.26300v2|2025|Fermionic dynamics on a trapped-ion quantum computer beyond exact classical simulation
+2609.19484v2|2026|Scalable Simulation of Quantum Dynamics on Topological Quantum Hardware
+2608.17261v1|2026|Implementation Possibility of Quantum Simulation for Quantum Molecular Dynamics
+2610.02167v1|2026|Polynomial-time classical and quantum simulation of quantum impurity models
+2301.01203v1|2023|Quantum simulation of exact electron dynamics can be more efficient than classical mean-field m
+# SP_dynamics_ha
+2403.05908v3|2024|Low-Rank Variational Quantum Algorithm for the Dynamics of Open Quantum Systems
+2001.03685v2|2020|Quantum algorithms for quantum chemistry and quantum materials science
+2609.29337v1|2026|Nonorthogonal variational quantum simulation for quantum chemistry
+2310.20432v3|2023|Demonstration of a parity-time symmetry breaking phase transition using superconducting and tra
+# SP_dynamics_ha
+10.1088/0034-4885/75/2/024401|2012|Experimental quantum simulations of many-body physics with trapped ions
+# KILL_vibronic_
+2411.13669v3|2024|Quantum Algorithm for Vibronic Dynamics: Case Study on Singlet Fission Solar Cell Design
+1706.00528v1|2017|Beating maps of singlet fission: Full-quantum simulation of coherent two-dimensional electronic
+10.1038/s41598-020-75459-x|2020|Singlet fission for quantum information and quantum computing: the parallel JDE model
+# KILL_vibronic_
+10.1088/1367-2630/9/6/199|2007|Topological fault-tolerance in cluster state quantum computation
+# KILL_vibronic_
+2508.13281v2|2025|Quantum algorithms to detect ODMR-active defects for quantum sensing applications
+2105.11019v1|2021|Antisite defect qubits in monolayer transition metal dichalcogenides
+2601.18898v1|2026|Fault-tolerant quantum simulation of the Pauli-Breit Hamiltonian for ab initio hybrid quantum-c
+10.1038/s42254-021-00283-9|2021|Semiconductor qubits in practice
+10.1038/s41524-020-00353-z|2020|Quantum simulations of materials on near-term quantum computers
+10.1103/physrevx.7.021046|2017|Isolated Spin Qubits in SiC with a High-Fidelity Infrared Spin-to-Photon Interface
+10.1038/s41524-018-0132-5|2018|First principles calculation of spin-related quantities for point defect qubit research

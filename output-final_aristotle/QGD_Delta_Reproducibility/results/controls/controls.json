@@ -1,0 +1,604 @@
+{
+ "frozen_draw": {
+  "B0": {
+   "n_cert": 287,
+   "n_wrong": 2,
+   "graph_coverage": 0.9337016574585635,
+   "graph_coverage_cp": [
+    0.8870544415089602,
+    0.9652761887380827
+   ],
+   "median_bound_kcal": 10.561504820720872,
+   "reference_molecules_needed": 2256,
+   "mae_pair_residual": 3.385969935367162,
+   "n_train": 0,
+   "Q1_minus_model": {
+    "diff": 65,
+    "ci95": [
+     39.0,
+     92.0
+    ],
+    "p_holm_mc": 0.0004999500049995,
+    "p_exact": 2.1954587318174498e-06,
+    "p_holm_exact": 4.3909174636348996e-06,
+    "graphs_better": 67,
+    "graphs_worse": 23
+   }
+  },
+  "Q1": {
+   "n_cert": 352,
+   "n_wrong": 0,
+   "graph_coverage": 0.9613259668508287,
+   "graph_coverage_cp": [
+    0.9219427654606738,
+    0.9843119815522545
+   ],
+   "median_bound_kcal": 11.488566397614896,
+   "reference_molecules_needed": 2155,
+   "mae_pair_residual": 2.7195844676140264,
+   "n_train": 8000
+  },
+  "B5MF": {
+   "n_cert": 358,
+   "n_wrong": 0,
+   "graph_coverage": 0.9281767955801105,
+   "graph_coverage_cp": [
+    0.8803116535862207,
+    0.9612050376678083
+   ],
+   "median_bound_kcal": 10.465497516767272,
+   "reference_molecules_needed": 2145,
+   "mae_pair_residual": 2.794833531821735,
+   "n_train": 8000,
+   "Q1_minus_model": {
+    "diff": -6,
+    "ci95": [
+     -26.0,
+     14.0
+    ],
+    "p_holm_mc": 0.6239376062393761,
+    "p_exact": 0.6224108401708023,
+    "p_holm_exact": 0.6224108401708023,
+    "graphs_better": 28,
+    "graphs_worse": 33
+   }
+  },
+  "B5WL": {
+   "n_cert": 523,
+   "n_wrong": 0,
+   "graph_coverage": 0.9613259668508287,
+   "graph_coverage_cp": [
+    0.9219427654606738,
+    0.9843119815522545
+   ],
+   "median_bound_kcal": 8.454363335452271,
+   "reference_molecules_needed": 1882,
+   "mae_pair_residual": 1.9648258097588427,
+   "n_train": 8000,
+   "Q1_minus_model": {
+    "diff": -171,
+    "ci95": [
+     -201.0,
+     -141.0
+    ],
+    "p_holm_mc": 0.0004999500049995,
+    "p_exact": 3.1496718856028702e-24,
+    "p_holm_exact": 1.2598687542411481e-23,
+    "graphs_better": 10,
+    "graphs_worse": 108
+   }
+  },
+  "B4": {
+   "n_cert": 505,
+   "n_wrong": 1,
+   "graph_coverage": 0.9060773480662984,
+   "graph_coverage_cp": [
+    0.8538812208645717,
+    0.9443304443523369
+   ],
+   "median_bound_kcal": 8.676238101660758,
+   "reference_molecules_needed": 1912,
+   "mae_pair_residual": 2.5641263324335513,
+   "n_train": 8000,
+   "Q1_minus_model": {
+    "diff": -153,
+    "ci95": [
+     -181.0,
+     -124.0
+    ],
+    "p_holm_mc": 0.0004999500049995,
+    "p_exact": 6.915359287732492e-21,
+    "p_holm_exact": 2.0746077863197477e-20,
+    "graphs_better": 12,
+    "graphs_worse": 106
+   }
+  },
+  "B3": {
+   "n_cert": 615,
+   "n_wrong": 0,
+   "graph_coverage": 0.9558011049723757,
+   "graph_coverage_cp": [
+    0.9147705694320077,
+    0.9807276789677649
+   ],
+   "median_bound_kcal": 6.628688034186327,
+   "reference_molecules_needed": 1719,
+   "mae_pair_residual": 1.4425336929454904,
+   "n_train": 34610,
+   "Q1_minus_model": {
+    "diff": -263,
+    "ci95": [
+     -298.0,
+     -229.0
+    ],
+    "p_holm_mc": 0.0004999500049995,
+    "p_exact": 6.095248153813094e-36,
+    "p_holm_exact": 3.047624076906547e-35,
+    "graphs_better": 4,
+    "graphs_worse": 133
+   }
+  },
+  "CTRL_shuffled": {
+   "n_cert": 200,
+   "n_wrong": 3,
+   "graph_coverage": 0.9447513812154696,
+   "graph_coverage_cp": [
+    0.9007447097586159,
+    0.9731913961178472
+   ],
+   "median_bound_kcal": 15.156492620589304,
+   "reference_molecules_needed": 2400,
+   "mae_pair_residual": 4.354439180713144,
+   "n_train": 8000
+  },
+  "CTRL_randfeat": {
+   "n_cert": 208,
+   "n_wrong": 2,
+   "graph_coverage": 0.9447513812154696,
+   "graph_coverage_cp": [
+    0.9007447097586159,
+    0.9731913961178472
+   ],
+   "median_bound_kcal": 18.448328916559124,
+   "reference_molecules_needed": 2394,
+   "mae_pair_residual": 6.218174924810401,
+   "n_train": 8000
+  }
+ },
+ "caveats": {
+  "B4_undercoverage": {
+   "graph_coverage": 0.9060773480662984,
+   "cp95": [
+    0.8538812208645717,
+    0.9443304443523369
+   ],
+   "below_nominal_0p95": true,
+   "mean_coverage_over_200_resplits": 0.952403314917127
+  },
+  "B3_data_budget": {
+   "n_train_B3": 34610,
+   "n_train_kernel_models": 8000,
+   "ratio": 4.32625
+  }
+ },
+ "stage1_controls": {
+  "composition_bondcount_C11": {
+   "n_cert": 353,
+   "n_wrong": 2,
+   "graph_coverage": 0.9337016574585635
+  },
+  "interaction_off_U0": {
+   "n_cert": 418,
+   "n_wrong": 1,
+   "graph_coverage": 0.9281767955801105,
+   "vs_Q1": {
+    "diff": 66.0,
+    "p": 9.99990000099999e-06,
+    "ci95": [
+     43.0,
+     90.0
+    ]
+   }
+  },
+  "feature_blocks": {
+   "Q1_onlyPN": {
+    "n_cert": 76,
+    "n_wrong": 0
+   },
+   "B5MF_onlyPN": {
+    "n_cert": 230,
+    "n_wrong": 0
+   },
+   "Q1_onlyEL": {
+    "n_cert": 349,
+    "n_wrong": 0
+   },
+   "B5MF_onlyEL": {
+    "n_cert": 302,
+    "n_wrong": 0
+   },
+   "Q1_onlyBO": {
+    "n_cert": 307,
+    "n_wrong": 0
+   },
+   "B5MF_onlyBO": {
+    "n_cert": 299,
+    "n_wrong": 1
+   }
+  },
+  "shuffled_labels": {
+   "n_cert": 200,
+   "n_wrong": 3,
+   "graph_coverage": 0.9447513812154696,
+   "graph_coverage_cp": [
+    0.9007447097586159,
+    0.9731913961178472
+   ],
+   "median_bound_kcal": 15.156492620589304,
+   "reference_molecules_needed": 2400,
+   "mae_pair_residual": 4.354439180713144,
+   "n_train": 8000
+  },
+  "random_features": {
+   "n_cert": 208,
+   "n_wrong": 2,
+   "graph_coverage": 0.9447513812154696,
+   "graph_coverage_cp": [
+    0.9007447097586159,
+    0.9731913961178472
+   ],
+   "median_bound_kcal": 18.448328916559124,
+   "reference_molecules_needed": 2394,
+   "mae_pair_residual": 6.218174924810401,
+   "n_train": 8000
+  },
+  "kernel_target_alignment": {
+   "Q1": 0.04118796907768165,
+   "B5MF": 0.04268059277142447,
+   "B5WL": 0.043678430220477696,
+   "B4": 0.08910132532274224
+  },
+  "geometric_difference": {
+   "0.001": {
+    "g(B5MF||Q1)": 57.61563454172986,
+    "g(B5WL||Q1)": 48.88843293047106,
+    "g(B4||Q1)": 10.924805029693703,
+    "g(Q1||B5WL)": 60.55805004271526
+   },
+   "0.1": {
+    "g(B5MF||Q1)": 8.001368568224123,
+    "g(B5WL||Q1)": 20.131120421732483,
+    "g(B4||Q1)": 9.994257028965432,
+    "g(Q1||B5WL)": 8.042043444065541
+   }
+  },
+  "correlation_Q1_MF": {
+   "molecule_pearson": 0.8546410216603233,
+   "molecule_spearman": 0.8412138244011819,
+   "n_molecules": 2749,
+   "pair_pearson": 0.7257238576198053,
+   "n_pairs": 1534
+  },
+  "certificate_overlap_Q1_MF": {
+   "both": 314,
+   "only_Q1": 38,
+   "only_B5MF": 44
+  }
+ },
+ "robustness": {
+  "training_subsample_redraws_frozen_grid": [
+   {
+    "subsample": "frozen (seed 20260929)",
+    "Q1_cert": 352,
+    "Q1_wrong": 0,
+    "Q1_hp": [
+     0.25,
+     0.01
+    ],
+    "MF_cert": 358,
+    "MF_wrong": 0,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": 65,
+    "MF_minus_B0": 71,
+    "Q1_minus_MF": -6
+   },
+   {
+    "subsample": "audit seed 1",
+    "Q1_cert": 335,
+    "Q1_wrong": 0,
+    "Q1_hp": [
+     0.25,
+     0.01
+    ],
+    "MF_cert": 319,
+    "MF_wrong": 3,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": 48,
+    "MF_minus_B0": 32,
+    "Q1_minus_MF": 16
+   },
+   {
+    "subsample": "audit seed 2",
+    "Q1_cert": 272,
+    "Q1_wrong": 5,
+    "Q1_hp": [
+     0.25,
+     0.001
+    ],
+    "MF_cert": 316,
+    "MF_wrong": 3,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": -15,
+    "MF_minus_B0": 29,
+    "Q1_minus_MF": -44
+   },
+   {
+    "subsample": "audit seed 3",
+    "Q1_cert": 233,
+    "Q1_wrong": 2,
+    "Q1_hp": [
+     0.25,
+     0.001
+    ],
+    "MF_cert": 328,
+    "MF_wrong": 0,
+    "MF_hp": [
+     0.25,
+     0.01
+    ],
+    "Q1_minus_B0": -54,
+    "MF_minus_B0": 41,
+    "Q1_minus_MF": -95
+   },
+   {
+    "subsample": "audit seed 4",
+    "Q1_cert": 136,
+    "Q1_wrong": 1,
+    "Q1_hp": [
+     0.25,
+     0.001
+    ],
+    "MF_cert": 376,
+    "MF_wrong": 0,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": -151,
+    "MF_minus_B0": 89,
+    "Q1_minus_MF": -240
+   },
+   {
+    "subsample": "audit seed 5",
+    "Q1_cert": 257,
+    "Q1_wrong": 0,
+    "Q1_hp": [
+     0.25,
+     0.001
+    ],
+    "MF_cert": 366,
+    "MF_wrong": 0,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": -30,
+    "MF_minus_B0": 79,
+    "Q1_minus_MF": -109
+   },
+   {
+    "subsample": "audit seed 6",
+    "Q1_cert": 252,
+    "Q1_wrong": 1,
+    "Q1_hp": [
+     0.25,
+     0.001
+    ],
+    "MF_cert": 200,
+    "MF_wrong": 2,
+    "MF_hp": [
+     0.25,
+     0.001
+    ],
+    "Q1_minus_B0": -35,
+    "MF_minus_B0": -87,
+    "Q1_minus_MF": 52
+   }
+  ],
+  "subsample_summary": {
+   "n_subsamples": 7,
+   "B0": 287,
+   "Q1": {
+    "mean": 262.42857142857144,
+    "sd": 71.14505638214821,
+    "min": 136,
+    "max": 352,
+    "n_above_B0": 2
+   },
+   "MF": {
+    "mean": 323.2857142857143,
+    "sd": 59.3034970461672,
+    "min": 200,
+    "max": 376,
+    "n_above_B0": 6
+   },
+   "Q1_minus_MF": {
+    "mean": -60.857142857142854,
+    "sd": 97.9054451523315,
+    "min": -240,
+    "max": 52,
+    "n_positive": 2
+   },
+   "Q1_lambda_0p001": [
+    272,
+    233,
+    136,
+    257,
+    252
+   ],
+   "Q1_lambda_0p01": [
+    352,
+    335
+   ]
+  },
+  "calibration_test_resplits_200": {
+   "B0": {
+    "cert_mean": 254.895,
+    "cert_sd": 52.96568676983241,
+    "frac_splits_any_wrong": 0.515,
+    "graph_cov_mean": 0.9508563535911603
+   },
+   "Q1": {
+    "cert_mean": 380.095,
+    "cert_sd": 36.96344106005284,
+    "frac_splits_any_wrong": 0.48,
+    "graph_cov_mean": 0.9495303867403315
+   },
+   "B5MF": {
+    "cert_mean": 338.385,
+    "cert_sd": 36.87094757393685,
+    "frac_splits_any_wrong": 0.69,
+    "graph_cov_mean": 0.9501657458563537
+   },
+   "B5WL": {
+    "cert_mean": 536.565,
+    "cert_sd": 42.70732694749227,
+    "frac_splits_any_wrong": 0.005,
+    "graph_cov_mean": 0.9477900552486187
+   },
+   "B4": {
+    "cert_mean": 482.575,
+    "cert_sd": 28.607767738850228,
+    "frac_splits_any_wrong": 0.495,
+    "graph_cov_mean": 0.952403314917127
+   },
+   "B3": {
+    "cert_mean": 614.07,
+    "cert_sd": 34.82090033298967,
+    "frac_splits_any_wrong": 0.085,
+    "graph_cov_mean": 0.9458839779005526
+   }
+  },
+  "calibration_bootstrap": {
+   "Q1-B0": {
+    "mean": 92.8965,
+    "sd": 75.59614929181248,
+    "q025": -25.0,
+    "q975": 244.24999999999864,
+    "frac_le_0": 0.1405
+   },
+   "Q1-B5MF": {
+    "mean": -2.473,
+    "sd": 56.59585913297898,
+    "q025": -118.0,
+    "q975": 115.04999999999973,
+    "frac_le_0": 0.5145
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "B4 graph coverage rounds to 0.906",
+   "observed": 0.906,
+   "expected": 0.906,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 CP upper limit < 0.95",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3/kernel training-set ratio rounds to 4.3",
+   "observed": 4.3,
+   "expected": 4.3,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5MF certificates",
+   "observed": 358,
+   "expected": 358,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B5WL certificates",
+   "observed": 523,
+   "expected": 523,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B4 certificates",
+   "observed": 505,
+   "expected": 505,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "B3 certificates",
+   "observed": 615,
+   "expected": 615,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "Q1 - MF = -6",
+   "observed": -6,
+   "expected": -6,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "C11 control 353",
+   "observed": 353,
+   "expected": 353,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "U0 (interaction off) 418",
+   "observed": 418,
+   "expected": 418,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "seven training subsamples Q1 list",
+   "observed": [
+    352,
+    335,
+    272,
+    233,
+    136,
+    257,
+    252
+   ],
+   "expected": [
+    352,
+    335,
+    272,
+    233,
+    136,
+    257,
+    252
+   ],
+   "tol": 0.0,
+   "match": true
+  }
+ ],
+ "all_checks_pass": true
+}

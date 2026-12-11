@@ -1,0 +1,377 @@
+{
+ "qml_dir": "analysis/QML",
+ "models": {
+  "B0": {
+   "GFN2-xTB": {
+    "q": 7.701492415846844,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 287,
+    "n_wrong": 2,
+    "graph_coverage": 0.9337016574585635,
+    "graph_cov_x": 169
+   },
+   "PBE/SZ": {
+    "q": 10.474386283619666,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 41,
+    "n_wrong": 0,
+    "graph_coverage": 0.9447513812154696,
+    "graph_cov_x": 171
+   },
+   "PBE/DZP": {
+    "q": 7.0143994320069565,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 679,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_cov_x": 175
+   },
+   "B3LYP/TZP": {
+    "q": 5.7187338591348995,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 830,
+    "n_wrong": 0,
+    "graph_coverage": 0.9226519337016574,
+    "graph_cov_x": 167
+   }
+  },
+  "Q1": {
+   "GFN2-xTB": {
+    "q": 6.63897014196019,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 352,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_cov_x": 174
+   },
+   "PBE/SZ": {
+    "q": 8.738373603781582,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 66,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_cov_x": 175
+   },
+   "PBE/DZP": {
+    "q": 7.114049650232013,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 731,
+    "n_wrong": 1,
+    "graph_coverage": 0.9558011049723757,
+    "graph_cov_x": 173
+   },
+   "B3LYP/TZP": {
+    "q": 6.9931794325026795,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 806,
+    "n_wrong": 1,
+    "graph_coverage": 0.9502762430939227,
+    "graph_cov_x": 172
+   }
+  },
+  "B5MF": {
+   "GFN2-xTB": {
+    "q": 5.933683936449514,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 358,
+    "n_wrong": 0,
+    "graph_coverage": 0.9281767955801105,
+    "graph_cov_x": 168
+   },
+   "PBE/SZ": {
+    "q": 9.731205807452147,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 74,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_cov_x": 174
+   },
+   "PBE/DZP": {
+    "q": 6.891826261999754,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 750,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_cov_x": 173
+   },
+   "B3LYP/TZP": {
+    "q": 6.443222335792619,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 851,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_cov_x": 173
+   }
+  },
+  "B5WL": {
+   "GFN2-xTB": {
+    "q": 5.741577194146266,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 523,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_cov_x": 174
+   },
+   "PBE/SZ": {
+    "q": 7.785824547775737,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 224,
+    "n_wrong": 1,
+    "graph_coverage": 0.9723756906077348,
+    "graph_cov_x": 176
+   },
+   "PBE/DZP": {
+    "q": 6.280432841432657,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 874,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_cov_x": 176
+   },
+   "B3LYP/TZP": {
+    "q": 6.445985384012663,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 887,
+    "n_wrong": 0,
+    "graph_coverage": 0.9613259668508287,
+    "graph_cov_x": 174
+   }
+  },
+  "B4": {
+   "GFN2-xTB": {
+    "q": 5.509813114488681,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 505,
+    "n_wrong": 1,
+    "graph_coverage": 0.9060773480662984,
+    "graph_cov_x": 164
+   },
+   "PBE/SZ": {
+    "q": 7.50431742119434,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 174,
+    "n_wrong": 1,
+    "graph_coverage": 0.9447513812154696,
+    "graph_cov_x": 171
+   },
+   "PBE/DZP": {
+    "q": 6.304524971673818,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 810,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_cov_x": 176
+   },
+   "B3LYP/TZP": {
+    "q": 5.212214181350392,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 950,
+    "n_wrong": 0,
+    "graph_coverage": 0.9171270718232044,
+    "graph_cov_x": 166
+   }
+  },
+  "B3": {
+   "GFN2-xTB": {
+    "q": 6.1695934320722925,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 615,
+    "n_wrong": 0,
+    "graph_coverage": 0.9558011049723757,
+    "graph_cov_x": 173
+   },
+   "PBE/SZ": {
+    "q": 8.993534579987772,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 348,
+    "n_wrong": 0,
+    "graph_coverage": 0.9668508287292817,
+    "graph_cov_x": 175
+   },
+   "PBE/DZP": {
+    "q": 6.2565023922271905,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 960,
+    "n_wrong": 0,
+    "graph_coverage": 0.9723756906077348,
+    "graph_cov_x": 176
+   },
+   "B3LYP/TZP": {
+    "q": 4.279860717218961,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 1140,
+    "n_wrong": 0,
+    "graph_coverage": 0.9060773480662984,
+    "graph_cov_x": 164
+   }
+  },
+  "Q1_shots1000": {
+   "GFN2-xTB": {
+    "q": 6.010803203318312,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 246,
+    "n_wrong": 1,
+    "graph_coverage": 0.9834254143646409,
+    "graph_cov_x": 178
+   }
+  },
+  "Q1_shots100": {
+   "GFN2-xTB": {
+    "q": 4.951206903398904,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 228,
+    "n_wrong": 1,
+    "graph_coverage": 0.9005524861878453,
+    "graph_cov_x": 163
+   }
+  },
+  "Q1_shots10000": {
+   "GFN2-xTB": {
+    "q": 6.221030276040141,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 321,
+    "n_wrong": 1,
+    "graph_coverage": 0.9337016574585635,
+    "graph_cov_x": 169
+   }
+  },
+  "Q1_analog": {
+   "GFN2-xTB": {
+    "q": 4.974965910298165,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 307,
+    "n_wrong": 0,
+    "graph_coverage": 0.9171270718232044,
+    "graph_cov_x": 166
+   }
+  },
+  "CTRL_shuffled": {
+   "GFN2-xTB": {
+    "q": 6.777131205810494,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 200,
+    "n_wrong": 3,
+    "graph_coverage": 0.9447513812154696,
+    "graph_cov_x": 171
+   }
+  },
+  "CTRL_randfeat": {
+   "GFN2-xTB": {
+    "q": 4.988074576336086,
+    "n_cal_graphs": 143,
+    "n_test_graphs": 181,
+    "n_test_edges": 1534,
+    "n_cert": 208,
+    "n_wrong": 2,
+    "graph_coverage": 0.9447513812154696,
+    "graph_cov_x": 171
+   }
+  }
+ },
+ "bond_correction_matches_frozen": {
+  "GFN2-xTB": 0.0,
+  "PBE/SZ": 0.0,
+  "PBE/DZP": 0.0,
+  "B3LYP/TZP": 0.0
+ },
+ "deployment_gap_identity_max_abs_diff_kcal": 5.471179065352771e-13,
+ "isomer_bond_count_differences_nonzero_frac": 0.1421121251629726,
+ "composition_identical_in_all_test_pairs": true,
+ "delta_training_rows": {
+  "n": 8000,
+  "all_TRAIN": true
+ },
+ "test_edge_molecules_in_training_subsample": 0,
+ "cal_molecules_in_training_subsample": 0,
+ "feature_dims": {
+  "QGD": [
+   64315,
+   144
+  ],
+  "MF": [
+   64315,
+   144
+  ],
+  "WL": [
+   64315,
+   80490
+  ],
+  "MB": [
+   64315,
+   2048
+  ],
+  "B3": [
+   89891,
+   1241
+  ]
+ },
+ "max_qubits_in_universe": 9,
+ "qubit_hist": {
+  "1": 3,
+  "3": 6,
+  "4": 19,
+  "5": 110,
+  "6": 488,
+  "7": 1419,
+  "8": 9475,
+  "9": 52795
+ }
+}

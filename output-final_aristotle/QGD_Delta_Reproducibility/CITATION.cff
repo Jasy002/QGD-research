@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or the reported numbers, please cite the accompanying manuscript."
+title: "QGD-Δ reproducibility package: Quantum Graph-Dynamics Δ-Learning for Certified Isomer Energy Ordering — A Matched-Control Empirical Evaluation"
+type: software
+version: "1.0.0-closeout"
+date-released: "2026-10-02"
+authors:
+  - name: "AUTHORS TO BE COMPLETED BY THE SUBMITTING AUTHORS"
+license: "LicenseRef-To-Be-Chosen-By-Authors"
+keywords:
+  - quantum machine learning
+  - Δ-learning
+  - conformal prediction
+  - QM9
+  - G4(MP2)
+  - GFN2-xTB
+references:
+  - type: article
+    title: "Accurate quantum chemical energies for 133000 organic molecules"
+    authors:
+      - family-names: Narayanan
+        given-names: Bharat
+      - family-names: Redfern
+        given-names: Paul C.
+      - family-names: Assary
+        given-names: Rajeev S.
+      - family-names: Curtiss
+        given-names: Larry A.
+    journal: "Chemical Science"
+    year: 2019
+    doi: "10.1039/C9SC02834J"

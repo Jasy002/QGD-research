@@ -1,0 +1,76 @@
+source,query,n,status
+openalex,conformal prediction molecular energy ordering,25,ok
+crossref,conformal prediction molecular energy ordering,25,ok
+arxiv,conformal prediction molecular energy ordering,25,ok
+europepmc,conformal prediction molecular energy ordering,25,ok
+semanticscholar,conformal prediction molecular energy ordering,25,ok
+openalex,conformal prediction isomer energy ranking,25,ok
+crossref,conformal prediction isomer energy ranking,25,ok
+arxiv,conformal prediction isomer energy ranking,1,ok
+europepmc,conformal prediction isomer energy ranking,8,ok
+semanticscholar,conformal prediction isomer energy ranking,0,error: HTTP Error 429: 
+openalex,differential error cancellation isomer energies uncertainty,25,ok
+crossref,differential error cancellation isomer energies uncertainty,25,ok
+arxiv,differential error cancellation isomer energies uncertainty,0,ok
+europepmc,differential error cancellation isomer energies uncertainty,16,ok
+semanticscholar,differential error cancellation isomer energies uncertainty,0,error: HTTP Error 429: 
+openalex,simultaneous conformal prediction graph calibration,25,ok
+crossref,simultaneous conformal prediction graph calibration,25,ok
+arxiv,simultaneous conformal prediction graph calibration,2,ok
+europepmc,simultaneous conformal prediction graph calibration,25,ok
+semanticscholar,simultaneous conformal prediction graph calibration,0,error: HTTP Error 429: 
+openalex,group conditional conformal prediction clusters new groups,0,error: HTTP Error 429: Too Many Requests
+crossref,group conditional conformal prediction clusters new groups,25,ok
+arxiv,group conditional conformal prediction clusters new groups,1,ok
+europepmc,group conditional conformal prediction clusters new groups,25,ok
+semanticscholar,group conditional conformal prediction clusters new groups,0,error: HTTP Error 429: 
+openalex,conformal prediction molecular property uncertainty quantum chemistry,25,ok
+crossref,conformal prediction molecular property uncertainty quantum chemistry,25,ok
+arxiv,conformal prediction molecular property uncertainty quantum chemistry,0,ok
+europepmc,conformal prediction molecular property uncertainty quantum chemistry,25,ok
+semanticscholar,conformal prediction molecular property uncertainty quantum chemistry,0,error: HTTP Error 429: 
+openalex,certified ranking uncertainty molecular screening,0,error: HTTP Error 429: Too Many Requests
+crossref,certified ranking uncertainty molecular screening,25,ok
+arxiv,certified ranking uncertainty molecular screening,0,ok
+europepmc,certified ranking uncertainty molecular screening,25,ok
+semanticscholar,certified ranking uncertainty molecular screening,0,error: HTTP Error 429: 
+openalex,uncertainty-aware molecular screening adaptive expensive evaluation,25,ok
+crossref,uncertainty-aware molecular screening adaptive expensive evaluation,25,ok
+arxiv,uncertainty-aware molecular screening adaptive expensive evaluation,0,ok
+europepmc,uncertainty-aware molecular screening adaptive expensive evaluation,25,ok
+semanticscholar,uncertainty-aware molecular screening adaptive expensive evaluation,0,error: HTTP Error 429: 
+openalex,multi-fidelity active learning quantum chemistry decision,25,ok
+crossref,multi-fidelity active learning quantum chemistry decision,25,ok
+arxiv,multi-fidelity active learning quantum chemistry decision,0,ok
+europepmc,multi-fidelity active learning quantum chemistry decision,25,ok
+semanticscholar,multi-fidelity active learning quantum chemistry decision,0,error: HTTP Error 429: 
+openalex,decision-relevant uncertainty molecular ranking,25,ok
+crossref,decision-relevant uncertainty molecular ranking,25,ok
+arxiv,decision-relevant uncertainty molecular ranking,0,ok
+europepmc,decision-relevant uncertainty molecular ranking,25,ok
+semanticscholar,decision-relevant uncertainty molecular ranking,0,error: HTTP Error 429: 
+openalex,conservative comparison molecular energies semiempirical error bound,25,ok
+crossref,conservative comparison molecular energies semiempirical error bound,25,ok
+arxiv,conservative comparison molecular energies semiempirical error bound,0,ok
+europepmc,conservative comparison molecular energies semiempirical error bound,25,ok
+semanticscholar,conservative comparison molecular energies semiempirical error bound,0,error: HTTP Error 429: 
+openalex,formula-level calibration isomers machine learning uncertainty,25,ok
+crossref,formula-level calibration isomers machine learning uncertainty,25,ok
+arxiv,formula-level calibration isomers machine learning uncertainty,0,ok
+europepmc,formula-level calibration isomers machine learning uncertainty,25,ok
+semanticscholar,formula-level calibration isomers machine learning uncertainty,0,error: HTTP Error 429: 
+openalex,Bonferroni versus max statistic conformal simultaneous coverage,25,ok
+crossref,Bonferroni versus max statistic conformal simultaneous coverage,25,ok
+arxiv,Bonferroni versus max statistic conformal simultaneous coverage,0,ok
+europepmc,Bonferroni versus max statistic conformal simultaneous coverage,25,ok
+semanticscholar,Bonferroni versus max statistic conformal simultaneous coverage,0,error: HTTP Error 429: 
+openalex,pairwise comparison certification error bound ranking conformal,25,ok
+crossref,pairwise comparison certification error bound ranking conformal,25,ok
+arxiv,pairwise comparison certification error bound ranking conformal,0,ok
+europepmc,pairwise comparison certification error bound ranking conformal,17,ok
+semanticscholar,pairwise comparison certification error bound ranking conformal,0,error: HTTP Error 429: 
+openalex,delta learning uncertainty G4MP2 isomer,4,ok
+crossref,delta learning uncertainty G4MP2 isomer,25,ok
+arxiv,delta learning uncertainty G4MP2 isomer,0,ok
+europepmc,delta learning uncertainty G4MP2 isomer,1,ok
+semanticscholar,delta learning uncertainty G4MP2 isomer,0,error: HTTP Error 429: 

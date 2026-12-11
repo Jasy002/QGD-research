@@ -1,0 +1,306 @@
+{
+  "audit": {
+    "block": "04B",
+    "title": "Missing Training Artifact Recovery and Independent Retraining Feasibility Audit",
+    "date": "2026-10-24",
+    "status": "complete",
+    "read_only": true,
+    "no_training_executed": true
+  },
+  "recovered_artifacts": {
+    "qm9_raw_dataset": [
+      {
+        "file": "qm9_molecules.csv",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_molecules.csv",
+        "size_bytes": 48109010,
+        "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Raw QM9 molecular dataset",
+        "integrity_verified": true
+      },
+      {
+        "file": "qm9_bias_all_levels.npy",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_bias_all_levels.npy",
+        "size_bytes": 123475168,
+        "sha256": "7354e32ea8d3cc4815adacc4724b47ad3b4165e980369086641921107978fcc1",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QM9 bias values at all approximate levels"
+      },
+      {
+        "file": "qm9_levels.txt",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_levels.txt",
+        "size_bytes": 2654,
+        "sha256": "d25f8ba25beae6c644220fbc1ba458508ee137bc4fe1d194327483264887a60f",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QM9 approximate level definitions"
+      },
+      {
+        "file": "qm9_ok_mask.npy",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_ok_mask.npy",
+        "size_bytes": 133183,
+        "sha256": "c31d12c68a6937bfa11e38af2d8bd48777ad2d8fe29ff25d21949e80e810df4a",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QM9 parse validity mask"
+      },
+      {
+        "file": "qm9_pairs.csv",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_pairs.csv",
+        "size_bytes": 7135897,
+        "sha256": "fdcf46a5b32eb0e4784d4e68cd95cc899053888c67972608ccf62e1334db91a0",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QM9 isomer pair data"
+      }
+    ],
+    "feature_caches": [
+      {
+        "file": "features_ideal.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_ideal.npz",
+        "size_bytes": 105861799,
+        "sha256": "3e8d3d7c08281047ba958515a2251dd1d311d38d6473b5a96500d8a634aee929",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Ideal QGD feature representations"
+      },
+      {
+        "file": "features_noise.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_noise.npz",
+        "size_bytes": 13324434,
+        "sha256": "27274fcdd61f5ca96f75a8dd7c67e64c132ebe38ed3f878db4319120c93dcfb4",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Noisy QGD feature representations"
+      },
+      {
+        "file": "features_s2.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE2\\cache\\features_s2.npz",
+        "size_bytes": 168636960,
+        "sha256": "29c14ca60717156bfbc5662f8704c49807ce15dcf87ce071f0ac24153f9fcff9",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 2 feature cache"
+      },
+      {
+        "file": "features_U0.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE1_AUDIT\\features_U0.npz",
+        "size_bytes": 11591351,
+        "sha256": "12d781b23a6735e39fbd7fbb648e34ebc2cf4a4f07e486d54dc091a1527d446d",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 1 audit U0 features"
+      }
+    ],
+    "prediction_caches": [
+      {
+        "file": "preds_Q1.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz",
+        "size_bytes": 1950432,
+        "sha256": "12ed540536d00bdeed6764970d745b0e23cac13b37e0460b80ee1667f3679d8d",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QGD-Delta model predictions"
+      },
+      {
+        "file": "preds_B3.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B3.npz",
+        "size_bytes": 1995161,
+        "sha256": "1b63bcd800348f777199a53fc5a23a1d0ffbc21c8545ecfeaf66eede4b763893",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Gradient boosting model predictions"
+      },
+      {
+        "file": "preds_B4.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B4.npz",
+        "size_bytes": 1990568,
+        "sha256": "89e1f35efcd383a1d1cd876026721377b320d128150a4e7c8ce97c4131fadb45",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Morgan fingerprint kernel predictions"
+      },
+      {
+        "file": "preds_B5MF.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B5MF.npz",
+        "size_bytes": 1908497,
+        "sha256": "999cdeb896a77098d20ff6b3984761acffc1691365b8a1496cbb86037d6b4a6d",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Mean-field control predictions"
+      },
+      {
+        "file": "preds_B5WL.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_B5WL.npz",
+        "size_bytes": 1961059,
+        "sha256": "50a867babb9bed083d2ede850beed6c0bccd76d53cd37d8abfb23251cf4d8e38",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Weisfeiler-Lehmann kernel predictions"
+      },
+      {
+        "file": "preds_CTRL_randfeat.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_CTRL_randfeat.npz",
+        "size_bytes": 1963194,
+        "sha256": "aa502ecdba947b29a9a44826faa10d9410ea68906bdf6340ca68c8f92ff3713f",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Control: random features predictions"
+      },
+      {
+        "file": "preds_CTRL_shuffled.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_CTRL_shuffled.npz",
+        "size_bytes": 1943174,
+        "sha256": "2dad80604cf5c59bf8113cef81daf1d218084d040321c9a539817e42bde23669",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Control: shuffled predictions"
+      },
+      {
+        "file": "preds_Q1_analog.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1_analog.npz",
+        "size_bytes": 1967591,
+        "sha256": "73d1556fd9775d60de22da68d0287c88611bfc60f674cb820af6ff1825524002",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QGD-Delta analog predictions"
+      },
+      {
+        "file": "preds_Q1_shots100.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1_shots100.npz",
+        "size_bytes": 1959818,
+        "sha256": "3f77c13c1247bb3bf9e1c48a616f4e204a28cc6acae3200f1d1f61beaaeda7ca",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QGD-Delta 100-shot predictions"
+      },
+      {
+        "file": "preds_Q1_shots1000.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1_shots1000.npz",
+        "size_bytes": 1960698,
+        "sha256": "dc2415dbb48d0bec51b6f0231d62be9e5eb9fb67186072f1e2a05538d2e2fdd3",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QGD-Delta 1000-shot predictions"
+      },
+      {
+        "file": "preds_Q1_shots10000.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1_shots10000.npz",
+        "size_bytes": 1949921,
+        "sha256": "1aa8e93678644d5322d55e621f21f110de80b388f5f863cb4ef56a034676d107",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QGD-Delta 10000-shot predictions"
+      },
+      {
+        "file": "preds_meta.json",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_meta.json",
+        "size_bytes": 22112,
+        "sha256": "26213832d46cca46c1f48f37ebbfa4bfeeb2eb3edf2f57877193d5bd6c556ae8",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Prediction metadata"
+      }
+    ],
+    "source_code": [
+      {
+        "file": "s1_qm9.py",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\scripts\\s1_qm9.py",
+        "size_bytes": 28001,
+        "sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 1: formula-cluster calibration pipeline"
+      },
+      {
+        "file": "qml_common.py",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_common.py",
+        "size_bytes": 2120,
+        "sha256": "830b15ef9482f79a65036f35aefb5f398a4f06cd92e37f252a0de7d20f45f482",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QML stage shared definitions"
+      },
+      {
+        "file": "frozen_b0.py",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\frozen_b0.py",
+        "size_bytes": 1261,
+        "sha256": "e738a3713c99589883c12f825d1960d4e6c01f9f16cf14daf9482b10845ae76c",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Frozen Stage 1 pipeline loader"
+      },
+      {
+        "file": "qml_main.py",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_main.py",
+        "size_bytes": 9752,
+        "sha256": "5a0d14ece0918b46ca88b714af15028f93cb730b4ba31cb531d7b37884817e3d",
+        "modified": "2026-10-02T13:55:11",
+        "role": "QML stage main script"
+      }
+    ],
+    "results_metadata": [
+      {
+        "file": "s1_qm9_final.json",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\results\\s1_qm9_final.json",
+        "size_bytes": 473900,
+        "sha256": "4af1013aa2a21cdeaf8fc86043de102121f3369a6aa913f1d668b5dd3066d9dd",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 1 final results"
+      },
+      {
+        "file": "e1_qm9_final.json",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E1\\results\\e1_qm9_final.json",
+        "size_bytes": 293854,
+        "sha256": "effe2732e1b2122602f2168d8f8d5333e969b502acf89be8527c3e323e8c5c6c",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 1 E1 final results"
+      },
+      {
+        "file": "qm9_results.json",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\results\\qm9_results.json",
+        "size_bytes": 438544,
+        "sha256": "4c6e46a80d5a502de2dbea771b959bf969a07a7e0a703fc2c3155760dd101b2d",
+        "modified": "2026-10-02T13:55:11",
+        "role": "Stage 0 E0 QM9 results"
+      }
+    ]
+  },
+  "unavailable_artifacts": {
+    "multixc_qm9_raw_dataset": {
+      "required_for": "Quantum feature computation from raw data",
+      "source_reference": "figshare 20936530/37216291, MD5 6696711db58a450f17bb4d3071be54e0",
+      "search_locations": [
+        "C:\\Users\\Jasmine\\OneDrive\\Desktop\\",
+        "C:\\tmp\\qgd_delta_authenticated_package\\",
+        "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\",
+        "C:\\Users\\Jasmine\\"
+      ],
+      "status": "NOT FOUND",
+      "blocker": true
+    },
+    "qm9_g4mp2_raw_archive": {
+      "required_for": "Delta-learning reference target energies",
+      "source_reference": "figshare 7951892/15134663",
+      "search_locations": [
+        "C:\\Users\\Jasmine\\OneDrive\\Desktop\\",
+        "C:\\tmp\\qgd_delta_authenticated_package\\",
+        "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\",
+        "C:\\Users\\Jasmine\\"
+      ],
+      "partial_match": "G4MP2_Ref_PAF64_Database.pdf (reference document only, not computational data)",
+      "status": "NOT FOUND",
+      "blocker": true
+    },
+    "dependency_specifications": {
+      "missing_files": [
+        "requirements.txt",
+        "requirements-lock.txt",
+        "environment.yml"
+      ],
+      "expected_location": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\",
+      "documented_environment": "Python 3.11.9, numpy 2.4.6, pandas 3.0.6, matplotlib 3.11.2, pytest 9.1.1, python-docx, scikit-learn, rdkit, scipy",
+      "status": "MISSING",
+      "blocker": false
+    }
+  },
+  "feasibility_assessment": {
+    "full_independent_retraining": "NOT POSSIBLE",
+    "reason": "Missing MultiXC-QM9 raw dataset and QM9-G4(MP2) raw computational data",
+    "partial_retraining_possible": true,
+    "possible_activities": [
+      "Certification indicator recomputation from bundled per-edge observations",
+      "Kernel model evaluation using stored prediction caches",
+      "Conformal bound analysis from stored observations",
+      "Stage 2 analysis from stored features_s2.npz"
+    ],
+    "recoverable_total_size_bytes": 506331713,
+    "recoverable_file_count": 30
+  },
+  "constraints_observed": {
+    "read_only_investigation": true,
+    "no_unverified_downloads": true,
+    "no_frozen_file_modification": true,
+    "no_fabricated_artifacts": true,
+    "no_training_executed": true,
+    "no_retraining_claim_without_verification": true
+  }
+}

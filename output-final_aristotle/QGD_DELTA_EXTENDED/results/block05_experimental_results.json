@@ -1,0 +1,19 @@
+{
+  "experiment": "block05_complete",
+  "class_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 1,
+    "D": 3
+  },
+  "experiments_executed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "all_inputs_verified": true,
+  "no_training_performed": true,
+  "no_frozen_files_modified": true
+}

@@ -1,0 +1,314 @@
+{
+  "experiment": "integrated_comparison",
+  "class": "A+B+C",
+  "description": "Integrated statistical comparison across all experiments",
+  "comparison_table": [
+    {
+      "model": "Q1",
+      "n_cert_recomputed": 60022,
+      "n_wrong_recomputed": 19785,
+      "coverage_recomputed": 0.4872113814817694,
+      "n_cert_frozen": 352,
+      "n_wrong_frozen": 0,
+      "match": false,
+      "source": "recovered prediction cache (Class B)",
+      "n_cert_stored": 352,
+      "n_wrong_stored": 0,
+      "graph_coverage_stored": 0.9613259668508287,
+      "stored_exact_match": true
+    },
+    {
+      "model": "B5MF",
+      "n_cert_recomputed": 60734,
+      "n_wrong_recomputed": 20119,
+      "coverage_recomputed": 0.5344476405193189,
+      "n_cert_frozen": 358,
+      "n_wrong_frozen": 0,
+      "match": false,
+      "source": "recovered prediction cache (Class B)",
+      "n_cert_stored": 358,
+      "n_wrong_stored": 0,
+      "graph_coverage_stored": 0.9281767955801105,
+      "stored_exact_match": true
+    },
+    {
+      "model": "B5WL",
+      "n_cert_recomputed": 58850,
+      "n_wrong_recomputed": 20126,
+      "coverage_recomputed": 0.5466065459068646,
+      "n_cert_frozen": 523,
+      "n_wrong_frozen": 0,
+      "match": false,
+      "source": "recovered prediction cache (Class B)",
+      "n_cert_stored": 523,
+      "n_wrong_stored": 0,
+      "graph_coverage_stored": 0.9613259668508287,
+      "stored_exact_match": true
+    },
+    {
+      "model": "B4",
+      "n_cert_recomputed": 58218,
+      "n_wrong_recomputed": 19122,
+      "coverage_recomputed": 0.5453937650625826,
+      "n_cert_frozen": 505,
+      "n_wrong_frozen": 1,
+      "match": false,
+      "source": "recovered prediction cache (Class B)",
+      "n_cert_stored": 505,
+      "n_wrong_stored": 1,
+      "graph_coverage_stored": 0.9060773480662984,
+      "stored_exact_match": true
+    },
+    {
+      "model": "B0",
+      "n_cert_recomputed": 287,
+      "n_wrong_recomputed": 2,
+      "coverage_recomputed": 0.9337016574585635,
+      "n_cert_frozen": null,
+      "n_wrong_frozen": null,
+      "match": true,
+      "source": "bundled observations (Class C)",
+      "n_cert_stored": 287,
+      "n_wrong_stored": 2,
+      "graph_coverage_stored": 0.9337016574585635,
+      "stored_exact_match": true
+    },
+    {
+      "model": "B3",
+      "n_cert_recomputed": 615,
+      "n_wrong_recomputed": 0,
+      "coverage_recomputed": 0.9558011049723757,
+      "n_cert_frozen": null,
+      "n_wrong_frozen": null,
+      "match": true,
+      "source": "bundled observations (Class C)",
+      "n_cert_stored": 615,
+      "n_wrong_stored": 0,
+      "graph_coverage_stored": 0.9558011049723757,
+      "stored_exact_match": true
+    }
+  ],
+  "experiment_1_summary": {
+    "Q1": {
+      "n_edges": 64315,
+      "n_cert": 60022,
+      "n_wrong": 19785,
+      "n_cov": 31335,
+      "coverage": 0.4872113814817694,
+      "wrong_rate": 0.3296291359834727,
+      "frozen_n_cert": 352,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B5MF": {
+      "n_edges": 64315,
+      "n_cert": 60734,
+      "n_wrong": 20119,
+      "n_cov": 34373,
+      "coverage": 0.5344476405193189,
+      "wrong_rate": 0.33126420127111667,
+      "frozen_n_cert": 358,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B5WL": {
+      "n_edges": 64315,
+      "n_cert": 58850,
+      "n_wrong": 20126,
+      "n_cov": 35155,
+      "coverage": 0.5466065459068646,
+      "wrong_rate": 0.34198810535259133,
+      "frozen_n_cert": 523,
+      "frozen_n_wrong": 0,
+      "cert_match": false,
+      "wrong_match": false
+    },
+    "B4": {
+      "n_edges": 64315,
+      "n_cert": 58218,
+      "n_wrong": 19122,
+      "n_cov": 35077,
+      "coverage": 0.5453937650625826,
+      "wrong_rate": 0.3284551169741317,
+      "frozen_n_cert": 505,
+      "frozen_n_wrong": 1,
+      "cert_match": false,
+      "wrong_match": false
+    }
+  },
+  "experiment_2_summary": {
+    "setup_a": {
+      "shots": 1000,
+      "n_realizations": 10,
+      "n_edges": 64315,
+      "n_cert": 60244,
+      "n_wrong": 17856,
+      "coverage": 0.44762497084661435,
+      "wrong_rate": 0.2963946617090499,
+      "below_b0_287": false
+    },
+    "setup_b": {
+      "1000": {
+        "shots": 1000,
+        "n_edges": 64315,
+        "n_cert": 60244,
+        "n_wrong": 17856,
+        "coverage": 0.44762497084661435,
+        "wrong_rate": 0.2963946617090499,
+        "below_b0_287": false
+      },
+      "10000": {
+        "shots": 10000,
+        "n_edges": 64315,
+        "n_cert": 60420,
+        "n_wrong": 17962,
+        "coverage": 0.47615641763196764,
+        "wrong_rate": 0.2972856669976829,
+        "below_b0_287": false
+      }
+    }
+  },
+  "experiment_3_summary": {
+    "idx": {
+      "shape": [
+        89891
+      ],
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 133052.0,
+      "mean": 66611.24655416004
+    },
+    "Q": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.1316106915473938
+    },
+    "MF": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.14758972823619843
+    },
+    "U0": {
+      "shape": [
+        89891,
+        144
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 0.999945878982544,
+      "mean": 0.153861865401268
+    },
+    "ND24": {
+      "shape": [
+        89891,
+        24
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 2.709825277328491
+    },
+    "C11": {
+      "shape": [
+        89891,
+        11
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 3.425980567932129
+    }
+  },
+  "experiment_4_summary": {
+    "B0": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 287,
+      "n_cert_recomputed": 287,
+      "n_wrong_stored": 2,
+      "n_wrong_recomputed": 2,
+      "graph_coverage": 0.9337016574585635,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "Q1": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 352,
+      "n_cert_recomputed": 352,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9613259668508287,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B5MF": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 358,
+      "n_cert_recomputed": 358,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9281767955801105,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B5WL": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 523,
+      "n_cert_recomputed": 523,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9613259668508287,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B4": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 505,
+      "n_cert_recomputed": 505,
+      "n_wrong_stored": 1,
+      "n_wrong_recomputed": 1,
+      "graph_coverage": 0.9060773480662984,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    },
+    "B3": {
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "n_cert_stored": 615,
+      "n_cert_recomputed": 615,
+      "n_wrong_stored": 0,
+      "n_wrong_recomputed": 0,
+      "graph_coverage": 0.9558011049723757,
+      "cert_exact_match": true,
+      "wrong_exact_match": true,
+      "cov_exact_match": true,
+      "all_exact_match": true
+    }
+  }
+}

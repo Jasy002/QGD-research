@@ -1,0 +1,24 @@
+# Every random seed used by the analyses reported in the manuscript (as found in the original code).
+frozen_formula_split: 20260928            # sha256("20260928|S1|<formula>")[0] % 8 -> TRAIN(<2)/CAL(<5)/TEST
+frozen_graph_construction: "sha256('20260928|S1G|<formula>|<population>')[:8] -> numpy default_rng"
+delta_training_subsample: 20260929        # np.random.default_rng(20260929).choice(TRAIN, 8000)
+cv_folds: "sha256('20260929|fold|<formula>')[:8] % 5"
+rbf_bandwidth_median_pairs: 0             # np.random.default_rng(0), 4,000 random pairs
+gradient_boosting_random_state: 20260929
+controls:
+  shuffled_labels: 20260930               # QSEED + 1
+  random_features: 20260931               # QSEED + 2
+  small_data_subsamples: 20260932         # QSEED + 3
+paired_tests_mc: 20261028                 # QSEED + 99 (sign-flip MC + bootstrap in qml_eval.py)
+mae_bootstrap: 20260936                   # QSEED + 7
+stage1_high_resolution_tests: 12345       # a3_statistics.py (1e6 sign flips, 1e5 bootstrap)
+stage1_calibration_bootstrap: 777
+stage1_subsample_redraws: "see analysis/STAGE1_AUDIT/scripts/a5b_subsample_seeds.py"
+finite_shot:
+  historical_unseeded: "default_rng([20260929, i, hash(mode) % 100000]) -- Python str hash is salted: NOT reproducible"
+  setup_A_trained_and_deployed_on_shots: "default_rng([20260929, molecule_index, 7000 + rep, shots]), rep = 0..9"
+  setup_B_trained_exact_deployed_on_shots: "default_rng([20261001, 3, shots, rep, molecule_index]), rep = 0..19 (1,000 shots), 0..9 (10,000 shots)"
+  setup_C_stage2_draw_models_deployed_on_shots: "default_rng([20261001, 3, 1000, 1000 + j, molecule_index]), j = 0..19 (one 1,000-shot realisation per Stage-2 training draw; recorded per draw as shot_seed)"
+stage2_training_draws: "default_rng([20261001, 1, j]), j = 0..19"
+stage2_lowdata_subsets: "default_rng([20261001, 2, j]).permutation(draw j); first n = 800 / 2,000 / 4,000 (nested)"
+stage2_calibration_bootstrap: "default_rng([20261001, 4, j]), 500 CAL-graph resamples per draw (s2_analysis.py, diagnostic D3)"

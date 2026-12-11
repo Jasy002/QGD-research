@@ -1,0 +1,57 @@
+# QGD-Δ reproducibility package — main configuration.
+# All paths are relative to the package directory (QGD_Delta_Reproducibility/).
+# The package does NOT copy the original research code or data; it drives the original, validated
+# implementation that lives in the enclosing repository under analysis/ (see docs/REPRODUCIBILITY_REPORT.md).
+repo_root: ".."
+
+paths:
+  qm9_table: analysis/E0/data/qm9_molecules.csv          # per-molecule table (G4(MP2) reference + MultiXC errors)
+  frozen_certifier: analysis/S1/scripts/s1_qm9.py          # frozen B0 certification pipeline (lines 1-457 executed)
+  frozen_certifier_result: analysis/S1/results/s1_qm9_final.json
+  e1_statistics: analysis/E1/scripts/e1_common.py          # conformal rank / Clopper-Pearson helpers
+  qml_scripts: analysis/QML/scripts                        # QGD feature map, mean-field, KRR, evaluation
+  qml_data: analysis/QML/data                              # feature cache + per-molecule predictions
+  qml_results: analysis/QML/results/qml_results.json       # recorded frozen evaluation
+  stage1_scripts: analysis/STAGE1_AUDIT/scripts            # independent decision layer, finite-shot setup A
+  stage1_results: analysis/STAGE1_AUDIT/results
+  stage2_scripts: analysis/STAGE2/scripts                  # 20-draw study, finite-shot setup B (FS1)
+  stage2_results: analysis/STAGE2/results
+  stage2_cache: analysis/STAGE2/cache
+  xtb_tblite: analysis/S2/data/qm9_xtb_tblite.csv          # independent GFN2-xTB recomputation (tblite)
+
+frozen_evaluation:
+  primary_level: GFN2-xTB
+  secondary_levels: [PBE/SZ, PBE/DZP, B3LYP/TZP]
+  reference: "electronic G4(MP2) atomisation energy (0 K G4(MP2) AE with 0.9854 x B3LYP ZPE added back)"
+  alpha: 0.05
+  conformal_rule: "graph-maximum normalised residual, split conformal, rank ceil((n_cal+1)(1-alpha))"
+  n_cal_graphs: 143
+  n_test_graphs: 181
+  n_test_pairs: 1534
+  n_test_molecules: 2749
+  delta_training_subsample: 8000
+  krr_grid:
+    gamma_multiplier: [0.25, 0.5, 1.0, 2.0, 4.0]
+    lambda: [0.001, 0.01, 0.1, 1.0]
+    tanimoto_power: [1, 2, 3, 4, 6]
+  cv: "5-fold formula-grouped, MSE criterion"
+  models:
+    B0: "frozen certification graph, no Δ-model"
+    Q1: "QGD-Δ (144-d per-molecule QGD features, RBF KRR)"
+    B5MF: "mean-field (product-state) approximation of the same Hamiltonian, same readout, RBF KRR"
+    B5WL: "Weisfeiler-Lehman subtree counts (h = 3), RBF KRR"
+    B4: "Morgan r=2 2048-bit fingerprint, Tanimoto-power KRR"
+    B3: "HistGradientBoosting on 1,241 RDKit descriptors + Morgan counts, full TRAIN (34,610 molecules)"
+
+statistics:
+  signflip_mc_permutations: 10000      # historical (recorded) resolution
+  bootstrap_resamples: 10000
+  holm_family: [B0, B3, B4, B5MF, B5WL]
+
+qgd_hamiltonian:
+  omega: 1.0
+  interaction_U: 1.0
+  eta_hydrogen: 0.25
+  delta_by_element: {C: 0.0, N: 0.5, O: 1.0, F: 1.5}
+  times: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0]
+  features_per_time: 18      # P(N=k) k=0..9, 4 element occupations, 4 bond-order correlators

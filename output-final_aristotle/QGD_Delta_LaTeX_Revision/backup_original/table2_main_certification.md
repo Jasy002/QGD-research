@@ -1,0 +1,8 @@
+**Table 2. Main certification results (frozen evaluation, GFN2-xTB → electronic G4(MP2)).**
+
+| Model                                      |   Certified pairs (of 1,534) |   Wrong certificates | Graph coverage [95% CP]   |   Median bound (kcal/mol) |   Test molecules still needing G4(MP2) (of 2,749) |   Pair-residual MAE (kcal/mol) |
+|:-------------------------------------------|-----------------------------:|---------------------:|:--------------------------|--------------------------:|--------------------------------------------------:|-------------------------------:|
+| B0 frozen certification graph (no Δ-model) |                          287 |                    2 | 0.934 [0.887, 0.965]      |                     10.56 |                                              2256 |                           3.39 |
+| QGD-Δ (Q1)                                 |                          352 |                    0 | 0.961 [0.922, 0.984]      |                     11.49 |                                              2155 |                           2.72 |
+
+Paired difference QGD-Δ − B0: +65 certificates, 95% graph-cluster bootstrap CI [39, 92]; graphs better/worse 67/23. Exact two-sided sign-flip p = 2.2e-06 (raw), Holm-adjusted over five comparators p = 4.39e-06. Historical value (10⁴ Monte-Carlo permutations, as reported in the historical conference-abstract draft): Holm p = 0.0005, which is the Monte-Carlo resolution floor. Frozen evaluation only (one training subsample, one CAL/TEST split); see Tables 4 and 6 for robustness. Source: results/main_results/main_results.json, results/statistics/main_tests.json.

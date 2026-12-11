@@ -1,0 +1,83 @@
+{
+ "qm9_molecules_csv_sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+ "n_molecules": 133055,
+ "n_formulas": 617,
+ "n_unique_canonical_smiles": 132859,
+ "n_molecules_sharing_canonical_smiles": 386,
+ "elements_present": {
+  "C": 133052,
+  "H": 133014,
+  "N": 82052,
+  "O": 113166,
+  "F": 2137
+ },
+ "heavy_atoms": {
+  "min": 1,
+  "max": 9,
+  "counts": {
+   "1": 3,
+   "2": 5,
+   "3": 9,
+   "4": 31,
+   "5": 130,
+   "6": 617,
+   "7": 3191,
+   "8": 18192,
+   "9": 110877
+  }
+ },
+ "nan_in_bias": {
+  "b_GFN2-xTB": 0,
+  "b_PBE/SZ": 0,
+  "b_PBE/DZP": 0,
+  "b_B3LYP/TZP": 0,
+  "b_MP2/6-31G(d)": 0,
+  "b_CCSD(T)/6-31G(d)": 0,
+  "b_B3LYP/6-31G(2df,p)[G16]": 0
+ },
+ "e0_rdkit_parse_ok": {
+  "total": 133055,
+  "ok": 133055,
+  "dropped": 0
+ },
+ "portions": {
+  "TRAIN": {
+   "molecules": 34610,
+   "formulas": 127
+  },
+  "CAL": {
+   "molecules": 52532,
+   "formulas": 219
+  },
+  "TEST": {
+   "molecules": 45913,
+   "formulas": 271
+  }
+ },
+ "P1_CAL": {
+  "formulas_in_portion": 219,
+  "formulas_with_ge5_molecules": 143,
+  "graphs": 143,
+  "pairs": 1197,
+  "unique_molecules": 2191,
+  "edges_per_graph": {
+   "min": 3,
+   "max": 10,
+   "mean": 8.37062937062937
+  },
+  "total_possible_isomer_pairs_in_graph_formulas": 67067199
+ },
+ "P1_TEST": {
+  "formulas_in_portion": 271,
+  "formulas_with_ge5_molecules": 181,
+  "graphs": 181,
+  "pairs": 1534,
+  "unique_molecules": 2749,
+  "edges_per_graph": {
+   "min": 3,
+   "max": 10,
+   "mean": 8.475138121546962
+  },
+  "total_possible_isomer_pairs_in_graph_formulas": 43278955
+ }
+}

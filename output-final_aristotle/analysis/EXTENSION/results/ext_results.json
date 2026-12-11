@@ -1,0 +1,2585 @@
+{
+ "B": 17.270739031485732,
+ "alpha": 0.05,
+ "dependence": {
+  "bonferroni_q_over_qGM_by_graph_size": {
+   "1": 0.4993280534836781,
+   "10": 1.3323473072164742,
+   "2": 0.636636636208566,
+   "3": 0.7779652398964898,
+   "4": 0.8548394510390274,
+   "5": 0.8927117339225692,
+   "6": 0.906658083747383,
+   "7": 1.0,
+   "8": 1.160650743443755,
+   "9": 1.2577646596897678
+  },
+  "cal": {
+   "graph_miss": 0.04195804195804196,
+   "graph_miss_pred_independent": 0.0478362009585233,
+   "icc_log_r": 0.05624085744501121,
+   "m_eff": 7.174825174825176,
+   "mean_graph_size": 8.37062937062937,
+   "n_edges": 1197,
+   "n_graphs": 143,
+   "p_edge_exceed": 0.005847953216374269
+  },
+  "cal_graph_size_distribution": {
+   "10": 68,
+   "3": 3,
+   "4": 12,
+   "5": 7,
+   "6": 6,
+   "7": 7,
+   "8": 20,
+   "9": 20
+  },
+  "qm9_test": {
+   "graph_miss": 0.06629834254143646,
+   "graph_miss_pred_independent": 0.06427786234558489,
+   "icc_log_r": 0.06325170067742666,
+   "m_eff": 8.47513812154696,
+   "mean_graph_size": 8.475138121546962,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "p_edge_exceed": 0.007822685788787484
+  }
+ },
+ "gate": {
+  "B_equals_S1": true,
+  "X2ALL_matches_S2_certificates": true,
+  "X2G_edges_match_S2": true,
+  "qGM_equals_S1": true,
+  "stage1_gate": true,
+  "x3_graph_cov_14_of_16": true,
+  "x3_ncert_frozen": true,
+  "x3_qGM_frozen": true
+ },
+ "info": {
+  "B_tv": {
+   "q": 10.365178787779337,
+   "q_over_qGM": 1.3458662591748587,
+   "rho": 0.025
+  },
+  "B_w": {
+   "QM9T": {
+    "classifier_train_accuracy": 0.5833333333333334,
+    "frac_test_graphs_finite_threshold": 1.0,
+    "median_test_weight_share": 0.0074619370608423365,
+    "n_cal": 143,
+    "n_eff_cal": 128.92292004942698
+   },
+   "X1A": {
+    "classifier_train_accuracy": 1.0,
+    "frac_test_graphs_finite_threshold": 0.0,
+    "median_test_weight_share": 0.991759146514424,
+    "n_cal": 143,
+    "n_eff_cal": 10.179257079884017
+   },
+   "X2ALL": {
+    "classifier_train_accuracy": 1.0,
+    "frac_test_graphs_finite_threshold": 0.0,
+    "median_test_weight_share": 0.9999999864766811,
+    "n_cal": 143,
+    "n_eff_cal": 142.6424151447911
+   },
+   "X2G": {
+    "classifier_train_accuracy": 0.9930555555555556,
+    "frac_test_graphs_finite_threshold": 0.0,
+    "median_test_weight_share": 0.3198632855452356,
+    "n_cal": 143,
+    "n_eff_cal": 12.208276957717262
+   },
+   "X3A": {
+    "classifier_train_accuracy": 1.0,
+    "frac_test_graphs_finite_threshold": 0.0,
+    "median_test_weight_share": 0.9999626117117698,
+    "n_cal": 143,
+    "n_eff_cal": 63.199695680110494
+   }
+  },
+  "C_comp": {
+   "n_cal_graphs": {
+    "CH": 8,
+    "CHN": 30,
+    "CHNO": 55,
+    "CHO": 24,
+    "F": 26
+   },
+   "q": {
+    "CH": "inf",
+    "CHN": 12.048998690308473,
+    "CHNO": 10.365178787779337,
+    "CHO": 4.336741776550564,
+    "F": 6.791040937030255
+   }
+  },
+  "C_size": {
+   "n_cal_graphs": {
+    "8": 38,
+    "9": 72,
+    "le7": 33
+   },
+   "q": {
+    "8": 10.365178787779337,
+    "9": 9.686664987520933,
+    "le7": 8.93874289807908
+   }
+  },
+  "D_ref": {
+   "empirical_q95_u": 1.6857629999999997,
+   "n_molecules_with_higher_level_reference": 6,
+   "n_pairs": 15,
+   "q_model_half_alpha": 10.365178787779337,
+   "rank_needed": 16,
+   "u_calibrated": "inf"
+  },
+  "E_flag": {
+   "False": {
+    "n_cal_edges": 776,
+    "n_cal_graphs": 135,
+    "q": 10.365178787779337
+   },
+   "True": {
+    "n_cal_edges": 421,
+    "n_cal_graphs": 83,
+    "q": 5.208550759378107
+   }
+  },
+  "E_sigma": {
+   "False": {
+    "n_cal_edges": 600,
+    "n_cal_graphs": 127,
+    "q": 9.686664987520933
+   },
+   "True": {
+    "n_cal_edges": 597,
+    "n_cal_graphs": 132,
+    "q": 10.261062681801642
+   },
+   "sigma_median_cal": 1.3621723103847803
+  },
+  "E_support": {
+   "frac_supported": {
+    "QM9T": 0.9250325945241199,
+    "X1A": 0.0,
+    "X2ALL": 0.0,
+    "X2G": 0.0,
+    "X3A": 0.0
+   },
+   "max_cal_heavy": 9.0
+  },
+  "F_bf": {
+   "identical_to_BF": true
+  }
+ },
+ "metrics": [
+  {
+   "edge_cov": 0.999348109517601,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.027379400260756193,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.022189887231720627,
+   "graph_cov": 0.994475138121547,
+   "graph_cov_ci": [
+    0.9696033886259297,
+    0.9998601323902079
+   ],
+   "graph_cov_x": 180.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 1.0,
+   "method": "2B",
+   "molecules_avoided": 61,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 2688,
+   "n_cert": 42,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 61,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9921773142112125,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.18709256844850064,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1793379410694798,
+   "graph_cov": 0.9337016574585635,
+   "graph_cov_ci": [
+    0.8870544415089602,
+    0.9652761887380827
+   ],
+   "graph_cov_x": 169.0,
+   "graphs_any_wrong": 2,
+   "graphs_any_wrong_ci": [
+    0.0013409852981812217,
+    0.03934344086014028
+   ],
+   "median_d_over_2B": 0.3057629671051175,
+   "method": "A",
+   "molecules_avoided": 493,
+   "molecules_avoided_vs_2B": 432,
+   "molecules_to_reference": 2256,
+   "n_cert": 287,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 263,
+   "n_wrong": 2,
+   "net_utility": 493,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9954367666232073,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.12059973924380704,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.11349581666060386,
+   "graph_cov": 0.9613259668508287,
+   "graph_cov_ci": [
+    0.9219427654606738,
+    0.9843119815522545
+   ],
+   "graph_cov_x": 174.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.38735330650461325,
+   "method": "BF",
+   "molecules_avoided": 312,
+   "molecules_avoided_vs_2B": 251,
+   "molecules_to_reference": 2437,
+   "n_cert": 185,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 167,
+   "n_wrong": 0,
+   "net_utility": 312,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9947848761408083,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.15189048239895697,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1447799199708985,
+   "graph_cov": 0.9558011049723757,
+   "graph_cov_ci": [
+    0.9147705694320077,
+    0.9807276789677649
+   ],
+   "graph_cov_x": 173.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.3483214460733042,
+   "method": "B_w",
+   "molecules_avoided": 398,
+   "molecules_avoided_vs_2B": 337,
+   "molecules_to_reference": 2351,
+   "n_cert": 233,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 212,
+   "n_wrong": 0,
+   "net_utility": 398,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9980443285528031,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.09973924380704041,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.09603492178974173,
+   "graph_cov": 0.9834254143646409,
+   "graph_cov_ci": [
+    0.9523283903445562,
+    0.9965687919143466
+   ],
+   "graph_cov_x": 178.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.41151606073196983,
+   "method": "B_tv",
+   "molecules_avoided": 264,
+   "molecules_avoided_vs_2B": 203,
+   "molecules_to_reference": 2485,
+   "n_cert": 153,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 135,
+   "n_wrong": 0,
+   "net_utility": 264,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9947848761408083,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.15840938722294653,
+   "frac_infinite_bound": 0.07496740547588006,
+   "frac_molecules_avoided": 0.1513277555474718,
+   "graph_cov": 0.9613259668508287,
+   "graph_cov_ci": [
+    0.9219427654606738,
+    0.9843119815522545
+   ],
+   "graph_cov_x": 174.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.4210496749323782,
+   "method": "C_comp",
+   "molecules_avoided": 416,
+   "molecules_avoided_vs_2B": 355,
+   "molecules_to_reference": 2333,
+   "n_cert": 243,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 225,
+   "n_wrong": 0,
+   "net_utility": 416,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9967405475880052,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.12385919165580182,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.11604219716260458,
+   "graph_cov": 0.9723756906077348,
+   "graph_cov_ci": [
+    0.9367144542613404,
+    0.9909708933649686
+   ],
+   "graph_cov_x": 176.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.3912836711424174,
+   "method": "C_size",
+   "molecules_avoided": 319,
+   "molecules_avoided_vs_2B": 258,
+   "molecules_to_reference": 2430,
+   "n_cert": 190,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 170,
+   "n_wrong": 0,
+   "net_utility": 319,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 6,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9798257301870499,
+    1.0
+   ],
+   "graph_cov_x": 181.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": "inf",
+   "method": "D_ref",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -61,
+   "molecules_to_reference": 2749,
+   "n_cert": 0,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": -6,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9941329856584094,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.15254237288135594,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1447799199708985,
+   "graph_cov": 0.9502762430939227,
+   "graph_cov_ci": [
+    0.90770985341834,
+    0.9770141065758773
+   ],
+   "graph_cov_x": 172.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.3545738488203211,
+   "method": "D_emp",
+   "molecules_avoided": 398,
+   "molecules_avoided_vs_2B": 337,
+   "molecules_to_reference": 2351,
+   "n_cert": 234,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 211,
+   "n_wrong": 0,
+   "net_utility": 398,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9921773142112125,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.17861799217731422,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1738814114223354,
+   "graph_cov": 0.9447513812154696,
+   "graph_cov_ci": [
+    0.900744709758616,
+    0.9731913961178472
+   ],
+   "graph_cov_x": 171.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.3880982720746031,
+   "method": "E_flag",
+   "molecules_avoided": 478,
+   "molecules_avoided_vs_2B": 417,
+   "molecules_to_reference": 2271,
+   "n_cert": 274,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 249,
+   "n_wrong": 0,
+   "net_utility": 478,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9973924380704041,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.10821382007822686,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.10367406329574391,
+   "graph_cov": 0.9779005524861878,
+   "graph_cov_ci": [
+    0.9443858909679529,
+    0.9939465793820519
+   ],
+   "graph_cov_x": 177.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.4073824658690227,
+   "method": "E_sigma",
+   "molecules_avoided": 285,
+   "molecules_avoided_vs_2B": 224,
+   "molecules_to_reference": 2464,
+   "n_cert": 166,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 148,
+   "n_wrong": 0,
+   "net_utility": 285,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9934810951760105,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.16492829204693613,
+   "frac_infinite_bound": 0.07496740547588006,
+   "frac_molecules_avoided": 0.158966897053474,
+   "graph_cov": 0.9447513812154696,
+   "graph_cov_ci": [
+    0.900744709758616,
+    0.9731913961178472
+   ],
+   "graph_cov_x": 171.0,
+   "graphs_any_wrong": 2,
+   "graphs_any_wrong_ci": [
+    0.0013409852981812217,
+    0.03934344086014028
+   ],
+   "median_d_over_2B": 0.31161475755822066,
+   "method": "E_support",
+   "molecules_avoided": 437,
+   "molecules_avoided_vs_2B": 376,
+   "molecules_to_reference": 2312,
+   "n_cert": 253,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 232,
+   "n_wrong": 2,
+   "net_utility": 437,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9954367666232073,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.12059973924380704,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.11349581666060386,
+   "graph_cov": 0.9613259668508287,
+   "graph_cov_ci": [
+    0.9219427654606738,
+    0.9843119815522545
+   ],
+   "graph_cov_x": 174.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.38735330650461325,
+   "method": "F_bf",
+   "molecules_avoided": 312,
+   "molecules_avoided_vs_2B": 251,
+   "molecules_to_reference": 2437,
+   "n_cert": 185,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 167,
+   "n_wrong": 0,
+   "net_utility": 312,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": null,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.3135593220338983,
+   "frac_infinite_bound": null,
+   "frac_molecules_avoided": 0.2931975263732266,
+   "graph_cov": null,
+   "graph_cov_ci": null,
+   "graph_cov_x": null,
+   "graphs_any_wrong": 5,
+   "graphs_any_wrong_ci": [
+    0.009029106635031378,
+    0.06328554573865969
+   ],
+   "median_d_over_2B": null,
+   "method": "F_adapt",
+   "molecules_avoided": 806,
+   "molecules_avoided_vs_2B": 745,
+   "molecules_to_reference": 1943,
+   "n_cert": 481,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 445,
+   "n_wrong": 5,
+   "net_utility": 806,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 0.9986962190352021,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.09778357235984354,
+   "frac_infinite_bound": 0.07496740547588006,
+   "frac_molecules_avoided": 0.09385230993088396,
+   "graph_cov": 0.988950276243094,
+   "graph_cov_ci": [
+    0.9606565591398597,
+    0.9986590147018187
+   ],
+   "graph_cov_x": 179.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.020174269812950164
+   ],
+   "median_d_over_2B": 0.45229645521379297,
+   "method": "G",
+   "molecules_avoided": 258,
+   "molecules_avoided_vs_2B": 197,
+   "molecules_to_reference": 2491,
+   "n_cert": 150,
+   "n_edges": 1534,
+   "n_graphs": 181,
+   "n_molecules": 2749,
+   "n_new_beyond_2B": 136,
+   "n_wrong": 0,
+   "net_utility": 258,
+   "set": "QM9T"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.012658227848101266,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.015873015873015872,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 1.0,
+   "method": "2B",
+   "molecules_avoided": 2,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 124,
+   "n_cert": 1,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 2,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9746835443037974,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.05063291139240506,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.047619047619047616,
+   "graph_cov": 0.95,
+   "graph_cov_ci": [
+    0.8308031360405823,
+    0.9938863534006491
+   ],
+   "graph_cov_x": 38.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.30369359184956396,
+   "method": "A",
+   "molecules_avoided": 6,
+   "molecules_avoided_vs_2B": 4,
+   "molecules_to_reference": 120,
+   "n_cert": 4,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 3,
+   "n_wrong": 0,
+   "net_utility": 6,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9620253164556962,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.08860759493670886,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.07936507936507936,
+   "graph_cov": 0.925,
+   "graph_cov_ci": [
+    0.796135251267101,
+    0.9842578201489585
+   ],
+   "graph_cov_x": 37.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.25427492771962895,
+   "method": "BF",
+   "molecules_avoided": 10,
+   "molecules_avoided_vs_2B": 8,
+   "molecules_to_reference": 116,
+   "n_cert": 7,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 6,
+   "n_wrong": 0,
+   "net_utility": 10,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": "inf",
+   "method": "B_w",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 126,
+   "n_cert": 0,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9746835443037974,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0379746835443038,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.03968253968253968,
+   "graph_cov": 0.95,
+   "graph_cov_ci": [
+    0.8308031360405823,
+    0.9938863534006491
+   ],
+   "graph_cov_x": 38.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.40873095839794893,
+   "method": "B_tv",
+   "molecules_avoided": 5,
+   "molecules_avoided_vs_2B": 3,
+   "molecules_to_reference": 121,
+   "n_cert": 3,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 2,
+   "n_wrong": 0,
+   "net_utility": 5,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9873417721518988,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.012658227848101266,
+   "frac_infinite_bound": 0.46835443037974683,
+   "frac_molecules_avoided": 0.007936507936507936,
+   "graph_cov": 0.975,
+   "graph_cov_ci": [
+    0.8684141415172343,
+    0.9993672550679505
+   ],
+   "graph_cov_x": 39.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 2.26518653943915,
+   "method": "C_comp",
+   "molecules_avoided": 1,
+   "molecules_avoided_vs_2B": -1,
+   "molecules_to_reference": 125,
+   "n_cert": 1,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 1,
+   "n_wrong": 0,
+   "net_utility": 1,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": "inf",
+   "method": "C_size",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 126,
+   "n_cert": 0,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 6,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": "inf",
+   "method": "D_ref",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 126,
+   "n_cert": 0,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": -6,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9746835443037974,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0379746835443038,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.03968253968253968,
+   "graph_cov": 0.95,
+   "graph_cov_ci": [
+    0.8308031360405823,
+    0.9938863534006491
+   ],
+   "graph_cov_x": 38.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.35250447356476755,
+   "method": "D_emp",
+   "molecules_avoided": 5,
+   "molecules_avoided_vs_2B": 3,
+   "molecules_to_reference": 121,
+   "n_cert": 3,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 2,
+   "n_wrong": 0,
+   "net_utility": 5,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9746835443037974,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.05063291139240506,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.047619047619047616,
+   "graph_cov": 0.95,
+   "graph_cov_ci": [
+    0.8308031360405823,
+    0.9938863534006491
+   ],
+   "graph_cov_x": 38.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.40873095839794893,
+   "method": "E_flag",
+   "molecules_avoided": 6,
+   "molecules_avoided_vs_2B": 4,
+   "molecules_to_reference": 120,
+   "n_cert": 4,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 3,
+   "n_wrong": 0,
+   "net_utility": 6,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9746835443037974,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0379746835443038,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.03968253968253968,
+   "graph_cov": 0.95,
+   "graph_cov_ci": [
+    0.8308031360405823,
+    0.9938863534006491
+   ],
+   "graph_cov_x": 38.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.38197506720262997,
+   "method": "E_sigma",
+   "molecules_avoided": 5,
+   "molecules_avoided_vs_2B": 3,
+   "molecules_to_reference": 121,
+   "n_cert": 3,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 2,
+   "n_wrong": 0,
+   "net_utility": 5,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": "inf",
+   "method": "E_support",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 126,
+   "n_cert": 0,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 0.9620253164556962,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.08860759493670886,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.07936507936507936,
+   "graph_cov": 0.925,
+   "graph_cov_ci": [
+    0.796135251267101,
+    0.9842578201489585
+   ],
+   "graph_cov_x": 37.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": 0.25427492771962895,
+   "method": "F_bf",
+   "molecules_avoided": 10,
+   "molecules_avoided_vs_2B": 8,
+   "molecules_to_reference": 116,
+   "n_cert": 7,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 6,
+   "n_wrong": 0,
+   "net_utility": 10,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": null,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.13924050632911392,
+   "frac_infinite_bound": null,
+   "frac_molecules_avoided": 0.11904761904761904,
+   "graph_cov": null,
+   "graph_cov_ci": null,
+   "graph_cov_x": null,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": null,
+   "method": "F_adapt",
+   "molecules_avoided": 15,
+   "molecules_avoided_vs_2B": 13,
+   "molecules_to_reference": 111,
+   "n_cert": 11,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 10,
+   "n_wrong": 0,
+   "net_utility": 15,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.9119026971211976,
+    1.0
+   ],
+   "graph_cov_x": 40.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.08809730287880237
+   ],
+   "median_d_over_2B": "inf",
+   "method": "G",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 126,
+   "n_cert": 0,
+   "n_edges": 79,
+   "n_graphs": 40,
+   "n_molecules": 126,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X1A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 1.0,
+   "method": "2B",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1111111111111111,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1111111111111111,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.3388512655631489,
+   "method": "A",
+   "molecules_avoided": 2,
+   "molecules_avoided_vs_2B": 2,
+   "molecules_to_reference": 16,
+   "n_cert": 1,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 1,
+   "n_wrong": 0,
+   "net_utility": 2,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.4261951467164811,
+   "method": "BF",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "B_w",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.45604848520014185,
+   "method": "B_tv",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "C_comp",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.45604848520014185,
+   "method": "C_size",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 6,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "D_ref",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": -6,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1111111111111111,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1111111111111111,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.38766214727835246,
+   "method": "D_emp",
+   "molecules_avoided": 2,
+   "molecules_avoided_vs_2B": 2,
+   "molecules_to_reference": 16,
+   "n_cert": 1,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 1,
+   "n_wrong": 0,
+   "net_utility": 2,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1111111111111111,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1111111111111111,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.41484895460037335,
+   "method": "E_flag",
+   "molecules_avoided": 2,
+   "molecules_avoided_vs_2B": 2,
+   "molecules_to_reference": 16,
+   "n_cert": 1,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 1,
+   "n_wrong": 0,
+   "net_utility": 2,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.4514675712199559,
+   "method": "E_sigma",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "E_support",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 0.8888888888888888,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 0.4261951467164811,
+   "method": "F_bf",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": null,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.3333333333333333,
+   "frac_infinite_bound": null,
+   "frac_molecules_avoided": 0.3333333333333333,
+   "graph_cov": null,
+   "graph_cov_ci": null,
+   "graph_cov_x": null,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": null,
+   "method": "F_adapt",
+   "molecules_avoided": 6,
+   "molecules_avoided_vs_2B": 6,
+   "molecules_to_reference": 12,
+   "n_cert": 3,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 3,
+   "n_wrong": 0,
+   "net_utility": 6,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "G",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 18,
+   "n_cert": 0,
+   "n_edges": 9,
+   "n_graphs": 1,
+   "n_molecules": 18,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2G"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.013888888888888888,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.018518518518518517,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 1.0,
+   "method": "2B",
+   "molecules_avoided": 2,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 106,
+   "n_cert": 1,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 2,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9583333333333334,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1527777777777778,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1388888888888889,
+   "graph_cov": 0.875,
+   "graph_cov_ci": [
+    0.6165237631507365,
+    0.9844863961845861
+   ],
+   "graph_cov_x": 14.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.32801592923829564,
+   "method": "A",
+   "molecules_avoided": 15,
+   "molecules_avoided_vs_2B": 13,
+   "molecules_to_reference": 93,
+   "n_cert": 11,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 10,
+   "n_wrong": 0,
+   "net_utility": 15,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9444444444444444,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1527777777777778,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1388888888888889,
+   "graph_cov": 0.8125,
+   "graph_cov_ci": [
+    0.5435434537683883,
+    0.9595262660940541
+   ],
+   "graph_cov_x": 13.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.32641353649347415,
+   "method": "BF",
+   "molecules_avoided": 15,
+   "molecules_avoided_vs_2B": 13,
+   "molecules_to_reference": 93,
+   "n_cert": 11,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 10,
+   "n_wrong": 0,
+   "net_utility": 15,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "B_w",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 108,
+   "n_cert": 0,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9583333333333334,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1388888888888889,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.12037037037037036,
+   "graph_cov": 0.875,
+   "graph_cov_ci": [
+    0.6165237631507365,
+    0.9844863961845861
+   ],
+   "graph_cov_x": 14.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.44146557163371014,
+   "method": "B_tv",
+   "molecules_avoided": 13,
+   "molecules_avoided_vs_2B": 11,
+   "molecules_to_reference": 95,
+   "n_cert": 10,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 9,
+   "n_wrong": 0,
+   "net_utility": 13,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9861111111111112,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.09722222222222222,
+   "frac_infinite_bound": 0.5,
+   "frac_molecules_avoided": 0.09259259259259259,
+   "graph_cov": 0.9375,
+   "graph_cov_ci": [
+    0.6976792615654681,
+    0.9984188882772341
+   ],
+   "graph_cov_x": 15.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "C_comp",
+   "molecules_avoided": 10,
+   "molecules_avoided_vs_2B": 8,
+   "molecules_to_reference": 98,
+   "n_cert": 7,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 6,
+   "n_wrong": 0,
+   "net_utility": 10,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "C_size",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 108,
+   "n_cert": 0,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 6,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "D_ref",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 108,
+   "n_cert": 0,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": -6,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9583333333333334,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1527777777777778,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1388888888888889,
+   "graph_cov": 0.875,
+   "graph_cov_ci": [
+    0.6165237631507365,
+    0.9844863961845861
+   ],
+   "graph_cov_x": 14.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.37682681095349924,
+   "method": "D_emp",
+   "molecules_avoided": 15,
+   "molecules_avoided_vs_2B": 13,
+   "molecules_to_reference": 93,
+   "n_cert": 11,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 10,
+   "n_wrong": 0,
+   "net_utility": 15,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9583333333333334,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1388888888888889,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.12037037037037036,
+   "graph_cov": 0.875,
+   "graph_cov_ci": [
+    0.6165237631507365,
+    0.9844863961845861
+   ],
+   "graph_cov_x": 14.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.4393089653045083,
+   "method": "E_flag",
+   "molecules_avoided": 13,
+   "molecules_avoided_vs_2B": 11,
+   "molecules_to_reference": 95,
+   "n_cert": 10,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 9,
+   "n_wrong": 0,
+   "net_utility": 13,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9583333333333334,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1388888888888889,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.12037037037037036,
+   "graph_cov": 0.875,
+   "graph_cov_ci": [
+    0.6165237631507365,
+    0.9844863961845861
+   ],
+   "graph_cov_x": 14.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.4370311400447528,
+   "method": "E_sigma",
+   "molecules_avoided": 13,
+   "molecules_avoided_vs_2B": 11,
+   "molecules_to_reference": 95,
+   "n_cert": 10,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 9,
+   "n_wrong": 0,
+   "net_utility": 13,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "E_support",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 108,
+   "n_cert": 0,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9444444444444444,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1527777777777778,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.1388888888888889,
+   "graph_cov": 0.8125,
+   "graph_cov_ci": [
+    0.5435434537683883,
+    0.9595262660940541
+   ],
+   "graph_cov_x": 13.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": 0.32641353649347415,
+   "method": "F_bf",
+   "molecules_avoided": 15,
+   "molecules_avoided_vs_2B": 13,
+   "molecules_to_reference": 93,
+   "n_cert": 11,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 10,
+   "n_wrong": 0,
+   "net_utility": 15,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": null,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.2638888888888889,
+   "frac_infinite_bound": null,
+   "frac_molecules_avoided": 0.23148148148148148,
+   "graph_cov": null,
+   "graph_cov_ci": null,
+   "graph_cov_x": null,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": null,
+   "method": "F_adapt",
+   "molecules_avoided": 25,
+   "molecules_avoided_vs_2B": 23,
+   "molecules_to_reference": 83,
+   "n_cert": 19,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 18,
+   "n_wrong": 0,
+   "net_utility": 25,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.7940927857921773,
+    1.0
+   ],
+   "graph_cov_x": 16.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.2059072142078227
+   ],
+   "median_d_over_2B": "inf",
+   "method": "G",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": -2,
+   "molecules_to_reference": 108,
+   "n_cert": 0,
+   "n_edges": 72,
+   "n_graphs": 16,
+   "n_molecules": 108,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X3A"
+  },
+  {
+   "edge_cov": 0.9471458773784355,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.4059196617336152,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": 1.0,
+   "method": "2B",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 384,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.8657505285412262,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.19027484143763213,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 1.5343135367087426,
+   "method": "A",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 180,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 50,
+   "n_wrong": 2,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "BF",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "B_w",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.9291754756871036,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1321353065539112,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 2.0649808200515425,
+   "method": "B_tv",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 125,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 22,
+   "n_wrong": 2,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "C_comp",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.9291754756871036,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.1321353065539112,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 2.0649808200515425,
+   "method": "C_size",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 125,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 22,
+   "n_wrong": 2,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 6,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "D_ref",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": -6,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.8805496828752643,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.17653276955602537,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 1.5831244184239464,
+   "method": "D_emp",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 167,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 39,
+   "n_wrong": 2,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.8477801268498943,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.24207188160676532,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 1.577084729713003,
+   "method": "E_flag",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 229,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 64,
+   "n_wrong": 4,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 0.9281183932346723,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.13424947145877378,
+   "frac_infinite_bound": 0.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 0.0,
+   "graph_cov_ci": [
+    0.0,
+    0.975
+   ],
+   "graph_cov_x": 0.0,
+   "graphs_any_wrong": 1,
+   "graphs_any_wrong_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "median_d_over_2B": 2.044238509059678,
+   "method": "E_sigma",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 127,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 23,
+   "n_wrong": 2,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "E_support",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "F_bf",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": null,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.06236786469344609,
+   "frac_infinite_bound": null,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": null,
+   "graph_cov_ci": null,
+   "graph_cov_x": null,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": null,
+   "method": "F_adapt",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 59,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 6,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  },
+  {
+   "edge_cov": 1.0,
+   "extra_calibration_reference": 0,
+   "frac_cert": 0.0,
+   "frac_infinite_bound": 1.0,
+   "frac_molecules_avoided": 0.0,
+   "graph_cov": 1.0,
+   "graph_cov_ci": [
+    0.025000000000000022,
+    1.0
+   ],
+   "graph_cov_x": 1.0,
+   "graphs_any_wrong": 0,
+   "graphs_any_wrong_ci": [
+    0.0,
+    0.975
+   ],
+   "median_d_over_2B": "inf",
+   "method": "G",
+   "molecules_avoided": 0,
+   "molecules_avoided_vs_2B": 0,
+   "molecules_to_reference": 44,
+   "n_cert": 0,
+   "n_edges": 946,
+   "n_graphs": 1,
+   "n_molecules": 44,
+   "n_new_beyond_2B": 0,
+   "n_wrong": 0,
+   "net_utility": 0,
+   "set": "X2ALL"
+  }
+ ],
+ "min_group_cov_QM9T": {
+  "A": 0.8571428571428571,
+  "BF": 0.9285714285714286,
+  "C_comp": 0.8333333333333334,
+  "C_size": 0.9285714285714286,
+  "E_flag": 0.7857142857142857,
+  "E_sigma": 0.9285714285714286
+ },
+ "output_sha256": {
+  "ext_edges.csv": "dea22a08d12a4af2b73a24505347b65d077838e09ef19b0db84c817b7840a591",
+  "ext_group_metrics.csv": "72f347e490abc69a37c68943b23449175519b0a75e1f7a359a046241a2e0b2bb",
+  "ext_method_metrics.csv": "e3fd09258cadfaf0d8b64781a3f8a4fc6ae80005ed5112fe27595b202ad56812",
+  "ext_slices.csv": "6143d66b245e09246a5d192e248103c75a08d5b37c5b54092d04fd2a5789aede"
+ },
+ "protocol": "EXTENSION_PROTOCOL.md",
+ "qGM": 7.701492415846844,
+ "seed": 20260928,
+ "software": {
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "python": "3.11.14",
+  "rdkit": "2026.03.6"
+ },
+ "twoB": 34.541478062971464,
+ "verdicts": {
+  "B_tv": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "B_w": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "C_comp": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "C_size": {
+   "benefit": true,
+   "no_harm": true,
+   "survives": true,
+   "valid": true
+  },
+  "D_emp": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": false
+  },
+  "D_ref": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "E_flag": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "E_sigma": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "E_support": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "F_adapt": {
+   "benefit": false,
+   "no_harm": false,
+   "survives": false,
+   "valid": false
+  },
+  "F_bf": {
+   "benefit": false,
+   "no_harm": true,
+   "survives": false,
+   "valid": true
+  },
+  "G": {
+   "n_surviving_components": 1,
+   "retained": false
+  }
+ },
+ "version": "EXT-1.0"
+}

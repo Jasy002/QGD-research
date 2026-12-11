@@ -1,0 +1,122 @@
+{
+  "phase": "undercoverage_investigation",
+  "nominal_level": 0.95,
+  "models": {
+    "Q1": {
+      "graph_coverage": 0.9613259668508287,
+      "edge_coverage": 0.9934810951760105,
+      "ci_cp_95": {
+        "lower": 0.9219427654606738,
+        "upper": 0.9843119815522545
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.9337016574585635,
+        "upper": 0.988950276243094,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": false,
+      "ci_excludes_095_cp": false,
+      "ci_excludes_095_bootstrap": false,
+      "statistically_significant_undercoverage": false
+    },
+    "B0": {
+      "graph_coverage": 0.9337016574585635,
+      "edge_coverage": 0.9921773142112125,
+      "ci_cp_95": {
+        "lower": 0.8870544415089602,
+        "upper": 0.9652761887380827
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.8950276243093923,
+        "upper": 0.9668508287292817,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": true,
+      "ci_excludes_095_cp": false,
+      "ci_excludes_095_bootstrap": false,
+      "statistically_significant_undercoverage": false
+    },
+    "B5MF": {
+      "graph_coverage": 0.9281767955801105,
+      "edge_coverage": 0.9908735332464146,
+      "ci_cp_95": {
+        "lower": 0.8803116535862207,
+        "upper": 0.9612050376678083
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.8895027624309392,
+        "upper": 0.9613259668508287,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": true,
+      "ci_excludes_095_cp": false,
+      "ci_excludes_095_bootstrap": false,
+      "statistically_significant_undercoverage": false
+    },
+    "B5WL": {
+      "graph_coverage": 0.9613259668508287,
+      "edge_coverage": 0.9947848761408083,
+      "ci_cp_95": {
+        "lower": 0.9219427654606738,
+        "upper": 0.9843119815522545
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.9281767955801105,
+        "upper": 0.988950276243094,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": false,
+      "ci_excludes_095_cp": false,
+      "ci_excludes_095_bootstrap": false,
+      "statistically_significant_undercoverage": false
+    },
+    "B4": {
+      "graph_coverage": 0.9060773480662984,
+      "edge_coverage": 0.9869621903520208,
+      "ci_cp_95": {
+        "lower": 0.8538812208645717,
+        "upper": 0.9443304443523369
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.861878453038674,
+        "upper": 0.9447513812154696,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": true,
+      "ci_excludes_095_cp": true,
+      "ci_excludes_095_bootstrap": true,
+      "statistically_significant_undercoverage": true,
+      "b4_investigation": {
+        "reported_interval": "[0.854, 0.944]",
+        "recomputed_cp_ci": "[0.8539, 0.9443]",
+        "recomputed_bootstrap_ci": "[0.8619, 0.9448]",
+        "ci_upper_excludes_095_cp": true,
+        "ci_upper_excludes_095_bootstrap": true,
+        "conclusion": "Undercoverage supported by both CP and bootstrap CIs - upper bound below 0.95 in both methods"
+      }
+    },
+    "B3": {
+      "graph_coverage": 0.9558011049723757,
+      "edge_coverage": 0.9941329856584094,
+      "ci_cp_95": {
+        "lower": 0.9147705694320076,
+        "upper": 0.9807276789677649
+      },
+      "ci_bootstrap_95": {
+        "lower": 0.9226519337016574,
+        "upper": 0.9834254143646409,
+        "n_boot": 10000,
+        "seed": 12345
+      },
+      "point_estimate_below_095": false,
+      "ci_excludes_095_cp": false,
+      "ci_excludes_095_bootstrap": false,
+      "statistically_significant_undercoverage": false
+    }
+  }
+}

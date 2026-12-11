@@ -1,0 +1,4 @@
+Setup,Protocol,Shots per time point,Seeded realisations,Certificates mean ± SD,Range,Wrong certificates (pooled rate),Realisations below B0 (287)
+A,trained AND deployed on shot features,1000,10,242.9 ± 26.0,196–281,6 (0.2%),10/10
+B,"trained on EXACT features, deployed on shot features",1000,20,19.15 ± 7.8,3–34,58 (15.1%),20/20
+B,"trained on EXACT features, deployed on shot features",10000,10,39.9 ± 15.4,21–74,24 (6.0%),10/10

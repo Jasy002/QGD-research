@@ -1,0 +1,16 @@
+# QGD-Δ reproducibility package — exact pins.
+# Scientific stack: numpy/scipy/pandas/scikit-learn versions recorded in the original runs (Python 3.11.14).
+# RDKit version was not recorded originally; 2026.3.6 regenerates the cached features identically (200-molecule check).
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.6
+scikit-learn==1.9.1
+rdkit==2026.3.6
+joblib==1.6.0
+threadpoolctl==3.7.0
+# Package tooling (figures, tables, configs, tests, manuscript conversion) — not used by the original analyses.
+matplotlib==3.11.2
+PyYAML==6.0.3
+tabulate==0.10.0
+pytest==9.1.1
+python-docx==1.2.0

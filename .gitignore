@@ -1,0 +1,16 @@
+# Files above GitHub's 100 MB per-file limit (kept locally, not pushed)
+/output-final_aristotle.zip
+/output-final_aristotle/analysis/STAGE2.zip
+/output-final_aristotle/analysis/STAGE2/cache/exactP_edge.npy
+/output-final_aristotle/analysis/STAGE2/cache/features_s2.npz
+/output-final_aristotle/analysis/E0/results/gmtkn55_pairs_test_primary.csv
+/output-final_aristotle/analysis/QML.zip
+/output-final_aristotle/analysis/E0/data/qm9_bias_all_levels.npy
+/output-final_aristotle/analysis/QML/data/features_ideal.npz
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store

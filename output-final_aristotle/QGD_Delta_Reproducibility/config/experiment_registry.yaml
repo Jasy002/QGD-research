@@ -1,0 +1,143 @@
+# Registry of every experiment whose numbers appear in the manuscript.
+# status: PRIMARY (frozen evaluation) | PRE-SPECIFIED (written protocol before the runs; timestamps not independently
+#         verifiable) | POST-HOC (audit analysis) | DIAGNOSTIC | HISTORICAL (recorded, not regenerable)
+# Every entry names the original script, the recorded output and the package script that re-derives / re-runs it.
+experiments:
+  E1_frozen_main:
+    description: "Frozen evaluation: GFN2-xTB -> electronic G4(MP2), 181 TEST formula graphs, 1,534 pairs, B0/Q1/B5MF/B5WL/B4/B3"
+    status: PRIMARY
+    protocol: analysis/QML/QML_PROTOCOL.md
+    original_scripts: [analysis/S1/scripts/s1_qm9.py, analysis/QML/scripts/qml_main.py, analysis/QML/scripts/qml_eval.py]
+    recorded_output: analysis/QML/results/qml_results.json
+    package_script: scripts/reproduce_main_result.py
+    package_output: results/main_results/main_results.json
+    seeds: [frozen_formula_split, delta_training_subsample, cv_folds, rbf_bandwidth_median_pairs, paired_tests_mc]
+  E2_secondary_levels:
+    description: "Same Δ-models certified at PBE/SZ, PBE/DZP, B3LYP/TZP (B3LYP/TZP reverses the Q1-B0 direction)"
+    status: PRIMARY (secondary endpoint)
+    original_scripts: [analysis/QML/scripts/qml_eval.py]
+    recorded_output: analysis/QML/results/qml_results.json
+    package_script: scripts/reproduce_main_result.py
+    package_output: results/statistics/main_tests.json
+  E3_controls:
+    description: "Shuffled-label and random-feature controls; kernel-target alignment; geometric difference; Q1-MF correlation"
+    status: PRIMARY (controls of the frozen evaluation)
+    recorded_output: [analysis/QML/results/qml_results.json, analysis/QML/results/qml_kernel_audit.json]
+    package_script: scripts/reproduce_controls.py
+    package_output: results/controls/controls.json
+  E4_stage1_ablations:
+    description: "C11 composition/bond-count descriptors (353/2), interaction off U=0 (418/1), feature-block ablations"
+    status: POST-HOC
+    original_scripts: [analysis/STAGE1_AUDIT/scripts/a5_failure_first.py]
+    recorded_output: analysis/STAGE1_AUDIT/results/a5_failure_first.json
+    package_script: scripts/reproduce_controls.py
+  E5_stage1_subsamples:
+    description: "7 training-subsample redraws, frozen grid, MSE-CV (Q1 and MF)"
+    status: POST-HOC
+    original_scripts: [analysis/STAGE1_AUDIT/scripts/a5b_subsample_seeds.py, analysis/STAGE1_AUDIT/scripts/a5c_subsample_summary.py]
+    recorded_output: analysis/STAGE1_AUDIT/results/a5c_subsample_summary.json
+    package_script: scripts/reproduce_controls.py
+  E6_resplits_and_cal_bootstrap:
+    description: "200 CAL/TEST re-splits of the frozen models; calibration-graph bootstrap"
+    status: POST-HOC
+    original_scripts: [analysis/STAGE1_AUDIT/scripts/a3b_resplit.py, analysis/STAGE1_AUDIT/scripts/a3_statistics.py]
+    recorded_output: [analysis/STAGE1_AUDIT/results/a3b_resplit.json, analysis/STAGE1_AUDIT/results/a3_statistics.json]
+    package_script: scripts/reproduce_controls.py
+  E7_stage2_20_draws:
+    description: "20 training draws x 8 representations x 2 selection arms (MSE-CV primary, PD-CV secondary), frozen CAL/TEST split"
+    status: PRE-SPECIFIED
+    protocol: analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md
+    original_scripts: [analysis/STAGE2/scripts/s2_run.py]
+    recorded_output: [analysis/STAGE2/results/main, analysis/STAGE2/results/s2_summary.json]
+    package_script: scripts/reproduce_stage2.py
+    package_output: results/stage2/stage2_summary.json
+    seeds: [stage2_training_draws]
+    note: "PD-CV is a pipeline model-selection change applied to all representations; NOT a quantum-specific result"
+  E8_finite_shot_setup_A:
+    description: "Trained AND deployed on 1,000-shot features; 10 seeded realisations"
+    status: POST-HOC (seeded re-run of the recorded protocol)
+    original_scripts: [analysis/STAGE1_AUDIT/scripts/a4_finite_shot_repeats.py]
+    recorded_output: analysis/STAGE1_AUDIT/results/a4_finite_shot_repeats.json
+    package_script: scripts/reproduce_finite_shot.py
+    package_output: results/finite_shot/finite_shot_setupA.json
+    do_not_pool_with: [E9_finite_shot_setup_B, E14_finite_shot_setup_C]
+  E9_finite_shot_setup_B:
+    description: "Trained on EXACT features, deployed on shot features; 20 realisations at 1,000 shots, 10 at 10,000"
+    status: PRE-SPECIFIED
+    original_scripts: [analysis/STAGE2/scripts/s2_shots_fs1.py]
+    recorded_output: analysis/STAGE2/results/s2_fs1_recorded_model_shots.json
+    package_script: scripts/reproduce_finite_shot.py
+    package_output: results/finite_shot/finite_shot_setupB.json
+    do_not_pool_with: [E8_finite_shot_setup_A, E14_finite_shot_setup_C]
+    note: "Only KRR training uses exact features; every edge molecule (TRAIN-edge cross-fits, CAL edges, TEST edges) receives shot features of the same realisation (s2_common.needed_sets, s2_run.blocks_for)"
+  E10_finite_shot_historical:
+    description: "Single unseeded 1,000-shot run (246 certificates) reported in the submitted abstract"
+    status: "HISTORICAL (not regenerable: salted Python hash in the sampler seed)"
+    recorded_output: analysis/QML/results/qml_results.json
+  E11_external:
+    description: "External sets X1 (40 graphs, 79 pairs, 10-14 heavy atoms) and X2 (C8H8, W1-F12 reference)"
+    status: PRIMARY (secondary endpoint; underpowered / single graph)
+    recorded_output: analysis/QML/results/qml_external.json
+    package_script: scripts/generate_tables.py (read-only, Table 6b)
+  E12_xtb_level_identity:
+    description: "Independent GFN2-xTB (tblite) vs MultiXC values, within-formula centred: median |diff| 0.0016 kcal/mol"
+    status: DIAGNOSTIC (classical S2 stage; traced in the close-out audit)
+    protocol: analysis/S2/S2_PROTOCOL.md
+    package_script: scripts/trace_xtb_level_check.py
+    package_output: results/provenance/xtb_level_check.json
+  E13_exact_pvalues:
+    description: "Exact sign-flip enumeration and Holm adjustment for the five frozen comparisons"
+    status: POST-HOC (recomputation of a pre-specified test at full resolution)
+    package_script: scripts/exact_signflip_check.py
+    package_output: results/statistics/exact_signflip.json
+  # Entries E14-E17 were added in the documentation-only traceability repair. They register analyses that were already
+  # run and recorded by the original Stage-2 code; no experiment was run and no value was changed when adding them.
+  E14_finite_shot_setup_C:
+    description: "Stage-2 FS2: each of the 20 Stage-2 training draws' own model (trained on EXACT features, both selection arms) deployed on one 1,000-shot realisation; representations Q and C11+Q. Only KRR training uses exact features; every edge molecule (TRAIN-edge cross-fits, CAL edges, TEST edges) receives shot features of the same realisation"
+    status: PRE-SPECIFIED
+    protocol: "analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md (section 10, FS2)"
+    original_scripts: [analysis/STAGE2/scripts/s2_main.py, analysis/STAGE2/scripts/s2_run.py]
+    recorded_output: ["analysis/STAGE2/results/main (dNN_Q.json and dNN_C11+Q.json -> arms.<arm>.shots)", "analysis/STAGE2/results/s2_summary.json (FS2)"]
+    package_script: scripts/extract_stage2_supplementary.py (re-derives from the recorded per-draw files; no re-fit)
+    package_output: results/stage2/stage2_supplementary.json (FS2)
+    manuscript: [section 3.15, section 6, Table 5c, Figure 5c]
+    seeds: [finite_shot.setup_C_stage2_draw_models_deployed_on_shots, stage2_training_draws]
+    do_not_pool_with: [E8_finite_shot_setup_A, E9_finite_shot_setup_B]
+  E15_stage2_instability_diagnostics:
+    description: "Stage-2 instability diagnostics for QGD-Delta: D1 hyper-parameter fixing (modal MSE-CV selection, every draw refitted without tuning), D2 ridge (lambda) profile at the selected bandwidth (diagnostic only, never used for selection), D3 calibration-graph bootstrap (500 resamples per draw); H6 decision-aligned SD ratio"
+    status: PRE-SPECIFIED
+    protocol: analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md (section 8)
+    original_scripts: [analysis/STAGE2/scripts/s2_fixhp.py, analysis/STAGE2/scripts/s2_run.py (lambda_profile), analysis/STAGE2/scripts/s2_analysis.py]
+    recorded_output: [analysis/STAGE2/results/s2_fixhp.json, analysis/STAGE2/results/main (lambda_profile_DIAGNOSTIC_ONLY), analysis/STAGE2/results/s2_summary.json (instability)]
+    package_script: scripts/extract_stage2_supplementary.py
+    package_output: results/stage2/stage2_supplementary.json (instability_Q)
+    manuscript: [section 5, Table 4b]
+    seeds: [stage2_training_draws, stage2_calibration_bootstrap]
+  E16_stage2_low_data:
+    description: "Stage-2 low-data regime: nested subsets n = 800 / 2,000 / 4,000 of each of the 20 training draws; 8 representations; common grid; both selection arms; same frozen CAL/TEST split and certification"
+    status: PRE-SPECIFIED
+    protocol: analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md (section 7.7)
+    original_scripts: [analysis/STAGE2/scripts/s2_lowdata.py, analysis/STAGE2/scripts/s2_analysis.py]
+    recorded_output: ["analysis/STAGE2/results/lowdata (nN_dNN_<rep>.json; 480 files)", "analysis/STAGE2/results/s2_summary.json (lowdata)"]
+    package_script: scripts/extract_stage2_supplementary.py
+    package_output: results/stage2/stage2_supplementary.json (lowdata)
+    manuscript: [section 7.3, Table 6c]
+    seeds: [stage2_training_draws, stage2_lowdata_subsets]
+    note: "Bitwise reproduction of the low-data files requires the same BLAS thread count (Stage-2 deviations log, section 15)"
+  E17_stage2_molecular_strata:
+    description: "Stage-2 molecular strata of the TEST graphs (CH, CHN, CHO, CHNO, F-containing), validation-loss arm, per-edge certificates of the 20 draws; Q-MF, Q-C11 and C11+Q-C11 contrasts, Holm over 15 tests"
+    status: PRE-SPECIFIED
+    protocol: analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md (section 7.8)
+    original_scripts: [analysis/STAGE2/scripts/s2_analysis.py]
+    recorded_output: [analysis/STAGE2/results/main (dNN_<rep>.npz per-edge certificates), analysis/STAGE2/results/s2_summary.json (strata)]
+    package_script: scripts/extract_stage2_supplementary.py
+    package_output: results/stage2/stage2_supplementary.json (strata)
+    manuscript: [section 7.3, Table 6d]
+    seeds: [stage2_training_draws]
+excluded_values:
+  - value: "392 'no-dynamics'"
+    reason: "untraceable; the only 392 in the repository is an unrelated field of an extended-grid WL model"
+  - value: "six-draw list 352, 291, 277, 232, 347, 253"
+    reason: "untraceable except 352; replaced by the verified 7 Stage-1 redraws and the 20 Stage-2 draws"
+  - value: "recorded 100-shot (228), 10,000-shot (321) and analog-noise (307) single runs"
+    reason: "unseeded, not regenerable; not used in the manuscript"

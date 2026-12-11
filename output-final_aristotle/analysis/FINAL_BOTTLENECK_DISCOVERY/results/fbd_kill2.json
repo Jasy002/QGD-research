@@ -1,0 +1,1728 @@
+{
+ "date_utc": "2026-10-02T06:24:39.751851",
+ "queries": [
+  {
+   "query": "exponential quantum advantage quantum dynamics chemistry evidence",
+   "arxiv_query": [
+    "exponential",
+    "quantum",
+    "advantage",
+    "quantum"
+   ],
+   "arxiv": [
+    {
+     "id": "2011.12173v2",
+     "title": "A game of quantum advantage: linking verification and simulation",
+     "year": "2020",
+     "abstract": "We present a formalism that captures the process of proving quantum superiority to skeptics as an interactive game between two agents, supervised by a referee. Bob, is sampling from a classical distribution on a quantum device that is supposed to demonstrate a quantum advantage. The other player, the skeptical Alice, is then allowed to propose mock distributions supposed to reproduce Bob's device's statistics. He then needs to provide witness functions to prove that Alice's proposed mock distributions cannot properly approximate his device. Within this framework, we establish three results. First, for random quantum circuits, Bob being able to efficiently distinguish his distribution from Alice's implies efficient approximate simulation of the distribution. Secondly, finding a polynomial time function to distinguish the output of random circuits from the uniform distribution can also spoof the heavy output generation problem in polynomial time. This pinpoints that exponential resources may be unavoidable for even the most basic verification tasks in the setting of random quantum circuits. Beyond this setting, by employing strong data processing inequalities, our framework allows us"
+    },
+    {
+     "id": "2008.07133v3",
+     "title": "A quantum algorithm for the direct estimation of the steady state of open quantum systems",
+     "year": "2020",
+     "abstract": "Simulating the dynamics and the non-equilibrium steady state of an open quantum system are hard computational tasks on conventional computers. For the simulation of the time evolution, several efficient quantum algorithms have recently been developed. However, computing the non-equilibrium steady state as the long-time limit of the system dynamics is often not a viable solution, because of exceedingly long transient features or strong quantum correlations in the dynamics. Here, we develop an efficient quantum algorithm for the direct estimation of averaged expectation values of observables on the non-equilibrium steady state, thus bypassing the time integration of the master equation. The algorithm encodes the vectorized representation of the density matrix on a quantum register, and makes use of quantum phase estimation to approximate the eigenvector associated to the zero eigenvalue of the generator of the system dynamics. We show that the output state of the algorithm allows to estimate expectation values of observables on the steady state. Away from critical points, where the Liouvillian gap scales as a power law of the system size, the quantum algorithm performs with exponenti"
+    },
+    {
+     "id": "2109.08202v3",
+     "title": "Deterministic transformations between unitary operations: Exponential advantage with adaptive quantum circuits and the power of indefinite causality",
+     "year": "2021",
+     "abstract": "This work analyses the performance of quantum circuits and general processes to transform $k$ uses of an arbitrary unitary operation $U$ into another unitary operation $f(U)$. When the desired function $f$ a homomorphism, i.e., $f(UV)=f(U)f(V)$, it is known that optimal average fidelity is attainable by parallel circuits and indefinite causality does not provide any advantage. Here we show that the situation changes dramatically when considering anti-homomorphisms, i.e., $f(UV)=f(V)f(U)$. In particular, we prove that when $f$ is an anti-homomorphism, sequential circuits could exponentially outperform parallel ones and processes with indefinite causal order could outperform sequential ones. We presented explicit constructions on how to obtain such advantages for the unitary inversion task $f(U)=U^{-1}$ and the unitary transposition task $f(U)=U^T$. We also stablish a one-to-one connection between the problem of unitary estimation and parallel unitary transposition, allowing one to easily translate results from one field to the other. Finally, we apply our results to several concrete problem instances and present a method based on computer-assisted proofs to show optimality."
+    },
+    {
+     "id": "2012.03967v1",
+     "title": "Quantum Advantage with Timestamp Membosonsampling",
+     "year": "2020",
+     "abstract": "Quantum computer, harnessing quantum superposition to boost a parallel computational power, promises to outperform its classical counterparts and offer an exponentially increased scaling. The term \"quantum advantage\" was proposed to mark the key point when people can solve a classically intractable problem by artificially controlling a quantum system in an unprecedented scale, even without error correction or known practical applications. Boson sampling, a problem about quantum evolutions of multi-photons on multimode photonic networks, as well as its variants, has been considered as a promising candidate to reach this milestone. However, the current photonic platforms suffer from the scaling problems, both in photon numbers and circuit modes. Here, we propose a new variant of the problem, timestamp membosonsampling, exploiting the timestamp information of single photons as free resources, and the scaling of the problem can be in principle extended to infinitely large. We experimentally verify the scheme on a self-looped photonic chip inspired by memristor, and obtain multi-photon registrations up to 56-fold in 750,000 modes with a Hilbert space up to $10^{254}$. Our work exhibits "
+    },
+    {
+     "id": "2003.13163v3",
+     "title": "Efficient classical simulation of noisy random quantum circuits in one dimension",
+     "year": "2020",
+     "abstract": "Understanding the computational power of noisy intermediate-scale quantum (NISQ) devices is of both fundamental and practical importance to quantum information science. Here, we address the question of whether error-uncorrected noisy quantum computers can provide computational advantage over classical computers. Specifically, we study noisy random circuit sampling in one dimension (or 1D noisy RCS) as a simple model for exploring the effects of noise on the computational power of a noisy quantum device. In particular, we simulate the real-time dynamics of 1D noisy random quantum circuits via matrix product operators (MPOs) and characterize the computational power of the 1D noisy quantum system by using a metric we call MPO entanglement entropy. The latter metric is chosen because it determines the cost of classical MPO simulation. We numerically demonstrate that for the two-qubit gate error rates we considered, there exists a characteristic system size above which adding more qubits does not bring about an exponential growth of the cost of classical MPO simulation of 1D noisy systems. Specifically, we show that above the characteristic system size, there is an optimal circuit depth"
+    },
+    {
+     "id": "2105.03528v2",
+     "title": "A Benchmarking Study of Quantum Algorithms for Combinatorial Optimization",
+     "year": "2021",
+     "abstract": "We study the performance scaling of three quantum algorithms for combinatorial optimization: measurement-feedback coherent Ising machines (MFB-CIM), discrete adiabatic quantum computation (DAQC), and the D\u00fcrr-Hoyer algorithm for quantum minimum finding (DH-QMF) that is based on Grover's search. We use MaxCut problems as a reference for comparison, and time-to-solution (TTS) as a practical measure of performance for these optimization algorithms. For each algorithm, we analyze its performance in solving two types of MaxCut problems: weighted graph instances with randomly generated edge weights attaining 21 equidistant values from $-1$ to $1$; and randomly generated Sherrington-Kirkpatrick (SK) spin glass instances. We empirically find a significant performance advantage for the studied MFB-CIM in comparison to the other two algorithms. We empirically observe a sub-exponential scaling for the median TTS for the MFB-CIM, in comparison to the almost exponential scaling for DAQC and the proven $\\widetilde{O}\\left(\\sqrt{2^n}\\right)$ scaling for DH-QMF. We conclude that the MFB-CIM outperforms DAQC and DH-QMF in solving MaxCut problems."
+    },
+    {
+     "id": "2303.00217v3",
+     "title": "Improved Quantum Query Complexity on Easier Inputs",
+     "year": "2023",
+     "abstract": "Quantum span program algorithms for function evaluation sometimes have reduced query complexity when promised that the input has a certain structure. We design a modified span program algorithm to show these improvements persist even without a promise ahead of time, and we extend this approach to the more general problem of state conversion. As an application, we prove exponential and superpolynomial quantum advantages in average query complexity for several search problems, generalizing Montanaro's Search with Advice [Montanaro, TQC 2010]."
+    },
+    {
+     "id": "2604.07639v2",
+     "title": "Exponential quantum advantage in processing massive classical data",
+     "year": "2026",
+     "abstract": "Broadly applicable quantum advantage, particularly in classical data processing and machine learning, has been a fundamental open problem. In this work, we prove that a small quantum computer of polylogarithmic size can perform large-scale classification and dimension reduction on massive classical data by processing samples on the fly, whereas any classical machine achieving the same prediction performance requires exponentially larger size. Furthermore, classical machines that are exponentially larger yet below the required size need superpolynomially more samples and time. We provide evidence for these quantum advantages in real-world applications, including single-cell RNA sequencing and movie review sentiment analysis, demonstrating four to six orders of magnitude reduction in size with fewer than 60 logical qubits. These quantum advantages are enabled by quantum oracle sketching, an algorithm for accessing the classical world in quantum superposition using only random classical data samples. Combined with classical shadows, our algorithm circumvents the data loading and readout bottleneck to construct succinct classical models from massive classical data, a task provably impo"
+    },
+    {
+     "id": "2504.21745v2",
+     "title": "Exponential advantage in quantum sensing of correlated parameters",
+     "year": "2025",
+     "abstract": "Conventionally in quantum sensing, the goal is to estimate one or more unknown parameters that are assumed to be deterministic - that is, they do not change between shots of the quantum-sensing protocol. We instead consider the setting where the parameters are stochastic: each shot of the quantum-sensing protocol senses parameter values that come from independent random draws. In this work, we explore three examples where the stochastic parameters are correlated and show how using entanglement provides a benefit in classification or estimation tasks: (1) a two-parameter classification task, for which there is an advantage in the low-shot regime; (2) an $N$-parameter estimation task and a classification variant of it, for which an entangled sensor requires just a constant number (independent of $N$) shots to achieve the same accuracy as an unentangled sensor using exponentially many (${\\sim}2^N$) shots; (3) classifying the magnetization of a spin chain in thermal equilibrium, where the individual spins fluctuate but the total spin in one direction is conserved - this gives a practical setting in which stochastic parameters are correlated in a way that an entangled sensor can be desi"
+    },
+    {
+     "id": "2005.13070v3",
+     "title": "On connectivity-dependent resource requirements for digital quantum simulation of $d$-level particles",
+     "year": "2020",
+     "abstract": "A primary objective of quantum computation is to efficiently simulate quantum physics. Scientifically and technologically important quantum Hamiltonians include those with spin-$s$, vibrational, photonic, and other bosonic degrees of freedom, i.e. problems composed of or approximated by $d$-level particles (qudits). Recently, several methods for encoding these systems into a set of qubits have been introduced, where each encoding's efficiency was studied in terms of qubit and gate counts. Here, we build on previous results by including effects of hardware connectivity. To study the number of SWAP gates required to Trotterize commonly used quantum operators, we use both analytical arguments and automatic tools that optimize the schedule in multiple stages. We study the unary (or one-hot), Gray, standard binary, and block unary encodings, with three connectivities: linear array, ladder array, and square grid. Among other trends, we find that while the ladder array leads to substantial efficiencies over the linear array, the advantage of the square over the ladder array is less pronounced. These results are applicable in hardware co-design and in choosing efficient qudit encodings for"
+    },
+    {
+     "id": "2112.06841v2",
+     "title": "Information-Theoretic Limits of Quantum Learning via Data Compression",
+     "year": "2021",
+     "abstract": "Understanding the power of quantum data in machine learning is central to many proposed applications of quantum technologies. While access to quantum data can offer exponential advantages for carefully designed learning tasks and often under strong assumptions on the data distribution, it remains an open question whether such advantages persist in less structured settings and under more realistic, naturally occurring distributions. Motivated by these practical concerns, we introduce a systematic framework based on quantum lossy data compression to bound the power of quantum data in the context of probably approximately correct (PAC) learning. Specifically, we provide lower bounds on the sample complexity of quantum learners for arbitrary functions when data is drawn from Zipf's distribution, a widely used model for the empirical distributions of real-world data. We also establish lower bounds on the size of quantum input data required to learn linear functions, thereby proving the optimality of previous positive results. Beyond learning theory, we show that our framework has applications in secure delegated quantum computation within the measurement-based quantum computation (MBQC)"
+    },
+    {
+     "id": "2406.06323v3",
+     "title": "Detailed assessment of calculating drag force with quantum computers: Explicit time-evolution precludes exponential advantage for nonlinear differential equations",
+     "year": "2024",
+     "abstract": "This study examines the potential for fault-tolerant quantum computers to provide utility in fluid dynamics simulations, with a focus on drag force calculations for ship hull design. We assess whether quantum algorithms can surpass classical computational limits by generating detailed quantum resource estimates (QREs) in terms of logical qubits and $T$-gate counts. Our analysis is based on a quantum algorithm leveraging Carleman linearization of the lattice Boltzmann method (LBM), which has been suggested to offer exponential speedup. We develop efficient block encodings for LBM matrices and a method for amplitude-encoding drag force. We apply the method to the simple case of fluid flow past a sphere across a range of Reynolds numbers ($\\mathrm{Re}$). We estimate the required (logical qubits)$\\times$($T$-gates), finding them to be prohibitively large, ranging from $10^{21}$ to $10^{39}$. While classical simulations scale as $O(\\mathrm{Re}^3)$, our QREs exhibit a modest polynomial scaling of $O(\\mathrm{Re}^{2.68})$, indicating no exponential quantum advantage. We attribute this limitation to an intrinsic power-law relationship between spatial grid resolution and time-stepping requir"
+    },
+    {
+     "id": "1912.06608v2",
+     "title": "Quantum advantage from energy measurements of many-body quantum systems",
+     "year": "2019",
+     "abstract": "The problem of sampling outputs of quantum circuits has been proposed as a candidate for demonstrating a quantum computational advantage (sometimes referred to as quantum \"supremacy\"). In this work, we investigate whether quantum advantage demonstrations can be achieved for more physically-motivated sampling problems, related to measurements of physical observables. We focus on the problem of sampling the outcomes of an energy measurement, performed on a simple-to-prepare product quantum state -- a problem we refer to as energy sampling. For different regimes of measurement resolution and measurement errors, we provide complexity theoretic arguments showing that the existence of efficient classical algorithms for energy sampling is unlikely. In particular, we describe a family of Hamiltonians with nearest-neighbour interactions on a 2D lattice that can be efficiently measured with high resolution using a quantum circuit of commuting gates (IQP circuit), whereas an efficient classical simulation of this process should be impossible. In this high resolution regime, which can only be achieved for Hamiltonians that can be exponentially fast-forwarded, it is possible to use current theo"
+    },
+    {
+     "id": "2206.03579v2",
+     "title": "Sampling Frequency Thresholds for Quantum Advantage of Quantum Approximate Optimization Algorithm",
+     "year": "2022",
+     "abstract": "In this work, we compare the performance of the Quantum Approximate Optimization Algorithm (QAOA) with state-of-the-art classical solvers such as Gurobi and MQLib to solve the combinatorial optimization problem MaxCut on 3-regular graphs. The goal is to identify under which conditions QAOA can achieve \"quantum advantage\" over classical algorithms, in terms of both solution quality and time to solution. One might be able to achieve quantum advantage on hundreds of qubits and moderate depth $p$ by sampling the QAOA state at a frequency of order 10 kHz. We observe, however, that classical heuristic solvers are capable of producing high-quality approximate solutions in linear time complexity. In order to match this quality for $\\textit{large}$ graph sizes $N$, a quantum device must support depth $p>11$. Otherwise, we demonstrate that the number of required samples grows exponentially with $N$, hindering the scalability of QAOA with $p\\leq11$. These results put challenging bounds on achieving quantum advantage for QAOA MaxCut on 3-regular graphs. Other problems, such as different graphs, weighted MaxCut, maximum independent set, and 3-SAT, may be better suited for achieving quantum adva"
+    },
+    {
+     "id": "2501.01214v2",
+     "title": "Symmetric quantum computation",
+     "year": "2025",
+     "abstract": "We introduce a systematic study of \"symmetric quantum circuits\", a new restricted model of quantum computation that preserves the symmetries of the problems it solves. This model is well-adapted for studying the role of symmetry in quantum speedups, extending a central notion of symmetric computation studied in the classical setting. Our results establish that symmetric quantum circuits are fundamentally more powerful than their classical counterparts. First, we give efficient symmetric circuits for key quantum techniques such as amplitude amplification, phase estimation and linear combination of unitaries. In addition, we show how the task of symmetric state preparation can be performed efficiently in several natural cases. Finally, we demonstrate an exponential separation in the symmetric setting for the problem XOR-SAT, which requires exponential-size symmetric classical circuits but can be solved by polynomial-size symmetric quantum circuits."
+    },
+    {
+     "id": "2410.03094v2",
+     "title": "Entanglement-induced provable and robust quantum learning advantages",
+     "year": "2024",
+     "abstract": "Quantum computing holds unparalleled potentials to enhance machine learning. However, a demonstration of quantum learning advantage has not been achieved so far. We make a step forward by rigorously establishing a noise-robust, unconditional quantum learning advantage in expressivity, inference speed, and training efficiency, compared to commonly-used classical models. Our proof is information-theoretic and pinpoints the origin of this advantage: entanglement can be used to reduce the communication required by non-local tasks. In particular, we design a task that can be solved with certainty by quantum models with a constant number of parameters using entanglement, whereas commonly-used classical models must scale linearly to achieve a larger-than-exponentially-small accuracy. We show that the quantum model is trainable with constant resources and robust against constant noise. Through numerical and trapped-ion experiments on IonQ Aria, we demonstrate the desired advantage. Our results provide valuable guidance for demonstrating quantum learning advantages with current noisy intermediate-scale devices."
+    },
+    {
+     "id": "2208.02199v3",
+     "title": "Is there evidence for exponential quantum advantage in quantum chemistry?",
+     "year": "2022",
+     "abstract": "The idea to use quantum mechanical devices to simulate other quantum systems is commonly ascribed to Feynman. Since the original suggestion, concrete proposals have appeared for simulating molecular and materials chemistry through quantum computation, as a potential ``killer application''. Indications of potential exponential quantum advantage in artificial tasks have increased interest in this application, thus, it is critical to understand the basis for potential exponential quantum advantage in quantum chemistry. Here we gather the evidence for this case in the most common task in quantum chemistry, namely, ground-state energy estimation. We conclude that evidence for such an exponential advantage across chemical space has yet to be found. While quantum computers may still prove useful for quantum chemistry, it may be prudent to assume exponential speedups are not generically available for this problem."
+    },
+    {
+     "id": "2202.04915v2",
+     "title": "Quantum advantage using high-dimensional twisted photons as quantum finite automata",
+     "year": "2022",
+     "abstract": "Quantum finite automata (QFA) are basic computational devices that make binary decisions using quantum operations. They are known to be exponentially memory efficient compared to their classical counterparts. Here, we demonstrate an experimental implementation of multi-qubit QFAs using the orbital angular momentum (OAM) of single photons. We implement different high-dimensional QFAs encoded on a single photon, where multiple qubits operate in parallel without the need for complicated multi-partite operations. Using two to eight OAM quantum states to implement up to four parallel qubits, we show that a high-dimensional QFA is able to detect the prime numbers 5 and 11 while outperforming classical finite automata in terms of the required memory. Our work benefits from the ease of encoding, manipulating, and deciphering multi-qubit states encoded in the OAM degree of freedom of single photons, demonstrating the advantages structured photons provide for complex quantum information tasks."
+    },
+    {
+     "id": "2209.13581v3",
+     "title": "Analyzing Prospects for Quantum Advantage in Topological Data Analysis",
+     "year": "2022",
+     "abstract": "Lloyd et al. were first to demonstrate the promise of quantum algorithms for computing Betti numbers, a way to characterize topological features of data sets. Here, we propose, analyze, and optimize an improved quantum algorithm for topological data analysis (TDA) with reduced scaling, including a method for preparing Dicke states based on inequality testing, a more efficient amplitude estimation algorithm using Kaiser windows, and an optimal implementation of eigenvalue projectors based on Chebyshev polynomials. We compile our approach to a fault-tolerant gate set and estimate constant factors in the Toffoli complexity. Our analysis reveals that super-quadratic quantum speedups are only possible for this problem when targeting a multiplicative error approximation and the Betti number grows asymptotically. Further, we propose a dequantization of the quantum TDA algorithm that shows that having exponentially large dimension and Betti number are necessary, but insufficient conditions, for super-polynomial advantage. We then introduce and analyze specific problem examples which have parameters in the regime where super-polynomial advantages may be achieved, and argue that quantum circ"
+    },
+    {
+     "id": "2002.07817v3",
+     "title": "Computational advantage from quantum superposition of multiple temporal orders of photonic gates",
+     "year": "2020",
+     "abstract": "Models for quantum computation with circuit connections subject to the quantum superposition principle have been recently proposed. There, a control quantum system can coherently determine the order in which a target quantum system undergoes $N$ gate operations. This process, known as the quantum $N$-switch, is a resource for several information-processing tasks. In particular, it provides a computational advantage -- over fixed-gate-order quantum circuits -- for phase-estimation problems involving $N$ unknown unitary gates. However, the corresponding algorithm requires an experimentally unfeasible target-system dimension (super)exponential in $N$. Here, we introduce a promise problem for which the quantum $N$-switch gives an equivalent computational speed-up with target-system dimension as small as 2 regardless of $N$. We use state-of-the-art multi-core optical-fiber technology to experimentally demonstrate the quantum $N$-switch with $N=4$ gates acting on a photonic-polarization qubit. This is the first observation of a quantum superposition of more than $N=2$ temporal orders, demonstrating its usefulness for efficient phase-estimation."
+    }
+   ],
+   "openalex_total": 23273,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.22331/q-2018-08-06-79",
+     "title": "Quantum Computing in the NISQ era and beyond",
+     "year": 2018,
+     "cited_by": 8635
+    },
+    {
+     "id": "https://doi.org/10.1038/nature23474",
+     "title": "Quantum machine learning",
+     "year": 2017,
+     "cited_by": 4697
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.5b00099",
+     "title": "Big Data Meets Quantum Chemistry Approximations: The \u0394-Machine Learning Approach",
+     "year": 2015,
+     "cited_by": 920
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.6.031007",
+     "title": "Scalable Quantum Simulation of Molecular Energies",
+     "year": 2016,
+     "cited_by": 806
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.8.031022",
+     "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+     "year": 2018,
+     "cited_by": 446
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0004835",
+     "title": "Modern quantum chemistry with [Open]Molcas",
+     "year": 2020,
+     "cited_by": 525
+    },
+    {
+     "id": "https://doi.org/10.1088/2058-9565/aab822",
+     "title": "Quantum optimization using variational algorithms on near-term quantum devices",
+     "year": 2018,
+     "cited_by": 659
+    },
+    {
+     "id": "https://doi.org/10.1088/1367-2630/12/7/075008",
+     "title": "Control of quantum phenomena: past, present and future",
+     "year": 2010,
+     "cited_by": 914
+    },
+    {
+     "id": "https://doi.org/10.1088/1361-6633/aa7e1a",
+     "title": "Quantum information processing with superconducting circuits: a review",
+     "year": 2017,
+     "cited_by": 893
+    },
+    {
+     "id": "https://doi.org/10.1088/0034-4885/79/5/056001",
+     "title": "Equilibration, thermalisation, and the emergence of statistical mechanics in closed quantum systems",
+     "year": 2016,
+     "cited_by": 1003
+    },
+    {
+     "id": "https://doi.org/10.1038/s41467-021-27045-6",
+     "title": "Noise-induced barren plateaus in variational quantum algorithms",
+     "year": 2021,
+     "cited_by": 745
+    },
+    {
+     "id": "https://doi.org/10.1038/s43588-022-00311-3",
+     "title": "Challenges and opportunities in quantum machine learning",
+     "year": 2022,
+     "cited_by": 695
+    },
+    {
+     "id": "https://doi.org/10.1002/jcc.21287",
+     "title": "CHARMM: The biomolecular simulation program",
+     "year": 2009,
+     "cited_by": 9356
+    },
+    {
+     "id": "https://doi.org/10.1088/1361-6633/aad5b2",
+     "title": "Photonic quantum information processing: a review",
+     "year": 2018,
+     "cited_by": 669
+    },
+    {
+     "id": "https://doi.org/10.1002/wcms.1606",
+     "title": "Software update: The ORCA program system\u2014Version 5.0",
+     "year": 2022,
+     "cited_by": 4984
+    }
+   ]
+  },
+  {
+   "query": "entanglement growth vibronic dynamics tensor network",
+   "arxiv_query": [
+    "entanglement",
+    "growth",
+    "vibronic",
+    "dynamics"
+   ],
+   "arxiv": [],
+   "openalex_total": 182,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1038/s41467-019-09039-7",
+     "title": "Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation",
+     "year": 2019,
+     "cited_by": 135
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevlett.121.227401",
+     "title": "Tensor Network Simulation of Non-Markovian Dynamics in Organic Polaritons",
+     "year": 2018,
+     "cited_by": 119
+    },
+    {
+     "id": "https://doi.org/10.1002/wcms.1539",
+     "title": "Finite temperature quantum dynamics of complex systems: Integrating thermo\u2010field theories and tensor\u2010train methods",
+     "year": 2021,
+     "cited_by": 97
+    },
+    {
+     "id": "https://doi.org/10.3389/fchem.2020.600731",
+     "title": "Simulating Quantum Vibronic Dynamics at Finite Temperatures With Many Body Wave Functions at 0 K",
+     "year": 2021,
+     "cited_by": 22
+    },
+    {
+     "id": "https://doi.org/10.1038/s41578-021-00306-y",
+     "title": "Quantum guidelines for solid-state spin defects",
+     "year": 2021,
+     "cited_by": 528
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0223107",
+     "title": "MPSDynamics.jl: Tensor network simulations for finite-temperature (non-Markovian) open quantum system dynamics",
+     "year": 2024,
+     "cited_by": 21
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.2c00163",
+     "title": "Tensor Network Path Integral Study of Dynamics in B850 LH2 Ring with Atomistically Derived Vibrations",
+     "year": 2022,
+     "cited_by": 22
+    },
+    {
+     "id": "https://doi.org/10.35840/ijabm/2404",
+     "title": "Okadaic Acid Time-Resolved Absorption and Resonance FT-IR and Raman Biospectroscopy and Density Functional Theory (DFT) Investigation of Vibronic-Mode Coupling Structure in Vibrational Spectra Analysis",
+     "year": 2019,
+     "cited_by": 86
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevb.104.214302",
+     "title": "Efficient bond-adaptive approach for finite-temperature open quantum dynamics using the one-site time-dependent variational principle for matrix product states",
+     "year": 2021,
+     "cited_by": 43
+    },
+    {
+     "id": "https://doi.org/10.1088/2058-9565/ae0828",
+     "title": "Quantum algorithm for vibronic dynamics: case study on singlet fission solar cell design",
+     "year": 2025,
+     "cited_by": 6
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0174338",
+     "title": "Quantum correlation functions through tensor network path integral",
+     "year": 2023,
+     "cited_by": 7
+    },
+    {
+     "id": "https://doi.org/10.1515/nanoph-2019-0154",
+     "title": "Ab initio theory of the nitrogen\u2010vacancy center in diamond",
+     "year": 2018,
+     "cited_by": 288
+    },
+    {
+     "id": "https://doi.org/10.1103/prxquantum.3.020346",
+     "title": "Kinetically Constrained Quantum Dynamics in Superconducting Circuits",
+     "year": 2022,
+     "cited_by": 27
+    },
+    {
+     "id": "https://doi.org/10.1515/nanoph-2019-0211",
+     "title": "Quantum defects by design",
+     "year": 2018,
+     "cited_by": 113
+    },
+    {
+     "id": "https://doi.org/10.1007/s43673-022-00058-z",
+     "title": "NISQ computing: where are we and where do we go?",
+     "year": 2022,
+     "cited_by": 174
+    }
+   ]
+  },
+  {
+   "query": "bond dimension vibronic dynamics convergence",
+   "arxiv_query": [
+    "bond",
+    "dimension",
+    "vibronic",
+    "dynamics"
+   ],
+   "arxiv": [
+    {
+     "id": "1903.05443v2",
+     "title": "Dissipation-assisted matrix product factorization",
+     "year": "2019",
+     "abstract": "Charge and energy transfer in biological and synthetic organic materials are strongly influenced by the coupling of electronic states to high-frequency underdamped vibrations under dephasing noise. Non-perturbative simulations of these systems require a substantial computational effort and current methods can only be applied to large systems with severely coarse-grained environmental structures. In this letter, we introduce a dissipation-assisted matrix product factorization (DAMPF) method based on a memory-efficient matrix product operator (MPO) representation of the vibronic state at finite temperature. In this approach, the correlations between environmental vibrational modes can be controlled by the MPO bond dimension, allowing for systematic interpolation between approximate and numerically exact dynamics. Crucially, by subjecting the vibrational modes to damping, we show that one can significantly reduce the bond dimension required to achieve a desired accuracy, and also consider a continuous, highly structured spectral density in a non-perturbative manner. We demonstrate that our method can simulate large vibronic systems consisting of 10-50 sites coupled with 100-1000 under"
+    }
+   ],
+   "openalex_total": 2210,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1063/1.4991745",
+     "title": "Signatures of vibronic coupling in two-dimensional electronic-vibrational and vibrational-electronic spectroscopies",
+     "year": 2017,
+     "cited_by": 65
+    },
+    {
+     "id": "https://doi.org/10.1146/annurev-physchem-090419-051350",
+     "title": "Vibronic and Environmental Effects in Simulations of Optical Spectroscopy",
+     "year": 2021,
+     "cited_by": 73
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5114818",
+     "title": "Optical spectra in the condensed phase: Capturing anharmonic and vibronic features using dynamic and static approaches",
+     "year": 2019,
+     "cited_by": 104
+    },
+    {
+     "id": "https://doi.org/10.1038/ncomms12212",
+     "title": "Molecular-scale dynamics of light-induced spin cross-over in a two-dimensional layer",
+     "year": 2016,
+     "cited_by": 160
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0055522",
+     "title": "Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package",
+     "year": 2021,
+     "cited_by": 1432
+    },
+    {
+     "id": "https://doi.org/10.1016/0167-5729(96)80001-x",
+     "title": "State resolved studies of photochemical dynamics at surfaces",
+     "year": 1995,
+     "cited_by": 278
+    },
+    {
+     "id": "https://doi.org/10.3367/ufne.0182.201210e.1047",
+     "title": "Intramolecular vibrational redistribution: from high-resolution spectra to real-time dynamics",
+     "year": 2012,
+     "cited_by": 370
+    },
+    {
+     "id": "https://doi.org/10.1126/sciadv.aau0582",
+     "title": "Dynamical interference in the vibronic bond breaking reaction of HCO",
+     "year": 2019,
+     "cited_by": 17
+    },
+    {
+     "id": "https://doi.org/10.1039/c5cp01190f",
+     "title": "Vibronic couplings and coherent electron transfer in bridged systems",
+     "year": 2015,
+     "cited_by": 30
+    },
+    {
+     "id": "https://doi.org/10.1146/annurev-physchem-040513-103639",
+     "title": "H- and J-Aggregate Behavior in Polymeric Semiconductors",
+     "year": 2014,
+     "cited_by": 1137
+    },
+    {
+     "id": "https://doi.org/10.1063/1.479786",
+     "title": "The vibronically-resolved emission spectrum of disulfur monoxide (S2O): An algebraic calculation and quantitative interpretation of Franck\u2013Condon transition intensities",
+     "year": 1999,
+     "cited_by": 69
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevlett.121.227401",
+     "title": "Tensor Network Simulation of Non-Markovian Dynamics in Organic Polaritons",
+     "year": 2018,
+     "cited_by": 119
+    },
+    {
+     "id": "https://doi.org/10.1038/s41467-019-09039-7",
+     "title": "Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation",
+     "year": 2019,
+     "cited_by": 135
+    },
+    {
+     "id": "https://doi.org/10.1103/physreva.96.053405",
+     "title": "Full-dimensional treatment of short-time vibronic dynamics in a molecular high-order-harmonic-generation process in methane",
+     "year": 2017,
+     "cited_by": 20
+    },
+    {
+     "id": "https://doi.org/10.1039/c6fd00070c",
+     "title": "Probing spin\u2013vibronic dynamics using femtosecond X-ray spectroscopy",
+     "year": 2016,
+     "cited_by": 21
+    }
+   ]
+  },
+  {
+   "query": "tree tensor network nonadiabatic dynamics many modes",
+   "arxiv_query": [
+    "tree",
+    "tensor",
+    "network",
+    "nonadiabatic"
+   ],
+   "arxiv": [
+    {
+     "id": "2509.00456v3",
+     "title": "A Further Comparison of MPS and TTNS for Nonadiabatic Dynamics of Exciton Dissociation",
+     "year": "2025",
+     "abstract": "Tensor networks, such as matrix product states (MPS) and tree tensor network states (TTNS), are powerful ans\u00e4tze for simulating quantum dynamics. While both ans\u00e4tze are theoretically exact in the limit of large bond dimensions, [J. Chem. Theory Comput. 2024, 20, 8767-8781] reported a non-negligible discrepancy in its calculations for exciton dissociation. To resolve this inconsistency, we conduct a systematic comparison using Renormalizer, a unified software framework for MPS and TTNS. By revisiting the benchmark P3HT:PCBM heterojunction model, we show that the observed discrepancies arise primarily from insufficient bond dimensions. By increasing bond dimensions, we reduce the relative difference in occupancy for weakly populated electronic states from up to 60% towards the end of the simulation to less than 10% and the absolute difference from 0.05 to 0.005. We also discuss the impact of tensor network structures on accuracy and efficiency, with the difference further reduced by an optimized TTNS structure. Our results confirm that both methods converge to numerically exact solutions when bond dimensions are adequately scaled. This work not only validates the reliability of both "
+    }
+   ],
+   "openalex_total": 168,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1038/s41467-019-09039-7",
+     "title": "Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation",
+     "year": 2019,
+     "cited_by": 135
+    },
+    {
+     "id": "https://doi.org/10.1063/1.4996816",
+     "title": "Nonadiabatic effects in electronic and nuclear dynamics",
+     "year": 2017,
+     "cited_by": 53
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jpca.5c02171",
+     "title": "Roadmap for Molecular Benchmarks in Nonadiabatic Dynamics",
+     "year": 2025,
+     "cited_by": 45
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.chemrev.0c00665",
+     "title": "Neural Network Potential Energy Surfaces for Small Molecules and Reactions",
+     "year": 2020,
+     "cited_by": 357
+    },
+    {
+     "id": "https://doi.org/10.1080/00268976.2024.2306881",
+     "title": "A tensor network view of multilayer multiconfiguration time-dependent Hartree methods",
+     "year": 2024,
+     "cited_by": 38
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0223107",
+     "title": "MPSDynamics.jl: Tensor network simulations for finite-temperature (non-Markovian) open quantum system dynamics",
+     "year": 2024,
+     "cited_by": 21
+    },
+    {
+     "id": "https://doi.org/10.1146/annurev-physchem-090419-040306",
+     "title": "Quantum Dynamics of Exciton Transport and Dissociation in Multichromophoric Systems",
+     "year": 2021,
+     "cited_by": 66
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.4c00751",
+     "title": "Comparison of Matrix Product State and Multiconfiguration Time-Dependent Hartree Methods for Nonadiabatic Dynamics of Exciton Dissociation",
+     "year": 2024,
+     "cited_by": 10
+    },
+    {
+     "id": "https://doi.org/10.1016/j.cpc.2019.107040",
+     "title": "Quantics: A general purpose package for Quantum molecular dynamics simulations",
+     "year": 2019,
+     "cited_by": 98
+    },
+    {
+     "id": "https://doi.org/10.1039/d2cs00719c",
+     "title": "From a one-mode to a multi-mode understanding of conical intersection mediated ultrafast organic photochemical reactions",
+     "year": 2023,
+     "cited_by": 61
+    },
+    {
+     "id": "https://doi.org/10.1038/s41467-019-12220-7",
+     "title": "A molecular movie of ultrafast singlet fission",
+     "year": 2019,
+     "cited_by": 79
+    },
+    {
+     "id": "https://doi.org/10.3389/fams.2022.838601",
+     "title": "ExaTN: Scalable GPU-Accelerated High-Performance Processing of General Tensor Networks at Exascale",
+     "year": 2022,
+     "cited_by": 17
+    },
+    {
+     "id": "https://doi.org/10.1007/s11214-014-0050-x",
+     "title": "What Controls the Structure and Dynamics of Earth\u2019s Magnetosphere?",
+     "year": 2014,
+     "cited_by": 57
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5115239",
+     "title": "Non-equilibrium relaxation of hot states in organic semiconductors: Impact of mode-selective excitation on charge transfer",
+     "year": 2019,
+     "cited_by": 22
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0005081",
+     "title": "The Molpro quantum chemistry package",
+     "year": 2020,
+     "cited_by": 1374
+    }
+   ]
+  },
+  {
+   "query": "classical simulability vibronic dynamics",
+   "arxiv_query": [
+    "classical",
+    "simulability",
+    "vibronic",
+    "dynamics"
+   ],
+   "arxiv": [
+    {
+     "id": "1805.06195v1",
+     "title": "Simulating vibronic spectra via Matsubara dynamics: coping with the sign problem",
+     "year": "2018",
+     "abstract": "Measuring the vibronic spectrum probes dynamical processes in molecular systems. When interpreted via suitable theoretical tools, the experimental data provides comprehensive information about the system in question. For complex many-body problems, such an approach usually requires the formulation of proper classical-like approximations, which is particularly challenging if multiple electronic states are involved. In this manuscript, we express the imaginary-time shifted time correlation function (TCF) and, thus, the vibronic spectrum in terms of the so-called Matsubara dynamics, which combines quantum statistics and classical-like dynamics. In contrast to the existing literature, we invoke a local harmonic approximation to the potential allowing an analytical evaluation of integrals. By subsequently applying the Matsubara approximation, we derive a generalization of the existing Matsubara method to multiple potential energy surfaces (PESs), which, however, suffers from the sign problem as its single-PES counterpart does. The mathematical analysis for two shifted harmonic oscillators suggests a new modified method to simulate the standard correlation function via classical-like dyn"
+    },
+    {
+     "id": "2506.18647v1",
+     "title": "Simulation of Vibronic Strong Coupling and Cavity-Modified Hydrogen Tunneling Dynamics",
+     "year": "2025",
+     "abstract": "Polaritons have gained significant attention for the tantalizing possibility of modifying chemical properties and dynamics by coupling molecules to resonant cavity modes to create hybrid light-matter quantum states. Herein, we implement the semiclassical nuclear-electronic orbital time-dependent configuration interaction (NEO-TDCI) approach, which treats electrons and specified nuclei on the same quantum mechanical level, while treating the cavity mode classically. This ab initio dynamics approach can describe both the electronic strong coupling (ESC) and the vibrational strong coupling (VSC) regimes at the same level of theory without invoking the Born-Oppenheimer separation between the quantum nuclei and the electrons. This approach is used to simulate resonant and off-resonant vibronic strong coupling, where the cavity mode couples to one or many vibronic transitions associated with joint electronic-nuclear excitations within a vibronic progression. In this case, the cavity mode couples to nuclear motions even for cavity frequencies typically associated with ESC. This approach is also used to illustrate that coupling a molecule to a cavity mode can alter hydrogen tunneling dynam"
+    },
+    {
+     "id": "1711.00646v1",
+     "title": "Quasi-classical approaches to vibronic spectra revisited",
+     "year": "2017",
+     "abstract": "The framework to approach quasi-classical dynamics in the electronic ground state is well established and is based on the Kubo-transformed time correlation function (TCF), being the most classical-like quantum TCF. Here we discuss whether the choice of the Kubo-transformed TCF as a starting point for simulating vibronic spectra is as unambiguous as it is for vibrational ones. A generalized quantum TCF is proposed that contains many of the well-established TCFs as particular cases. It provides a framework to develop numerical protocols for simulating vibronic spectra via quasi-classical trajectory-based methods that allow for dynamics on many potential energy surfaces and nuclear quantum effects. The performance of the methods based on the well-known TCFs is investigated on 1D anharmonic model systems at finite temperatures. The flexibility inherent to the formulation of the generalized TCF provides a route to construct new TCFs that may lead to better numerical protocols as is shown on the same models."
+    },
+    {
+     "id": "2603.16990v1",
+     "title": "Extended Lagrangian molecular dynamics on vibronic surfaces in the nuclear-electronic orbital framework",
+     "year": "2026",
+     "abstract": "Proton transfer is central to many processes of chemical interest. The simulation of proton transfer dynamics requires the inclusion of nuclear quantum effects, such as zero-point energy, nuclear delocalization, and tunneling. Herein, we introduce methods within the nuclear-electronic orbital (NEO) framework, where specified nuclei are treated quantum mechanically on the same level as the electrons, for the simulation of proton transfer dynamics. Specifically, NEO density functional theory is used to treat the transferring protons quantum mechanically, and the other nuclei are propagated classically on the adiabatic vibronic ground-state surface. We formulate a NEO extended Lagrangian molecular dynamics (NEO-ELMD) approach to incorporate the motion of the nuclear basis function centers during such simulations. Density matrix extrapolation and purification are introduced as a means to accelerate the NEO self-consistent field procedure at each time step by reducing the number of iterations required for convergence. We demonstrate the fidelity and efficiency of NEO-ELMD by comparison to related dynamics methods for intramolecular proton transfer in malonaldehyde. We also use these acc"
+    },
+    {
+     "id": "2511.20433v2",
+     "title": "A Vibronic Coupling Model to Study the Nonadiabatic Dynamics of Polyenes",
+     "year": "2025",
+     "abstract": "We develop a linear vibronic coupling (LVC) model for polyenes described by the extended Hubbard-Peierls Hamiltonian. This model is applied to trans-hexatriene to benchmark quantum-classical dynamics methods against fully quantum simulations. We find that surface-hopping methods describe short times more accurately than multi-trajectory Ehrenfest. None of the quantum-classical methods studied obtain the long-time population oscillations found in fully quantum simulations. Varying the parameters of the LVC Hamiltonian, we find that surface hopping reproduces the correct trends in the long-time dynamics across a wide range of parameters, but generally overestimates the degree of internal conversion. On the other hand, multi-trajectory Ehrenfest gives more accurate long-time populations in proximity to the hexatriene parameter set."
+    },
+    {
+     "id": "2411.13669v3",
+     "title": "Quantum Algorithm for Vibronic Dynamics: Case Study on Singlet Fission Solar Cell Design",
+     "year": "2024",
+     "abstract": "Vibronic interactions between nuclear motion and electronic states are critical for the accurate modeling of photochemistry. However, accurate simulations of fully quantum non-adiabatic dynamics are often prohibitively expensive for classical methods beyond small systems. In this work, we present a quantum algorithm based on product formulas for simulating time evolution under a general vibronic Hamiltonian in real space, capable of handling an arbitrary number of electronic states and vibrational modes. We develop the first trotterization scheme for vibronic Hamiltonians beyond two electronic states and introduce an array of optimization techniques for the exponentiation of each fragment in the product formula, resulting in a remarkably low cost of implementation. To demonstrate practical relevance, we outline a proof-of-principle integration of our algorithm into a materials discovery pipeline for designing more efficient singlet fission-based organic solar cells. We estimate that $100$ fs of propagation using a second-order Trotter product formula for a $6$-state, $21$-mode model of exciton transport at an anthracene dimer requires $154$ qubits and $2.76 \\times 10^6$ Toffoli gat"
+    },
+    {
+     "id": "2608.20075v1",
+     "title": "Nonzero-temperature vibronic spectra of polyatomic molecules from a zero-temperature classical trajectory",
+     "year": "2026",
+     "abstract": "By combining coherence thermofield dynamics with the single-Hessian approximation, we enable simulations of low- to medium-resolution vibronic spectra of weakly anharmonic systems at nonzero temperatures, at negligible additional cost relative to zero-temperature calculations. Single-Hessian coherence thermofield Gaussian wavepacket dynamics is exact in any harmonic potential, provided that the reference Hessian is that of the final surface. When applied to Morse systems of increasing anharmonicity and varying temperature, this method successfully captures excited-state anharmonicity and key temperature-dependent spectral features, including hot bands and broadening. By combining the method with on-the-fly ab initio dynamics, we demonstrate its utility by computing the absorption spectra of naphthalene, aminocoumarin C450, and phenyl radical, and the photoelectron spectrum of SeO$_{2}^{-}$ . Within the ab initio single-Hessian approximation, after the zero-temperature spectrum is obtained at the cost of classical molecular dynamics (on the order of hours), all nonzero-temperature spectra are computed in seconds."
+    },
+    {
+     "id": "2409.04427v3",
+     "title": "Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules",
+     "year": "2024",
+     "abstract": "Quantum computing has the potential to reduce the computational cost required for quantum dynamics simulations. However, existing quantum algorithms for coupled electron-nuclear dynamics simulation either require fault-tolerant devices, or involve the Born-Oppenheimer (BO) approximation and pre-calculation of electronic states on classical computers. We present the first quantum simulation approach for molecular vibronic dynamics in a pre-BO framework with an analog mapping of nuclear degrees of freedom, i.e. without the separation of electrons and nuclei, by mapping the molecular Hamiltonian to a device with coupled qubits and bosonic modes. We perform a proof-of-principle emulation of our ansatz using a single-mode model system which represents vibronic dynamics of chemical systems, such as nonadiabatic charge transfer involving polarization of the medium, and propose an implementation of our approach on a trapped-ion device. We show that our approach has exponential savings in resource and computational costs compared to the equivalent classical algorithms. Furthermore, our approach has a much smaller resource and implementation scaling than the existing pre-BO quantum algorithm"
+    },
+    {
+     "id": "2512.20828v1",
+     "title": "Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamics",
+     "year": "2025",
+     "abstract": "Simulating chemical dynamics is computationally challenging, especially for nonadiabatic dynamics, where numerically exact classical simulations scale exponentially with system size, becoming intractable for even small molecules. On quantum computers, chemical dynamics can be simulated efficiently using either universal, qubit-only devices or specialized mixed-qudit-boson (MQB) simulators, which natively host electronic and vibrational degrees of freedom. Here, we compare the quantum resources required for a qubit-only approach to achieve the same accuracy as an MQB device at simulating nonadiabatic molecular dynamics. We find that MQB simulations require orders-of-magnitude fewer quantum operations than qubit-only simulations, with a one-gate MQB circuit requiring a qubit-equivalent circuit volume of over 400,000 when simulating an isolated molecule, which increases to over ten million when environmental effects are included. These estimates assume perfect qubits and gates, and would increase by additional orders of magnitude if error correction were used for fault tolerance. When errors are small, the advantage of MQB simulators becomes even larger as system size increases. Our r"
+    },
+    {
+     "id": "2506.09865v1",
+     "title": "Rydberg atom arrays as quantum simulators for molecular dynamics",
+     "year": "2025",
+     "abstract": "Rydberg atoms held in optical tweezer arrays combine vibrational and electronic degrees of freedom which can be coupled and manipulated at a microscopic level. This opens opportunities for the quantum simulation of artificial molecular systems and offers in particular a platform for probing complex vibronic dynamics in controlled settings with increasing complexity. Tailored interatomic interactions and electron-phonon couplings yield handles for designing electronic state manifolds, for studying structural transitions, and for exploring non-classical vibrational states near molecular instabilities. Furthermore, this quantum simulator opens opportunities for testing and quantifying the validity of fundamental concepts, such as the Born-Oppenheimer approximation and quantum corrections to it."
+    },
+    {
+     "id": "2305.03156v5",
+     "title": "Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics",
+     "year": "2023",
+     "abstract": "Simulating the quantum dynamics of molecules in the condensed phase represents a longstanding challenge in chemistry. Trapped-ion quantum systems may serve as a platform for the analog-quantum simulation of chemical dynamics that is beyond the reach of current classical-digital simulation. To identify a 'quantum advantage' for these simulations, performance analysis of both analog-quantum simulation on noisy hardware and classical-digital algorithms is needed. In this Review, we make a comparison between a noisy analog trapped-ion simulator and a few choice classical-digital methods on simulating the dynamics of a model molecular Hamiltonian with linear vibronic coupling. We describe several simple Hamiltonians that are commonly used to model molecular systems, which can be simulated with existing or emerging trapped-ion hardware. These Hamiltonians may serve as stepping stones toward the use of trapped-ion simulators for systems beyond the reach of classical-digital methods. Finally, we identify dynamical regimes where classical-digital simulations seem to have the weakest performance compared to analog-quantum simulations. These regimes may provide the lowest hanging fruit to exp"
+    },
+    {
+     "id": "2609.40078v1",
+     "title": "Oscillator-Qubit Primitives for a Molecular Quantum Dynamics Simulator",
+     "year": "2026",
+     "abstract": "Molecular quantum dynamics simulations that treat both electrons and nuclei quantum mechanically are crucial for predicting chemical reactions. With classical computation, a full wave-function representation of both types of particles requires resources that grow exponentially with their number. Oscillator-qubit processors, including trapped-ion and circuit QED devices, represent electronic states with qubits and nuclear vibrations with oscillators. Their native operations produce linear vibronic interactions, from which programmable anharmonic interactions can be built. Product-formula approaches build the corresponding phase gates by repeating small noncommuting phase steps, and quantum signal processing (QSP) approaches approximate each gate directly with a Fourier series. Simulations apply many such gates in sequence, so accumulated cost and error limit how long the dynamics can be followed. We propose near-optimal quantum primitives for molecular quantum dynamics simulation, covering the representations of both types of particles and their interactions. We synthesize nonlinear and multimode bosonic phase gates using generalized Jacobi-Anger (GJA) expansions within QSP, with a "
+    },
+    {
+     "id": "1501.06816v2",
+     "title": "Why do mixed quantum-classical methods describe short-time dynamics through conical intersections so well? Analysis of geometric phase effects",
+     "year": "2015",
+     "abstract": "Adequate simulation of non-adiabatic dynamics through conical intersection requires account for a non-trivial geometric phase (GP) emerging in electronic and nuclear wave-functions in the adiabatic representation. Popular mixed quantum-classical (MQC) methods, surface hopping and Ehrenfest, do not carry a nuclear wave-function to be able to incorporate the GP into nuclear dynamics. Surprisingly, the MQC methods reproduce ultra-fast interstate crossing dynamics generated with the exact quantum propagation so well as if they contained information about the GP. Using two-dimensional linear vibronic coupling models we unravel how the MQC methods can effectively mimic the most significant dynamical GP effects: 1) compensation for repulsive diagonal second order non-adiabatic couplings and 2) transfer enhancement for a fully cylindrically symmetric component of a nuclear distribution."
+    },
+    {
+     "id": "2506.08609v3",
+     "title": "Quantum Resource Assay for the Grid-Based Simulation of the Photodynamics of Pyrazine",
+     "year": "2025",
+     "abstract": "We establish and analyse the performance and resource requirements of an end-to-end fault-tolerant quantum algorithm for computing the absorption spectrum and population dynamics of photoexcited pyrazine. The quantum circuit construction consists of initial state preparation using uniformly controlled rotations, the time-dependent Hamiltonian propagation based on the grid-based Split Operator Quantum Fourier Transform (SO-QFT) method, and cost-effective measurements including statistical and canonical phase estimation. We use classical emulations to validate the quantum resources required for the task, and propose generalised formulae for the qubit count and gate depth calculation. Simulating the vibronic dynamics of pyrazine in a low-dimensional abstraction requires 17-qubit circuits with a gate depth of $\\mathcal{O}(10^5)$, whereas a full-dimensional simulation of pyrazine in 24 modes requires at least 97-qubit circuits with a gate depth of $\\mathcal{O}(10^6)$. Our work provides a foundational framework for understanding high-dimensional wavepacket-based quantum simulations of photo-induced dynamics and vibronic spectra, anticipating future applications in the simulation of even "
+    },
+    {
+     "id": "0805.3185v1",
+     "title": "Femtosecond dynamics and laser control of charge transport in trans-polyacetylene",
+     "year": "2008",
+     "abstract": "The induction of dc electronic transport in rigid and flexible trans-polyacetylene oligomers according to the $\u03c9$ vs. $2\u03c9$ coherent control scenario is investigated using a quantum-classical mean field approximation. The approach involves running a large ensemble of mixed quantum-classical trajectories under the influence of $\u03c9+2\u03c9$ laser fields, and choosing the initial conditions by sampling the ground-state Wigner distribution function for the nuclei. The vibronic couplings are shown to change the mean single-particle spectrum, introduce ultrafast decoherence, and enhance intramolecular vibrational and electronic relaxation. Nevertheless, even in the presence of significant couplings, limited coherent control of the electronic dynamics is still viable, the most promising route involving the use of fs pulses with a duration that is comparable to the electronic dephasing time. The simulations offer a realistic description of the behavior of a simple coherent control scenario in a complex system, and provide a detailed account of the femtosecond photoinduced vibronic dynamics of a conjugated polymer."
+    },
+    {
+     "id": "2312.14164v1",
+     "title": "Time dependent Vibrational Electronic Coupled Cluster (VECC) theory for non-adiabatic nuclear dynamics",
+     "year": "2023",
+     "abstract": "A time-dependent vibrational electronic coupled-cluster (VECC) approach is proposed to simulate photoelectron/ UV-VIS absorption spectra, as well as time-dependent properties for non-adiabatic vibronic models, going beyond the Born-Oppenheimer approximation. A detailed derivation of the equations of motion and a motivation of the ansatz are presented. The VECC method employs second-quantized bosonic construction operators and a mixed linear and exponential ansatz to form a compact representation of the time-dependent wave-function. Importantly, the method does not require a basis set, has only few user-defined inputs, and has a classical (polynomial) scaling with respect to the number of degrees of freedom (of the vibronic model), resulting in a favourable computational cost. In benchmark applications to small models and molecules the VECC method provides accurate results, compared to Multi-Configurational Time-dependent Hartree (MCTDH) calculations when predicting short-time dynamical properties (i.e. photo-elecron / UV-VIS absorption spectra) for non-adiabatic vibronic models. To illustrate the capabilities the VECC method is also applied successfully to a large vibronic model fo"
+    },
+    {
+     "id": "2301.08628v3",
+     "title": "Wigner Gaussian dynamics: simulating the anharmonic and quantum ionic motion",
+     "year": "2023",
+     "abstract": "The atomic motion controls important features of materials, such as thermal transport, phase transitions, and vibrational spectra. However, the simulation of ionic dynamics is exceptionally challenging when quantum fluctuations are relevant (e.g., at low temperatures or with light atoms) and the energy landscape is anharmonic. In this work, we formulate the Time-Dependent Self-Consistent Harmonic Approximation (TDSCHA) in the Wigner framework, paving the way for the efficient computation of the nuclear motion in systems with sizable quantum and thermal anharmonic fluctuations. Besides the improved numerical efficiency, the Wigner formalism unveils the classical limit of TDSCHA and provides a link with the many-body perturbation theory of Feynman diagrams. We further extend the method to account for the non-linear couplings between phonons and photons, responsible, e.g., for a nonvanishing Raman signal in high-symmetry Raman inactive crystals, firstly discussed by Rasetti and Fermi. We benchmark the method in phase III of high-pressure hydrogen ab initio. The nonlinear photon-phonon coupling reshapes the IR spectra and explains the high-frequency shoulder of the H2 vibron observed i"
+    },
+    {
+     "id": "2104.07139v2",
+     "title": "Generalized Discrete Truncated Wigner Approximation for Nonadiabtic Quantum-Classical Dynamics",
+     "year": "2021",
+     "abstract": "Nonadiabatic molecular dynamics occur in a wide range of chemical reactions and femtochemistry experiments involving electronically excited states. These dynamics are hard to treat numerically as the system's complexity increases and it is thus desirable to have accurate yet affordable methods for their simulation. Here, we introduce a linearized semiclassical method, the generalized discrete truncated Wigner approximation (GDTWA), which is well-established in the context of quantum spin lattice systems, into the arena of chemical nonadiabatic systems. In contrast to traditional continuous mapping approaches, e.g. the Meyer-Miller-Stock-Thoss and the spin mappings, GDTWA samples the electron degrees of freedom in a discrete phase space, and thus forbids an unphysical unbounded growth of electronic state populations. The discrete sampling also accounts for an effective reduced but non-vanishing zero-point energy without an explicit parameter, which makes it possible to treat the identity operator and other operators on an equal footing. As numerical benchmarks on two Linear Vibronic Coupling models show, GDTWA has a satisfactory accuracy in a wide parameter regime, independently of "
+    },
+    {
+     "id": "2201.05660v2",
+     "title": "Applicability of the thawed Gaussian wavepacket dynamics to the calculation of vibronic spectra of molecules with double-well potential energy surfaces",
+     "year": "2022",
+     "abstract": "Simulating vibrationally resolved electronic spectra of anharmonic systems, especially those involving double-well potential energy surfaces, often requires expensive quantum dynamics methods. Here, we explore the applicability and limitations of the recently proposed single-Hessian thawed Gaussian approximation for the simulation of spectra of systems with double-well potentials, including 1,2,4,5-tetrafluorobenzene, ammonia, phosphine, and arsine. This semiclassical wavepacket approach is shown to be more robust and to provide more accurate spectra than the conventional harmonic approximation. Specifically, we identify two cases in which the Gaussian wavepacket method is especially useful due to the breakdown of the harmonic approximation: (i) when the nuclear wavepacket is initially at the top of the potential barrier but delocalized over both wells, e.g., along a low-frequency mode, and (ii) when the wavepacket has enough energy to classically go over the low potential energy barrier connecting the two wells. The method is efficient and requires only a single classical ab initio molecular dynamics trajectory, in addition to the data required to compute the harmonic spectra. We "
+    },
+    {
+     "id": "1302.0062v1",
+     "title": "Classical and quantum ordering of protons in cold solid hydrogen under megabar pressures",
+     "year": "2013",
+     "abstract": "A combination of state-of-the-art theoretical methods has been used to obtain an atomic-level picture of classical and quantum ordering of protons in cold high-pressure solid hydro-gen. We focus mostly on phases II and III of hydrogen, exploring the effects of quantum nuclear motion on certain features of these phases (through a number of ab initio path-integral molecular dynamics (PIMD) simulations at particular points on the phase diagram). We also examine the importance of van der Waals forces in this system by performing calculations using the optB88-vdW density functional, which accounts for non-local correlations. Our calculations reveal that the transition between phases I and II is strongly quantum in nature, resulting from a competition between anisotropic inter-molecular interactions that restrict molecular rotation and thermal plus quantum fluctuations of the nuclear positions that facilitate it. The transition from phase II to III is more classical because quantum nuclear motion plays only a secondary role and the transition is determined primarily by the underlying potential energy surface. A structure of P21c symmetry with 24 atoms in the primitive unit cell is found "
+    }
+   ],
+   "openalex_total": 2880,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1063/1.5114818",
+     "title": "Optical spectra in the condensed phase: Capturing anharmonic and vibronic features using dynamic and static approaches",
+     "year": 2019,
+     "cited_by": 104
+    },
+    {
+     "id": "https://doi.org/10.1088/0953-8984/27/7/073201",
+     "title": "Quantum dynamics in open quantum-classical systems",
+     "year": 2015,
+     "cited_by": 207
+    },
+    {
+     "id": "https://doi.org/10.1063/1.449981",
+     "title": "Simulation of the dynamics of electron transfer reactions in polar solvents: Semiclassical trajectories and dispersed polaron approaches",
+     "year": 1986,
+     "cited_by": 230
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.10.021060",
+     "title": "Efficient Multiphoton Sampling of Molecular Vibronic Spectra on a Superconducting Bosonic Processor",
+     "year": 2020,
+     "cited_by": 150
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.5b01178",
+     "title": "The Symmetrical Quasi-Classical Model for Electronically Non-Adiabatic Processes Applied to Energy Transfer Dynamics in Site-Exciton Models of Light-Harvesting Complexes",
+     "year": 2016,
+     "cited_by": 111
+    },
+    {
+     "id": "https://doi.org/10.1002/wcms.1158",
+     "title": "Newton\u2010 X : a surface\u2010hopping program for nonadiabatic molecular dynamics",
+     "year": 2013,
+     "cited_by": 518
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5011764",
+     "title": "Quasi-classical approaches to vibronic spectra revisited",
+     "year": 2018,
+     "cited_by": 19
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.accounts.7b00220",
+     "title": "Geometric Phase Effects in Nonadiabatic Dynamics near Conical Intersections",
+     "year": 2017,
+     "cited_by": 127
+    },
+    {
+     "id": "https://doi.org/10.1146/annurev-physchem-090419-051350",
+     "title": "Vibronic and Environmental Effects in Simulations of Optical Spectroscopy",
+     "year": 2021,
+     "cited_by": 73
+    },
+    {
+     "id": "https://doi.org/10.1002/qua.25726",
+     "title": "Modeling the absorption lineshape of embedded systems from molecular dynamics: A tutorial review",
+     "year": 2018,
+     "cited_by": 72
+    },
+    {
+     "id": "https://doi.org/10.1038/s41598-017-07770-z",
+     "title": "Vibronic Boson Sampling: Generalized Gaussian Boson Sampling for Molecular Vibronic Spectra at Finite Temperature",
+     "year": 2017,
+     "cited_by": 65
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5046874",
+     "title": "Simulating vibronic spectra via Matsubara-like dynamics: Coping with the sign problem",
+     "year": 2018,
+     "cited_by": 13
+    },
+    {
+     "id": "https://doi.org/10.1073/pnas.1800370115",
+     "title": "Local protein solvation drives direct down-conversion in phycobiliprotein PC645 via incoherent vibronic transport",
+     "year": 2018,
+     "cited_by": 96
+    },
+    {
+     "id": "https://doi.org/10.1063/1.4816124",
+     "title": "Communication: Nonadiabatic ring-polymer molecular dynamics",
+     "year": 2013,
+     "cited_by": 163
+    },
+    {
+     "id": "https://doi.org/10.1088/1361-6455/aaf031",
+     "title": "Approximating vibronic spectroscopy with imperfect quantum optics",
+     "year": 2018,
+     "cited_by": 39
+    }
+   ]
+  },
+  {
+   "query": "quantum advantage nonadiabatic dynamics resource estimate classical comparison",
+   "arxiv_query": [
+    "quantum",
+    "advantage",
+    "nonadiabatic",
+    "dynamics"
+   ],
+   "arxiv": [
+    {
+     "id": "2503.07388v1",
+     "title": "Multi-set variational quantum dynamics algorithm for simulating nonadiabatic dynamics on quantum computers",
+     "year": "2025",
+     "abstract": "Accelerating quantum dynamical simulations with quantum computing has received considerable attention but remains a significant challenge. In variational quantum algorithms for quantum dynamics, designing an expressive and shallow-depth parameterized quantum circuit (PQC) is a key difficulty. Here, we proposed a multi-set variational quantum dynamics algorithm (MS-VQD) tailored for nonadiabatic dynamics involving multiple electronic states. MS-VQD employs multiple PQCs to represent the electronic-nuclear coupled wavefunction, with each circuit adapting to the motion of nuclear wavepacket on a specific potential energy surface. By simulating excitation energy transfer dynamics in molecular aggregates described by the Frenkel-Holstein model, we demonstrated that MS-VQD achieves the same accuracy as traditional VQD while requiring significantly shallower PQCs. Notably, its advantage increases with the number of electronic states, making it suitable for simulating nonadiabatic quantum dynamics in complex molecular systems."
+    },
+    {
+     "id": "2604.19319v1",
+     "title": "An Oracle-Free Quantum Algorithm for Nonadiabatic Quantum Molecular Dynamics",
+     "year": "2026",
+     "abstract": "Quantum computation is an attractive front for many problems that are intractable for computers today. One such problem is nonadiabatic quantum molecular dynamics, where quantized internal states coupling to parameterized modes result in a Hamiltonian resistant to oracle-based models and spectral decomposition. This dissertation applies diabatic Hamiltonian operators directly to the computational basis as first-quantized split-operator propagators, validated with dynamic observables including absorption and recurrence spectra, scattering cross-sections, population dynamics, and quantum scars. Circuits are derived and specified, with focused circuit optimization in multi-mode and multi-channel extensions, including multivariate potential energy terms and graph theoretic optimization from molecular symmetry. Resource estimation shows circuit depth advantage against QROM-loading architectures on a fault-tolerant scale, and a quantitative comparison against quantum signal processing variants confirms that a Trotter-based architecture retains a scalable T-gate advantage. Expanding beyond electronic states demonstrates that duality between finite basis and discrete variable representatio"
+    },
+    {
+     "id": "2008.02176v3",
+     "title": "Super-robust nonadiabatic geometric quantum control",
+     "year": "2020",
+     "abstract": "Nonadiabatic geometric quantum computation (NGQC) and nonadiabatic holonomic quantum computation (NHQC) have been proposed to reduce the run time of geometric quantum gates. However, in terms of robustness against experimental control errors, the existing NGQC and NHQC scenarios have no advantage over standard dynamical gates in most cases. Here, we give the reasons why nonadiabatic geometric gates are sensitive to the control errors and, further, we propose a scheme of super-robust nonadiabatic geometric quantum control, in which the super-robust condition can guarantee both high speed and robustness of the geometric gate. To illustrate the working mechanism of super-robust geometric quantum gates, we give two simple examples of SR-NGQC and SR-NHQC for two- and three-level quantum systems, respectively. Theoretical and numerical results with the experimental parameters indicate that our scheme can significantly improve the gate performance compared to the previous NGQC, NHQC, and standard dynamical schemes. Super-robust geometric quantum computation can be applied to various physical platforms such as superconducting qubits, quantum dots, and trapped ions. All of these sufficientl"
+    },
+    {
+     "id": "2312.13878v2",
+     "title": "Koopmon trajectories in nonadiabatic quantum-classical dynamics",
+     "year": "2023",
+     "abstract": "In order to alleviate the computational costs of fully quantum nonadiabatic dynamics, we present a mixed quantum-classical (MQC) particle method based on the theory of Koopman wavefunctions. Although conventional MQC models often suffer from consistency issues such as the violation of Heisenberg's principle, we overcame these difficulties by blending Koopman's classical mechanics on Hilbert spaces with methods in symplectic geometry. The resulting continuum model enjoys both a variational and a Hamiltonian structure, while its nonlinear character calls for suitable closures. Benefiting from the underlying action principle, here we apply a regularization technique previously developed within our team. This step allows for a singular solution ansatz which introduces the trajectories of computational particles - the koopmons - sampling the Lagrangian classical paths in phase space. In the case of Tully's nonadiabatic problems, the method reproduces the results of fully quantum simulations with levels of accuracy that are not achieved by standard MQC Ehrenfest simulations. In addition, the koopmon method is computationally advantageous over similar fully quantum approaches, which are a"
+    },
+    {
+     "id": "2309.01323v3",
+     "title": "State-independent geometric quantum gates via nonadiabatic and noncyclic evolution",
+     "year": "2023",
+     "abstract": "Geometric phases are robust to local noises and the nonadiabatic ones can reduce the evolution time, thus nonadiabatic geometric gates have strong robustness and can approach high fidelity. However, the advantage of geometric phase has not being fully explored in previous investigations. Here, we propose a scheme for universal quantum gates with pure nonadiabatic and noncyclic geometric phases from smooth evolution paths. In our scheme, only geometric phase can be accumulated in a fast way, and thus it not only fully utilizes the local noise resistant property of geometric phase but also reduces the difficulty in experimental realization. Numerical results show that the implemented geometric gates have stronger robustness than dynamical gates and the geometric scheme with cyclic path. Furthermore, we propose to construct universal quantum gate on superconducting circuits, with the fidelities of single-qubit gate and nontrivial two-qubit gate can achieve $99.97\\%$ and $99.87\\%$, respectively. Therefore, these high-fidelity quantum gates are promising for large-scale fault-tolerant quantum computation."
+    },
+    {
+     "id": "2211.09312v2",
+     "title": "State-independent Nonadiabatic Geometric Quantum Gates",
+     "year": "2022",
+     "abstract": "Quantum computation has demonstrated advantages over classical computation for special hard problems, where a set of universal quantum gates is essential. Geometric phases, which have built-in resilience to local noise, have been used to construct quantum gates with excellent performance. However, this advantage has been smeared in previous schemes. Here, we propose a state-independent nonadiabatic geometric quantum-gate scheme that is able to realize a more fully geometric gate than previous approaches, allowing for the cancelation of dynamical phases accumulated by an arbitrary state. Numerical simulations demonstrate that our scheme has significantly stronger gate robustness than the previous geometric and dynamical ones. Meanwhile, we give a detailed physical implementation of our scheme with the Rydberg atom system based on the Rydberg blockade effect, specifically for multiqubit control-phase gates, which exceeds the fault-tolerance threshold of multiqubit quantum gates within the considered error range. Therefore, our scheme provides a promising way for fault-tolerant quantum computation in atomic systems."
+    },
+    {
+     "id": "2303.10053v3",
+     "title": "Quantum computation in silicon-vacancy centers based on nonadiabatic geometric gates protected by dynamical decoupling",
+     "year": "2023",
+     "abstract": "Due to strong zero-phonon line emission, narrow inhomogeneous broadening, and stable optical transition frequencies, the quantum system consisting of negatively charged silicon-vacancy (SiV) centers in diamond is highly expected to develop universal quantum computation. We propose to implement quantum computation for the first time using SiV centers placed in a one-dimensional phononic waveguide, for which quantum gates are realized in a nonadiabatic geometric way and protected by dynamical decoupling (DD). The scheme has the feature of geometric quantum computation that is robust to control errors and the advantage of DD that is insensitive to environmental impact. Furthermore, the encoding of qubits in long-lifetime ground states of silicon-vacancy centers can reduce the effect of spontaneous emission. Numerical simulations demonstrate the practicability of the SiV center system for quantum computation and the robustness improvement of quantum gates by DD pulses. This scheme may provide a promising path toward high-fidelity geometric quantum computation in solid-state systems."
+    },
+    {
+     "id": "2106.09961v1",
+     "title": "Single-atom verification of the noise-resilient and fast characteristics of universal nonadiabatic noncyclic geometric quantum gates",
+     "year": "2021",
+     "abstract": "Quantum gates induced by geometric phases are intrinsically robust against noise due to their global properties of the evolution paths. Compared to conventional nonadiabatic geometric quantum computation (NGQC), the recently proposed nonadiabatic noncyclic geometric quantum computation (NNGQC) works in a faster fashion, while still remaining the robust feature of the geometric operations. Here, we experimentally implement the NNGQC in a single trapped ultracold $^{40}$Ca$^{+}$ ion for verifying the noise-resilient and fast feature. By performing unitary operations under imperfect conditions, we witness the advantages of the NNGQC with measured fidelities by quantum process tomography in comparison with other two quantum gates by conventional NGQC and by straightforwardly dynamical evolution. Our results provide the first evidence confirming the possibility of accelerated quantum information processing with limited systematic errors even in the imperfect situation."
+    },
+    {
+     "id": "1807.10149v1",
+     "title": "Algorithmic simulation of far-from-equilibrium dynamics using quantum computer",
+     "year": "2018",
+     "abstract": "We point out that superconducting quantum computers are prospective for the simulation of the dynamics of spin models far from equilibrium, including nonadiabatic phenomena and quenches. The important advantage of these machines is that they are programmable, so that different spin models can be simulated in the same chip, as well as various initial states can be encoded into it in a controllable way. This opens an opportunity to use superconducting quantum computers in studies of fundamental problems of statistical physics such as the absence or presence of thermalization in the free evolution of a closed quantum system depending on the choice of the initial state as well as on the integrability of the model. In the present paper, we performed proof-of-principle digital simulations of two spin models, which are the central spin model and the transverse-field Ising model, using 5- and 16-qubit superconducting quantum computers of the IBM Quantum Experience. We found that these devices are able to reproduce some important consequences of the symmetry of the initial state for the system's subsequent dynamics, such as the excitation blockade. However, lengths of algorithms are current"
+    },
+    {
+     "id": "2006.04609v2",
+     "title": "Experimental Realization of Nonadiabatic Holonomic Single-Qubit Quantum Gates\\\\ with Optimal Control in a Trapped Ion",
+     "year": "2020",
+     "abstract": "Quantum computation with quantum gates induced by geometric phases is regarded as a promising strategy in fault tolerant quantum computation, due to its robustness against operational noises. However, because of the parametric restriction of previous schemes, the main robust advantage of holonomic quantum gates is smeared. Here, we experimentally demonstrate a solution scheme, demonstrating nonadiabatic holonomic single qubit quantum gates with optimal control in a trapped Yb ion based on three level systems with resonant drives, which also hold the advantages of fast evolution and convenient implementation. Compared with corresponding previous geometric gates and conventional dynamic gates, the superiority of our scheme is that it is more robust against control amplitude errors, which is confirmed by the measured gate infidelity through both quantum process tomography and random benchmarking methods. In addition, we also outline that nontrivial two qubit holonomic gates can also be realized within current experimental technologies. Therefore, our experiment validates the feasibility for this robust and fast holonomic quantum computation strategy."
+    },
+    {
+     "id": "2402.07299v2",
+     "title": "Quantum Quality with Classical Cost: Ab Initio Nonadiabatic Dynamics Simulations using the Mapping Approach to Surface Hopping",
+     "year": "2024",
+     "abstract": "Nonadiabatic dynamics methods are an essential tool for investigating photochemical processes. In the context of employing first principles electronic structure techniques, such simulations can be carried out in a practical manner using semiclassical trajectory-based methods or wave packet approaches. While all approaches applicable to first principles simulations are necessarily approximate, it is commonly thought that wave packet approaches offer inherent advantages over their semiclassical counterparts in terms of accuracy, and that this trait simply comes at a higher computational cost. Here we demonstrate that the mapping approach to surface hopping (MASH), a recently introduced trajectory-based nonadiabatic dynamics method, can be efficiently applied in tandem with ab initio electronic structure. Our results even suggest that MASH may provide more accurate results than on-the-fly wave packet techniques, all at a much lower computational cost."
+    },
+    {
+     "id": "quant-ph/0403198v1",
+     "title": "Automatical generation of nonadiabatic conditional geometric phase shift via a noncoplanar fiber system",
+     "year": "2004",
+     "abstract": "A new scheme of realizing the nonadiabatic conditional geometric phase shift via a noncoplanar (and coiled) fiber system is presented in this Letter. It is shown that the effective Hamiltonian that describes the interaction of polarized photons with the fiber medium is just the Wang-Keiji type of Hamiltonian. This, therefore, means that the coiled fiber system may be an ideal implementation of realizing the nonadiabatic geometric phase gates for the topological quantum computation. The remarkable feature of the present method is that it can automatically meet the conditions and requirements proposed in the Wang-Keiji scheme: (i) in the coiled fiber system, the dynamical phase of photon wavefunction caused by the interaction Hamiltonian automatically vanishes; (ii) the Wang-Keiji requirement for the parameters in the Wang-Keiji Hamiltonian can be exactly satisfied automatically in the fiber system; (iii) the conditional initial state can be easily achieved by manipulating the initial wave vector of polarized photons. Due to these three advantages, the coiled fiber system may be a potentially practical way of achieving the nonadiabatic conditional geometric phase shift (and hence the"
+    },
+    {
+     "id": "quant-ph/0701242v2",
+     "title": "Deterministic constant-temperature dynamics for dissipative quantum systems",
+     "year": "2007",
+     "abstract": "A novel method is introduced in order to treat the dissipative dynamics of quantum systems interacting with a bath of classical degrees of freedom. The method is based upon an extension of the Nos\u00e8-Hoover chain (constant temperature) dynamics to quantum-classical systems. Both adiabatic and nonadiabatic numerical calculations on the relaxation dynamics of the spin-boson model show that the quantum-classical Nos\u00e8-Hoover chain dynamics represents the thermal noise of the bath in an accurate and simple way. Numerical comparisons, both with the constant energy calculation and with the quantum-classical Brownian motion treatment of the bath, show that the quantum-classical Nos\u00e8-Hoover Chain dynamics can be used to introduce dissipation in the evolution of a quantum subsystem even with just one degree of freedom for the bath. The algorithm can be computationally advantageous in modeling, within computer simulation, the dynamics of a quantum subsystem interacting with complex molecular environments."
+    },
+    {
+     "id": "2512.20828v1",
+     "title": "Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamics",
+     "year": "2025",
+     "abstract": "Simulating chemical dynamics is computationally challenging, especially for nonadiabatic dynamics, where numerically exact classical simulations scale exponentially with system size, becoming intractable for even small molecules. On quantum computers, chemical dynamics can be simulated efficiently using either universal, qubit-only devices or specialized mixed-qudit-boson (MQB) simulators, which natively host electronic and vibrational degrees of freedom. Here, we compare the quantum resources required for a qubit-only approach to achieve the same accuracy as an MQB device at simulating nonadiabatic molecular dynamics. We find that MQB simulations require orders-of-magnitude fewer quantum operations than qubit-only simulations, with a one-gate MQB circuit requiring a qubit-equivalent circuit volume of over 400,000 when simulating an isolated molecule, which increases to over ten million when environmental effects are included. These estimates assume perfect qubits and gates, and would increase by additional orders of magnitude if error correction were used for fault tolerance. When errors are small, the advantage of MQB simulators becomes even larger as system size increases. Our r"
+    },
+    {
+     "id": "2007.05048v2",
+     "title": "A partially linearized spin-mapping approach for nonadiabatic dynamics. II. Analysis and comparison with related approaches",
+     "year": "2020",
+     "abstract": "In the previous paper [J. R. Mannouch and J. O. Richardson, J.~Chem.~Phys.~xxx, xxxxx (xxxx)] we derived a new partially linearized mapping-based classical-trajectory technique, called spin-PLDM. This method describes the dynamics associated with the forward and backward electronic path integrals, using a Stratonovich-Weyl approach within the spin-mapping space. While this is the first example of a partially linearized spin mapping method, fully linearized spin mapping is already known to be capable of reproducing dynamical observables for a range of nonadiabatic model systems reasonably accurately. Here we present a thorough comparison of the terms in the underlying expressions for the real-time quantum correlation functions for spin-PLDM and fully linearized spin mapping in order to ascertain the relative accuracy of the two methods. In particular, we show that spin-PLDM contains an additional term within the definition of its real-time correlation function, which diminishes many of the known errors that are ubiquitous for fully linearized approaches. One advantage of partially linearized methods over their fully linearized counterparts is that the results can be systematically i"
+    },
+    {
+     "id": "1207.4298v1",
+     "title": "Quantum Trajectory Approach to Molecular Dynamics Simulation with Surface Hopping",
+     "year": "2012",
+     "abstract": "The powerful molecular dynamics (MD) simulation is basically based on a picture that the atoms experience classical-like trajectories under the exertion of classical force field determined by the quantum mechanically solved electronic state. In this work we propose a quantum trajectory approach to the MD simulation with surface hopping, from an insight that an effective \"observation\" is actually implied in theMDsimulation through tracking the forces experienced, just like checking the meter's result in the quantum measurement process. This treatment can build the nonadiabatic surface hopping on a dynamical foundation, instead of the usual artificial and conceptually inconsistent hopping algorithms. The effects and advantages of the proposed scheme are preliminarily illustrated by a two-surface model system."
+    },
+    {
+     "id": "2508.20975v1",
+     "title": "Quenched Quantum Feature Maps",
+     "year": "2025",
+     "abstract": "We propose a quantum feature mapping technique that leverages the quench dynamics of a quantum spin glass to extract complex data patterns at the quantum-advantage level for academic and industrial applications. We demonstrate that encoding a dataset information into disordered quantum many-body spin-glass problems, followed by a nonadiabatic evolution and feature extraction via measurements of expectation values, significantly enhances machine learning (ML) models. By analyzing the performance of our protocol over a range of evolution times, we empirically show that ML models benefit most from feature representations obtained in the fast coherent regime of a quantum annealer, particularly near the critical point of the quantum dynamics. We demonstrate the generalization of our technique by benchmarking on multiple high-dimensional datasets, involving over a hundred features, in applications including drug discovery and medical diagnostics. Moreover, we compare against a comprehensive suite of state-of-the-art classical ML models and show that our quantum feature maps can enhance the performance metrics of the baseline classical models up to 210%. Our work presents the first quantu"
+    },
+    {
+     "id": "2106.12325v1",
+     "title": "Quantum Parametric Oscillator Heat Engines in Squeezed Thermal Baths: Foundational Theoretical Issues",
+     "year": "2021",
+     "abstract": "In this paper we examine some foundational issues of a class of quantum engines where the system consists of a single quantum parametric oscillator, operating in an Otto cycle consisting of 4 stages of two alternating phases: the isentropic phase is detached from any bath (thus a closed system) where the natural frequency of the oscillator is changed from one value to another, and the isothermal phase where the system (now rendered open) is put in contact with one or two squeezed baths of different temperatures, whose nonequilibrium dynamics follows the Hu-Paz-Zhang (HPZ) master equation for quantum Brownian motion. The HPZ equation is an exact nonMarkovian equation which preserves the positivity of the density operator and is valid for a) all temperatures, b) arbitrary spectral density of the bath, and c) arbitrary coupling strength between the system and the bath. Taking advantage of these properties we examine some key foundational issues of theories of quantum open and squeezed systems for these two phases of the quantum Otto engines. This include, i) the nonMarkovian regimes for non-Ohmic, low temperature baths, ii) what to expect in nonadiabatic frequency modulations, iii) st"
+    },
+    {
+     "id": "2509.09329v1",
+     "title": "Automated selection of nuclear coordinates for reduced dimensionality nonadiabatic dynamics",
+     "year": "2025",
+     "abstract": "Poor scaling of dynamics simulations with number of dimensions is currently a major limiting factor in the simulation of photochemical processes. In this work, we investigate ways to reduce the dimensionality of many-atom systems with a view toward enhancing computational efficiency while maintaining accuracy. Using mixed quantum-classical Trajectory Surface Hopping (TSH) simulations of three photoreactive molecules - trans-azomethane (tAZM), butyrolactone (Bulac), and furanone (Fur) - we explore two different dimensionality reduction techniques: Principal Component Analysis (PCA) and Normal Mode Variance (NMV). Dynamics simulations are run in full dimensionality and reduced dimensionality, employing either PCA or NMV, and the impact of the dimensionality reduction on selected electronic and geometric properties of the dynamics is evaluated. For all three molecules, both PCA and NMV can be used to select lower-dimensional spaces in which the full-dimensionality dynamics results are reproduced. PCA reduction outperforms NMV in all systems, allowing for a more significant dimensionality reduction without loss of accuracy. The improved accuracy of PCA is, for tAZM, mostly seen in the "
+    },
+    {
+     "id": "cond-mat/0410205v2",
+     "title": "Quantum many-body dynamics in a Lagrangian frame: II. Geometric formulation of time-dependent density functional theory",
+     "year": "2004",
+     "abstract": "We formulate equations of time-dependent density functional theory (TDDFT) in the co-moving Lagrangian reference frame. The main advantage of the Lagrangian description of many-body dynamics is that in the co-moving frame the current density vanishes, while the density of particles becomes independent of time. Therefore a co-moving observer will see the picture which is very similar to that seen in the equilibrium system from the laboratory frame. It is shown that the most natural set of basic variables in TDDFT includes the Lagrangian coordinate, $\\bm\u03be$, a symmetric deformation tensor $g_{\u03bc\u03bd}$, and a skew-symmetric vorticity tensor, $F_{\u03bc\u03bd}$. These three quantities, respectively, describe the translation, deformation, and the rotation of an infinitesimal fluid element. Reformulation of TDDFT in terms of new basic variables resolves the problem of nonlocality and thus allows to regularly derive a local nonadiabatic approximation for exchange correlation (xc) potential. Stationarity of the density in the co-moving frame makes the derivation to a large extent similar to the derivation of the standard static local density approximation. We present a few explicit examples of nonlinear "
+    }
+   ],
+   "openalex_total": 360,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1038/s41598-020-60321-x",
+     "title": "A quantum algorithm for evolving open quantum dynamics on quantum computing devices",
+     "year": 2020,
+     "cited_by": 161
+    },
+    {
+     "id": "https://doi.org/10.1088/1361-6633/ab85b8",
+     "title": "Perspectives of quantum annealing: methods and implementations",
+     "year": 2020,
+     "cited_by": 505
+    },
+    {
+     "id": "https://doi.org/10.1140/epjqt/s40507-022-00138-x",
+     "title": "Quantum Optimal Control in Quantum Technologies. Strategic Report on Current Status, Visions and Goals for Research in Europe",
+     "year": 2022,
+     "cited_by": 410
+    },
+    {
+     "id": "https://doi.org/10.22331/q-2021-06-01-463",
+     "title": "A Threshold for Quantum Advantage in Derivative Pricing",
+     "year": 2021,
+     "cited_by": 101
+    },
+    {
+     "id": "https://doi.org/10.1103/prxquantum.3.010329",
+     "title": "Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes",
+     "year": 2022,
+     "cited_by": 278
+    },
+    {
+     "id": "https://doi.org/10.1002/wcms.1481",
+     "title": "The prospects of quantum computing in computational molecular biology",
+     "year": 2020,
+     "cited_by": 217
+    },
+    {
+     "id": "https://doi.org/10.1038/s41534-019-0213-4",
+     "title": "Calculating energy derivatives for quantum chemistry on a quantum computer",
+     "year": 2019,
+     "cited_by": 99
+    },
+    {
+     "id": "https://doi.org/10.48550/arxiv.2009.12472",
+     "title": "How will quantum computers provide an industrially relevant computational advantage in quantum chemistry?",
+     "year": 2020,
+     "cited_by": 57
+    },
+    {
+     "id": "https://doi.org/10.1103/revmodphys.81.387",
+     "title": "Artificial Brownian motors: Controlling transport on the nanoscale",
+     "year": 2009,
+     "cited_by": 1583
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevresearch.3.043212",
+     "title": "Quantum algorithms for quantum dynamics: A performance study on the spin-boson model",
+     "year": 2021,
+     "cited_by": 49
+    },
+    {
+     "id": "https://doi.org/10.1002/9780470141267.ch3",
+     "title": "Accurate Quantum Chemical Calculations",
+     "year": 1990,
+     "cited_by": 160
+    },
+    {
+     "id": "https://doi.org/10.1103/revmodphys.81.1051",
+     "title": "Optics and interferometry with atoms and molecules",
+     "year": 2009,
+     "cited_by": 1429
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.9.041053",
+     "title": "Repetition Cat Qubits for Fault-Tolerant Quantum Computation",
+     "year": 2019,
+     "cited_by": 171
+    },
+    {
+     "id": "https://doi.org/10.1103/revmodphys.91.045001",
+     "title": "Shortcuts to adiabaticity: Concepts, methods, and applications",
+     "year": 2019,
+     "cited_by": 1053
+    },
+    {
+     "id": "https://doi.org/10.1038/s41467-022-29887-0",
+     "title": "Analytical solution for nonadiabatic quantum annealing to arbitrary Ising spin Hamiltonian",
+     "year": 2022,
+     "cited_by": 24
+    }
+   ]
+  },
+  {
+   "query": "ML-MCTDH convergence anharmonic conical intersection",
+   "arxiv_query": [
+    "ML-MCTDH",
+    "convergence",
+    "anharmonic",
+    "conical"
+   ],
+   "arxiv": [],
+   "openalex_total": 68,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1063/1.3535541",
+     "title": "Multilayer multiconfiguration time-dependent Hartree method: Implementation and applications to a Henon\u2013Heiles Hamiltonian and to pyrazine",
+     "year": 2011,
+     "cited_by": 380
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.0c00379",
+     "title": "MR-MCTDH[ n ]: Flexible Configuration Spaces and Nonadiabatic Dynamics within the MCTDH[ n ] Framework",
+     "year": 2020,
+     "cited_by": 18
+    },
+    {
+     "id": "https://doi.org/10.1016/j.chemphys.2017.11.013",
+     "title": "Accuracy of Potfit-based potential representations and its impact on the performance of (ML-)MCTDH",
+     "year": 2017,
+     "cited_by": 17
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5106379",
+     "title": "Simulating conical intersection dynamics in the condensed phase with hybrid quantum master equations",
+     "year": 2019,
+     "cited_by": 26
+    },
+    {
+     "id": "https://doi.org/10.1016/j.chemphys.2022.111542",
+     "title": "Modelling ultrafast dynamics at a conical intersection with regularized diabatic states: An approach based on multiplicative neural networks",
+     "year": 2022,
+     "cited_by": 8
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.chemrev.0c00665",
+     "title": "Neural Network Potential Energy Surfaces for Small Molecules and Reactions",
+     "year": 2020,
+     "cited_by": 357
+    },
+    {
+     "id": "https://doi.org/10.1080/00268976.2024.2306881",
+     "title": "A tensor network view of multilayer multiconfiguration time-dependent Hartree methods",
+     "year": 2024,
+     "cited_by": 38
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0284504",
+     "title": "Quantum dynamics at conical intersections in solution. II. Multiconfigurational wavefunction dynamics at finite temperature",
+     "year": 2025,
+     "cited_by": 4
+    },
+    {
+     "id": "https://doi.org/10.1016/j.chemphys.2017.04.003",
+     "title": "A b initio quantum direct dynamics simulations of ultrafast photochemistry with Multiconfigurational Ehrenfest approach",
+     "year": 2017,
+     "cited_by": 121
+    },
+    {
+     "id": "https://doi.org/10.1038/s41467-019-09039-7",
+     "title": "Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation",
+     "year": 2019,
+     "cited_by": 135
+    },
+    {
+     "id": "https://doi.org/10.1002/wcms.1539",
+     "title": "Finite temperature quantum dynamics of complex systems: Integrating thermo\u2010field theories and tensor\u2010train methods",
+     "year": 2021,
+     "cited_by": 97
+    },
+    {
+     "id": "https://doi.org/10.26434/chemrxiv.13316066.v1",
+     "title": "On-the-fly Symmetrical Quasi-classical Dynamics with Meyer-Miller Mapping Hamiltonian for the Treatment of Nonadiabatic Dynamics at Conical Intersections",
+     "year": 2020,
+     "cited_by": 2
+    },
+    {
+     "id": "https://doi.org/10.1146/annurev-physchem-090419-040306",
+     "title": "Quantum Dynamics of Exciton Transport and Dissociation in Multichromophoric Systems",
+     "year": 2021,
+     "cited_by": 66
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.9b01009",
+     "title": "Adiabatic-Molecular Dynamics Generalized Vertical Hessian Approach: A Mixed Quantum Classical Method To Compute Electronic Spectra of Flexible Molecules in the Condensed Phase",
+     "year": 2019,
+     "cited_by": 93
+    },
+    {
+     "id": "https://doi.org/10.1039/d3cp03964a",
+     "title": "Benchmarking non-adiabatic quantum dynamics using the molecular Tully models",
+     "year": 2023,
+     "cited_by": 44
+    }
+   ]
+  },
+  {
+   "query": "quantum computer photochemistry quantum yield resource",
+   "arxiv_query": [
+    "quantum",
+    "computer",
+    "photochemistry",
+    "quantum"
+   ],
+   "arxiv": [
+    {
+     "id": "2303.16449v1",
+     "title": "A Tutorial on Quantum Master Equations: Tips and tricks for quantum optics, quantum computing and beyond",
+     "year": "2023",
+     "abstract": "Quantum master equations are an invaluable tool to model the dynamics of a plethora of microscopic systems, ranging from quantum optics and quantum information processing, to energy and charge transport, electronic and nuclear spin resonance, photochemistry, and more. This tutorial offers a concise and pedagogical introduction to quantum master equations, accessible to a broad, cross-disciplinary audience. The reader is guided through the basics of quantum dynamics with hands-on examples that build up in complexity. The tutorial covers essential methods like the Lindblad master equation, Redfield relaxation, and Floquet theory, as well as techniques like Suzuki-Trotter expansion and numerical approaches for sparse solvers. These methods are illustrated with code snippets implemented in python and other languages, which can be used as a starting point for generalisation and more sophisticated implementations."
+    },
+    {
+     "id": "2506.19337v2",
+     "title": "A Perspective on Quantum Computing Applications in Quantum Chemistry using 25--100 Logical Qubits",
+     "year": "2025",
+     "abstract": "The intersection of quantum computing and quantum chemistry represents a promising frontier for achieving quantum utility in domains of both scientific and societal relevance. Owing to the exponential growth of classical resource requirements for simulating quantum systems, quantum chemistry has long been recognized as a natural candidate for quantum computation. This perspective focuses on identifying scientifically meaningful use cases where early fault-tolerant quantum computers, which are considered to be equipped with approximately 25--100 logical qubits, could deliver tangible impact. While recent advances in classical computing have pushed the boundaries of tractable simulations to unprecedented scales, this logical-qubit regime represents the first window where quantum devices can pursue qualitatively distinct strategies, such as polynomial-scaling phase estimation, direct simulation of quantum dynamics, and active-space embedding, that remain challenging for classical solvers, for instance, multireference charge-transfer and conical-intersection states central to photochemistry and materials design. We highlight near-term opportunities in algorithm and software design, dis"
+    },
+    {
+     "id": "2603.19007v1",
+     "title": "End-to-End Simulation of Chemical Dynamics on a Quantum Computer",
+     "year": "2026",
+     "abstract": "Simulations of chemical dynamics are a powerful means for understanding chemistry. However, classical computers struggle to simulate many chemical processes, especially non-adiabatic ones, where the Born-Oppenheimer approximation breaks down. Quantum computers could simulate quantum-chemical dynamics more efficiently than classical computers, but there is currently no complete quantum algorithm for calculating dynamical observables to within a known error. Here, we develop an efficient, end-to-end quantum algorithm for simulating chemical dynamics that avoids all uncontrolled approximations (including the Born-Oppenheimer approximation) and whose error is bounded subject to mild assumptions. To do so, we treat the nuclei and the electrons on an equal footing and simulate the full molecular wavefunction on a momentum-space grid in first quantization, including all algorithmic steps: initial-state preparation, time evolution using qubitization, and measurement of chemical observables such as reaction yields and rates. Our work gives the first algorithm for quantum simulation of chemistry whose end-to-end complexity achieves sublinear scaling in the size of the grid. We achieve this b"
+    },
+    {
+     "id": "2511.22324v3",
+     "title": "Excited state preparation on a quantum computer through adiabatic light-matter coupling",
+     "year": "2025",
+     "abstract": "Quantum computing has the potential to transform simulations of quantum many-body problems at the heart of electronic structure theory. Efficient quantum algorithms to compute the eigenstates of fermionic Hamiltonians, such as quantum phase estimation, rely critically on high-accuracy initial state preparation. While several state preparation algorithms have been proposed for fermionic ground states, the preparation of excited states remains a major challenge, limiting the applicability of quantum algorithms to photochemistry and photophysics. In this contribution, we describe a physically motivated adiabatic state preparation technique for low-lying bright excited states using the explicit coupling between electrons and photons. Our approach systematically converges to the first bright excited state and can target different symmetry sectors by changing the photon polarization. We demonstrate the preparation of high-fidelity excited states for the Hubbard model and methylene molecule across a range of correlation regimes, and perform a successful hardware implementation for a model Hamiltonian."
+    },
+    {
+     "id": "2601.12239v1",
+     "title": "Inverse Quantum Simulation for Quantum Material Design",
+     "year": "2026",
+     "abstract": "Quantum simulation provides a powerful route for exploring many-body phenomena beyond the capabilities of classical computation. Existing approaches typically proceed in the forward direction: a model Hamiltonian is specified, implemented on a programmable quantum platform, and its phase diagram and properties are explored. Here we present a quantum algorithmic framework for inverse quantum simulation, enabling quantum material design with desired properties. Target material characteristics are encoded as a cost function, which is minimized on quantum hardware to prepare a many-body state with the desired properties in quantum memory. Hamiltonian learning is then used to reconstruct a low-energy Hamiltonian for which this state is an approximate ground state, yielding a physically interpretable model that can guide experimental synthesis. As illustrative applications, we outline how the method can be used to search for high-temperature superconductors within the fermionic Hubbard model, enhancing $d$-wave correlations over a broad range of dopings and temperatures, design quantum phases by stabilizing a topological order through continuous Hamiltonian modifications, and optimize dy"
+    },
+    {
+     "id": "2002.12925v4",
+     "title": "Predicting excited states from ground state wavefunction by supervised quantum machine learning",
+     "year": "2020",
+     "abstract": "Excited states of molecules lie in the heart of photochemistry and chemical reactions. The recent development in quantum computational chemistry leads to inventions of a variety of algorithms that calculate the excited states of molecules on near-term quantum computers, but they require more computational burdens than the algorithms for calculating the ground states. In this study, we propose a scheme of supervised quantum machine learning which predicts the excited-state properties of molecules only from their ground state wavefunction resulting in reducing the computational cost for calculating the excited states. Our model is comprised of a quantum reservoir and a classical machine learning unit which processes the measurement results of single-qubit Pauli operators with the output state from the reservoir. The quantum reservoir effectively transforms the single-qubit operators into complicated multi-qubit ones which contain essential information of the system, so that the classical machine learning unit may decode them appropriately. The number of runs for quantum computers is saved by training only the classical machine learning unit, and the whole model requires modest resour"
+    },
+    {
+     "id": "2510.00484v1",
+     "title": "Sample-based Quantum Diagonalization Methods for Modeling the Photochemistry of Diazirine and Diazo Compounds",
+     "year": "2025",
+     "abstract": "Diazirines and diazo compounds are widely employed as photoreactive precursors for generating carbenes, key intermediates in chemical biology and materials science. However, computationally modeling their reaction pathways remains challenging due to a need for large active spaces and the requirement to accurately capture excited-state surfaces along with transition states and conical intersections. In this work, we utilize a hybrid quantum-classical workflow for investigating carbene formation in representative diazirine-diazomethane systems. Our approach leverages Sample-based Quantum Diagonalization (SQD) and its extended variant (Ext-SQD) for ground and excited-state analysis, combined with classical tools for geometry optimization, active-space selection, and diagnostic evaluation. Quantum computations were carried out on superconducting quantum processors, and results for both aliphatic and aryl-substituted diazirine-diazomethane pairs were benchmarked against established classical methods, including DFT, CCSD, CASCI, and SCI. SQD achieves accuracy surpassing the chemical accuracy threshold for nearly all stationary points on the potential energy surface of parent diazirine re"
+    },
+    {
+     "id": "2012.01852v2",
+     "title": "Analog quantum simulation of chemical dynamics",
+     "year": "2020",
+     "abstract": "Ultrafast chemical reactions are difficult to simulate because they involve entangled, many-body wavefunctions whose computational complexity grows rapidly with molecular size. In photochemistry, the breakdown of the Born-Oppenheimer approximation further complicates the problem by entangling nuclear and electronic degrees of freedom. Here, we show that analog quantum simulators can efficiently simulate molecular dynamics using commonly available bosonic modes to represent molecular vibrations. Our approach can be implemented in any device with a qudit controllably coupled to bosonic oscillators and with quantum hardware resources that scale linearly with molecular size, and offers significant resource savings compared to digital quantum simulation algorithms. Advantages of our approach include a time resolution orders of magnitude better than ultrafast spectroscopy, the ability to simulate large molecules with limited hardware using a Suzuki-Trotter expansion, and the ability to implement realistic system-bath interactions with only one additional interaction per mode. Our approach can be implemented with current technology; e.g., the conical intersection in pyrazine can be simula"
+    },
+    {
+     "id": "2307.07092v1",
+     "title": "Spin-Flip Unitary Coupled Cluster Method: Toward Accurate Description of Strong Electron Correlation on Quantum Computers",
+     "year": "2023",
+     "abstract": "Quantum computers have emerged as a promising platform to simulate the strong electron correlation that is crucial to catalysis and photochemistry. However, owing to the choice of a trial wave function employed in the popular hybrid quantum-classical variational quantum eigensolver (VQE) algorithm, the accurate simulation is restricted to certain classes of correlated phenomena. Herein, we combine the spin-flip (SF) formalism with the unitary coupled cluster with singles and doubles (UCCSD) method via the quantum equation-of-motion (qEOM) approach to allow for an efficient simulation of a large family of strongly correlated problems. In particular, we show that the developed qEOM-SF-UCCSD/VQE method outperforms its UCCSD/VQE counterpart for simulation of the cis-trans isomerization of ethylene and the automerization of cyclobutadiene. The predicted qEOM-SF-UCCSD/VQE barrier heights for these two problems are in a good agreement with the experimentally determined values. The methodological developments presented herein will further stimulate investigation of this approach for the simulation of other types of correlated/entangled phenomena on a quantum computer."
+    },
+    {
+     "id": "2502.17932v4",
+     "title": "Efficient Excited-State Calculations for Molecules Based on Contextual Subspace Method and Symmetry Optimizations",
+     "year": "2025",
+     "abstract": "Quantum computing methods for excited-state calculations remain underexplored in Noisy Intermediate-Scale Quantum (NISQ) hardware, despite their critical role in photochemistry and material science. Herein, we propose a resource-efficient framework that integrates the contextual subspace (CS) method with the Variational Quantum Deflation (VQD) algorithm to enable systematic excited-state calculations for molecules while reducing qubit requirements. On the basis of the numerical results, we find that it is unproblematic to utilize this combination in calculating the excited state to reduce qubits. Furthermore, we demonstrate that the implementation of a spin-conserving hardware-efficient ansatz, namely the $\\mathcal{N}(\u03b8_x,\u03b8_y,\u03b8_z)$ block ansatz, allows exploitation of spin symmetry within the projected subspace, thereby achieving further reductions in computational resource demands. Compared to the commonly used $R_{y}R_{z}$ ansatz, using the $\\mathcal{N}(\u03b8_x,\u03b8_y,\u03b8_z)$ ansatz can reduce the number of optimization iterations by up to 3 times at a similar circuit depth."
+    },
+    {
+     "id": "2312.09170v1",
+     "title": "Memlumor: a luminescent memory device for photonic neuromorphic computing",
+     "year": "2023",
+     "abstract": "Neuromorphic computing promises to transform the current paradigm of traditional computing towards Non-Von Neumann dynamic energy-efficient problem solving. Thus, dynamic memory devices capable of simultaneously performing nonlinear operations (volatile) similar to neurons and also storing information (non-volatile) alike brain synapses are in the great demand. To satisfy these demands, a neuromorphic platform has to possess intrinsic complexity reflected in the built-in diversity of its physical operation mechanisms. Herein, we propose and demonstrate the novel concept of a memlumor - an all-optical device combining memory and luminophore, and being mathematically a full equivalence of the electrically-driven memristor. By utilizing metal halide perovskites as a memlumor material platform, we demonstrate the synergetic coexistence of both volatile and non-volatile memory effects within a broad timescale from ns to days. We elucidate the origin of such complex response to be related to the phenomena of photodoping and photochemistry activated by a tunable light input and explore several possible realizations of memlumor computing. Leveraging on the existence of a history-dependent "
+    },
+    {
+     "id": "1811.07648v1",
+     "title": "Manipulating azobenzene photoisomerization through strong light-molecule coupling",
+     "year": "2018",
+     "abstract": "The formation of hybrid light-molecule states (polaritons) offers a new strategy to manipulate the photochemistry of molecules. To fully exploit its potential, one needs to build a toolbox of polaritonic phenomenologies that supplement those of standard photochemistry. By means of a state-of-the-art computational photochemistry approach extended to the strong-coupling regime, here we disclose various mechanisms peculiar of polaritonic chemistry: coherent population oscillations between polaritons, quenching by trapping in dead-end polaritonic states and the alteration of the photochemical reaction pathway and quantum yields. We focus on azobenzene photoisomerization, that encompasses the essential features of complex photochemical reactions such as the presence of conical intersections and reaction coordinates involving multiple internal modes. In the strong coupling regime, a polaritonic conical intersection arises and we characterize its role in the photochemical process. Our chemically detailed simulations provide a framework to rationalize how the strong coupling impacts the photochemistry of realistic molecules"
+    },
+    {
+     "id": "2006.16474v1",
+     "title": "Photoluminescence and photochemistry of the $V_B^-$ defect in hexagonal boron nitride",
+     "year": "2020",
+     "abstract": "Extensive photochemical and spectroscopic properties of the $V_B^-$ defect in hexagonal boron nitride are calculated, concluding that the observed photoemission associated with recently observed optically-detected magnetic resonance is most likely of (1)3E\" to (1)3A2' origin. Rapid intersystem crossing from the defect's triplet to singlet manifolds explains the observed short excited-state lifetime and very low quantum yield. New experimental results reveal smaller intrinsic spectral bandwidths than previously recognized, interpreted in terms spectral narrowing and zero-phonon-line shifting induced by the Jahn-Teller effect. Different types of computational methods are applied to map out the complex triplet and singlet defect manifolds, including the doubly ionised formulation of the equation-of-motion coupled-cluster theory that is designed to deal with the open-shell nature of defect states, and mixed quantum-mechanics/molecular-mechanics schemes enabling 5763-atom simulations. Two other energetically feasible spectral assignments from amongst the singlet and triplet manifolds are considered, but ruled out based on inappropriate photochemical properties."
+    },
+    {
+     "id": "1612.06365v1",
+     "title": "Plasmonic Nanostars with Hot Spots for Efficient Generation of Hot Electrons under Solar Illumination",
+     "year": "2016",
+     "abstract": "Nanostars (NSTs) are spiky nanocrystals with plasmonic hot spots. In this study, we show that strong electromagnetic fields localized in the nanostar tips are able to generate large numbers of energetic (hot) electrons, which can be used for photochemistry. To compute plasmonic nanocrystals with complex shapes, we develop a quantum approach based on the effect of surface generation of hot electrons. We then apply this approach to nanostars, nanorods and nanospheres. We found that that the plasmonic nanostars with multiple hot spots have the best characteristics for optical generation of hot electrons compared to the cases of nanorods and nanospheres. Generation of hot electrons is a quantum effect and appears due to the optical transitions near the surfaces of nanocrystals. The quantum properties of nanocrystals are strongly size- and material-dependent. In particular, the silver nanocrystals significantly overcome the case of gold for the quantum rates of hot-electron generation. Another important factor is the size of a nanocrystal. Small nanocrystals are more efficient for the hot-electron generation since they exhibit stronger quantum surface effects. The results of this study "
+    },
+    {
+     "id": "2406.01222v1",
+     "title": "Symmetry enforced solution of the many-body Schr\u00f6dinger equation with deep neural network",
+     "year": "2024",
+     "abstract": "The integration of deep neural networks with the Variational Monte Carlo (VMC) method has marked a significant advancement in solving the Schr\u00f6dinger equation. In this work, we enforce spin symmetry in the neural network-based VMC calculation with modified optimization target. Our method is designed to solve for the ground state and multiple excited states with target spin symmetry at a low computational cost. It predicts accurate energies while maintaining the correct symmetry in strongly correlated systems, even in cases where different spin states are nearly degenerate. Our approach also excels at spin-gap calculations, including the singlet-triplet gap in biradical systems, which is of high interest in photochemistry. Overall, this work establishes a robust framework for efficiently calculating various quantum states with specific spin symmetry in correlated systems, paving the way for novel discoveries in quantum science."
+    },
+    {
+     "id": "2605.00035v1",
+     "title": "Novel Chemical Pathways for the Formation of Nucleobase Precursors via Benzene \u03c0-Bond Addition to HCN",
+     "year": "2026",
+     "abstract": "We propose a simple and efficient pathway for the formation of precursors to core nucleobases in DNA and RNA using a suite of computational chemistry methods. Benzene, which is thermochemically stable in N2- or CO2-dominated atmospheres, could have formed via upper-atmospheric photochemistry or surface lightning and accumulated on the early Earth or Mars. However, nitrogen insertion into the benzene ring to form pyrimidine and purine is widely considered to be challenging. We propose that nitrogen incorporation occurred through HCN 1,4-cycloaddition to benzene's \u03c0-system, followed by a C2H2 fragmentation mechanism, as confirmed by quantum chemistry calculations. This pathway, potentially facilitated by photochemistry at the ocean surface or episodic impact events on local reservoirs, can lead to pyrimidine formation, which can further react with NH3 and HCN to produce purine. Extending this pathway to early Mars, our photochemical model simulates heterocyclic compound formation under cold, dry surface conditions that favor high benzene and HCN concentrations but lack liquid water. We thus propose that organics formed during dry phases may have later dissolved into surface waters du"
+    },
+    {
+     "id": "2406.14920v3",
+     "title": "Extending GPU-Accelerated Gaussian Integrals in the TeraChem Software Package to f Type Orbitals: Implementation and Applications",
+     "year": "2024",
+     "abstract": "The increasing availability of GPUs for scientific computing has prompted interest in accelerating quantum chemical calculations through their use. The complexity of integral kernels for high angular momentum basis functions however often limits the utility of GPU implementations with large basis sets or for metal containing systems. In this work, we report implementation of $f$ function support in the GPU-accelerated TeraChem software package through the development of efficient kernels for the evaluation of Hamiltonian integrals. The high efficiency of the resulting code is demonstrated through density functional theory (DFT) calculations on increasingly large organic molecules and transition metal complexes, as well as coupled cluster singles and doubles (CCSD) calculations on water clusters. Preliminary investigations into Ni(I) catalysis with DFT and the photochemistry of MnH(CH$_3$) with complete active space self-consistent field (CASSCF) are also carried out. Overall, our GPU-accelerated software appears to be well-suited for fast simulation of large transition metal containing systems, as well as organic molecules."
+    },
+    {
+     "id": "2002.07264v1",
+     "title": "Combining SchNet and SHARC: The SchNarc machine learning approach for excited-state dynamics",
+     "year": "2020",
+     "abstract": "In recent years, deep learning has become a part of our everyday life and is revolutionizing quantum chemistry as well. In this work, we show how deep learning can be used to advance the research field of photochemistry by learning all important properties for photodynamics simulations. The properties are multiple energies, forces, nonadiabatic couplings and spin-orbit couplings. The nonadiabatic couplings are learned in a phase-free manner as derivatives of a virtually constructed property by the deep learning model, which guarantees rotational covariance. Additionally, an approximation for nonadiabatic couplings is introduced, based on the potentials, their gradients and Hessians. As deep-learning method, we employ SchNet extended for multiple electronic states. In combination with the molecular dynamics program SHARC, our approach termed SchNarc is tested on a model system and two realistic polyatomic molecules and paves the way towards efficient photodynamics simulations of complex systems."
+    },
+    {
+     "id": "2609.01871v1",
+     "title": "Latent unified smooth Hamiltonians for excited state chemistry",
+     "year": "2026",
+     "abstract": "We describe a neural network architecture and training procedure designed to model electronic ground and excited states of arbitrary molecular systems. By indirectly learning a latent, implicit basis representation of the electronic-state Hamiltonian, the model offers a unified treatment of multiple electronic states, conical intersections, and non-adiabatic couplings. The formalism can be further extended to learn consistent latent representations of additional operators such as transition dipole moments, for example. To demonstrate the general capabilities of our architecture, we train and evaluate networks on two realistic photochemical systems, thymine and azobenzene. The resulting models accurately reproduce energies and oscillator strengths for the ground- and low-lying excited states relevant to the photochemistry of these systems. We highlight the performance of the trained networks by studying critical molecular geometries, including conical intersections and excited state minima. By construction, the proposed framework also recovers the emergence of Berry phase accumulation around conical intersections. By pairing key mathematical structure from quantum chemistry with the"
+    },
+    {
+     "id": "2402.05801v1",
+     "title": "Predicting the photodynamics of cyclobutanone triggered by a laser pulse at 200 nm and its MeV-UED signals -- a trajectory surface hopping and XMS-CASPT2 perspective",
+     "year": "2024",
+     "abstract": "This work is part of a prediction challenge that invited theoretical/computational chemists to predict the photochemistry of cyclobutanone in the gas phase, excited at 200 nm by a laser pulse, and the expected signal that will be recorded during a time-resolved megaelectronvolt ultrafast electron diffraction (MeV-UED). We present here our theoretical predictions based on a combination of trajectory surface hopping with XMS-CASPT2 (for the nonadiabatic molecular dynamics) and Born-Oppenheimer molecular dynamics (BOMD) with MP2 (for the athermal ground-state dynamics following internal conversion), coined (NA+BO)MD. The initial conditions were sampled from BOMD coupled to a quantum thermostat. Our simulations indicate that the main photoproducts after 2 ps of dynamics are CO + cyclopropane (50%), CO + propene (10%), and ethene and ketene (34%). The photoexcited cyclobutanone in its second excited electronic state S$_2$ can follow two pathways for its nonradiative decay: (i) a ring-opening in S$_2$ and a subsequent rapid decay to the ground electronic state, where the photoproducts are formed, or (ii) a transfer through a closed-ring conical intersection to S$_1$, where cyclobutanone "
+    }
+   ],
+   "openalex_total": 1315,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1140/epjd/e2015-60464-1",
+     "title": "Training Schr\u00f6dinger\u2019s cat: quantum optimal control",
+     "year": 2015,
+     "cited_by": 779
+    },
+    {
+     "id": "https://doi.org/10.1063/5.0004635",
+     "title": "TURBOMOLE: Modular program suite for ab initio quantum-chemical and condensed-matter simulations",
+     "year": 2020,
+     "cited_by": 1206
+    },
+    {
+     "id": "https://doi.org/10.1103/revmodphys.96.031001",
+     "title": "Colloquium : Quantum batteries",
+     "year": 2024,
+     "cited_by": 264
+    },
+    {
+     "id": "https://doi.org/10.1002/adma.200600588",
+     "title": "Amplified Photochemistry with Slow Photons",
+     "year": 2006,
+     "cited_by": 370
+    },
+    {
+     "id": "https://doi.org/10.3390/quantum3010006",
+     "title": "Quantum Biology: An Update and Perspective",
+     "year": 2021,
+     "cited_by": 179
+    },
+    {
+     "id": "https://doi.org/10.1038/s41534-020-0278-0",
+     "title": "Resource-efficient digital quantum simulation of d-level systems for photonic, vibrational, and spin-s Hamiltonians",
+     "year": 2020,
+     "cited_by": 153
+    },
+    {
+     "id": "https://doi.org/10.4319/lo.1994.39.5.1061",
+     "title": "Physiological limitation of phytoplankton photosynthesis in the eastern equatorial Pacific determined from variability in the quantum yield of fluorescence",
+     "year": 1994,
+     "cited_by": 125
+    },
+    {
+     "id": "https://doi.org/10.1016/j.physrep.2024.05.003",
+     "title": "Quantum amplification and simulation of strong and ultrastrong coupling of light and matter",
+     "year": 2024,
+     "cited_by": 109
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jcim.3c00658",
+     "title": "VMD as a Platform for Interactive Small Molecule Preparation and Visualization in Quantum and Classical Simulations",
+     "year": 2023,
+     "cited_by": 108
+    },
+    {
+     "id": "https://doi.org/10.1039/d1sc02142g",
+     "title": "Analog quantum simulation of chemical dynamics",
+     "year": 2021,
+     "cited_by": 64
+    },
+    {
+     "id": "https://doi.org/10.1103/prxquantum.2.040352",
+     "title": "Quantum Filter Diagonalization with Compressed Double-Factorized Hamiltonians",
+     "year": 2021,
+     "cited_by": 72
+    },
+    {
+     "id": "https://doi.org/10.1063/1.5144267",
+     "title": "The generality of the GUGA MRCI approach in COLUMBUS for treating complex quantum chemistry",
+     "year": 2020,
+     "cited_by": 79
+    },
+    {
+     "id": "https://doi.org/10.1088/1361-6455/ad46a5",
+     "title": "Introduction to theoretical and experimental aspects of quantum optimal control",
+     "year": 2024,
+     "cited_by": 57
+    },
+    {
+     "id": "https://doi.org/10.1002/adma.202402369",
+     "title": "In Silico Chemical Experiments in the Age of AI: From Quantum Chemistry to Machine Learning and Back",
+     "year": 2024,
+     "cited_by": 74
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevresearch.3.023165",
+     "title": "Digital quantum simulation of molecular dynamics and control",
+     "year": 2021,
+     "cited_by": 38
+    }
+   ]
+  },
+  {
+   "query": "vibronic Hamiltonian fault tolerant resource",
+   "arxiv_query": [
+    "vibronic",
+    "Hamiltonian",
+    "fault",
+    "tolerant"
+   ],
+   "arxiv": [
+    {
+     "id": "2504.08065v1",
+     "title": "Higher order tensor factorizations for block encoding vibrational and vibronic Hamiltonians",
+     "year": "2025",
+     "abstract": "Fault tolerant quantum simulation via the phase estimation algorithm and qubitization has a T-gate count that scales proportionally to the 1-norm of the Hamiltonian, the cost of block encoding the Hamiltonian, and inversely proportionally to the desired accuracy. Tensor factorization methods have been successfully used to reduce T-gate counts in the ground state electronic structure problem. Here we introduce the use of tensor factorization methods to reduce the T-gate count of quantum phase estimation. In particular, we show how Canonical Polyadic and Tucker decompositions of the tensors representing the vibrational and vibronic Hamiltonians can be utilized to rewrite the Hamiltonian in terms of linear combination of bosonic position operators representing nuclear vibrations. We demonstrate the use of these factorization methods on the water and monodeutered methane molecules."
+    },
+    {
+     "id": "2506.08609v3",
+     "title": "Quantum Resource Assay for the Grid-Based Simulation of the Photodynamics of Pyrazine",
+     "year": "2025",
+     "abstract": "We establish and analyse the performance and resource requirements of an end-to-end fault-tolerant quantum algorithm for computing the absorption spectrum and population dynamics of photoexcited pyrazine. The quantum circuit construction consists of initial state preparation using uniformly controlled rotations, the time-dependent Hamiltonian propagation based on the grid-based Split Operator Quantum Fourier Transform (SO-QFT) method, and cost-effective measurements including statistical and canonical phase estimation. We use classical emulations to validate the quantum resources required for the task, and propose generalised formulae for the qubit count and gate depth calculation. Simulating the vibronic dynamics of pyrazine in a low-dimensional abstraction requires 17-qubit circuits with a gate depth of $\\mathcal{O}(10^5)$, whereas a full-dimensional simulation of pyrazine in 24 modes requires at least 97-qubit circuits with a gate depth of $\\mathcal{O}(10^6)$. Our work provides a foundational framework for understanding high-dimensional wavepacket-based quantum simulations of photo-induced dynamics and vibronic spectra, anticipating future applications in the simulation of even "
+    },
+    {
+     "id": "2409.04427v3",
+     "title": "Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules",
+     "year": "2024",
+     "abstract": "Quantum computing has the potential to reduce the computational cost required for quantum dynamics simulations. However, existing quantum algorithms for coupled electron-nuclear dynamics simulation either require fault-tolerant devices, or involve the Born-Oppenheimer (BO) approximation and pre-calculation of electronic states on classical computers. We present the first quantum simulation approach for molecular vibronic dynamics in a pre-BO framework with an analog mapping of nuclear degrees of freedom, i.e. without the separation of electrons and nuclei, by mapping the molecular Hamiltonian to a device with coupled qubits and bosonic modes. We perform a proof-of-principle emulation of our ansatz using a single-mode model system which represents vibronic dynamics of chemical systems, such as nonadiabatic charge transfer involving polarization of the medium, and propose an implementation of our approach on a trapped-ion device. We show that our approach has exponential savings in resource and computational costs compared to the equivalent classical algorithms. Furthermore, our approach has a much smaller resource and implementation scaling than the existing pre-BO quantum algorithm"
+    }
+   ],
+   "openalex_total": 157,
+   "openalex": [
+    {
+     "id": "https://doi.org/10.1103/physrevx.10.021060",
+     "title": "Efficient Multiphoton Sampling of Molecular Vibronic Spectra on a Superconducting Bosonic Processor",
+     "year": 2020,
+     "cited_by": 150
+    },
+    {
+     "id": "https://doi.org/10.1038/s41534-020-0278-0",
+     "title": "Resource-efficient digital quantum simulation of d-level systems for photonic, vibrational, and spin-s Hamiltonians",
+     "year": 2020,
+     "cited_by": 153
+    },
+    {
+     "id": "https://doi.org/10.1016/j.physrep.2022.08.003",
+     "title": "The Variational Quantum Eigensolver: A review of methods and best practices",
+     "year": 2022,
+     "cited_by": 1024
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevresearch.4.033154",
+     "title": "Measurements as a roadblock to near-term practical quantum advantage in chemistry: Resource analysis",
+     "year": 2022,
+     "cited_by": 118
+    },
+    {
+     "id": "https://doi.org/10.1007/s11467-022-1249-z",
+     "title": "Noisy intermediate-scale quantum computers",
+     "year": 2023,
+     "cited_by": 127
+    },
+    {
+     "id": "https://doi.org/10.1088/2058-9565/abe989",
+     "title": "Quantum information processing with bosonic qubits in circuit QED",
+     "year": 2021,
+     "cited_by": 148
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.8.031022",
+     "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+     "year": 2018,
+     "cited_by": 446
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.2c01119",
+     "title": "Quantum Simulations of Fermionic Hamiltonians with Efficient Encoding and Ansatz Schemes",
+     "year": 2023,
+     "cited_by": 19
+    },
+    {
+     "id": "https://doi.org/10.1088/1367-2630/ab428d",
+     "title": "A scalable quantum computing platform using symmetric-top molecules",
+     "year": 2019,
+     "cited_by": 93
+    },
+    {
+     "id": "https://doi.org/10.1088/2058-9565/ae0828",
+     "title": "Quantum algorithm for vibronic dynamics: case study on singlet fission solar cell design",
+     "year": 2025,
+     "cited_by": 6
+    },
+    {
+     "id": "https://doi.org/10.48550/arxiv.2506.08609",
+     "title": "Quantum Resource Assay for the Grid-Based Simulation of the Photodynamics of Pyrazine",
+     "year": 2025,
+     "cited_by": 1
+    },
+    {
+     "id": "https://doi.org/10.48550/arxiv.2406.06335",
+     "title": "Feasibility of accelerating homogeneous catalyst discovery with fault-tolerant quantum computers",
+     "year": 2024,
+     "cited_by": 3
+    },
+    {
+     "id": "https://doi.org/10.1103/physrevx.4.031022",
+     "title": "Photonic Architecture for Scalable Quantum Information Processing in Diamond",
+     "year": 2014,
+     "cited_by": 214
+    },
+    {
+     "id": "https://doi.org/10.1021/acs.jctc.4c00544",
+     "title": "Simulating Chemistry on Bosonic Quantum Devices",
+     "year": 2024,
+     "cited_by": 37
+    },
+    {
+     "id": "https://doi.org/10.22331/q-2025-02-11-1630",
+     "title": "Refining resource estimation for the quantum computation of vibrational molecular spectra through Trotter error analysis",
+     "year": 2025,
+     "cited_by": 9
+    }
+   ]
+  },
+  {
+   "query": "quantum dynamics hardness molecular vibrations entanglement",
+   "arxiv_query": [
+    "quantum",
+    "dynamics",
+    "hardness",
+    "molecular"
+   ],
+   "arxiv": [
+    {
+     "id": "1104.3234v2",
+     "title": "On the stability of nuclei in semi-classical quantum molecular dynamics model",
+     "year": "2011",
+     "abstract": "The stability of nuclei is discussed with respect to the width of the Gaussian wave packets within Quantum Molecular Dynamics model. A detailed study is carried out by taking different equations of state (i.e., static soft and hard and the momentum dependent soft and hard) for the selected nuclei from 12C to 197Au. A comparison is done by using standard and broader Gaussian wave packets. We find that the nuclei propagating with broader Gaussian wave packets remain stable for entire reaction time span."
+    },
+    {
+     "id": "1902.03121v3",
+     "title": "Can biological quantum networks solve NP-hard problems?",
+     "year": "2019",
+     "abstract": "There is a widespread view that the human brain is so complex that it cannot be efficiently simulated by universal Turing machines. During the last decades the question has therefore been raised whether we need to consider quantum effects to explain the imagined cognitive power of a conscious mind. This paper presents a personal view of several fields of philosophy and computational neurobiology in an attempt to suggest a realistic picture of how the brain might work as a basis for perception, consciousness and cognition. The purpose is to be able to identify and evaluate instances where quantum effects might play a significant role in cognitive processes. Not surprisingly, the conclusion is that quantum-enhanced cognition and intelligence are very unlikely to be found in biological brains. Quantum effects may certainly influence the functionality of various components and signalling pathways at the molecular level in the brain network, like ion ports, synapses, sensors, and enzymes. This might evidently influence the functionality of some nodes and perhaps even the overall intelligence of the brain network, but hardly give it any dramatically enhanced functionality. So, the conclu"
+    },
+    {
+     "id": "2405.13652v1",
+     "title": "\"Soft\" interaction parameters setting in the extended quantum molecular dynamics model",
+     "year": "2024",
+     "abstract": "The extended quantum molecular dynamics (EQMD) model is one of the few quantum molecular dynamics (QMD)-like transport approaches that can be used to study the effective clustering structure as well as heavily deformed nuclei in both ground state nuclei and nuclear reactions. However, there are only two parameter sets that lead to hard incompressibility for long times. The aim of the present work is to obtain a soft equation of state (EoS) in the EQMD model. In this context, we take the isoscalar giant monopole resonance (ISGMR), which is sensitive to the EoS, as an example to check our work. By introducing a kind of standard Skyrme energy density functional with different parameter sets, such as SkP, SkT1, and SKXce, whose incompressibility value ranges from 200 to 268 MeV, the ISGMR of $^{208}$Pb and other nuclei are studied. When the SkP parameter sets are adopted, our new soft interaction in the EQMD model gives reasonable agreement with the experimental data in the heavy ion regime."
+    },
+    {
+     "id": "1702.05203v2",
+     "title": "Electrostatic solvation free energies of charged hard spheres using molecular dynamics with density functional theory interactions",
+     "year": "2017",
+     "abstract": "Determining the solvation free energies of single ions in water is one of the most fundamental problems in physical chemistry and yet many unresolved questions remain. In particular, the ability to decompose the solvation free energy into simple and intuitive contributions will have important implications for models of electrolyte solution. Here, we provide definitions of the various types of single ion solvation free energies based on different simulation protocols. We calculate solvation free energies of charged hard spheres using density functional theory interaction potentials with molecular dynamics simulation (DFT-MD) and isolate the effects of charge and cavitation, comparing to the Born (linear response) model. We show that using uncorrected Ewald summation leads to unphysical values for the single ion solvation free energy and that charging free energies for cations are approximately linear as a function of charge but that there is a small non-linearity for small anions. The charge hydration asymmetry (CHA) for hard spheres, determined with quantum mechanics, is much larger than for the analogous real ions. This suggests that real ions, particularly anions, are significant"
+    },
+    {
+     "id": "2503.21041v3",
+     "title": "Exponential quantum speedups for near-term molecular electronic structure methods",
+     "year": "2025",
+     "abstract": "We prove classical simulation hardness, under the generalized $\\mathsf{P}\\neq\\mathsf{NP}$ conjecture, for quantum circuit families with applications in near-term chemical ground state estimation. The proof exploits a connection to particle number conserving matchgate circuits with fermionic magic state inputs, which are shown to be universal for quantum computation under post-selection, and are therefore not classically simulable in the worst case, in either the strong (multiplicative) or weak (sampling) sense. We apply this result to quantum non-orthogonal multi-reference methods designed for near-term hardware by ruling out certain dequantization strategies for computing the off-diagonal matrix elements between reference states. We demonstrate these quantum speedups for two choices of ansatz that incorporate both static and dynamic correlations to model the electronic eigenstates of molecular systems: linear combinations of orbital-rotated matrix product states, which are preparable in linear depth, and linear combinations of states prepared by generalized UCCSD circuits of polynomial depth, for which computing the expectation values of local fermionic observables up to a constan"
+    },
+    {
+     "id": "nucl-th/0502067v1",
+     "title": "Constrained Molecular Dynamics II: a N-body approach to nuclear systems",
+     "year": "2005",
+     "abstract": "In this work we illustrate the basic development of the constrained molecular dynamics applied to the N-body problem in nuclear physics. The heavy computational taskes related to quantum effects, to the presence of the \"hard core\" repulsive interaction have been worked out by defining a set of transformations based on the concept of impulsive forces. In particular in the implemented version II of the Constrained Molecular Dynamics model the problem related to the non conservation of the total angular momentum has been solved. This problem can affect others semiclassical microscopic approaches as due to the \"hard core\" repulsive interaction or to the use of stochastic forces. The effect of the restored conservation law on the fusion cross section for 40Ca+40Ca system is also briefly discussed."
+    },
+    {
+     "id": "0908.4469v1",
+     "title": "Large scale simulation of quantum-mechanical molecular dynamics for nano-polycrystalline diamond",
+     "year": "2009",
+     "abstract": "Quantum-mechanical molecular-dynamics simulations are carried out to explore possible precursor states of nano-polycrystalline diamond, a novel ultra-hard material produced directly from graphite. Large-scale simulation with 10^5 atoms is realized by using the ' order-N' simulation code 'ELSES' (http://www.elses.jp). The simulation starts with a diamond structure that contains initial structural defects and results in a mixture of graphite(sp^2)-like and diamond(sp^3)-like regions as nano-meter-scale domains. We speculate that the domains are metastable and are possible candidates of the precursor structures."
+    },
+    {
+     "id": "2504.09365v2",
+     "title": "Identifying Protein Co-regulatory Network Logic by Solving B-SAT Problems through Gate-based Quantum Computing",
+     "year": "2025",
+     "abstract": "There is growing awareness that the success of pharmacologic interventions on living organisms is significantly impacted by context and timing of exposure. In turn, this complexity has led to an increased focus on regulatory network dynamics in biology and our ability to represent them in a high-fidelity way, in silico. Logic network models show great promise here and their parameter estimation can be formulated as a constraint satisfaction problem (CSP) that is well-suited to the often sparse, incomplete data in biology. Unfortunately, even in the case of Boolean logic, the combinatorial complexity of these problems grows rapidly, challenging the creation of models at physiologically-relevant scales. That said, quantum computing, while still nascent, facilitates novel information-processing paradigms with the potential for transformative impact in problems such as this one. In this work, we take a first step at actualizing this potential by identifying the structure and Boolean decisional logic of a well-studied network linking 5 proteins involved in the neural development of the mammalian cortical area of the brain. We identify the protein-protein connectivity and binary decision"
+    },
+    {
+     "id": "2607.07110v1",
+     "title": "Probing Extended Recognition Sites in Zn-Metalloproteins via Quantum Chemistry and Polarizable Molecular Dynamics",
+     "year": "2026",
+     "abstract": "Zn-metalloproteins play vital roles in numerous metabolic processes, making them high-value targets for structure-based drug design. To advance these efforts, it is useful to unravel the individual components of the intermolecular interaction energies (DE) that stabilize the Znbinding cavity, both in the absence and presence of bound protein ligands. Here, we utilize quantum chemistry (QC) to decompose DE into distinct physical contributions. The relative magnitudes of these components vary significantly depending on the coordination number (four to six) and the chemical nature ('hard' vs. 'soft') of the Zn-coordinating ligands. These high-level QC analyses serve to calibrate and validate polarizable molecular mechanics potentials, effectively extending the accurate description of electronic effects beyond the immediate Zn-binding cavity to enlarged recognition sites and, ultimately, entire protein systems over long molecular dynamics (MD) simulation timescales. Following a concise overview of our QC methodology, we present validation studies on complexes containing up to 300 atoms and discuss the prospects of applying this framework to large-scale simulations of Zn-metalloprotein-"
+    },
+    {
+     "id": "2008.03514v1",
+     "title": "Direct photon emission and influence of dynamical wave packets in an extended quantum molecular dynamics model",
+     "year": "2020",
+     "abstract": "Direct photon produced from first proton-neutron ($p$-$n$) collision during the early stage of heavy ion reaction is a sensitive probe to reflect energy and momentum distribution of nucleons. In this work, we embedded the hard photon production channel in an extended quantum molecular dynamics (EQMD) model, and took the direct photon as a possible probe to improve namely the Fermi motion in the EQMD model. A possible scheme is offered to handle the dynamical wave packet width within incoherent bremsstrahlung process. Direct photons calculated by our modified EQMD were compared with data of $^{14}$N + $^{12}$C at beam energies $E/A$ = 20, 30 and 40 MeV, and it is found that the yield, inverse slope and angular distribution of direct photons could be reasonably reproduced. In addition, asymmetric reaction systems of $^{4}$He + C and $^{4}$He + Zn at $E/A$ = 53 MeV are also simulated in this work. It is found that the symmetric angular distribution in the nucleon-nucleon ($N$-$N$) center-of-mass (c.m.) frame and the velocity of $ the \u03b3$-emission source can be reasonably obtained from our method although there is some quantitative differences."
+    },
+    {
+     "id": "1504.07602v2",
+     "title": "Molecular Dynamics Study of Stiffness in Polystyrene and Polyethylene",
+     "year": "2015",
+     "abstract": "In this paper, we have studied polystyrene (PS) and polyethylene (PE) stiffness by 3-dimensional Langevin Molecular Dynamics simulation. Hard polymers have a very small bending, and thus, their end-to-end distance is more than soft polymers. Quantum dot lasers can be established as colloidal particles dipped in a liquid and grafted by polymer brushes to maintain the solution. Here by a study on molecular structures of PS and PE, we show that the principle reason lies on large phenyl groups around the backbone carbons of PS, rather than a PE with Hydrogen atoms. Our results show that the mean radius of PS random coil is more than PE which directly affects the quantum dot maintenance. In addition, effect of temperature increase on the mean radius is investigated. Our results show that by increasing temperature, both polymers tend to lengthen, and at all temperatures a more radius is predicted for PS rather than PE, but interestingly, with a difference in short and long chains. We show that stiffness enhancement is not the same at short and long polymers and the behavior is very different. Our results show a good consonance with both experimental and theoretical studies."
+    },
+    {
+     "id": "2104.07139v2",
+     "title": "Generalized Discrete Truncated Wigner Approximation for Nonadiabtic Quantum-Classical Dynamics",
+     "year": "2021",
+     "abstract": "Nonadiabatic molecular dynamics occur in a wide range of chemical reactions and femtochemistry experiments involving electronically excited states. These dynamics are hard to treat numerically as the system's complexity increases and it is thus desirable to have accurate yet affordable methods for their simulation. Here, we introduce a linearized semiclassical method, the generalized discrete truncated Wigner approximation (GDTWA), which is well-established in the context of quantum spin lattice systems, into the arena of chemical nonadiabatic systems. In contrast to traditional continuous mapping approaches, e.g. the Meyer-Miller-Stock-Thoss and the spin mappings, GDTWA samples the electron degrees of freedom in a discrete phase space, and thus forbids an unphysical unbounded growth of electronic state populations. The discrete sampling also accounts for an effective reduced but non-vanishing zero-point energy without an explicit parameter, which makes it possible to treat the identity operator and other operators on an equal footing. As numerical benchmarks on two Linear Vibronic Coupling models show, GDTWA has a satisfactory accuracy in a wide parameter regime, independently of "
+    },
+    {
+     "id": "2603.12160v1",
+     "title": "Raman relaxation in Yb(III) molecular qubits: non-trivial correlations between spin-phonon coupling and molecular structure",
+     "year": "2026",
+     "abstract": "The coordination complexes of Yb(III) exhibit some of the longest spin coherence times among 4f compounds, making them a promising platform for molecular quantum technologies. While spin-phonon relaxation remains a limiting factor for coherence times even at low temperature, its control through chemical design has the potential to push these spin qubits prototypes beyond current limits. With the aim of providing insights on how to chemically control spin-phonon relaxation, we here present a full ab initio study of spin-phonon dynamics for three Yb(III) molecules exhibiting minimal chemical differences, yet quantitatively different spin relaxation times. Results show that low-temperature relaxation is governed by Raman processes triggered by a small group of largely delocalized low-energy phonons. The analysis of these contributions highlights that the modulation of spin-phonon coupling by molecular structure modifications beyond the first coordination shell are highly non-trivial in nature and hard to rationalize in simple chemical terms. These findings call for a conceptual step change from the attempt to use simple magneto-structural correlations to interpret the effect of molecu"
+    },
+    {
+     "id": "1701.03167v1",
+     "title": "Exact sampling hardness of Ising spin models",
+     "year": "2017",
+     "abstract": "We study the complexity of classically sampling from the output distribution of an Ising spin model, which can be implemented naturally in a variety of atomic, molecular, and optical systems. In particular, we construct a specific example of an Ising Hamiltonian that, after time evolution starting from a trivial initial state, produces a particular output configuration with probability very nearly proportional to the square of the permanent of a matrix with arbitrary integer entries. In a similar spirit to BosonSampling, the ability to sample classically from the probability distribution induced by time evolution under this Hamiltonian would imply unlikely complexity theoretic consequences, suggesting that the dynamics of such a spin model cannot be efficiently simulated with a classical computer. Physical Ising spin systems capable of achieving problem-size instances (i.e. qubit numbers) large enough so that classical sampling of the output distribution is classically difficult in practice may be achievable in the near future. Unlike BosonSampling, our current results only imply hardness of exact classical sampling, leaving open the important question of whether a much stronger ap"
+    },
+    {
+     "id": "physics/0306102v1",
+     "title": "Dynamics in a cluster under the influence of intense femtosecond hard x-ray pulses",
+     "year": "2003",
+     "abstract": "In this paper we examine the behavior of small cluster of atoms in a short (10-50 fs) very intense hard x-ray (10 keV) pulse. We use numerical modeling based on the non-relativistic classical equation of motion. Quantum processes are taken into account by the respective cross sections. We show that there is a Coulomb explosion, which has a different dynamics than one finds in classical laser driven cluster explosions. We discuss the consequences of our results to single molecule imaging by the free electron laser pulses."
+    },
+    {
+     "id": "2312.08239v2",
+     "title": "The Derivation of the Boltzmann Equation from Quantum Many-body Dynamics",
+     "year": "2023",
+     "abstract": "We consider the quantum many-body dynamics at the weak-coupling scaling. We derive rigorously the quantum Boltzmann equation, which contains the classical hard sphere model and, effectively, the inverse power law model, from the many-body dynamics assuming a physical and optimal regularity bound. The regularity bound we find, on the one hand, is satisfied by quasi-free solutions and comes from calculations regarding the local Maxwellian solution, in which we also prove that 2-body molecular chaos never happens unless $N=+\\infty$; on the other hand, it arises from the well-posedness threshold of the limiting Boltzmann equation below which we prove ill-posedness. That is, the regularity cannot be higher at the $N$-body level, cannot be lower in the limit, and is hence a double criticality. To work with this borderline case, we analyze all four sides, with respect to the Fourier transform, of the BBGKY hierarchy sequence with new tools and techniques. We prove well-definedness, compactness, convergence, and uniqueness of hierarchies right at the criticality to complete an optimal derivation. In particular, we have proved that, for physical $N$-particle solutions, the Boltzmann equatio"
+    },
+    {
+     "id": "2201.11781v2",
+     "title": "Sampling Rare Conformational Transitions with a Quantum Computer",
+     "year": "2022",
+     "abstract": "Spontaneous structural rearrangements play a central role in the organization and function of complex biomolecular systems. In principle, physics-based computer simulations like Molecular Dynamics (MD) enable us to investigate these thermally activated processes with an atomic level of resolution. However, rare conformational transitions are intrinsically hard to investigate with MD, because an exponentially large fraction of computational resources must be invested to simulate thermal fluctuations in metastable states. Path sampling methods like Transition Path Sampling hold the great promise of focusing the available computational power on sampling the rare stochastic transition between metastable states. In these approaches, one of the outstanding limitations is to generate paths that visit significantly different regions of the conformational space at a low computational cost. To overcome these problems we introduce a rigorous approach that integrates a machine learning algorithm and MD simulations implemented on a classical computer with adiabatic quantum computing. First, using functional integral methods, we derive a rigorous low-resolution representation of the system's dyn"
+    },
+    {
+     "id": "2504.06498v2",
+     "title": "Quantum Magnetic J-Oscillators",
+     "year": "2025",
+     "abstract": "We introduce quantum J-oscillators that exploit intrinsic nuclear spin-spin (scalar J) couplings in molecules to produce phase-coherent oscillations. Operated in zero magnetic field and driven by a digital feedback, they operate from sub-hertz to a few tens of hertz frequencies. In a proof-of-principle experiment on [15N]-acetonitrile, the oscillator produced a 337 uHz linewidth over 3000 s, more than two orders narrower than in conventional zero-field NMR. This may facilitate precision measurements of J-coupling constants and allows distinguishing mixtures of molecules whose zero-field NMR spectra would otherwise be hard to separate. In addition, the combination of strongly coupled spin systems and programmable feedback turns the J-oscillator into a compact tabletop (and, eventually, chip-scale) platform for exploring nonlinear spin dynamics, including chaos, dynamical phase transitions, and perhaps time-crystal behavior. By uniting high-resolution spectroscopy and controllable quantum dynamics in a single, magnet-free setup, J-oscillators open new opportunities for applications where ultraprecise frequency references or molecular fingerprints are required."
+    },
+    {
+     "id": "0812.1548v1",
+     "title": "Emergent Time Scale in Entangled Quantum Dynamics of Ultracold Molecules in Optical Lattices",
+     "year": "2008",
+     "abstract": "We derive a novel lattice Hamiltonian, the \\emph{Molecular Hubbard Hamiltonian} (MHH), which describes the essential many body physics of closed-shell ultracold heteronuclear molecules in their absolute ground state in a quasi-one-dimensional optical lattice. The MHH is explicitly time-dependent, making a dynamic generalization of the concept of quantum phase transitions necessary. Using the Time-Evolving Block Decimation (TEBD) algorithm to study entangled dynamics, we demonstrate that, in the case of hard core bosonic molecules at half filling, the MHH exhibits an emergent time scale over which spatial entanglement grows, crystalline order appears, and oscillations between rotational states self-damp into an asymptotic superposition. We show that this time scale is a non-monotonic function of the physical parameters describing the lattice. We also point out that experimental mapping of the static phase boundaries of the MHH can be used to measure the molecular polarizability tensor."
+    },
+    {
+     "id": "quant-ph/0010090v1",
+     "title": "Decoherence: A dynamical approach to superselection rules?",
+     "year": "2000",
+     "abstract": "It is well known that the dynamical mechanism of decoherence may cause apparent superselection rules, like that of molecular chirality. These `environment-induced' or `soft' superselection rules may be contrasted with `hard' superselection rules, like that of electric charge, whose existence is usually rigorously demonstrated by means of certain symmetry principles. We address the question of whether this distinction between `hard' and `soft' is well founded and argue that, despite first appearance, it might not be. For this we give a detailed and somewhat pedagogical exposition of the basic structural properties of the spaces of states and observables in order to establish a fairly precise notion of superselection rules. We then discuss two examples: the Bargmann superselection rule for overall mass in ordinary quantum mechanics, and the superselection rule for charge in quantum electrodynamics."
+    }
+   ],
+   "openalex": [],
+   "oa_err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "trapped ion vibronic quantum simulation beyond classical",
+   "arxiv_query": [
+    "trapped",
+    "vibronic",
+    "quantum",
+    "simulation"
+   ],
+   "arxiv": [
+    {
+     "id": "2505.20412v2",
+     "title": "Fundamentals of Trapped Ions and Quantum Simulation of Chemical Dynamics",
+     "year": "2025",
+     "abstract": "Trapped atomic ions are among the most advanced platforms for quantum simulation, computation, and metrology, offering long coherence times and precise, individual control over both internal and motional degrees of freedom. In this review, we present a pedagogical introduction to trapped-ion systems, covering the physics of ion trapping, qubit encodings, and laser-ion interactions. We explain how spin-dependent forces generated by light fields enable both analog and digital quantum simulations of spin and spin-boson models, as well as high-fidelity quantum logic gates. We then highlight an emerging frontier in the simulation of chemical dynamics, summarizing recent experiments that demonstrate the capability of trapped ions to simulate vibronic models and excitation-transfer processes. Finally, we outline future directions in quantum simulation and discuss open challenges in scaling up trapped-ion architectures."
+    },
+    {
+     "id": "2305.03156v5",
+     "title": "Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics",
+     "year": "2023",
+     "abstract": "Simulating the quantum dynamics of molecules in the condensed phase represents a longstanding challenge in chemistry. Trapped-ion quantum systems may serve as a platform for the analog-quantum simulation of chemical dynamics that is beyond the reach of current classical-digital simulation. To identify a 'quantum advantage' for these simulations, performance analysis of both analog-quantum simulation on noisy hardware and classical-digital algorithms is needed. In this Review, we make a comparison between a noisy analog trapped-ion simulator and a few choice classical-digital methods on simulating the dynamics of a model molecular Hamiltonian with linear vibronic coupling. We describe several simple Hamiltonians that are commonly used to model molecular systems, which can be simulated with existing or emerging trapped-ion hardware. These Hamiltonians may serve as stepping stones toward the use of trapped-ion simulators for systems beyond the reach of classical-digital methods. Finally, we identify dynamical regimes where classical-digital simulations seem to have the weakest performance compared to analog-quantum simulations. These regimes may provide the lowest hanging fruit to exp"
+    },
+    {
+     "id": "2209.06558v3",
+     "title": "Predicting molecular vibronic spectra using time-domain analog quantum simulation",
+     "year": "2022",
+     "abstract": "Spectroscopy is one of the most accurate probes of the molecular world. However, predicting molecular spectra accurately is computationally difficult because of the presence of entanglement between electronic and nuclear degrees of freedom. Although quantum computers promise to reduce this computational cost, existing quantum approaches rely on combining signals from individual eigenstates, an approach that is difficult to scale because the number of eigenstates grows exponentially with molecule size. Here, we introduce a method for scalable analog quantum simulation of molecular spectroscopy, by performing simulations in the time domain. Our approach can treat more complicated molecular models than previous ones, requires fewer approximations, and can be extended to open quantum systems with minimal overhead. We present a direct mapping of the underlying problem of time-domain simulation of molecular spectra to the degrees of freedom and control fields available in a trapped-ion quantum simulator. We experimentally demonstrate our algorithm on a trapped-ion device, exploiting both intrinsic electronic and motional degrees of freedom, showing excellent quantitative agreement for a "
+    },
+    {
+     "id": "2311.16998v2",
+     "title": "Spectral Signatures of Vibronic Coupling in Trapped Cold Ionic Rydberg Systems",
+     "year": "2023",
+     "abstract": "Atoms and ions confined with electric and optical fields form the basis of many current quantum simulation and computing platforms. When excited to high-lying Rydberg states, long-ranged dipole interactions emerge which strongly couple the electronic and vibrational degrees of freedom through state-dependent forces. This vibronic coupling and the ensuing hybridization of internal and external degrees of freedom manifest through clear signatures in the many-body spectrum. We illustrate this by considering the case of two trapped Rydberg ions, for which the interaction between the relative vibrations and Rydberg states realizes a quantum Rabi model. We proceed to demonstrate that the aforementioned hybridization can be probed by radio frequency spectroscopy and discuss observable spectral signatures at finite temperatures and for larger ion crystals."
+    },
+    {
+     "id": "2103.14299v1",
+     "title": "Quantum computation and simulation with vibrational modes of trapped ions",
+     "year": "2021",
+     "abstract": "Vibrational degrees of freedom in trapped-ion systems have recently been gaining attention as a quantum resource, beyond the role as a mediator for entangling quantum operations on internal degrees of freedom, because of the large available Hilbert space. The vibrational modes can be represented as quantum harmonic oscillators and thus offer a Hilbert space with infinite dimension. Here we review recent theoretical and experimental progress in the coherent manipulation of the vibrational modes, including bosonic encoding schemes in quantum information, reliable and efficient measurement techniques, and quantum operations that allow various quantum simulations and quantum computation algorithms. We describe experiments using the vibrational modes, including the preparation of non-classical states, molecular vibronic sampling, and applications in quantum thermodynamics. We finally discuss the potential prospects and challenges of trapped-ion vibrational-mode quantum information processing."
+    },
+    {
+     "id": "2405.10368v2",
+     "title": "Trapped-Ion Quantum Simulation of Electron Transfer Models with Tunable Dissipation",
+     "year": "2024",
+     "abstract": "Electron transfer is at the heart of many fundamental physical, chemical, and biochemical processes essential for life. The exact simulation of these reactions is often hindered by the large number of degrees of freedom and by the essential role of quantum effects. Here, we experimentally simulate a paradigmatic model of molecular electron transfer using a multispecies trapped-ion crystal, where the donor-acceptor gap, the electronic and vibronic couplings, and the bath relaxation dynamics can all be controlled independently. By manipulating both the ground-state and optical qubits, we observe the real-time dynamics of the spin excitation, measuring the transfer rate in several regimes of adiabaticity and relaxation dynamics. Our results provide a testing ground for increasingly rich models of molecular excitation transfer processes that are relevant for molecular electronics and light-harvesting systems."
+    },
+    {
+     "id": "2401.16022v1",
+     "title": "Non-Abelian vibron dynamics in trapped-ion arrays",
+     "year": "2024",
+     "abstract": "Trapped-ion arrays offer interesting possibilities for quantum simulation. We show that a proper arrangement of elliptical micro-traps combined with the external driving of the micro-trap frequencies allows, without the need of any precise fine-tuning, for the robust realization of non-Abelian vibron dynamics. We show that this non-Abelian nature may be readily probed experimentally in a simple plaquette arrangement. This study opens interesting perspectives for the study of non-Abelian spin-orbit coupling with motional excitations in two- and three-dimensional ion arrays."
+    },
+    {
+     "id": "2106.14286v2",
+     "title": "Exact Simulation of Pigment-Protein Complexes Unveils Vibronic Renormalization of Electronic Parameters in Ultrafast Spectroscopy",
+     "year": "2021",
+     "abstract": "The primary steps of photosynthesis rely on the generation, transport, and trapping of excitons in pigment-protein complexes (PPCs). Generically, PPCs possess highly structured vibrational spectra, combining many discrete intra-pigment modes and a quasi-continuous of protein modes, with vibrational and electronic couplings of comparable strength. The intricacy of the resulting vibronic dynamics poses significant challenges in establishing a quantitative connection between spectroscopic data and underlying microscopic models. Here we show how to address this challenge using numerically exact simulation methods by considering two model systems, namely the water-soluble chlorophyll-binding protein of cauliflower and the special pair of bacterial reaction centers. We demonstrate that the inclusion of the full multi-mode vibronic dynamics in numerical calculations of linear spectra leads to systematic and quantitatively significant corrections to electronic parameter estimation. These multi-mode vibronic effects are shown to be relevant in the longstanding discussion regarding the origin of long-lived oscillations in multidimensional nonlinear spectra."
+    },
+    {
+     "id": "1307.4326v1",
+     "title": "From transistor to trapped-ion computers for quantum chemistry",
+     "year": "2013",
+     "abstract": "Over the last few decades, quantum chemistry has progressed through the development of computational methods based on modern digital computers. However, these methods can hardly fulfill the exponentially-growing resource requirements when applied to large quantum systems. As pointed out by Feynman, this restriction is intrinsic to all computational models based on classical physics. Recently, the rapid advancement of trapped-ion technologies has opened new possibilities for quantum control and quantum simulations. Here, we present an efficient toolkit that exploits both the internal and motional degrees of freedom of trapped ions for solving problems in quantum chemistry, including molecular electronic structure, molecular dynamics, and vibronic coupling. We focus on applications that go beyond the capacity of classical computers, but may be realizable on state-of-the-art trapped-ion systems. These results allow us to envision a new paradigm of quantum chemistry that shifts from the current transistor to a near-future trapped-ion-based technology."
+    },
+    {
+     "id": "2505.22729v3",
+     "title": "Quantum Simulation of Charge and Exciton Transfer in Multi-mode Models using Engineered Reservoirs",
+     "year": "2025",
+     "abstract": "Quantum simulation offers a route to study open-system molecular dynamics in non-perturbative regimes by programming the interactions among electronic, vibrational, and environmental degrees of freedom on similar energy scales. Trapped-ion systems possess this capability, with their native spins, phonons, and tunable dissipation integrated within a single platform. Here, we demonstrate an open-system quantum simulation of charge and exciton transfer in a multi-mode linear vibronic coupling model. Employing tailored spin-phonon interactions alongside reservoir engineering techniques, we emulate a system with two dissipative vibrational modes coupled to donor and acceptor electronic sites and follow its non-equilibrium dynamics. We continuously tune the system from the charge transfer (CT) regime to the vibrationally assisted exciton transfer (VAET) regime by controlling the vibronic coupling strengths. We find that degenerate modes enhance CT and VAET rates at large energy gaps, while non-degenerate modes activate slow-mode pathways that reduce the energy-gap dependence, thus enlarging the window for efficient transfer. These results show that the presence of one additional vibratio"
+    },
+    {
+     "id": "1304.0011v2",
+     "title": "Controlling and measuring quantum transport of heat in trapped-ion crystals",
+     "year": "2013",
+     "abstract": "Measuring heat flow through nanoscale systems poses formidable practical difficulties as there is no `ampere meter' for heat. We propose to overcome this problem by realizing heat transport through a chain of trapped ions. Laser cooling the chain edges to different temperatures induces a current of local vibrations (vibrons). We show how to efficiently control and measure this current, including fluctuations, by coupling vibrons to internal ion states. This demonstrates that ion crystals provide a suitable platform for studying quantum transport, e.g., through thermal analogues of quantum wires and quantum dots. Notably, ion crystals may give access to measurements of the elusive large fluctuations of bosonic currents and the onset of Fourier's law. These results are supported by numerical simulations for a realistic implementation with specific ions and system parameters."
+    },
+    {
+     "id": "2409.04427v3",
+     "title": "Analog Quantum Simulation of Coupled Electron-Nuclear Dynamics in Molecules",
+     "year": "2024",
+     "abstract": "Quantum computing has the potential to reduce the computational cost required for quantum dynamics simulations. However, existing quantum algorithms for coupled electron-nuclear dynamics simulation either require fault-tolerant devices, or involve the Born-Oppenheimer (BO) approximation and pre-calculation of electronic states on classical computers. We present the first quantum simulation approach for molecular vibronic dynamics in a pre-BO framework with an analog mapping of nuclear degrees of freedom, i.e. without the separation of electrons and nuclei, by mapping the molecular Hamiltonian to a device with coupled qubits and bosonic modes. We perform a proof-of-principle emulation of our ansatz using a single-mode model system which represents vibronic dynamics of chemical systems, such as nonadiabatic charge transfer involving polarization of the medium, and propose an implementation of our approach on a trapped-ion device. We show that our approach has exponential savings in resource and computational costs compared to the equivalent classical algorithms. Furthermore, our approach has a much smaller resource and implementation scaling than the existing pre-BO quantum algorithm"
+    },
+    {
+     "id": "2609.40078v1",
+     "title": "Oscillator-Qubit Primitives for a Molecular Quantum Dynamics Simulator",
+     "year": "2026",
+     "abstract": "Molecular quantum dynamics simulations that treat both electrons and nuclei quantum mechanically are crucial for predicting chemical reactions. With classical computation, a full wave-function representation of both types of particles requires resources that grow exponentially with their number. Oscillator-qubit processors, including trapped-ion and circuit QED devices, represent electronic states with qubits and nuclear vibrations with oscillators. Their native operations produce linear vibronic interactions, from which programmable anharmonic interactions can be built. Product-formula approaches build the corresponding phase gates by repeating small noncommuting phase steps, and quantum signal processing (QSP) approaches approximate each gate directly with a Fourier series. Simulations apply many such gates in sequence, so accumulated cost and error limit how long the dynamics can be followed. We propose near-optimal quantum primitives for molecular quantum dynamics simulation, covering the representations of both types of particles and their interactions. We synthesize nonlinear and multimode bosonic phase gates using generalized Jacobi-Anger (GJA) expansions within QSP, with a "
+    },
+    {
+     "id": "2507.23631v1",
+     "title": "Probing electronic state-dependent conformational changes in a trapped Rydberg ion Wigner crystal",
+     "year": "2025",
+     "abstract": "State-dependent conformational changes play a central role in molecular dynamics, yet they are often difficult to observe or simulate due to their complexity and ultrafast nature. One alternative approach is to emulate such phenomena using quantum simulations with cold, trapped ions. In their electronic ground state, these ions form long-lived Wigner crystals. When excited to high-lying electronic Rydberg states, the ions experience a modified trapping potential, resulting in a strong coupling between their electronic and vibrational degrees of freedom. In an ion crystal, this vibronic coupling creates electronic state-dependent potential energy surfaces that can support distinct crystal structures -- closely resembling the conformational changes of molecules driven by electronic excitations. Here, we present the first experimental observation of this effect, by laser-coupling a single ion at the centre of a three-ion crystal to a Rydberg state. By tuning the system close to a structural phase transition, the excitation induces a state-dependent conformational change, transforming the Wigner crystal from a linear to a zigzag configuration. This structural change leads to a strong h"
+    },
+    {
+     "id": "2512.04941v1",
+     "title": "Exploring vibronic dynamics near a sloped conical intersection with trapped Rydberg ions",
+     "year": "2025",
+     "abstract": "We study spin-phonon coupled dynamics in the vicinity of a sloped conical intersection created by laser coupling the electronic (spin) and vibrational degrees of freedom of a pair of trapped Rydberg ions. We show that the shape of the potential energy surfaces can be engineered and controlled by exploiting the sideband transitions of the crystal vibration and dipole-dipole interactions between Rydberg ions in the Lamb-Dicke regime. Using the sideband transition, we realize a sloped conical intersection whose cone axis is only tilted along one spatial axis. When the phonon wavepacket is located in the potential minimum of the lower potential surface, the spin and phonon dynamics are largely frozen owing to the geometric phase effect. When starting from the upper potential surface, the electronic and phonon states tunnel to the lower potential surface, leading to a partial revival of the initial state. In contrast, the dynamics drastically change when the initial wavepackets are away from the conical intersection. The initial state is revived, and is almost entirely irrelevant to whether it is from the lower or upper potential surface. Complete Rabi oscillations of the adiabatic stat"
+    },
+    {
+     "id": "2607.14025v2",
+     "title": "The WEST code for large-scale excited-state materials simulations",
+     "year": "2026",
+     "abstract": "We present WEST, an open-source plane-wave pseudopotential code for large-scale excited-state materials simulations, and describe its theoretical foundations, software architecture, and capabilities. WEST implements full-frequency GW, quantum defect embedding theory, the Bethe-Salpeter equation, and time-dependent density functional theory within a common algorithmic framework that avoids the explicit computation of virtual electronic states. By combining density functional and density matrix perturbation theory, low-rank representations of the dielectric screening and exact exchange, and localization techniques, WEST achieves favorable computational scaling with system size. The code supports the calculation of quasi-particle and neutral excitation energies, optical and photoluminescence spectra, excited-state forces, and non-adiabatic couplings, with interoperable workflows connecting to quantum chemistry, vibronic coupling, and quantum computing packages. A hierarchical parallelization strategy and GPU acceleration deliver near-ideal strong scaling to thousands of GPUs, enabling accurate excited-state simulations of systems with more than a thousand atoms. Representative applica"
+    }
+   ],
+   "openalex": [],
+   "oa_err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "branching ratio conical intersection exact quantum dynamics benchmark",
+   "arxiv_query": [
+    "branching",
+    "ratio",
+    "conical",
+    "intersection"
+   ],
+   "arxiv": [
+    {
+     "id": "2005.00668v1",
+     "title": "Revealing electronic state-switching at conical intersections in alkyl iodides by ultrafast XUV transient absorption spectroscopy",
+     "year": "2020",
+     "abstract": "Conical intersections between electronic states often dictate the chemistry of photoexcited molecules. Recently developed sources of ultrashort extreme ultraviolet (XUV) pulses tuned to element-specific transitions in molecules allow for the unambiguous detection of electronic state-switching at a conical intersection. Here, the fragmentation of photoexcited iso-propyl iodide and tert-butyl iodide molecules (i-C$_{3}$H$_{7}$I and t-C$_{4}$H$_{9}$I) through a conical intersection between $^{3}$Q$_{0}$/$^{1}$Q$_{1}$ spin-orbit states is revealed by ultrafast XUV transient absorption measuring iodine 4d core-to-valence transitions. The electronic state-sensitivity of the technique allows for a complete mapping of molecular dissociation from photoexcitation to photoproducts. In both molecules, the sub-100 fs transfer of a photoexcited wave packet from the $^{3}$Q$_{0}$ state into the $^{1}$Q$_{1}$ state at the conical intersection is captured. The results show how differences in the electronic state-switching of the wave packet in i-C$_{3}$H$_{7}$I and t-C$_{4}$H$_{9}$I directly lead to differences in the photoproduct branching ratio of the two systems."
+    },
+    {
+     "id": "0809.1703v1",
+     "title": "Multiple Spawning with Optimal Basis Set Expansion",
+     "year": "2008",
+     "abstract": "The Full Multiple Spawning (FMS) method is designed to simulate quantum dynamics in the multi-state electronic problem. The FMS nuclear wavefunction is represented in a basis of coupled, frozen Gaussians, and the spawning procedure prescribes a means of adaptively increasing the size of the basis in order to capture population transfer between electronic states. Parent trajectories create children when passing through regions of significant nonadiabatic coupling. In order to converge branching ratios without allowing the basis to reach an impractical size, population transfer at individual spawning events should be made as effective as possible. Herein we detail a new algorithm for specifying the initial conditions of freshly spawned basis functions, one that minimizes the number of spawns needed for convergence by maximizing the efficiency of individual spawning events. Optimization is achieved by maximizing the coupling between parent and child trajectories, as a function of child position and momentum, at the point of spawning. The method is tested with a two-state, one-mode avoided crossing model and a two-state, two-mode conical intersection model."
+    },
+    {
+     "id": "2502.16236v1",
+     "title": "Imaging the photochemical dynamics of cyclobutanone with MeV ultrafast electron diffraction",
+     "year": "2025",
+     "abstract": "We study the photoinduced chemical dynamics of cyclobutanone upon excitation at 200 nm to the 3s Rydberg state using MeV ultrafast electron diffraction (UED). We observe both the elastic scattering signal, which contains information about the structural dynamics, and the inelastic scattering signal, which encodes information about the electronic state. Our results suggest a sub-picosecond timescale for the photodissociation dynamics, and an excited state lifetime of about 230 femtoseconds. The dissociation is found to be dominated by the C3 channel where cyclopropane and CO are produced. The branching ratio of the C3 channel to the C2 channel where ethene and ketene are produced, is estimated to be approximately 5:3. Our data suggest that the C3 and C2 channels account for approximately 80% of the photoproducts, with the remaining 20% exhibiting ring-opened structures. It is found that the timescale associated with the dissociation process in the C2 channel is shorter compared to that in the C3 channel. Leveraging the enhanced temporal resolution of MeV UED, our results provide a real-time mapping of the nuclear wavepacket dynamics, capturing the complete photochemical dynamics fro"
+    },
+    {
+     "id": "2609.31875v1",
+     "title": "Heteroatom Position Controls Ultrafast Photodynamics of Oxazole and Isoxazole",
+     "year": "2026",
+     "abstract": "The ultrafast photochemistry of heterocyclic compounds is central to photobiology and materials chemistry, yet direct experimental observation of their structural dynamics remains rare. Here we present the first real-time structural characterization of photoinduced ring opening and subsequent fragmentation in the isomeric pair oxazole and isoxazole using MeV ultrafast electron diffraction (UED), complemented by non-adiabatic molecular dynamics simulations. Upon photoexcitation at 200 nm, both isomers undergo ring opening followed by fragmentation into various products, but with strikingly different dynamics governed by heteroatom positioning. Trajectory Surface Hopping simulations reproduce the experimental diffraction signatures, which are surprisingly similar for both isomers, and reveal distinct mechanistic pathways for the two isomers. For isoxazole, all trajectories exclusively undergo N-O bond cleavage within 40 fs, followed by sequential fragmentation into HCN + ketene and HCO + vinyl nitrene channels on the hundreds-of-femtoseconds timescale. Oxazole, by contrast, shows significantly slower ring opening (290 fs) with only 85% efficiency, proceeding primarily through O-C cle"
+    }
+   ],
+   "openalex": [],
+   "oa_err": "HTTP Error 429: Too Many Requests"
+  }
+ ]
+}

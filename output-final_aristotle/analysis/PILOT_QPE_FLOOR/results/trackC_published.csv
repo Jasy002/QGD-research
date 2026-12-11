@@ -1,0 +1,5 @@
+# Track C: published case-study decisions. Values transcribed from the full texts read on 2026-10-01 (see PRIOR_ART_AUDIT.md section 2). Not recomputed.
+id,system,decision,states,published_gap,unit,method_and_space,source,classical_status_in_source
+C1,cytochrome P450 Compound I (model),lowest spin state: doublet vs quartet,2A vs 4A,0.02,kcal/mol,DMRG in 43-orbital space (authors' G space),Goings et al. arXiv:2202.01244 (PNAS 2022),declared not resolvable: NEVPT2 not accurate enough; environment model can change the qualitative result
+C2,cytochrome P450 Compound I (model),sextet above quartet/doublet,6A vs 4A,42.7,kcal/mol,DMRG; CCSD(T) and DMRG agree within 0.1 kcal/mol for sextet and quartet,Goings et al. arXiv:2202.01244 (PNAS 2022),settled classically
+C3,Ti metallocene catalyst,T3(+C2H4) vs T4 relative energy,T3+C2H4 vs T4,0.0266,Ha (about 16.7 kcal/mol),TCC(T) with 30-orbital SQD active space (Table A4); SQD-only values 0.01789/0.02670/0.02801 Ha for 20/25/30 orbitals,Lin et al. arXiv:2609.16558v2,margin far above every spread reported; settled in every treatment tabulated

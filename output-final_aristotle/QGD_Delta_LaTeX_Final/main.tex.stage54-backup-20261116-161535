@@ -1,0 +1,678 @@
+\documentclass[11pt]{article}
+
+%======================================================================
+% QGD-Delta LaTeX project
+% Source manuscript: QGD_Delta_Manuscript/01_FINAL_MANUSCRIPT.md
+% Source template:   QGD_Delta_Manuscript/source/manuscript_template.md
+% Bibliography:      qgd_delta.bib (from reference_verification.json)
+% Table data:        tables/*.csv (copied from QGD_Delta_Reproducibility/tables/)
+% Figures:           figures/*.png, *.pdf (copied from QGD_Delta_Reproducibility/figures/)
+%
+% NOTE: This project copies assets read-only. No original project file is modified.
+%======================================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage[numbers, sort&compress]{natbib}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+
+\geometry{margin=1in}
+\bibliographystyle{unsrtnat}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\title{Quantum Graph-Dynamics \texorpdfstring{$\Delta$}{Delta}-Learning for Certified Isomer Energy Ordering:\\
+A Matched-Control Empirical Evaluation}
+\author{[Author Name(s)] $\cdot$ [Affiliation(s)] $\cdot$ Corresponding author: [e-mail address]}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent In hybrid quantum--classical screening, an expensive reference calculation is needed only for molecules whose energies could change a downstream decision. We study one such decision, the energy ordering of two isomers, and ask whether a quantum-derived molecular representation lets a fixed certification procedure settle more orderings without the reference calculation, and whether any gain can be attributed to its quantum interaction component. In QGD-$\Delta$, each molecule is represented by measurement statistics of simulated interacting dynamics on its heavy-atom graph (one qubit per heavy atom); a kernel $\Delta$-model trained on these per-molecule features predicts the GFN2-xTB error relative to an electronic G4(MP2) reference, and pair corrections are differences of per-molecule predictions. The predictions enter an unchanged split-conformal certification procedure (B0) that certifies a pair only when its corrected gap exceeds a graph-calibrated bound. On a held-out QM9 test split of 181 formula groups and 1,534 isomer pairs, with all quantum features computed by exact classical simulation and no quantum hardware, B0 certified 287 pairs (2 incorrect) and QGD-$\Delta$ 352 (0 incorrect): $+$65 certificates (95\% graph-cluster bootstrap CI $[39, 92]$; exact sign-flip test, Holm-adjusted $p = 4.39 \times 10^{-6}$). The gain was not attributable to the quantum component: a mean-field approximation of the same Hamiltonian certified 358 pairs (QGD-$\Delta$ $-$ mean-field $-$6, 95\% CI $[-26, 14]$, $p = 0.622$), and the two models' per-molecule predictions correlated at $r = 0.85$. Classical learners certified more pairs (Weisfeiler--Lehman kernel 523, fingerprint kernel 505, gradient boosting 615); the fingerprint kernel under-covered on this split and gradient boosting used about 4.3 times more training data. Over 20 repeated training draws QGD-$\Delta$ certified $257.5 \pm 40.3$ pairs under validation-loss model selection (above B0 in 5 of 20) and $382.9 \pm 25.8$ under a decision-aligned selection rule that raised the matched controls similarly. With 1,000 shots per evolution time, certification fell below B0 in all three finite-shot setups studied, and with B3LYP/TZP as the low-cost level the gain over B0 reversed ($-$24). QGD-$\Delta$ improved the original certification pipeline in the frozen evaluation, but the study provides no evidence of a quantum-specific contribution, and classical baselines certified more pairs on this task.
+\end{abstract}
+
+\noindent\textbf{Keywords:} quantum machine learning; matched classical control; $\Delta$-learning; split conformal prediction; isomer energy ordering; selective escalation
+
+%======================================================================
+\section{Introduction}
+\label{sec:introduction}
+
+\textbf{Molecular energy ordering.} Many screening decisions in computational chemistry are comparisons: which of two isomers is lower in energy, and hence which should be carried forward. High-accuracy electronic-structure methods can answer such comparisons reliably but are too expensive to apply uniformly across a screening library.
+
+\textbf{Approximate electronic-structure error.} Low-cost methods such as the semiempirical GFN2-xTB method \cite{bannwarth2019} are fast, but their errors can be of the same order as isomer energy gaps. Whether a low-cost ordering can be trusted depends on whether its predicted gap is larger than its possible error.
+
+\textbf{Decision-level certification.} A certification procedure turns this observation into a resource-allocation rule: it declares a low-cost ordering correct only when the predicted gap exceeds a calibrated error bound, and escalates the remaining pairs to a reference calculation. The number of certified pairs then measures how many reference comparisons are avoided, and the validity requirement is that certificates are rarely wrong. Split conformal prediction \cite{vovk2005, papadopoulos2002, lei2018, angelopoulos2023} provides such bounds with a finite-sample guarantee under exchangeability.
+
+\textbf{$\Delta$-learning.} $\Delta$-learning trains a model on the difference between a low-cost and a high-level property \cite{ramakrishnan2015}. A $\Delta$-model that predicts part of the low-cost error shrinks residuals and can therefore enlarge the set of certifiable pairs without changing the certification rule.
+
+\textbf{Quantum-derived representations.} Quantum machine learning (QML) has been proposed as a source of molecular representations for such models. In graph-dynamics feature maps, a graph defines a Hamiltonian, and measurement statistics of the resulting time evolution serve as features \cite{henry2021qek, albrecht2023}. This study evaluates one such proposal, QGD-$\Delta$ (quantum graph-dynamics $\Delta$-learning): each molecule's heavy-atom graph defines a Hamiltonian of interacting two-level systems, the measurement statistics of its simulated time evolution are that molecule's features, a classical kernel $\Delta$-model learns the low-cost error from these features, and the per-molecule predictions are passed to an existing, unchanged certification procedure (Figure~\ref{fig:workflow}).
+
+\textbf{Necessity of matched classical controls.} An improvement of a pipeline by a quantum-derived representation does not by itself show that the quantum component is responsible. Classical learners given data can emulate certain quantum models \cite{huang2021power}, quantum kernel values can concentrate \cite{thanasilp2024}, and a systematic benchmark reports that tuned classical baselines were generally not outperformed by the QML models studied \cite{bowles2024}. Attribution therefore requires a classical control that shares everything except the quantum interaction component, passed through the identical pipeline.
+
+\textbf{Research question.} \emph{Does a quantum-derived graph-dynamics representation improve decision-level certification of molecular isomer energy ordering, and can any observed improvement be attributed specifically to the quantum interaction component rather than to generic representation or classical learning effects?} Both parts are falsifiable: the first fails if QGD-$\Delta$ does not certify more pairs than the original procedure at the nominal validity level; the second fails if a matched classical approximation of the same Hamiltonian, or a model without the interaction term, achieves the same gain.
+
+This paper is a matched-control empirical evaluation. Its contributions are:
+
+\begin{enumerate}[label=\arabic*.]
+  \item a decision-level evaluation of a quantum-derived graph-dynamics representation inside an unchanged split-conformal certification procedure for isomer energy ordering, with correctness defined relative to an electronic G4(MP2) reference;
+  \item a matched classical control --- a mean-field approximation of the same Hamiltonian with identical features, kernel, training data and decision layer --- together with interaction-off, descriptor and established classical baselines;
+  \item a separation of the evidence into improvement over the original pipeline, comparison with classical controls, quantum-specific attribution, training-draw variability, finite-shot behaviour and reference-method dependence;
+  \item a reproducibility package that reproduces or verifies the reported numerical results, tables and figures from the provided scripts and stored result artifacts, and records the provenance of each value.
+\end{enumerate}
+
+The study makes no claim of quantum computational advantage, no claim about quantum hardware, and no claim of superiority over classical methods.
+
+%======================================================================
+\section{Related work}
+\label{sec:related_work}
+
+\textbf{$\Delta$-learning and reference data.} $\Delta$-learning trains a model on the difference between a low-cost and a high-level quantum-chemical property \cite{ramakrishnan2015}. We use the QM9 set of small organic molecules \cite{ramakrishnan2014}, G4(MP2) energies computed for the QM9 molecules \cite{narayanan2019chemsci} with the G4(MP2) composite method \cite{curtiss2007g4mp2}, and approximate-level energies, including GFN2-xTB \cite{bannwarth2019}, from the MultiXC-QM9 data set \cite{nandi2023}.
+
+\textbf{Uncertainty quantification and conformal prediction.} Calibrated uncertainty for molecular property prediction has been studied extensively \cite{hirschfeld2020, pernot2022}. Conformal prediction \cite{vovk2005} and its split (inductive) variant \cite{papadopoulos2002, lei2018, angelopoulos2023} give finite-sample, distribution-free coverage under exchangeability. Our calibration unit is a formula graph rather than a single pair, which relates the procedure to conformal prediction for grouped data \cite{dunn2023}. The certification layer itself is unchanged from earlier work on the same data within this project and is not a contribution of this paper.
+
+\textbf{Graph-dynamics quantum feature maps.} Graph-dependent Hamiltonian evolution with measured observables has been used to build graph kernels \cite{henry2021qek} and executed on a neutral-atom processor \cite{albrecht2023}; node attributes have been encoded as local detunings \cite{rydbergattr2025}; and fixed quantum dynamics have been used as a molecular representation with a classical read-out \cite{qrc2024}. More generally, quantum states can serve as feature maps for kernel methods \cite{schuld2019, havlicek2019}. Projected quantum kernels can be matched by classical learners given data \cite{huang2021power}, quantum kernel values can concentrate \cite{thanasilp2024}, and a systematic benchmark found that tuned classical baselines were generally not outperformed \cite{bowles2024}. A quantum-kernel $\Delta$-learning correction of a semiempirical method has also been reported \cite{kautish2026}.
+
+\textbf{Positioning.} QGD-$\Delta$ combines known components: a graph-dynamics feature map of the kind above, a classical kernel ridge $\Delta$-model and an existing conformal certification layer. The contribution claimed here is limited to the evaluation design --- the decision-level endpoint, the matched mean-field and interaction-off controls passed through an identical pipeline, and the separation of pipeline improvement from quantum attribution --- and not to the feature map, the learner or the certification procedure. The literature comparison rests on the references listed; no systematic review was performed, and the verification level of each reference (full text of an openly available version, metadata only, or not verifiable) is recorded in Section~\ref{sec:ref_audit}.
+
+%======================================================================
+\section{Methods}
+\label{sec:methods}
+
+\textbf{Problem formulation.} Let $\mathcal{G}$ be a set of formula graphs. The nodes of a graph $G$ are molecules with the same molecular formula; its edges $e = (i, k)$ are isomer pairs. Energies are atomisation energies (AE), so a larger AE means a more stable isomer. For every edge the reference gap is $d_{\mathrm{ref},e} = \mathrm{AE}_{\mathrm{ref}}(i) - \mathrm{AE}_{\mathrm{ref}}(k)$. A predicted ordering is correct when $\mathrm{sign}(\hat{d}_e) = \mathrm{sign}(d_{\mathrm{ref},e})$ and $d_{\mathrm{ref},e} \neq 0$. A certification procedure observes only low-cost information and outputs, for every edge, ``certify'' (the low-cost ordering is declared correct) or ``escalate'' (a reference calculation is required). The objective is to maximise the number of certified edges subject to a validity constraint: with probability at least $1 - \alpha$, a new formula graph contains no incorrect certificate. The decision-level endpoint is the number of certified test edges at $\alpha = 0.05$, reported together with the number of incorrect certificates and the empirical graph coverage.
+
+\subsection{Dataset}
+\label{sec:dataset}
+
+MultiXC-QM9 [15] was inner-joined with the QM9-G4(MP2) data [13] on the QM9 index, giving 133,055 molecules containing C, H, N, O and F with 1--9 heavy atoms (no MultiXC-QM9 rows were dropped; 803 QM9-G4(MP2)-only molecules had no MultiXC-QM9 match and were excluded). Isomers are molecules with the same formula and different RDKit canonical SMILES strings. These strings are written by RDKit with its default settings (isomeric SMILES), which keep the stereochemical marks of the input SMILES, so the comparison is stereo-aware: two molecules whose SMILES differ only in stereochemical marks are treated as different isomers. A formula enters the certification graphs if it has at least five molecules. In each graph at most ten anchor molecules are drawn (seeded by the formula), each anchor is paired with its most similar isomer by Morgan-2 Tanimoto similarity, and duplicate pairs are removed. The test set therefore contains a similarity-selected sample of isomer pairs, not all isomer pairs (Table~\ref{tab:dataset}).
+
+\subsection{Molecular graph representation}
+\label{sec:graph_representation}
+
+For each molecule $x$, the RDKit heavy-atom graph is built from its SMILES. Nodes are heavy atoms labelled by element and attached-hydrogen count (explicit hydrogens are folded into this count); edges are bonds weighted by bond order, $w_{uv} = 1, 1.5, 2$ or $3$ for single, aromatic, double and triple bonds. \textbf{Each molecule receives its own representation; no pair-level representation is used.} Pair quantities are formed only afterwards, as differences of per-molecule predictions (Section~\ref{sec:delta_learning}).
+
+\subsection{Reference electronic-structure calculations}
+\label{sec:ref_calculations}
+
+No new electronic-structure calculation was performed; all energies come from the published data sets. The reference is an electronic G4(MP2) atomisation energy, $\mathrm{AE}_{\mathrm{ref}} = [\mathrm{AE}_{\mathrm{G4(MP2)},0\mathrm{K}} + 0.9854 \cdot \mathrm{ZPE}] \times 627.5095\ \mathrm{kcal/mol}$: the 0~K G4(MP2) atomisation energy \cite{curtiss2007g4mp2, narayanan2019chemsci} with the scaled B3LYP zero-point energy added back. All statements about correct orderings are relative to this electronic G4(MP2) reference, not to experiment. For the external set X2 the reference is W1-F12 \cite{karton2012c8h8, karton2012w1f12}.
+
+\subsection{GFN2-xTB error target}
+\label{sec:gfn2_xtb}
+
+The primary low-cost level is GFN2-xTB \cite{bannwarth2019} as distributed in MultiXC-QM9 (eV $\times$ 23.0605 $=$ kcal/mol). Secondary levels are PBE/SZ, PBE/DZP and B3LYP/TZP from the same source. For each molecule $x$ the low-cost error is $b(x) = \mathrm{AE}_{\mathrm{level}}(x) - \mathrm{AE}_{\mathrm{ref}}(x)$. A linear correction $\hat{c}^{\mathrm{T}}z(x)$, with $z(x)$ containing atom counts, bond counts by order and the ring count, is fitted on TRAIN molecules; the $\Delta$-learning target is the bond-corrected error $r(x) = b(x) - \hat{c}^{\mathrm{T}}z(x)$.
+
+As a check that the stored GFN2-xTB values correspond to the intended method, an earlier classical analysis of the same data compared an independent GFN2-xTB recomputation (tblite) with the MultiXC values on 34,593 TRAIN-formula molecules. After centring the energies within each formula, the median absolute per-molecule difference is $0.0016\ \mathrm{kcal/mol}$ (RMS $0.021\ \mathrm{kcal/mol}$). This is a per-molecule, within-formula-centred statistic, not a pair-gap statistic.
+
+\subsection{QGD representation}
+\label{sec:qgd_representation}
+
+One qubit is assigned to each heavy atom (1--9 qubits on QM9; up to 14 for the external set X1). The qubit state $|1\rangle$ of atom $u$ is read as an excitation with occupation operator $n_u = (1 - Z_u)/2$. The initial state is $|0\ldots0\rangle$. All quantum quantities were obtained by exact classical state-vector simulation; no quantum hardware and no hardware noise model were used. QGD-$\Delta$ is a quantum-derived feature map followed by a classical learner; nothing quantum is trained.
+
+\subsection{Hamiltonian and dynamics}
+\label{sec:hamiltonian}
+
+The Hamiltonian of molecule $x$ is
+\begin{equation}
+  H(x) = \frac{\Omega}{2} \sum_u X_u - \sum_u \delta_u n_u + U \sum_{(u,v) \in E} w_{uv} n_u n_v,
+\label{eq:hamiltonian}
+\end{equation}
+with atom-dependent detuning $\delta_u = \delta_{\mathrm{el}}(u) + \eta \cdot n\mathrm{H}(u)$, $\delta_{\mathrm{C}} = 0$, $\delta_{\mathrm{N}} = 0.5$, $\delta_{\mathrm{O}} = 1.0$, $\delta_{\mathrm{F}} = 1.5$, $\eta = 0.25$, drive $\Omega = 1$ and interaction strength $U = 1$. These constants are fixed in the analysis protocol and were not tuned on data. For up to ten qubits the state is evolved exactly by dense diagonalisation of $H$ (complex128); for larger graphs (X1 only) a sparse Krylov matrix exponential is used. The state is read out in the Z basis at eight times $t \in \{0.5, 1.0, \ldots, 4.0\}$.
+
+\subsection{Feature extraction}
+\label{sec:feature_extraction}
+
+At each time $t$ the feature vector contains (i) the excitation-number distribution $P_t(N = k)$, $k = 0, \ldots, 9$, with $N = \sum_u n_u$; (ii) the element-resolved mean excitation $\langle n_u \rangle$ averaged over the atoms of each element C, N, O and F (0 if the element is absent); and (iii) the bond-order-resolved mean $\langle n_u n_v \rangle$ averaged over the bonds of each order 1, 1.5, 2 and 3 (0 if absent). This gives 18 features per time and 144 features per molecule. In the noiseless analyses these quantities are computed from the exact Born distribution; in the finite-shot analyses they are computed from sampled bit strings (Section~\ref{sec:finite_shot}).
+
+\subsection{\texorpdfstring{$\Delta$-learning}{Delta-learning}}
+\label{sec:delta_learning}
+
+All kernel models (QGD-$\Delta$, mean-field, Weisfeiler--Lehman, fingerprint) are kernel ridge regressions of $r(x)$ trained on the same seeded subsample of 8,000 TRAIN molecules (seed 20260929). Features are standardised with training statistics; for RBF kernels $K(x, x') = \exp(-\gamma \|\tilde{\phi}(x) - \tilde{\phi}(x')\|^2)$ with $\gamma = m / (\mathrm{median\ squared\ training\ distance})$. A separate $\Delta$-model is fitted for the error target of each low-cost level. The pair correction for edge $e = (i, k)$ is the difference of per-molecule predictions, $\Delta\hat{g}_e = g(i) - g(k)$.
+
+\subsection{Mean-field control}
+\label{sec:mean_field}
+
+The matched control (MF) is a mean-field (product-state) approximation of the dynamics generated by the same Hamiltonian. Each atom's qubit is represented by a Bloch vector $S_u$ that evolves as $dS_u/dt = B_u \times S_u$ with $B_u = (\Omega, 0, h_u)$ and self-consistent local field $h_u = \delta_u - U \sum_v w_{uv} \langle n_v \rangle$, where $\langle n_v \rangle = (1 - S_{v,z})/2$ are the current neighbour occupations; the equations are integrated with a fourth-order Runge--Kutta scheme ($dt = 0.005$) from $S_u = (0, 0, 1)$. The same 144 features are computed from the product state: $P_t(N = k)$ is the Poisson-binomial distribution of the single-qubit occupations, and $\langle n_u n_v \rangle$ is factorised as $\langle n_u \rangle \langle n_v \rangle$. Graph, parameters, times, feature definitions, kernel, training subsample, hyper-parameter grid and decision layer are identical to QGD-$\Delta$. Mean-field and exact dynamics coincide at $U = 0$, which is checked by a unit test. Within this feature map, the difference between QGD-$\Delta$ and MF therefore isolates the effect of correlations beyond the product-state approximation.
+
+Further controls address the interaction term and the dynamics: QGD with the interaction switched off (U0, $U = 0$); descriptor models without dynamics (C11, composition and bond-count descriptors; in Stage 2 also a 24-feature no-dynamics descriptor set ND24 and the hybrids C11 $\oplus$ Q, C11 $\oplus$ MF and C11 $\oplus$ U0, where $\oplus$ denotes feature concatenation); and shuffled-label and random-feature controls, which use the QGD-$\Delta$ pipeline with permuted training targets or graph-independent features.
+
+\subsection{Classical baselines}
+\label{sec:classical_baselines}
+
+\begin{itemize}
+  \item \textbf{B0} --- the frozen certification procedure without a $\Delta$-model ($g \equiv 0$).
+  \item \textbf{WL} --- Weisfeiler--Lehman subtree features ($h = 3$) \cite{shervashidze2011} of the same labelled weighted graph, restricted to labels present in at least five subsample molecules (a computational deviation recorded before any model was fitted), with an RBF kernel and the same grid.
+  \item \textbf{Fingerprint kernel} --- Morgan-2 fingerprints \cite{rogers2010} (2,048 bits) with the kernel $K = T^p$, where $T$ is the Tanimoto similarity and the exponent $p \in \{1, 2, 3, 4, 6\}$ plays the role of the bandwidth; same subsample and ridge grid.
+  \item \sloppy\textbf{Gradient boosting} --- histogram gradient boosting (scikit-learn \texttt{HistGradientBoostingRegressor}; general scikit-learn library reference \cite{pedregosa2011, scikit-learn191}) on 217 RDKit 2-D descriptors and 1,024 Morgan count features with fixed settings (600 iterations, learning rate 0.1, 63 leaves, early stopping on a random 10\% split), trained on all 34,610 TRAIN molecules, i.e. about 4.3 times more training data than the 8,000-molecule subsample of every kernel model. The protocol chose this so as not to weaken the strongest classical baseline; it is not a data-matched comparison, and its settings were not tuned.
+\end{itemize}
+
+\subsection{Conformal certification}
+\label{sec:conformal_certification}
+
+The certification layer is the frozen procedure B0, applied unchanged to the $\Delta$-corrected gaps. For an edge $e = (i, k)$:
+\begin{enumerate}
+  \item bond-corrected low-cost gap $\hat{d}^0_e = [\mathrm{AE}_{\mathrm{level}}(i) - \mathrm{AE}_{\mathrm{level}}(k)] - \hat{c}^{\mathrm{T}}[z(i) - z(k)]$;
+  \item corrected gap $\hat{d}_e = \hat{d}^0_e - \Delta\hat{g}_e$ and residual $\varepsilon_e = \hat{d}_e - d_{\mathrm{ref},e}$;
+  \item scale $\sigma_e = \exp(\hat{\theta}^{\mathrm{T}}\psi_e)$ from ten pair descriptors $\psi_e$, with $\hat{\theta}$ fitted on TRAIN edges by least squares of $\log(|\varepsilon_e| + 0.1)$, using five-fold cross-fitted $\Delta$-predictions (no in-sample residuals);
+  \item graph score $R_G = \max_{e \in G} |\varepsilon_e| / \sigma_e$ and calibration quantile $\hat{q} = \lceil (n + 1)(1 - \alpha) \rceil = 137$th smallest score of the $n = 143$ CAL graphs ($\alpha = 0.05$);
+  \item bound $b_e = \hat{q}\,\sigma_e$; \textbf{certify $e$ if and only if $|\hat{d}_e| > b_e$}. The decision uses no reference value of a TEST molecule.
+\end{enumerate}
+
+If the CAL graphs and a new graph are exchangeable and $\hat{c}$, $g$ and $\hat{\theta}$ depend only on TRAIN data, then $P(R_G \leq \hat{q}) \geq 137/144$. On that event every edge of the new graph satisfies $|\varepsilon_e| \leq b_e$, so every certificate in the graph is correct; hence the probability that a new graph contains an incorrect certificate is at most $7/144 \approx 0.049$ \cite{lei2018, angelopoulos2023}. The guarantee is marginal over the calibration draw and holds for any $\Delta$-model $g$. Graph coverage is the fraction of TEST graphs in which all edges satisfy $|\varepsilon_e| \leq b_e$, with an exact Clopper--Pearson interval \cite{clopper1934}. Figure~\ref{fig:certification} shows the certification rule on the QGD-$\Delta$ test pairs.
+
+\subsection{Data splitting}
+\label{sec:data_splitting}
+
+Formulas were assigned to TRAIN, CAL and TEST by a seeded formula-level split (seed 20260928): 127 formulas / 34,610 molecules (TRAIN), 219 / 52,532 (CAL) and 271 / 45,913 (TEST). This gives 143 CAL graphs (1,197 pairs), 181 TEST graphs (1,534 pairs over 2,749 distinct molecules) and 742 TRAIN pairs in 88 graphs, which are used only to fit the scale model and, in Stage 2, for decision-aligned model selection. Because the split is at the formula level, no molecule, formula or isomer pair occurs in more than one partition (Figure~\ref{fig:certification}). The TEST split had been used by earlier stages of the project (Section~\ref{sec:limitations}).
+
+\subsection{Hyperparameter selection}
+\label{sec:hyperparameter_selection}
+
+In the frozen evaluation, the bandwidth multiplier $m \in \{0.25, 0.5, 1, 2, 4\}$ (fingerprint kernel: exponent $p$) and the ridge $\lambda \in \{10^{-3}, 10^{-2}, 10^{-1}, 1\}$ were selected by five-fold formula-grouped cross-validation of the per-molecule mean-squared error (MSE-CV). At GFN2-xTB, QGD-$\Delta$ selected $(m, \lambda) = (0.25, 0.01)$, MF $(0.25, 0.001)$, WL $(0.25, 0.01)$ and the fingerprint kernel $(p, \lambda) = (1, 0.001)$; every selected bandwidth parameter lies on the lower edge of its grid (Section~\ref{sec:limitations}). The grid is small, and gradient boosting was not tuned.
+
+In Stage 2 (repeated training draws, Section~\ref{sec:training_draws}), eight representations (Q, MF, U0, ND24, C11 and the three C11 hybrids) were tuned on a common extended grid ($m \in \{2^{-6}, \ldots, 2^1\}$, $\lambda \in \{10^{-5}, \ldots, 1\}$) with the same folds, under two selection criteria computed from the same fold fits: validation-loss selection (MSE-CV, the frozen criterion; primary) and decision-aligned selection (PD-CV; secondary), which minimises the pooled squared error of the pair-residual differences on the 742 TRAIN isomer pairs whose formula is held out. PD-CV targets the quantity on which certification depends, the within-pair difference $g(i) - g(k)$, and uses TRAIN data only. A validity gate required mean graph coverage $\geq 0.93$ and a pooled incorrect-certificate rate $\leq 1\%$.
+
+\subsection{Statistical analysis}
+\label{sec:statistical_analysis}
+
+Paired comparisons use the formula graph as the unit. For graph $g$ let $d_g$ be the difference in the numbers of certificates of two models; the statistic is $\sum_g d_g$ over the 181 graphs, and the $p$-value comes from a two-sided sign-flip (randomisation) test of symmetry of $d_g$ about zero. Holm adjustment \cite{holm1979} covers the five comparators $\{B0, \mathrm{WL}, \mathrm{fingerprint\ kernel}, \mathrm{gradient\ boosting}, \mathrm{MF}\}$ at each energy level. Confidence intervals are graph-cluster percentile bootstrap intervals ($10^4$ resamples).
+
+\textbf{$p$-value provenance.} The original analysis used $10^4$ random sign vectors with an add-one estimate, whose smallest attainable value is $1/10,001$; with Holm adjustment over five comparators this gives $0.0005$, the value reported in the historical conference-abstract draft. For this paper the null distribution was enumerated exactly over all $2^m$ sign patterns of the $m$ graphs with $d_g \neq 0$. For QGD-$\Delta$ $-$ B0 the exact raw $p$-value is $2.2 \times 10^{-6}$ and the Holm-adjusted value is $4.39 \times 10^{-6}$. Both values come from the same test statistic and the same data; the historical value is the Monte-Carlo resolution limit and therefore an upper bound, and the exact value replaces it. The conclusion is unchanged. Tables~\ref{tab:main} and \ref{tab:robustness} report both values, labelled.
+
+All frozen-evaluation inference is conditional on the training subsample and the split. Stage-2 contrasts are paired over draws (draw-bootstrap intervals, Wilcoxon signed-rank tests, Holm over eight pre-specified contrasts, equivalence margin $\delta = 15$ certificates). The difference between 0 and 2 incorrect certificates is reported descriptively (exact binomial $p = 0.5$) and carries no inferential weight.
+
+\textbf{Protocol status.} The analysis protocol of the frozen evaluation and the protocol of the repeated-draw study (Stage 2) each state that they were written before the corresponding runs. The repository history available to us is a single squashed commit, so the order of writing cannot be independently verified, and the study is not described as formally preregistered. Analyses designed after the frozen result was known --- the seven training-subsample redraws, the 200 CAL/TEST re-splits, the calibration bootstrap, the C11 and interaction-off diagnostics and finite-shot setup A --- are labelled post hoc. The Stage-2 analyses (repeated draws, setup C, low-data regime, strata, instability diagnostics) are pre-specified in the Stage-2 protocol, subject to the same verification caveat.
+
+\subsection{Finite-shot evaluation}
+\label{sec:finite_shot}
+
+Finite-shot features were obtained by multinomial sampling of $S$ shots per evolution time from the exact Born distribution of the noiseless state; no hardware noise model was used. Three setups answer different questions and are reported separately; their numbers are never pooled.
+
+\begin{itemize}
+  \item \textbf{Setup A --- trained and deployed on shot-estimated features (post hoc).} The 8,000 training molecules and all certification-edge molecules receive shot-estimated features ($S = 1,000$); the kernel model is refitted on these features with the hyper-parameters of the noiseless model; 10 seeded realisations (seed policy $[20260929, i, 7000 + r, S]$, $i =$ molecule index, $r =$ realisation). This is a seeded re-run of the protocol behind the single historical value of 246 certificates in the conference-abstract draft, whose sampler seed depended on Python's salted string hash and cannot be regenerated.
+  \item \textbf{Setup B --- frozen model trained on exact features, deployed on shot-estimated features.} The recorded frozen QGD-$\Delta$ model is applied to shot-estimated features of the edge molecules; $S = 1,000$ (20 realisations) and $S = 10,000$ (10 realisations); seed policy $[20261001, 3, S, r, i]$.
+  \item \textbf{Setup C --- each Stage-2 training draw's exact-feature model deployed on shot-estimated features (pre-specified Stage-2 experiment FS2).} For each of the 20 training draws $j$, that draw's model trained on exact features is applied to one realisation of 1,000-shot features of the edge molecules; seed policy $[20261001, 3, 1000, 1000 + j, i]$. QGD-$\Delta$ and C11 $\oplus$ Q are evaluated under both selection criteria.
+\end{itemize}
+
+In setups B and C only model training uses exact features: the kernel model is fitted on exact features of the 8,000 training molecules. Every certification-edge molecule receives shot-estimated features of the same realisation --- TRAIN-edge molecules for the cross-fitted scale model, CAL-edge molecules for calibration and TEST-edge molecules for deployment --- so calibration and deployment both use sampled features. Calibration and deployment are therefore treated identically, and the exchangeability assumption of Section~\ref{sec:conformal_certification} holds in setups B and C under the same conditions as in the noiseless evaluation: $g$, $\hat{c}$ and $\hat{\theta}$ depend only on TRAIN data ($\hat{\theta}$ on the shot features of TRAIN-edge molecules); each molecule's shot features come from its own seeded stream indexed by the molecule, so the sampling noise is generated identically and independently for CAL and TEST molecules; and CAL and TEST graphs come from the same formula-level split. The mismatch between exact training features and sampled features is a shift between TRAIN and CAL $\cup$ TEST, which the guarantee allows because it holds for any $\Delta$-model $g$; it reduces the number of certificates, not the validity of the bound. The guarantee bounds the probability that a TEST graph contains an incorrect certificate, not the fraction of certificates that are incorrect, so the high incorrect-certificate rates of Section~\ref{sec:finite_shot_results} do not contradict it; the mean graph coverages (setup B $0.946$ at 1,000 and $0.967$ at 10,000 shots; setup C $0.951$--$0.960$, Table~\ref{tab:setupc}) are consistent with the nominal $137/144 \approx 0.951$.
+
+%======================================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{Primary certification results}
+\label{sec:primary_results}
+
+Table~\ref{tab:main} and Figure~\ref{fig:cert_counts} give the frozen evaluation at GFN2-xTB. The original certification procedure B0 certified 287 of 1,534 pairs with 2 incorrect certificates. With the QGD-$\Delta$ correction the same procedure certified 352 pairs with no incorrect certificate: $+$65 certificates (95\% CI $[39, 92]$; more certificates in 67 graphs, fewer in 23; exact raw $p = 2.2 \times 10^{-6}$, Holm-adjusted $p = 4.39 \times 10^{-6}$; historical Monte-Carlo Holm $p = 0.0005$). Graph coverage was $0.934$ for B0 and $0.961$ for QGD-$\Delta$. The number of TEST molecules still requiring a reference calculation fell from 2,256 to 2,155 of 2,749 and the pair-residual MAE from 3.39 to 2.72 kcal/mol, while the median bound rose from 10.56 to 11.49 kcal/mol. This is an improvement of the original pipeline in the frozen evaluation, conditional on one training subsample and one split (Sections~\ref{sec:training_draws} and \ref{sec:robustness}).
+
+\subsection{Matched mean-field result and quantum-attribution controls}
+\label{sec:mean_field_results}
+
+Table~\ref{tab:controls} compares QGD-$\Delta$ with the controls. The mean-field approximation of the same Hamiltonian certified 358 pairs (0 incorrect; graph coverage $0.928$), six more than QGD-$\Delta$ (QGD-$\Delta$ $-$ MF $=$ $-$6, 95\% CI $[-26, 14]$, exact Holm $p = 0.622$). The per-molecule predictions of the two models correlated at $r = 0.85$ (molecule level, 2,749 molecules), and their pair differences at $r = 0.73$ (pair level, 1,534 pairs).
+
+QGD with the interaction switched off ($U = 0$) certified 418 pairs (1 incorrect), 66 more than QGD-$\Delta$ (95\% CI $[43, 90]$), with graph coverage $0.928$; in Stage 2 the interaction-off model failed the coverage gate (Table~\ref{tab:stage2}). Removing the interaction therefore did not reduce the certificate count, but the interaction-off count is not a comparison at the nominal validity level. The composition and bond-count model C11 certified 353 (2 incorrect). The shuffled-label and random-feature controls certified 200 (3 incorrect) and 208 (2 incorrect), below B0, so the gain requires informative features. A kernel--target alignment audit gave $0.041$ for QGD-$\Delta$, $0.043$ for MF, $0.044$ for WL and $0.089$ for the fingerprint kernel. No gain attributable to the quantum component was detected. The non-significant difference from MF is not evidence of equivalence.
+
+\subsection{Classical controls and methodological asymmetries}
+\label{sec:classical_controls}
+
+The classical baselines certified more pairs than QGD-$\Delta$: WL 523 (0 incorrect), fingerprint kernel 505 (1 incorrect) and gradient boosting 615 (0 incorrect); the differences from QGD-$\Delta$ were 171 $[141, 201]$, 153 $[124, 181]$ and 263 $[229, 298]$ certificates, with exact Holm $p < 10^{-19}$ in each case. These comparisons carry the following documented asymmetries:
+
+\begin{itemize}
+  \item \textbf{Validity.} The fingerprint kernel under-covered on this split (graph coverage $0.906$, Clopper--Pearson interval $[0.854, 0.944]$, upper limit below 0.95; mean over 200 CAL/TEST re-splits $0.952$), so its count is not a comparison at the nominal validity level on this split.
+  \item \textbf{Training-data size.} Gradient boosting was trained on 34,610 molecules, about 4.3 times the 8,000 of the kernel models, with untuned fixed settings.
+  \item \textbf{Hyper-parameter grid.} All kernel models used the same small grid, and every selected bandwidth parameter lay on its lower edge (Section~\ref{sec:hyperparameter_selection}).
+  \item \textbf{Feature coverage.} WL features were restricted to labels present in at least five subsample molecules; the fingerprint uses 2,048 folded bits.
+  \item \textbf{Draw coverage.} The classical baselines were evaluated on the frozen training draw and over 200 CAL/TEST re-splits with the frozen models, but not over the 20 Stage-2 training draws.
+\end{itemize}
+
+WL is data-matched and valid on this split (coverage $0.961$) and still certified 171 more pairs than QGD-$\Delta$. Over the 200 CAL/TEST re-splits it certified 536.6 pairs on average with a mean of 0.005 incorrect certificates per split; gradient boosting and the fingerprint kernel certified 614.1 and 482.6 on average.
+
+\subsection{Feature-block ablations}
+\label{sec:feature_ablations}
+
+In single-block ablations, the excitation-number (PN) block alone yielded 76 certified pairs for QGD-$\Delta$ compared with 230 for the mean-field model. With the element (EL) block, the corresponding counts were 349 and 302, while the bond-order (BO) block yielded 307 and 299, respectively. Thus, QGD-$\Delta$ exceeded its mean-field counterpart with the element and bond-order blocks but performed substantially worse with the excitation-number block alone. These are single-split comparisons without an inferential test (stored results: \texttt{results/controls/controls.json}, key \texttt{stage1\_controls.feature\_blocks}).
+
+%======================================================================
+\section{Training-draw analysis}
+\label{sec:training_draws}
+
+Four analyses of training-draw dependence are distinguished (Table~\ref{tab:stage2}, Table~\ref{tab:instability}, Figure~\ref{fig:stage2}):
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{Original (frozen) evaluation.} One training subsample (seed 20260929), frozen grid, MSE-CV selection: QGD-$\Delta$ 352, MF 358 (Section~\ref{sec:primary_results}).
+  \item \textbf{Seven post-hoc training redraws (frozen grid, MSE-CV).} QGD-$\Delta$ certified 352, 335, 272, 233, 136, 257 and 252 (mean $262.4 \pm 71.1$; above B0 in 2 of 7) with 0, 0, 5, 2, 1, 0 and 1 incorrect certificates; MF certified 358, 319, 316, 328, 376, 366 and 200 (above B0 in 6 of 7). All seven draws are reported.
+  \item \sloppy\textbf{Stage 2, validation-loss selection (primary).} Over 20 pre-specified draws (seeds $[20261001, 1, j]$, $j = 0, \ldots, 19$; the subsamples overlap; CAL/TEST split fixed), QGD-$\Delta$ certified $257.5 \pm 40.3$ pairs (range 173--315) and exceeded B0 in only 5 of 20 draws; the frozen count of 352 lies above the whole Stage-2 range. MF certified $275.3 \pm 75.4$.
+  \item \textbf{Stage 2, decision-aligned selection (secondary).} QGD-$\Delta$ certified $382.9 \pm 25.8$ (range 329--423; above B0 in 20 of 20; paired change relative to validation-loss selection $+125.4$, 95\% CI $[103.9, 146.9]$). The same rule raised MF to $377.9 \pm 58.6$, which then failed the coverage gate (mean coverage $0.922$), and also raised the C11 $\oplus$ Q and C11 $\oplus$ MF hybrids ($403.4 \pm 57.8$ and $418.8 \pm 59.2$).
+\end{enumerate}
+
+The paired QGD-$\Delta$ $-$ MF contrast was inconclusive under both criteria ($-$17.8 under validation-loss and $+4.95$ under decision-aligned selection). Interaction-off models certified more pairs than QGD-$\Delta$ (Q $-$ U0: $-$180.25 and $-$46.2; C11 $\oplus$ Q $-$ C11 $\oplus$ U0: $-$120.35 and $-$53.9), although the U0 model itself failed the coverage gate under both criteria. Under validation-loss selection QGD-$\Delta$ certified fewer pairs than C11 ($-$67.10); under decision-aligned selection it certified more ($+54.75$), but the mean-field features gave a comparable result. The pre-specified Stage-2 decision rule returned status E (evidence insufficient for a quantum-specific contribution).
+
+\textbf{The decision-aligned result is a property of the model-selection rule}, applied identically to all representations; it is not evidence of a quantum-specific improvement. Under this rule the QGD-$\Delta$ bandwidth lay on the lower edge of the extended grid in 95\% of draws (0\% under validation-loss selection).
+
+\textbf{Variability diagnostics (Table~\ref{tab:instability}).} Fixing the hyper-parameters at their modal values barely reduced the between-draw standard deviation (ratio $0.91$ [$0.73, 1.03$]); the test certificate count varied by 359 on average across the six ridge values at the selected bandwidth (diagnostic only, never used for selection); and the within-draw standard deviation from resampling the 143 calibration graphs (53.4) was at least as large as the across-draw standard deviation (40.3). The variability is therefore not explained by hyper-parameter selection alone, and the size of the calibration set contributes at least as much variance as the training draw.
+
+%======================================================================
+\section{Finite-shot analysis}
+\label{sec:finite_shot_results}
+
+Table~\ref{tab:finiteshot}, Table~\ref{tab:setupc} and Figure~\ref{fig:finiteshot} report the three setups separately. All values below are at 1,000 shots per evolution time unless stated otherwise; the noiseless frozen reference is 352 certificates and B0 is 287.
+
+\textbf{Setup A (trained and deployed on shot-estimated features; post hoc; 10 seeded realisations).} QGD-$\Delta$ certified $242.9 \pm 26.0$ pairs (range 196--281; 6 incorrect of 2,429 pooled certificates, 0.2\%), below B0 in all 10 realisations. The historical single value of 246 in the conference-abstract draft is not regenerable because its sampler seed depended on Python's salted string hash; it lies within the setup-A range and is reported only as a historical value, not as a result of this paper.
+
+\textbf{Setup B (frozen exact-feature model deployed on shot-estimated features; seeded).} QGD-$\Delta$ certified $19.15 \pm 7.8$ pairs over 20 realisations (range 3--34) with 58 incorrect of 383 pooled certificates (15.1\%), and $39.9 \pm 15.4$ over 10 realisations at 10,000 shots (24 incorrect, 6.0\%). As an engineering check outside the protocol, a single realisation with 100,000 shots in the same code path gave 131 certificates (1 incorrect).
+
+\textbf{Setup C (each Stage-2 draw's exact-feature model deployed on one 1,000-shot realisation; pre-specified; 20 draws).} QGD-$\Delta$ certified $11.6 \pm 5.0$ pairs (range 3--21; 70 incorrect, 30.2\% of pooled certificates) under validation-loss selection and $19.6 \pm 9.7$ (range 5--34; 48 incorrect, 12.2\%) under decision-aligned selection; C11 $\oplus$ Q certified $11.7 \pm 6.1$ (20.2\% incorrect) and $16.8 \pm 7.4$ (14.6\%). All 20 draws fell below B0 in every arm.
+
+A model trained on exact features does not transfer to shot-estimated features at these shot counts (setups B and C), and its certificates then have incorrect-certificate rates far above the 1\% gate. Retraining on shot-estimated features (setup A) kept the incorrect-certificate rate low but did not restore the certificate count.
+
+%======================================================================
+\section{Robustness and secondary analyses}
+\label{sec:robustness}
+
+\subsection{Reference-method dependence: secondary low-cost levels}
+\label{sec:secondary_levels}
+
+Table~\ref{tab:robustness} (panel A) applies the same representations, training subsample, grid and split to the secondary levels, with the $\Delta$-model fitted to each level's error target. The QGD-$\Delta$ $-$ B0 difference was $+25$ [$9, 42]$ at PBE/SZ (exact Holm $p = 0.0093$) and $+52$ [$30, 74]$ at PBE/DZP ($p = 1.4 \times 10^{-5}$), but reversed at B3LYP/TZP: $-$24 [$-45, -3]$ ($p = 0.037$), with QGD-$\Delta$ certifying 806 pairs against 830 for B0. The mean-field control certified at least as many pairs as QGD-$\Delta$ at every level (QGD-$\Delta$ $-$ MF: $-$8, $-$19 and $-$45 at PBE/SZ, PBE/DZP and B3LYP/TZP). The pipeline improvement therefore depends on the low-cost method and is not a general property of the representation. All four analyses use the same electronic G4(MP2) reference; dependence on the choice of reference method was not assessed on the main data.
+
+\subsection{Split and calibration resampling and external sets}
+\label{sec:resampling_external}
+
+Over 200 CAL/TEST re-splits with the frozen models, QGD-$\Delta$ certified $380 \pm 37$, B0 $255 \pm 53$ and MF $338 \pm 37$ (QGD-$\Delta$ $-$ MF mean $+41.7$, 2.5--97.5\% range $[-35.1, 110.1]$); this analysis is post hoc and conditional on the frozen training subsample, on which QGD-$\Delta$ had its most favourable count, and it is not reproduced across training draws (Section~\ref{sec:training_draws}). A calibration-graph bootstrap gave QGD-$\Delta$ $-$ B0 $+93$ [$-25, 244$] and QGD-$\Delta$ $-$ MF $-$2 [$-118, 115$].
+
+A separate paired graph-level bootstrap assessed graph-coverage differences between QGD-$\Delta$ and each comparator using 20,000 resamples of the 181 test graphs (seed 12345). The mean coverage differences were $+0.0036$ versus B0 (95\% CI $[-0.0034, 0.0111]$), $+0.0037$ versus B5MF (95\% CI $[-0.0020, 0.0097]$), $-0.0002$ versus B5WL (95\% CI $[-0.0070, 0.0065]$), $+0.0098$ versus B4 (95\% CI $[0.0008, 0.0195]$), and $-0.0002$ versus B3 (95\% CI $[-0.0065, 0.0059]$). Only the interval for B4 excluded zero. These intervals describe uncertainty under graph-level resampling; they do not establish formal conformal validity or statistical independence.
+
+On external set X1 (40 graphs, 79 pairs, 10--14 heavy atoms), QGD-$\Delta$ certified 3 pairs and B0 4 (MF 17 with 2 incorrect and coverage 0.75; WL 8; fingerprint 7; gradient boosting 11), too few for a conclusion. On X2, a single C8H8 graph with W1-F12 reference, QGD-$\Delta$ certified 211 (1 incorrect) and B0 180 (2 incorrect), with MF 403 (8 incorrect), WL 552, fingerprint 535 and gradient boosting 531.
+
+\subsection{Low-data regime and molecular strata (pre-specified)}
+\label{sec:low_data_strata}
+
+In the low-data experiment (Table~\ref{tab:lowdata}; 20 nested subsets of 800, 2,000 and 4,000 training molecules), the QGD-$\Delta$ $-$ MF contrast was never supported: it was inconclusive at five of the six size $\times$ criterion combinations and negative at $n = 4,000$ under validation-loss selection ($-$59.8 [$-97, -22]$, Holm $p = 0.032$). QGD-$\Delta$ $-$ C11 was supported at all three sizes under decision-aligned selection, but because QGD-$\Delta$ $-$ MF was not, the pre-specified criterion for a quantum-specific low-data benefit was not met. Across five molecular-class strata (Table~\ref{tab:strata}; validation-loss selection), the QGD-$\Delta$ $-$ MF point estimate was negative in every stratum and no stratum met the pre-specified support criterion.
+
+\subsection{Dataset and feature-map scope}
+\label{sec:scope}
+
+QM9 molecules have at most nine heavy atoms (C, H, N, O, F), so every QGD feature on the main data is exactly computable on a classical computer; the feature-map constants were fixed a priori and not varied; and the readout is limited to Z-basis statistics at eight times. These choices bound what the study can say about other molecules, other Hamiltonians or regimes that are hard to simulate classically (Section~\ref{sec:limitations}).
+
+%======================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{1. What does the study establish?} In the frozen evaluation, adding the QGD-$\Delta$ correction to the original certification procedure increased the number of certified pairs from 287 to 352 without incorrect certificates and reduced the number of test molecules requiring a reference calculation from 2,256 to 2,155. This is a pipeline improvement over the original certification framework on one training subsample and one split, at GFN2-xTB.
+
+\textbf{2. What does it not establish?} It does not establish a quantum-specific contribution, an improvement that holds across training draws under the pre-specified selection rule, an improvement at every low-cost level, usefulness under finite-shot measurement, or any statement about quantum hardware or quantum computational advantage. The quantum features of these molecules were computed exactly on a classical computer.
+
+\textbf{3. What does the mean-field comparison imply?} A mean-field approximation of the same Hamiltonian, passed through the identical pipeline, certified as many or more pairs at every level (358 versus 352 at GFN2-xTB), the two models' predictions were strongly correlated ($r = 0.85$ per molecule), and the Stage-2 contrasts, the low-data experiment and the strata found no supported QGD-$\Delta$ $-$ MF difference. Within this feature map, correlations beyond the product-state approximation did not contribute detectably to certification. Because the frozen difference is not significant and equivalence was not established, a small effect in either direction cannot be excluded; the post-hoc CAL/TEST re-splits of the frozen models, for example, gave a positive mean QGD-$\Delta$ $-$ MF difference whose range included zero.
+
+\textbf{4. What do the broader classical controls imply?} A data-matched, valid classical graph kernel (WL) certified 523 pairs, and gradient boosting with about 4.3 times more data certified 615. For the resource-allocation question posed here, the classical $\Delta$-models evaluated certified more pairs on this data set, subject to the asymmetries in Section~\ref{sec:classical_controls}; the fingerprint kernel's count must be read together with its under-coverage on this split. Removing the interaction term or the dynamics did not reduce the certificate count either, although those models did not all meet the validity gate.
+
+\textbf{5. What does training variability imply?} The frozen count of 352 was favourable: under the pre-specified validation-loss selection, typical draws certified fewer pairs than B0, and calibration resampling contributed at least as much variance as the training draw. Decision-aligned selection reduced the variability and raised all representations; this is a methodological observation about matching hyper-parameter selection to the decision-level endpoint, and it applies to classical representations as well.
+
+\textbf{6. What does finite-shot behaviour imply?} All three finite-shot setups fell below B0 at 1,000 shots per time. Exactly trained models deployed on sampled features produced high incorrect-certificate rates (15.1\% in setup B, 12.2\% to 30.2\% for QGD-$\Delta$ in setup C), and retraining on sampled features (setup A) gave $242.9 \pm 26.0$. Any hardware implementation of this representation would face at least this sampling sensitivity, before hardware noise; no hardware experiment was performed.
+
+\textbf{7. What is the useful scientific contribution?} The evaluation template --- a decision-level endpoint, an unchanged certification layer, and matched mean-field and interaction-off controls passed through the identical pipeline, with repeated training draws and separate finite-shot setups --- separates ``improves the pipeline'' from ``is quantum-specifically useful''. On this task the first holds in the frozen evaluation and the second is not supported. This negative attribution result, together with its controls, is the main finding.
+
+\textbf{8. What experiment would be required to establish a quantum-specific benefit more convincingly?} At minimum: a pre-specified positive QGD-$\Delta$ $-$ MF (and QGD-$\Delta$ $-$ U0) contrast with an equivalence margin, in a protocol registered with an external time stamp; replication over repeated training draws and repeated CAL/TEST splits (nested), with the classical baselines re-drawn in the same way and data-matched; a regime in which the features are hard to compute classically, together with evidence that the contrast persists there; and evaluation at realistic shot budgets and hardware noise, with calibration performed on the same kind of features that are deployed. None of these was part of this study.
+
+%======================================================================
+\section{Limitations}
+\label{sec:limitations}
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{Single frozen draw.} The headline numbers come from one training subsample and one split; under validation-loss selection only 5 of 20 repeated draws, and 2 of 7 post-hoc redraws, exceeded B0.
+  \item \textbf{Selection-rule dependence and grid edges.} The decision-aligned result is a pipeline-selection effect, not a quantum-specific improvement. Every frozen bandwidth selection lay on the lower edge of the frozen grid, and under decision-aligned selection the QGD-$\Delta$ bandwidth lay on the lower edge of the extended grid in 95\% of draws.
+  \item \textbf{Calibration variance.} Resampling the 143 calibration graphs produced at least as much variance in the certificate count as the training draw.
+  \item \textbf{No quantum-specific attribution.} MF, interaction-off and descriptor controls matched or exceeded QGD-$\Delta$; equivalence with MF was not established; the interaction-off control did not meet the coverage gate in Stage 2.
+  \item \textbf{Classical baselines.} Stronger classical learners certified more pairs; the fingerprint kernel under-covered on this split (0.906); gradient boosting used about 4.3 times more training data with untuned settings; the classical baselines were not re-run over repeated training draws.
+  \item \textbf{Secondary-level reversal.} At B3LYP/TZP the gain over B0 reversed ($-$24).
+  \item \textbf{Reference dependence.} Correctness is defined relative to the electronic G4(MP2) reference; orderings relative to experiment or to higher-level theory were not assessed on the main data.
+  \item \textbf{Dataset.} QM9 molecules have at most nine heavy atoms (C, H, N, O, F); the test pairs are similarity-selected; the external sets are small.
+  \item \textbf{Simulation only; fixed feature map.} All quantum features were computed by exact classical simulation of at most 9 qubits (14 for X1); no hardware experiment and no hardware noise model were studied; the Hamiltonian constants were fixed and not varied. The study does not address regimes that are hard to simulate classically.
+  \item \textbf{Finite shots.} Performance fell below B0 at 1,000 shots in all three setups; exactly trained models had high incorrect-certificate rates when deployed on sampled features.
+  \item \textbf{Protocol verification.} The protocols state that they were written before the runs, but this cannot be verified from the repository history; the study is not described as formally preregistered.
+  \item \textbf{Conditional inference and test reuse.} $p$-values and intervals of the frozen evaluation are conditional on the draw and split; no nested draw $\times$ split analysis was performed. The test split had also been used by earlier stages of the project.
+  \item \textbf{Historical values.} The conference-abstract draft's $p = 0.0005$ (a Monte-Carlo resolution bound) and its finite-shot value of 246 (not regenerable) are retained only as historical values; the exact $p$-value and the seeded setup-A runs are reported as results.
+\end{enumerate}
+
+The complete list, with evidence and consequences, is in Section~\ref{sec:ref_audit} (reference audit) and the accompanying claim--evidence map.
+
+%======================================================================
+\section{Reproducibility}
+\label{sec:reproducibility}
+
+The accompanying package (QGD\_Delta\_Reproducibility/) reproduces or verifies the reported numerical results from the provided scripts and stored result artifacts. Most values are re-derived by package scripts from the stored data, the original analysis code and the original run records; four reported values (the descriptive exact binomial $p$ of Section~\ref{sec:statistical_analysis}, the Weisfeiler--Lehman re-split means of Section~\ref{sec:classical_controls} and the external-set results X1 and X2 of Section~\ref{sec:resampling_external}) are read from stored result files and are not regenerated by a package script. The package records seeds and pinned software versions (Python 3.11.14, numpy 2.4.6, scipy 1.17.1, pandas 3.0.6, scikit-learn 1.9.1, rdkit 2026.3.6), and checks the re-derived values against the frozen record. An evidence registry reads each reported value from the package result files and, where one exists, from the original run record, and stops the manuscript build on any disagreement. Deeper re-executions --- refitting the $\Delta$-models, regenerating features from SMILES, re-running one Stage-2 draw and finite-shot realisations --- reproduced the recorded outputs. The RDKit version was not recorded by the original runs; the pinned version regenerates the cached features identically in a 200-molecule check. The single historical finite-shot value (246) cannot be regenerated.
+
+%======================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+Inside an unchanged split-conformal certification procedure for isomer energy ordering, a quantum-derived graph-dynamics $\Delta$-model increased the number of certified orderings in the frozen evaluation (352 versus 287, no incorrect certificate). The increase was not attributable to the quantum interaction component, depended on the training draw, on the selection rule and on the low-cost level, did not survive finite-shot estimation, and was exceeded by classical baselines. On this task the study therefore does not support using this quantum representation for selective escalation, and it shows why matched classical controls are needed to separate pipeline improvements from quantum-specific contributions.
+
+%======================================================================
+\section{Data and code availability}
+\label{sec:data_availability}
+
+The QM9-derived data are available from the original public sources (MultiXC-QM9, figshare article 20936530; QM9-G4(MP2), DOI 10.6084/m9.figshare.7951892; C8H8 W1-F12 data, DOI 10.6084/m9.figshare.22976018) under their publishers' terms. Scripts to regenerate all derived tables and figures, a data manifest with SHA-256 checksums and the complete analysis code are in the reproducibility package. A software licence has not yet been chosen by the authors. [Repository URL / archive DOI to be added.]
+
+%======================================================================
+\section{References}
+\label{sec:ref_audit}
+
+\bibliography{qgd_delta}
+
+%======================================================================
+% Tables
+%======================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Dataset and experimental configuration. Source: \texttt{results/main\_results/main\_results.json} (counts recomputed from the raw QM9 table), \texttt{config/main\_config.yaml}.}
+\label{tab:dataset}
+\begin{tabularx}{\textwidth}{@{}p{3.8cm}X@{}}
+\toprule
+Item & Setting \\
+\midrule
+Dataset & QM9 (MultiXC-QM9 approximate energies; G4(MP2) reference) \\
+Reference energy & electronic G4(MP2) atomisation energy (0~K G4(MP2) AE with the scaled B3LYP ZPE added back) \\
+Approximate (primary) level & GFN2-xTB; secondary levels PBE/SZ, PBE/DZP, B3LYP/TZP \\
+Formula-level split (seed 20260928) & TRAIN 127 formulas / 34,610 molecules; CAL 219 / 52,532; TEST 271 / 45,913 \\
+Calibration graphs (CAL) & 143 formula graphs, 1,197 pairs \\
+Test set (TEST) & 181 formula graphs, 1,534 similarity-selected isomer pairs, 2,749 molecules \\
+TRAIN pairs ($\sigma$-model fit) & 742 pairs in 88 graphs \\
+Pair rule & $\leq$ 10 anchors per formula (formulas with $\geq$ 5 molecules); each anchor paired with its most Tanimoto-similar isomer \\
+$\Delta$-model training set & 8,000 TRAIN molecules (seed 20260929) for every kernel model; gradient boosting: all 34,610 TRAIN molecules \\
+$\Delta$-learning target & per-molecule GFN2-xTB $-$ G4(MP2) atomisation-energy error after a TRAIN-fitted linear bond-count correction \\
+Kernel model & kernel ridge regression; RBF $\gamma = m$ / median sq. distance, $m \in \{0.25, 0.5, 1, 2, 4\}$; $\lambda \in \{10^{-3}, 10^{-2}, 10^{-1}, 1\}$; 5-fold formula-grouped MSE-CV \\
+Certification & graph-maximum split-conformal bound, $\alpha = 0.05$, rank $\lceil 144 \times 0.95 \rceil = 137$ of 143 CAL graphs \\
+QGD representation & 1 qubit per heavy atom (1--9 qubits on QM9); exact classical state-vector simulation; 144 features per molecule \\
+Statistical tests & graph-level paired sign-flip test (exact enumeration; historical $10^4$-permutation Monte Carlo), graph-cluster bootstrap ($10^4$), Holm over 5 comparators \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main certification results (frozen evaluation, GFN2-xTB $\rightarrow$ electronic G4(MP2)). Paired difference QGD-$\Delta$ $-$ B0: $+$65 certificates, 95\% graph-cluster bootstrap CI $[39, 92]$; graphs better/worse 67/23. Exact two-sided sign-flip $p = 2.2\mathrm{e}{-}06$ (raw), Holm-adjusted over five comparators $p = 4.39\mathrm{e}{-}06$. Historical value ($10^4$ Monte-Carlo permutations, as reported in the historical conference-abstract draft): Holm $p = 0.0005$, which is the Monte-Carlo resolution floor. Frozen evaluation only (one training subsample, one CAL/TEST split); see Tables~\ref{tab:stage2} and \ref{tab:robustness} for robustness. Source: \texttt{results/main\_results/main\_results.json}, \texttt{results/statistics/main\_tests.json}.}
+\label{tab:main}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}X p{2.3cm} p{1.7cm} p{2.4cm} p{1.9cm} X p{2.3cm}@{}}
+\toprule
+Model & Certified pairs (of 1,534) & Wrong certificates & Graph coverage [95\% CP] & Median bound (kcal/mol) & Test molecules still needing G4(MP2) (of 2,749) & Pair-residual MAE (kcal/mol) \\
+\midrule
+B0 frozen certification graph (no $\Delta$-model) & 287 & 2 & $0.934$ $[0.887, 0.965]$ & 10.56 & 2256 & 3.39 \\
+QGD-$\Delta$ (Q1) & 352 & 0 & $0.961$ $[0.922, 0.984]$ & 11.49 & 2155 & 2.72 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Matched classical controls and classical baselines (frozen evaluation). Caveats (disclosed): (i) the fingerprint kernel B4 under-covers on this split (graph coverage $0.906$, CP upper limit $0.944 < 0.95$; mean over 200 CAL/TEST re-splits $0.952$); (ii) gradient boosting B3 used 34,610 training molecules versus 8,000 for every kernel model ($\approx$4.3$\times$). Molecule-level Pearson correlation of QGD-$\Delta$ and mean-field predictions $0.85$ (2,749 molecules); pair level $0.73$ (1,534 pairs). $U = 0$ and C11 rows are single-draw Stage-1 diagnostics (no paired test recorded in this table). Source: \texttt{results/controls/controls.json}.}
+\label{tab:controls}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}X p{1.9cm} p{1.2cm} p{1cm} p{2.4cm} p{2.2cm} X p{1.8cm}@{}}
+\toprule
+Model & Training molecules & Certified & Wrong & Graph coverage [95\% CP] & Model $-$ QGD-$\Delta$ & 95\% CI (model $-$ QGD-$\Delta$) & Holm $p$ (exact) \\
+\midrule
+QGD-$\Delta$ (Q1) & 8,000 & 352 & 0 & $0.961$ $[0.922, 0.984]$ & --- & --- & --- \\
+Mean-field control (B5-MF) & 8,000 & 358 & 0 & $0.928$ $[0.880, 0.961]$ & $+$6 & $[-14, 26]$ & 0.622 \\
+Weisfeiler--Lehman kernel (B5-WL) & 8,000 & 523 & 0 & $0.961$ $[0.922, 0.984]$ & $+$171 & $[141, 201]$ & $1.3\mathrm{e}{-}23$ \\
+Morgan-fingerprint Tanimoto kernel (B4) & 8,000 & 505 & 1 & $0.906$ $[0.854, 0.944]$ & $+$153 & $[124, 181]$ & $2.1\mathrm{e}{-}20$ \\
+Gradient boosting (B3) & 34,610 & 615 & 0 & $0.956$ $[0.915, 0.981]$ & $+$263 & $[229, 298]$ & $3\mathrm{e}{-}35$ \\
+Shuffled-label control & 8,000 & 200 & 3 & $0.945$ $[0.901, 0.973]$ & --- & --- & --- \\
+Random-feature control & 8,000 & 208 & 2 & $0.945$ $[0.901, 0.973]$ & --- & --- & --- \\
+Composition/bond-count descriptors (C11, Stage-1) & 8,000 & 353 & 2 & $0.934$ & --- & --- & --- \\
+QGD with interaction off ($U = 0$, Stage-1) & 8,000 & 418 & 1 & $0.928$ & --- & --- & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Stage-2 repeated training-draw results. 20 pre-specified training draws (seeds $\mathrm{default}\text{\_}\mathrm{rng}([20261001, 1, j])$), frozen CAL/TEST split, common extended grid. The decision-aligned (PD-CV) criterion changes only model selection and is applied identically to every representation: it is a pipeline-selection result, NOT evidence of a quantum-specific improvement. Under PD-CV the QGD-$\Delta$ bandwidth sits on the lower grid edge in 95\% of draws. Rows marked ``fails'' did not meet the pre-specified coverage gate and are diagnostic only. Recorded pre-specified status: E (evidence insufficient for a quantum-specific contribution). Source: \texttt{results/stage2/stage2\_summary.json}.}
+\label{tab:stage2}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}X X p{2.8cm} p{1.2cm} p{1.4cm} p{1.6cm} p{1.4cm}@{}}
+\toprule
+Representation & Selection criterion & Certificates mean $\pm$ SD (20 draws) & Range & Draws above B0 (287) & Mean graph coverage & Coverage gate \\
+\midrule
+QGD-$\Delta$ (Q) & validation-loss (MSE-CV; primary) & $257.5 \pm 40.3$ & 173--315 & 5/20 & 0.959 & passes \\
+QGD-$\Delta$ (Q) & decision-aligned (PD-CV; secondary) & $382.9 \pm 25.8$ & 329--423 & 20/20 & 0.946 & passes \\
+Mean-field (MF) & validation-loss (MSE-CV; primary) & $275.3 \pm 75.4$ & 159--408 & 9/20 & 0.943 & passes \\
+Mean-field (MF) & decision-aligned (PD-CV; secondary) & $377.9 \pm 58.6$ & 244--450 & 19/20 & 0.922 & fails \\
+QGD, interaction off (U0) & validation-loss (MSE-CV; primary) & $437.8 \pm 21.5$ & 395--471 & 20/20 & 0.904 & fails \\
+QGD, interaction off (U0) & decision-aligned (PD-CV; secondary) & $429.1 \pm 24.4$ & 382--470 & 20/20 & 0.905 & fails \\
+No-dynamics descriptors (ND24) & validation-loss (MSE-CV; primary) & $494.6 \pm 46.2$ & 328--537 & 20/20 & 0.882 & fails \\
+No-dynamics descriptors (ND24) & decision-aligned (PD-CV; secondary) & $480.4 \pm 30.5$ & 429--523 & 20/20 & 0.907 & fails \\
+Composition/bond counts (C11) & validation-loss (MSE-CV; primary) & $324.6 \pm 23.9$ & 257--352 & 18/20 & 0.940 & passes \\
+Composition/bond counts (C11) & decision-aligned (PD-CV; secondary) & $328.1 \pm 17.1$ & 293--352 & 20/20 & 0.939 & passes \\
+C11 $\oplus$ Q & validation-loss (MSE-CV; primary) & $344.9 \pm 81.9$ & 94--479 & 17/20 & 0.951 & passes \\
+C11 $\oplus$ Q & decision-aligned (PD-CV; secondary) & $403.4 \pm 57.8$ & 296--506 & 20/20 & 0.950 & passes \\
+C11 $\oplus$ MF & validation-loss (MSE-CV; primary) & $400.9 \pm 91.2$ & 219--517 & 17/20 & 0.945 & passes \\
+C11 $\oplus$ MF & decision-aligned (PD-CV; secondary) & $418.8 \pm 59.2$ & 294--517 & 20/20 & 0.951 & passes \\
+C11 $\oplus$ U0 & validation-loss (MSE-CV; primary) & $465.3 \pm 37.2$ & 370--523 & 20/20 & 0.932 & passes \\
+C11 $\oplus$ U0 & decision-aligned (PD-CV; secondary) & $457.4 \pm 40.5$ & 364--520 & 20/20 & 0.936 & passes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Stage-2 instability diagnostics for QGD-$\Delta$ (pre-specified). Source: \texttt{results/stage2/stage2\_supplementary.json} (instability\_Q), re-derived from \texttt{analysis/STAGE2/results/s2\_summary.json}.}
+\label{tab:instability}
+\begin{tabularx}{\textwidth}{@{}p{2.0cm} X p{3.5cm} X@{}}
+\toprule
+Diagnostic (Stage-2 protocol \S8) & Quantity & QGD-$\Delta$ value [95\% CI] & Reading \\
+\midrule
+D1 hyper-parameter fixing & SD(fixed modal hp) / SD(validation-loss selection) & $0.91$ [$0.73, 1.03$] & fixing the selected hyper-parameters barely reduces between-draw SD \\
+D2 ridge sensitivity (diagnostic only) & range of test certificates over the 6 $\lambda$ values at the selected $m$ (mean over draws) & 359 (min 305, max 396) & certification is very sensitive to the ridge level; never used for selection \\
+D3 calibration-sample size & within-draw SD (500 CAL-graph bootstraps) vs across-draw SD & 53.4 vs 40.3 & calibration-quantile variance is at least as large as training-draw variance \\
+H6 decision-aligned selection & SD(PD-CV) / SD(MSE-CV); mean change PD $-$ MSE & $0.64$ [$0.42, 0.99]$; $+125.4$ [$103.9, 146.9$] & a property of the selection rule, applied identically to every representation \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Finite-shot results (two separate experimental setups). Setups A and B answer different questions and must not be pooled. Noiseless reference: 352 certificates (both code paths). Mean graph coverage of setup B: $0.946$ (1,000 shots) and $0.967$ (10,000 shots); nominal $137/144 \approx 0.951$. The historical conference-abstract draft's single unseeded setup-A value (246) lies inside the setup-A range; it cannot be regenerated because the original sampler seed used Python's salted \texttt{str} hash. Source: \texttt{results/finite\_shot/finite\_shot\_setupA.json}, \texttt{finite\_shot\_setupB.json}.}
+\label{tab:finiteshot}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}c X p{1.6cm} p{1.5cm} p{2.4cm} p{1cm} X p{1.8cm}@{}}
+\toprule
+Setup & Protocol & Shots per time point & Seeded realisations & Certificates mean $\pm$ SD & Range & Wrong certificates (pooled rate) & Realisations below B0 (287) \\
+\midrule
+A & trained AND deployed on shot features & 1000 & 10 & $242.9 \pm 26.0$ & 196--281 & 6 (0.2\%) & 10/10 \\
+B & trained on EXACT features, deployed on shot features & 1000 & 20 & $19.15 \pm 7.8$ & 3--34 & 58 (15.1\%) & 20/20 \\
+B & trained on EXACT features, deployed on shot features & 10000 & 10 & $39.9 \pm 15.4$ & 21--74 & 24 (6.0\%) & 10/10 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Finite-shot setup C: per-training-draw deployment on shot-estimated features (Stage-2 FS2). Setup C is the pre-specified Stage-2 experiment FS2: for each of the 20 training draws, that draw's model trained on EXACT features is deployed on one 1,000-shot realisation (seed policy: $\mathrm{default}\text{\_}\mathrm{rng}([20261001, 3, 1000, 1000 + j, \mathrm{molecule\_index}])$). It is reported separately from setups A and B and never pooled with them. Recorded paired contrasts (Holm over four tests): Q(shot) $-$ C11 $-$313.0 [$-323.1, -300.5$] (validation-loss) and $-$308.6 [$-315.4, -301.8$] (decision-aligned), both negative. Source: \texttt{results/stage2/stage2\_supplementary.json} (FS2), re-derived from \texttt{analysis/STAGE2/results/main/d*\textunderscore Q.json} and \texttt{d*\textunderscore C11+Q.json}.}
+\label{tab:setupc}
+\setlength{\tabcolsep}{3pt}
+\small
+\begin{tabularx}{\textwidth}{@{}X X p{1.5cm} p{2.2cm} p{1.6cm} p{2.2cm} p{1cm} X p{1.4cm} p{1.5cm}@{}}
+\toprule
+Model & Selection criterion & Shots per time point & Training draws (1 realisation each) & Noiseless mean (same draws) & Certificates mean $\pm$ SD & Range & Wrong certificates (pooled rate) & Mean graph coverage & Draws below B0 (287) \\
+\midrule
+QGD-$\Delta$ (Q) & validation-loss (MSE-CV; primary) & 1000 & 20 & 257.5 & $11.6 \pm 5.0$ & 3--21 & 70 (30.2\%) & 0.951 & 20/20 \\
+C11 $\oplus$ Q & validation-loss (MSE-CV; primary) & 1000 & 20 & 344.9 & $11.7 \pm 6.1$ & 4--26 & 47 (20.2\%) & 0.960 & 20/20 \\
+QGD-$\Delta$ (Q) & decision-aligned (PD-CV; secondary) & 1000 & 20 & 382.9 & $19.6 \pm 9.7$ & 5--34 & 48 (12.2\%) & 0.954 & 20/20 \\
+C11 $\oplus$ Q & decision-aligned (PD-CV; secondary) & 1000 & 20 & 403.4 & $16.8 \pm 7.4$ & 6--35 & 49 (14.6\%) & 0.951 & 20/20 \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Robustness and secondary energy-level analysis. \textit{Panel A ---} frozen evaluation at all four approximate levels (same $\Delta$-models, same split). At B3LYP/TZP the direction reverses: QGD-$\Delta$ certifies fewer pairs than B0. The mean-field control certifies at least as many pairs as QGD-$\Delta$ at every level. \textit{Panel B ---} robustness analyses. Sources: \texttt{results/statistics/main\_tests.json}, \texttt{results/main\_results/main\_results.json}, \texttt{results/controls/controls.json}, \texttt{results/provenance/xtb\_level\_check.json}, \texttt{analysis/QML/results/qml\_external.json}.}
+\label{tab:robustness}
+\begin{tabularx}{\textwidth}{@{}X c c c c c@{}}
+\toprule
+Approximate level & B0 & QGD-$\Delta$ & Mean-field & QGD-$\Delta$ $-$ B0 [95\% CI] & Holm $p$ (exact) \\
+\midrule
+GFN2-xTB & 287 & 352 & 358 & $+65$ [$39, 92$] & $4.4\mathrm{e}{-}6$ \\
+PBE/SZ & 41 & 66 & 74 & $+25$ [$9, 42$] & 0.009 \\
+PBE/DZP & 679 & 731 & 750 & $+52$ [$30, 74$] & $1.4\mathrm{e}{-}5$ \\
+B3LYP/TZP & 830 & 806 & 851 & $-$24 [$-45, -3$] & 0.037 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{1em}
+\centering
+\begin{tabularx}{\textwidth}{@{}X X X@{}}
+\toprule
+Analysis & Result & Note \\
+\midrule
+7 training subsamples (frozen grid, MSE-CV; Stage 1) & QGD-$\Delta$ 352, 335, 272, 233, 136, 257, 252 & mean $262.4 \pm 71.1$; above B0 in 2 of 7 \\
+Same 7 subsamples, mean-field & 358, 319, 316, 328, 376, 366, 200 & above B0 in 6 of 7 \\
+200 CAL/TEST re-splits, frozen models & QGD-$\Delta$ $380 \pm 37$; B0 $255 \pm 53$; MF $338 \pm 37$ & conditional on the frozen training subsample \\
+Calibration-graph bootstrap (2,000) & QGD-$\Delta$ $-$ B0 mean $+93$ [$-25, 244$] & QGD-$\Delta$ $-$ MF mean $-$2 [$-118, 115$] \\
+External X1 (40 graphs, 79 pairs, 10--14 heavy atoms) & B0 4, Q1 3, B5MF 17, B5WL 8, B4 7, B3 11 & MF coverage 0.75 with 2 wrong; underpowered \\
+External X2 (C8H8, single graph, W1-F12 reference) & B0 180/2, Q1 211/1, B5MF 403/8, B5WL 552/1, B4 535/1, B3 531/0 & certified/wrong; single formula graph \\
+GFN2-xTB level identity (tblite vs MultiXC; classical S2 stage) & median $|\Delta|$ $0.0016$ kcal/mol, RMS $0.021$ & 34,593 TRAIN-formula molecules; energies centred within formula (not a pair-gap statistic) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Low-data regime (Stage-2 E6, pre-specified; 20 nested subsets per size). Pre-specified criterion for a quantum-specific low-data benefit: Q $-$ C11 and Q $-$ MF both supported at $\geq$ 2 of 3 sizes. Recorded Stage-2 status reasons: ``B: low-data sizes with Q $>$ C11 and Q $>$ MF supported $= 0$; strata with quantum-specific support $= []$''. Q $-$ MF is never supported. Source: \texttt{results/stage2/stage2\_supplementary.json} (lowdata), re-derived from \texttt{analysis/STAGE2/results/lowdata/}.}
+\label{tab:lowdata}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}c c c c c p{4.5cm} p{4.5cm}@{}}
+\toprule
+Training molecules $n$ & Selection & QGD-$\Delta$ mean (SD) & Mean-field mean (SD) & C11 mean (SD) & Q $-$ MF [95\% CI] & Q $-$ C11 [95\% CI] \\
+\midrule
+800 & validation-loss & 255.3 (87) & 314.6 (75) & 286.8 (53) & $-$59.2 [$-109, -7$]; $p_{\mathrm{Holm}}$ 0.078; inconclusive & $-$31.5 [$-80, 16$]; $p_{\mathrm{Holm}}$ 0.243; inconclusive \\
+800 & decision-aligned & 343.7 (35) & 339.2 (19) & 296.4 (41) & $+$4.5 [$-12, 21$]; $p_{\mathrm{Holm}}$ 1.000; inconclusive & $+$47.3 [$26, 71$]; $p_{\mathrm{Holm}}$ 0.004; supported \\
+2,000 & validation-loss & 265.8 (60) & 287.4 (69) & 307.8 (42) & $-$21.6 [$-48, 8$]; $p_{\mathrm{Holm}}$ 0.139; inconclusive & $-$42.0 [$-71, -14$]; $p_{\mathrm{Holm}}$ 0.078; inconclusive \\
+2,000 & decision-aligned & 367.4 (26) & 363.2 (29) & 307.9 (21) & $+$4.2 [$-12, 19$]; $p_{\mathrm{Holm}}$ 1.000; inconclusive & $+$59.5 [$45, 75$]; $p_{\mathrm{Holm}}$ 0.00053; supported \\
+4,000 & validation-loss & 232.2 (58) & 291.9 (66) & 313.8 (34) & $-$59.8 [$-97, -22$]; $p_{\mathrm{Holm}}$ 0.032; negative & $-$81.5 [$-111, -52$]; $p_{\mathrm{Holm}}$ 0.003; negative \\
+4,000 & decision-aligned & 375.4 (26) & 380.1 (51) & 321.8 (21) & $-$4.8 [$-32, 23$]; $p_{\mathrm{Holm}}$ 1.000; inconclusive & $+$53.6 [$38, 69$]; $p_{\mathrm{Holm}}$ 0.00091; supported \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Molecular-class strata (Stage-2 E7, pre-specified; validation-loss selection, 20 draws). A stratum counts as supported only if the contrast is Holm-significant (15 tests), its mean is $\geq \max(5, 5\%$ of the comparator) and its CI excludes 0. Q $-$ MF is negative in point estimate in every stratum; no stratum is supported. Source: \texttt{results/stage2/stage2\_supplementary.json} (strata) $=$ \texttt{analysis/STAGE2/results/s2\_summary.json} (strata).}
+\label{tab:strata}
+\begin{tabularx}{\textwidth}{@{}p{2.2cm} c >{\raggedright\arraybackslash}X p{2.8cm} p{2.8cm} p{2.8cm} c@{}}
+\toprule
+Stratum (formula elements) & TEST pairs & Mean certificates Q / MF / C11 / C11$\oplus$Q & Q $-$ MF [95\% CI] & Q $-$ C11 & C11$\oplus$Q $-$ C11 & Supported regime \\
+\midrule
+CH only & 115 & 22.7 / 26.4 / 36.9 / 27.4 & $-$3.75 [$-6.0, -1.5$]; $p_{\mathrm{Holm}}$ 0.064 & $-$14.15; $p_{\mathrm{Holm}}$ 0.001 & $-$9.50; $p_{\mathrm{Holm}}$ 0.001 & no \\
+CHN & 317 & 55.6 / 58.8 / 61.0 / 65.1 & $-$3.15 [$-8.2, 2.5$]; $p_{\mathrm{Holm}}$ 0.404 & $-$5.35; $p_{\mathrm{Holm}}$ 0.067 & $+$4.15; $p_{\mathrm{Holm}}$ 0.152 & no \\
+CHO & 359 & 51.0 / 54.0 / 69.7 / 83.5 & $-$3.00 [$-13.0, 7.0$]; $p_{\mathrm{Holm}}$ 0.910 & $-$18.70; $p_{\mathrm{Holm}}$ 0.001 & $+$13.80; $p_{\mathrm{Holm}}$ 0.057 & no \\
+CHNO & 525 & 104.8 / 109.5 / 120.5 / 138.8 & $-$4.70 [$-18.6, 9.0$]; $p_{\mathrm{Holm}}$ 0.910 & $-$15.65; $p_{\mathrm{Holm}}$ 0.013 & $+$18.30; $p_{\mathrm{Holm}}$ 0.096 & no \\
+F-containing & 218 & 23.4 / 26.6 / 36.6 / 30.2 & $-$3.20 [$-5.8, -0.5$]; $p_{\mathrm{Holm}}$ 0.108 & $-$13.25; $p_{\mathrm{Holm}}$ 0.001 & $-$6.40; $p_{\mathrm{Holm}}$ 0.082 & no \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Claim--evidence and limitation summary. Full ledger: the accompanying claim--evidence map.}
+\label{tab:claims}
+\begin{tabularx}{\textwidth}{@{}p{4.0cm} p{2.0cm} >{\raggedright\arraybackslash}X p{2.4cm}@{}}
+\toprule
+Claim & Status & Evidence & Qualification \\
+\midrule
+QGD-$\Delta$ certified more pairs than the original certifier B0 in the frozen evaluation & VERIFIED (frozen draw) & 352 vs 287, $+$65 [$39, 92$], exact Holm $p$ $4.4\times10^{-6}$ & single training subsample and split \\
+The improvement over B0 is robust to the training draw & NOT SUPPORTED (validation-loss selection) & $257.5 \pm 40.3$; above B0 in 5/20 draws & PD-CV: $382.9 \pm 25.8$, 20/20 --- selection-rule effect, not quantum-specific \\
+The improvement over B0 holds at other approximate levels & QUALIFIED & PBE/SZ $+$25, PBE/DZP $+$52; B3LYP/TZP $-$24 (reversal) & level dependent \\
+QGD-$\Delta$ outperforms classical baselines & NOT SUPPORTED & MF 358, WL 523, fingerprint 505, GB 615 & B4 under-covers; B3 has 4.3$\times$ data \\
+The gain is attributable to the quantum (interacting) component & NOT SUPPORTED & Q1 $-$ MF $= -6$ (exact $p$ 0.62); U0 418 $>$ Q1 on the frozen draw; Stage-2 status E & equivalence with MF not established \\
+QGD-$\Delta$ remains useful under finite shots & NOT SUPPORTED & setup A $242.9 \pm 26.0$ ($<$ 287 in 10/10); setup B $19.15 \pm 7.8$ (15.1\% wrong) & separate setups, never pooled \\
+Performance benefit over classical computation, or on quantum hardware & NOT CLAIMED & no hardware experiment; exact classical simulation of $\leq$ 9 qubits (QM9) & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%======================================================================
+% Figures
+%======================================================================
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig1_workflow}
+\caption{QGD-$\Delta$ workflow. Each molecule's heavy-atom graph defines a Hamiltonian; exact classical simulation of its dynamics gives 144 per-molecule features; a kernel ridge $\Delta$-model predicts the bond-corrected GFN2-xTB error; pair corrections are differences of per-molecule predictions; the unchanged split-conformal procedure (B0) certifies a pair when its corrected gap exceeds its graph-calibrated bound. The mean-field control replaces only the dynamics. Script: \texttt{QGD\_Delta\_Reproducibility/scripts/generate\_figures.py}. Location: Sections~\ref{sec:introduction} and \ref{sec:methods}.}
+\label{fig:workflow}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig2_split_certification}
+\caption{Dataset and certification pipeline. (a) Formula-disjoint TRAIN/CAL/TEST partition with the numbers of formulas, molecules, graphs and pairs. (b) QGD-$\Delta$ test pairs: absolute corrected gap against calibrated bound; pairs above the diagonal are certified. Data: \texttt{results/main\_results/main\_results.json}, \texttt{results/main\_results/test\_edge\_certificates.csv}. Script: \texttt{scripts/generate\_figures.py}. Location: Sections~\ref{sec:dataset}, \ref{sec:conformal_certification} and \ref{sec:data_splitting}.}
+\label{fig:certification}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig3_main_certificates}
+\caption{Primary certification and control comparison (frozen evaluation, GFN2-xTB $\rightarrow$ electronic G4(MP2)). Certified pairs (of 1,534) with the number of incorrect certificates. The bracket gives the QGD-$\Delta$ $-$ B0 difference with its graph-cluster bootstrap CI and exact Holm-adjusted $p$-value. $\dagger$ The fingerprint kernel under-covers on this split. $\ddagger$ Gradient boosting was trained on about 4.3 times more molecules. Data: \texttt{results/main\_results/main\_results.json}, \texttt{results/controls/controls.json}, \texttt{results/statistics/main\_tests.json}. Script: \texttt{scripts/generate\_figures.py}. Location: Sections~\ref{sec:primary_results}--\ref{sec:classical_controls}.}
+\label{fig:cert_counts}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig4_stage2_draws}
+\caption{Training-draw variability (Stage 2). Certified pairs over 20 training draws for QGD-$\Delta$, the mean-field control and the C11 descriptor model under validation-loss and decision-aligned selection (boxes, individual draws, mean $\pm$ SD and number of draws above B0). Dashed line: B0; dotted line: the frozen QGD-$\Delta$ draw. $*$ Fails the coverage gate. The decision-aligned rule is a model-selection effect, not a quantum-specific improvement. Data: \texttt{results/stage2/stage2\_summary.json}. Script: \texttt{scripts/generate\_figures.py}. Location: Section~\ref{sec:training_draws}.}
+\label{fig:stage2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_finite_shot_three_setups}
+\caption{Finite-shot behaviour in three separate setups. (a) Setup A: trained and deployed on shot-estimated features (1,000 shots per time, 10 seeded realisations). (b) Setup B: frozen exact-feature model deployed on shot-estimated features (1,000 shots, 20 realisations; 10,000 shots, 10 realisations) with incorrect-certificate rates. (c) Setup C: each Stage-2 training draw's exact-feature QGD-$\Delta$ model deployed on one 1,000-shot realisation, under validation-loss and decision-aligned selection. The setups answer different questions and are not pooled. Reference lines: noiseless frozen QGD-$\Delta$ (352) and B0 (287). Data: \path{results/finite_shot/finite_shot_setupA.json}, \path{results/finite_shot/finite_shot_setupB.json}, \path{results/stage2/stage2_supplementary.json}. Script: \path{scripts/generate_manuscript_supplement.py}. Location: Section~\ref{sec:finite_shot_results}.}
+\label{fig:finiteshot}
+\end{figure}
+
+%======================================================================
+% Supplementary Information
+%======================================================================
+
+\section*{Supplementary Information (outline)}
+\label{sec:supplementary}
+
+\sloppy\textbf{S1. Data provenance} --- sources, join, checksums, regeneration (\texttt{data/README.md}, \texttt{data/checksums.txt}).
+
+\textbf{S2. Certification layer} --- pair descriptors $\psi_e$, scale model, derivation of the graph-level guarantee. (Pointer only; see code and result files.)
+
+\sloppy\textbf{S3. Feature definitions and feature-block ablations} (\texttt{results/controls/controls.json}).
+
+\textbf{S4. Hyper-parameter grids and selected values} --- frozen grid, exploratory extended grid, Stage-2 grid, grid-edge rates. (Pointer only; see code and result files.)
+
+\sloppy\textbf{S5. Complete statistics} --- all paired tests with Monte-Carlo and exact $p$-values (\texttt{QGD\_Delta\_Reproducibility/docs/STATISTICS\_REGISTRY.md}).
+
+\sloppy\textbf{S6. Stage-2 per-draw results, contrasts, low-data and strata analyses} (\texttt{results/stage2/stage2\_summary.json}, \texttt{results/stage2/stage2\_supplementary.json}).
+
+\sloppy\textbf{S7. Finite-shot per-realisation results, setups A, B and C} (\texttt{QGD\_Delta\_Reproducibility/docs/FINITE\_SHOT\_REGISTRY.md}, \texttt{results/stage2/stage2\_supplementary.json}).
+
+\sloppy\textbf{S8. External sets X1 and X2.} (Pointer only; see \texttt{analysis/QML/results/qml\_external.json}.)
+
+\sloppy\textbf{S9. Values removed from the record and the reasons} (\texttt{QGD\_Delta\_Reproducibility/docs/EXPERIMENT\_REGISTRY.md}).
+
+\textbf{S10. Evidence registry and claim--evidence map} (Section~\ref{sec:ref_audit} and the accompanying claim--evidence map).
+
+\end{document}

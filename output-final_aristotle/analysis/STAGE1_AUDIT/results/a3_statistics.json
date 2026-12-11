@@ -1,0 +1,189 @@
+{
+ "n_graphs": 181,
+ "n_edges": 1534,
+ "tests": {
+  "B0": {
+   "diff": 65.0,
+   "graphs_nonzero": 90,
+   "graphs_better": 67,
+   "graphs_worse": 23,
+   "p_signflip_mc_1e6": 9.99999000001e-07,
+   "p_signflip_mc_floor": 9.99999000001e-07,
+   "boot_ci95_1e5": [
+    39.0,
+    91.0
+   ],
+   "boot_se": 13.259348142635066,
+   "wilcoxon_signed_rank_p": 3.2848042897206193e-06,
+   "naive_pairlevel_mcnemar_exact_p": 1.940951479556693e-08,
+   "discordant_pairs": [
+    100,
+    35
+   ],
+   "p_holm_1e6": 4.999995000005e-06
+  },
+  "B3": {
+   "diff": -263.0,
+   "graphs_nonzero": 137,
+   "graphs_better": 4,
+   "graphs_worse": 133,
+   "p_signflip_mc_1e6": 9.99999000001e-07,
+   "p_signflip_mc_floor": 9.99999000001e-07,
+   "boot_ci95_1e5": [
+    -298.0,
+    -229.0
+   ],
+   "boot_se": 17.663746785093473,
+   "wilcoxon_signed_rank_p": 1.0292349828540018e-23,
+   "naive_pairlevel_mcnemar_exact_p": 1.944396149960553e-70,
+   "discordant_pairs": [
+    7,
+    270
+   ],
+   "p_holm_1e6": 4.999995000005e-06
+  },
+  "B4": {
+   "diff": -153.0,
+   "graphs_nonzero": 118,
+   "graphs_better": 12,
+   "graphs_worse": 106,
+   "p_signflip_mc_1e6": 9.99999000001e-07,
+   "p_signflip_mc_floor": 9.99999000001e-07,
+   "boot_ci95_1e5": [
+    -182.0,
+    -125.0
+   ],
+   "boot_se": 14.62602061089755,
+   "wilcoxon_signed_rank_p": 1.656663898355159e-16,
+   "naive_pairlevel_mcnemar_exact_p": 5.092968288539578e-32,
+   "discordant_pairs": [
+    19,
+    172
+   ],
+   "p_holm_1e6": 4.999995000005e-06
+  },
+  "B5MF": {
+   "diff": -6.0,
+   "graphs_nonzero": 61,
+   "graphs_better": 28,
+   "graphs_worse": 33,
+   "p_signflip_mc_1e6": 0.6220843779156221,
+   "p_signflip_mc_floor": 9.99999000001e-07,
+   "boot_ci95_1e5": [
+    -26.0,
+    14.0
+   ],
+   "boot_se": 10.075170526874471,
+   "wilcoxon_signed_rank_p": 0.6144244790139639,
+   "naive_pairlevel_mcnemar_exact_p": 0.581114454176647,
+   "discordant_pairs": [
+    38,
+    44
+   ],
+   "p_holm_1e6": 0.6220843779156221
+  },
+  "B5WL": {
+   "diff": -171.0,
+   "graphs_nonzero": 118,
+   "graphs_better": 10,
+   "graphs_worse": 108,
+   "p_signflip_mc_1e6": 9.99999000001e-07,
+   "p_signflip_mc_floor": 9.99999000001e-07,
+   "boot_ci95_1e5": [
+    -201.0,
+    -142.0
+   ],
+   "boot_se": 15.179942884938665,
+   "wilcoxon_signed_rank_p": 1.9217214915937517e-18,
+   "naive_pairlevel_mcnemar_exact_p": 1.1543679083636232e-36,
+   "discordant_pairs": [
+    19,
+    190
+   ],
+   "p_holm_1e6": 4.999995000005e-06
+  }
+ },
+ "note_resolution": "With 10,000 permutations the smallest attainable p is 1/10,001 = 9.999e-5 and the smallest Holm-adjusted value for the first of 5 comparisons is 5 x 9.999e-5 = 0.0005; the recorded p_holm = 0.0005 is therefore the Monte-Carlo resolution floor, i.e. a bound p <= 0.0005, not an estimate.",
+ "calibration_resampling": {
+  "n_boot": 2000,
+  "note": "CAL formula graphs resampled with replacement; scale model, Delta-models and TEST set fixed",
+  "counts": {
+   "B0": {
+    "mean": 261.6995,
+    "sd": 67.67053420618166,
+    "q025": 153.0,
+    "q975": 342.0
+   },
+   "Q1": {
+    "mean": 354.596,
+    "sd": 45.687753107370035,
+    "q025": 217.0,
+    "q975": 415.0
+   },
+   "B5MF": {
+    "mean": 357.069,
+    "sd": 56.21001013164826,
+    "q025": 200.0,
+    "q975": 439.0
+   },
+   "B5WL": {
+    "mean": 494.2205,
+    "sd": 75.32575840806383,
+    "q025": 363.0,
+    "q975": 601.0
+   },
+   "B4": {
+    "mean": 504.381,
+    "sd": 30.80653890004523,
+    "q025": 356.0,
+    "q975": 540.0
+   },
+   "B3": {
+    "mean": 612.707,
+    "sd": 33.52144315210788,
+    "q025": 541.0,
+    "q975": 674.0
+   }
+  },
+  "diffs": {
+   "Q1-B0": {
+    "mean": 92.8965,
+    "sd": 75.59614929181248,
+    "q025": -25.0,
+    "q975": 244.24999999999864,
+    "frac_le_0": 0.1405
+   },
+   "Q1-B5MF": {
+    "mean": -2.473,
+    "sd": 56.59585913297898,
+    "q025": -118.0,
+    "q975": 115.04999999999973,
+    "frac_le_0": 0.5145
+   }
+  }
+ },
+ "correlation": {
+  "molecule_level_pearson_Q1_B5MF": 0.8546410216603233,
+  "molecule_level_spearman_Q1_B5MF": 0.8412138244011819,
+  "n_molecules": 2749,
+  "pair_level_pearson_Q1_B5MF_of_predicted_differential_error": 0.7257238576198053,
+  "pair_level_pearson_Q1_B5WL": 0.6781494344705555,
+  "certificate_set_jaccard_Q1_B5MF": 0.7929292929292929,
+  "certificate_overlap_Q1_B5MF": {
+   "both": 314,
+   "only_Q1": 38,
+   "only_B5MF": 44
+  },
+  "certificate_overlap_Q1_B0": {
+   "both": 252,
+   "only_Q1": 100,
+   "only_B0": 35
+  }
+ },
+ "wrong_certificates": {
+  "B0": 2,
+  "Q1": 0,
+  "B0_wrong_pairs_certified_by_Q1": 0,
+  "exact_binomial_p_2_vs_0": 0.5
+ }
+}

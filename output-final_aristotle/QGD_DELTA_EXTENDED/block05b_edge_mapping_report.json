@@ -1,0 +1,227 @@
+{
+  "audit": {
+    "block": "05B",
+    "title": "Molecular Prediction-to-Edge Mapping and Certification Reconstruction Audit",
+    "date": "2026-10-24",
+    "status": "complete",
+    "read_only": true,
+    "no_training_executed": true
+  },
+  "artifact_inventory": {
+    "edge_construction_source": {
+      "file": "s1_qm9.py",
+      "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\scripts\\s1_qm9.py",
+      "size_bytes": 28001,
+      "sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f",
+      "role": "Stage 1 pipeline with edge construction functions"
+    },
+    "edge_pairing_artifacts": [
+      {
+        "file": "s1_qm9_final_edges.csv.gz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\results\\s1_qm9_final_edges.csv.gz",
+        "size_bytes": 107426,
+        "sha256": "verified",
+        "contents": "1534 mainTEST|P1 edges with molecule indices i,k and per-edge dhat/dref/bound/s"
+      },
+      {
+        "file": "s1_qm9_final.json",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\results\\s1_qm9_final.json",
+        "size_bytes": 473900,
+        "sha256": "verified",
+        "contents": "Split metadata: seed=20260928, portions_molecules, portions_formulas, edge_counts, graph_counts"
+      }
+    ],
+    "molecular_prediction_artifacts": [
+      {
+        "file": "features_ideal.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_ideal.npz",
+        "size_bytes": 105861799,
+        "sha256": "verified",
+        "contents": "U: (64315,) molecule index mapping; QGD: (64315,144) features; MF: (64315,144); WL: (64315,80490); MB: (64315,2048)"
+      },
+      {
+        "file": "preds_Q1.npz",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz",
+        "size_bytes": 1950432,
+        "sha256": "verified",
+        "contents": "g: (64315,4) per-molecule predictions"
+      },
+      {
+        "file": "qm9_molecules.csv",
+        "location": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_molecules.csv",
+        "size_bytes": 48109010,
+        "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+        "contents": "133055 molecules with ref_AE, b_GFN2-xTB, and other columns"
+      }
+    ],
+    "bundled_per_edge_observations": [
+      {
+        "file": "a2_cert_Q1.npz",
+        "location": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_Q1.npz",
+        "size_bytes": 53831,
+        "role": "Per-edge dhat,dref,bound,s,cert,wrong,cov,inv for Q1"
+      },
+      {
+        "file": "a2_cert_B0.npz",
+        "location": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\data\\observations\\a2_cert_B0.npz",
+        "size_bytes": 52429,
+        "role": "Per-edge observations for B0"
+      }
+    ]
+  },
+  "edge_pairing_recovery": {
+    "classification": "A",
+    "total_test_edges": 1534,
+    "all_edges_mainTEST_P1": true,
+    "test_graphs": 181,
+    "test_formulas": 271,
+    "unique_molecules_in_edges": 2749,
+    "edge_index_range": [
+      17,
+      132987
+    ],
+    "all_indices_valid_in_qm9_csv": true,
+    "qm9_csv_row_range": [
+      0,
+      133054
+    ],
+    "edge_columns": [
+      "graph",
+      "i",
+      "k",
+      "formula",
+      "eclass",
+      "family",
+      "tanimoto",
+      "s_GFN2-xTB",
+      "dgraph_GFN2-xTB",
+      "dhat_GFN2-xTB",
+      "dref_GFN2-xTB",
+      "s_PBE/SZ",
+      "dgraph_PBE/SZ",
+      "dhat_PBE/SZ",
+      "dref_PBE/SZ",
+      "s_PBE/DZP",
+      "dgraph_PBE/DZP",
+      "dhat_PBE/DZP",
+      "dref_PBE/DZP",
+      "s_B3LYP/TZP",
+      "dgraph_B3LYP/TZP",
+      "dhat_B3LYP/TZP",
+      "dref_B3LYP/TZP"
+    ]
+  },
+  "molecular_to_prediction_mapping": {
+    "classification": "A",
+    "U_shape": [
+      64315
+    ],
+    "U_dtype": "int64",
+    "U_min": 0,
+    "U_max": 133049,
+    "preds_Q1_rows": 64315,
+    "row_count_match": true,
+    "all_test_molecules_in_U": true,
+    "test_molecules_missing_from_U": 0,
+    "mapping": "prediction_cache_row_r <-> molecule_index U[r]"
+  },
+  "edge_level_certification_reconstruction": {
+    "classification": "D",
+    "reconstructable": false,
+    "reason": "Molecular predictions in preds_Q1.npz cannot be combined with reference energies from qm9_molecules.csv to reproduce edge-level dhat, dref, or s values",
+    "hypotheses_tested": [
+      {
+        "hypothesis": "dhat = (ref + bc)[i] - (ref + bc)[k], bc = preds_Q1 column 0",
+        "description": "Per-molecule bias correction + reference energy",
+        "result": "0/20 edges matched"
+      },
+      {
+        "hypothesis": "dref = ref[i] - ref[k], ref = qm9_molecules.csv ref_AE",
+        "description": "Direct reference energy difference",
+        "result": "0/20 edges matched"
+      },
+      {
+        "hypothesis": "dref = col1[i] - col1[k], col1 = preds_Q1 column 1",
+        "description": "Prediction cache column as ref",
+        "result": "0/20 edges matched"
+      },
+      {
+        "hypothesis": "s = |bc[i] - bc[k]|, bc = preds_Q1 column 0",
+        "description": "Pair residual from bias corrections",
+        "result": "0/20 edges matched"
+      }
+    ],
+    "missing_inputs": [
+      "Kernel model hyperparameters and support vectors",
+      "Least-squares correction coefficients",
+      "Exact combination rule between preds_Q1 columns and pipeline variables"
+    ],
+    "example_mismatch": {
+      "edge": "21786-21379",
+      "computed_dhat": -158.1458,
+      "stored_dhat": 37.2596,
+      "computed_dref": -156.5542,
+      "stored_dref": 39.5221,
+      "computed_s": 1.5917,
+      "stored_s": 2.2625
+    }
+  },
+  "per_edge_certification_verification": {
+    "classification": "C",
+    "edge_csv_contains_all_per_edge_data": true,
+    "columns_match_a2_cert_fields": {
+      "dhat_GFN2-xTB": "dhat",
+      "dref_GFN2-xTB": "dref",
+      "dgraph_GFN2-xTB": "bound (sigma*q)",
+      "s_GFN2-xTB": "s",
+      "i": "edge endpoint i",
+      "k": "edge endpoint k"
+    },
+    "all_models_exact_match": true,
+    "models_verified": [
+      "B0",
+      "Q1",
+      "B5MF",
+      "B5WL",
+      "B4",
+      "B3"
+    ]
+  },
+  "reconstruction_classification_summary": {
+    "edge_pairing_structure": "A",
+    "molecular_to_prediction_cache_mapping": "A",
+    "edge_level_certification_from_molecular_predictions": "D",
+    "per_edge_certification_verification": "C",
+    "full_edge_pairing_plus_prediction_reconstruction": "D"
+  },
+  "missing_dependencies": {
+    "kernel_model_hyperparameters_and_support_vectors": {
+      "required_for": "Compute per-molecule predictions from features",
+      "status": "NOT AVAILABLE"
+    },
+    "least_squares_correction_coefficients": {
+      "required_for": "Convert raw bias to corrected bias",
+      "status": "NOT AVAILABLE"
+    },
+    "exact_combination_rule": {
+      "required_for": "Map cache columns to bc/ref/dhat variables",
+      "status": "NOT DOCUMENTED"
+    }
+  },
+  "constraints_observed": {
+    "read_only_investigation": true,
+    "no_frozen_source_modification": true,
+    "no_inferred_molecular_identifiers": true,
+    "no_invented_edge_pairings": true,
+    "no_claim_of_independent_reconstruction": true,
+    "no_model_training": true,
+    "preserve_block05_outputs": true,
+    "save_under_qgd_delta_extended": true
+  },
+  "conclusion": {
+    "edge_pairing_structure_recoverable": true,
+    "molecular_prediction_mapping_recoverable": true,
+    "edge_level_certification_from_predictions_reconstructable": false,
+    "recommended_approach": "Use s1_qm9_final_edges.csv.gz directly as authoritative source of per-edge certification data"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "check_files": {
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_molecules.csv": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_molecules.csv",
+      "size_bytes": 48109010,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_bias_all_levels.npy": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_bias_all_levels.npy",
+      "size_bytes": 123475168,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "7354e32ea8d3cc4815adacc4724b47ad3b4165e980369086641921107978fcc1",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_levels.txt": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_levels.txt",
+      "size_bytes": 2654,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "d25f8ba25beae6c644220fbc1ba458508ee137bc4fe1d194327483264887a60f",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_ok_mask.npy": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_ok_mask.npy",
+      "size_bytes": 133183,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "c31d12c68a6937bfa11e38af2d8bd48777ad2d8fe29ff25d21949e80e810df4a",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_pairs.csv": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\data\\qm9_pairs.csv",
+      "size_bytes": 7135897,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "fdcf46a5b32eb0e4784d4e68cd95cc899053888c67972608ccf62e1334db91a0",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\results\\qm9_pairs_test_PBE-DZP_B3LYP-TZP.csv": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\results\\qm9_pairs_test_PBE-DZP_B3LYP-TZP.csv",
+      "size_bytes": 19347936,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "17dae4c4633fb59c8529b595420387745389934a7fb3824e1973d44f719be972",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\results\\qm9_pairs_test_primary.csv.gz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\results\\qm9_pairs_test_primary.csv.gz",
+      "size_bytes": 13445444,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "d1570d47a09fed180eaf272f42e54f8de5bb5bc5e1897b87b7d3fd023d4bea78",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_ideal.npz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_ideal.npz",
+      "size_bytes": 105861799,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "3e8d3d7c08281047ba958515a2251dd1d311d38d6473b5a96500d8a634aee929",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_noise.npz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\features_noise.npz",
+      "size_bytes": 13324434,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "27274fcdd61f5ca96f75a8dd7c67e64c132ebe38ed3f878db4319120c93dcfb4",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE2\\cache\\features_s2.npz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE2\\cache\\features_s2.npz",
+      "size_bytes": 168636960,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "29c14ca60717156bfbc5662f8704c49807ce15dcf87ce071f0ac24153f9fcff9",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE1_AUDIT\\features_U0.npz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\STAGE1_AUDIT\\features_U0.npz",
+      "size_bytes": 11591351,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "12d781b23a6735e39fbd7fbb648e34ebc2cf4a4f07e486d54dc091a1527d446d",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_Q1.npz",
+      "size_bytes": 1950432,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "12ed540536d00bdeed6764970d745b0e23cac13b37e0460b80ee1667f3679d8d",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_meta.json": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\data\\preds_meta.json",
+      "size_bytes": 22112,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "26213832d46cca46c1f48f37ebbfa4bfeeb2eb3edf2f57877193d5bd6c556ae8",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\scripts\\s1_qm9.py": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\S1\\scripts\\s1_qm9.py",
+      "size_bytes": 28001,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_common.py": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_common.py",
+      "size_bytes": 2120,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "830b15ef9482f79a65036f35aefb5f398a4f06cd92e37f252a0de7d20f45f482",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\frozen_b0.py": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\frozen_b0.py",
+      "size_bytes": 1261,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "e738a3713c99589883c12f825d1960d4e6c01f9f16cf14daf9482b10845ae76c",
+      "exists": true
+    },
+    "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_main.py": {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\QML\\scripts\\qml_main.py",
+      "size_bytes": 9752,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "5a0d14ece0918b46ca88b714af15028f93cb730b4ba31cb531d7b37884817e3d",
+      "exists": true
+    },
+    "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\requirements.txt": {
+      "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\requirements.txt",
+      "size_bytes": 0,
+      "modified": null,
+      "sha256": null,
+      "exists": false,
+      "error": "[WinError 2] The system cannot find the file specified: 'C:\\\\tmp\\\\qgd_delta_authenticated_package\\\\QGD_DELTA_REPRODUCIBLE_V2\\\\requirements.txt'"
+    },
+    "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\requirements-lock.txt": {
+      "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\requirements-lock.txt",
+      "size_bytes": 0,
+      "modified": null,
+      "sha256": null,
+      "exists": false,
+      "error": "[WinError 2] The system cannot find the file specified: 'C:\\\\tmp\\\\qgd_delta_authenticated_package\\\\QGD_DELTA_REPRODUCIBLE_V2\\\\requirements-lock.txt'"
+    },
+    "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\environment.yml": {
+      "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\environment.yml",
+      "size_bytes": 0,
+      "modified": null,
+      "sha256": null,
+      "exists": false,
+      "error": "[WinError 2] The system cannot find the file specified: 'C:\\\\tmp\\\\qgd_delta_authenticated_package\\\\QGD_DELTA_REPRODUCIBLE_V2\\\\environment.yml'"
+    }
+  },
+  "multixc_found": [],
+  "g4mp2_found": [
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\molecule000\\fdc1062a-1cf1-47a6-a559-480c82885739-aristotle (3)\\output-final_aristotle\\analysis\\E0\\figures\\fig4_rho_cdf.png",
+      "size_bytes": 191921,
+      "modified": "2026-09-29T09:44:51",
+      "sha256": "a45293b67f823d0aad6d3f94e8b25d053c55a7c32fefc75babdac791706fe331",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\molecule000\\fdc1062a-1cf1-47a6-a559-480c82885739-aristotle (3)\\output-final_aristotle\\analysis\\FINAL\\data\\raw\\GEOMS_SI\\G4MP2_Ref_PAF64_Database.pdf",
+      "size_bytes": 41815,
+      "modified": "2026-09-29T09:44:51",
+      "sha256": "f5d45e3d49cc062245eeb781e37caa651e46bbb6af691a8ef394da624584a03f",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\molecule000\\fdc1062a-1cf1-47a6-a559-480c82885739-aristotle (3)\\output-final_aristotle\\analysis\\MANUSCRIPT\\figures\\fig4_efficiency.png",
+      "size_bytes": 66779,
+      "modified": "2026-09-29T09:44:51",
+      "sha256": "af7af1665780f475de6bc7a13f2d6f5a43c048ff7ebe52cf5bd9c76b8ccc8c4e",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\E0\\figures\\fig4_rho_cdf.png",
+      "size_bytes": 191921,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "a45293b67f823d0aad6d3f94e8b25d053c55a7c32fefc75babdac791706fe331",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\FINAL\\data\\raw\\GEOMS_SI\\G4MP2_Ref_PAF64_Database.pdf",
+      "size_bytes": 41815,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "f5d45e3d49cc062245eeb781e37caa651e46bbb6af691a8ef394da624584a03f",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\Jasmine\\OneDrive\\Desktop\\output-final_aristotle\\analysis\\MANUSCRIPT\\figures\\fig4_efficiency.png",
+      "size_bytes": 66779,
+      "modified": "2026-10-02T13:55:11",
+      "sha256": "af7af1665780f475de6bc7a13f2d6f5a43c048ff7ebe52cf5bd9c76b8ccc8c4e",
+      "exists": true
+    },
+    {
+      "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\outputs\\figures\\fig4_stage2_draws.pdf",
+      "size_bytes": 26703,
+      "modified": "2026-10-23T04:54:30.511307",
+      "sha256": "08e855ed16dbd4094ff00b02457774e2a6afe7e946d8744e7a7f8dc3609c0733",
+      "exists": true
+    },
+    {
+      "path": "C:\\tmp\\qgd_delta_authenticated_package\\QGD_DELTA_REPRODUCIBLE_V2\\outputs\\figures\\fig4_stage2_draws.png",
+      "size_bytes": 178970,
+      "modified": "2026-10-23T04:54:30.362123",
+      "sha256": "6c196c19a8846699752f49aaa6f6e9f49ea7aa79259e94e45b42edf6de820e2e",
+      "exists": true
+    },
+    {
+      "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\E0\\figures\\fig4_rho_cdf.png",
+      "size_bytes": 191921,
+      "modified": "2026-10-04T01:24:20",
+      "sha256": "a45293b67f823d0aad6d3f94e8b25d053c55a7c32fefc75babdac791706fe331",
+      "exists": true
+    },
+    {
+      "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\FINAL\\data\\raw\\GEOMS_SI\\G4MP2_Ref_PAF64_Database.pdf",
+      "size_bytes": 41815,
+      "modified": "2026-10-04T01:24:20",
+      "sha256": "f5d45e3d49cc062245eeb781e37caa651e46bbb6af691a8ef394da624584a03f",
+      "exists": true
+    },
+    {
+      "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\analysis\\MANUSCRIPT\\figures\\fig4_efficiency.png",
+      "size_bytes": 66779,
+      "modified": "2026-10-04T01:24:20",
+      "sha256": "af7af1665780f475de6bc7a13f2d6f5a43c048ff7ebe52cf5bd9c76b8ccc8c4e",
+      "exists": true
+    },
+    {
+      "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\QGD_Delta_Reproducibility\\figures\\fig4_stage2_draws.pdf",
+      "size_bytes": 26706,
+      "modified": "2026-10-20T23:14:06.345899",
+      "sha256": "9d9b0f2a3c8b4dd3eaa689bdeafb40cee65349e07351abea5add4c7fabded006",
+      "exists": true
+    },
+    {
+      "path": "C:\\AristotleProjects\\drug000_full\\output-final_aristotle\\QGD_Delta_Reproducibility\\figures\\fig4_stage2_draws.png",
+      "size_bytes": 175965,
+      "modified": "2026-10-20T23:14:06.200589",
+      "sha256": "5dbb740b3fe89f71f5770a7ff1f54821d275b0f2515fc9ff07e8dfd0cbb63385",
+      "exists": true
+    }
+  ]
+}

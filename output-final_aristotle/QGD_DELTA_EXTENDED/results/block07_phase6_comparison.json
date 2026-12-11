@@ -1,0 +1,88 @@
+{
+  "phase": "statistical_comparison",
+  "reference": "Q1",
+  "family": [
+    "B0",
+    "B3",
+    "B4",
+    "B5MF",
+    "B5WL"
+  ],
+  "comparisons": {
+    "B0": {
+      "comparator": "B0",
+      "reference": "Q1",
+      "n_graphs": 181,
+      "n_graphs_nonzero": 90,
+      "n_graphs_better": 67,
+      "n_graphs_worse": 23,
+      "observed_diff": 65.0,
+      "diff": 65,
+      "p_exact": 2.1954587318174498e-06,
+      "p_holm_exact": 4.3909174636348996e-06,
+      "significant_after_holm": true,
+      "method": "Exact sign-flip test with Holm adjustment",
+      "assumption": "Graph-level exchangeability of per-graph certificate differences"
+    },
+    "B3": {
+      "comparator": "B3",
+      "reference": "Q1",
+      "n_graphs": 181,
+      "n_graphs_nonzero": 137,
+      "n_graphs_better": 4,
+      "n_graphs_worse": 133,
+      "observed_diff": -263.0,
+      "diff": -263,
+      "p_exact": 6.095248153813094e-36,
+      "p_holm_exact": 3.047624076906547e-35,
+      "significant_after_holm": true,
+      "method": "Exact sign-flip test with Holm adjustment",
+      "assumption": "Graph-level exchangeability of per-graph certificate differences"
+    },
+    "B4": {
+      "comparator": "B4",
+      "reference": "Q1",
+      "n_graphs": 181,
+      "n_graphs_nonzero": 118,
+      "n_graphs_better": 12,
+      "n_graphs_worse": 106,
+      "observed_diff": -153.0,
+      "diff": -153,
+      "p_exact": 6.915359287732492e-21,
+      "p_holm_exact": 2.0746077863197477e-20,
+      "significant_after_holm": true,
+      "method": "Exact sign-flip test with Holm adjustment",
+      "assumption": "Graph-level exchangeability of per-graph certificate differences"
+    },
+    "B5MF": {
+      "comparator": "B5MF",
+      "reference": "Q1",
+      "n_graphs": 181,
+      "n_graphs_nonzero": 61,
+      "n_graphs_better": 28,
+      "n_graphs_worse": 33,
+      "observed_diff": -6.0,
+      "diff": -6,
+      "p_exact": 0.6224108401708023,
+      "p_holm_exact": 0.6224108401708023,
+      "significant_after_holm": false,
+      "method": "Exact sign-flip test with Holm adjustment",
+      "assumption": "Graph-level exchangeability of per-graph certificate differences"
+    },
+    "B5WL": {
+      "comparator": "B5WL",
+      "reference": "Q1",
+      "n_graphs": 181,
+      "n_graphs_nonzero": 118,
+      "n_graphs_better": 10,
+      "n_graphs_worse": 108,
+      "observed_diff": -171.0,
+      "diff": -171,
+      "p_exact": 3.1496718856028702e-24,
+      "p_holm_exact": 1.2598687542411481e-23,
+      "significant_after_holm": true,
+      "method": "Exact sign-flip test with Holm adjustment",
+      "assumption": "Graph-level exchangeability of per-graph certificate differences"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "software_gate": {
+  "n_x1": 191,
+  "max_abs_dev_Eh": 4.984457291357103e-11,
+  "tolerance_Eh": 1e-07,
+  "passed": true,
+  "tblite": "0.7.0"
+ },
+ "source": {
+  "doi": "10.6084/m9.figshare.28147052.v1",
+  "title": "PAF64 database",
+  "file": "GEOMS_SI.tar.gz",
+  "figshare_file_id": 51508379,
+  "sha256": "508877b675ee1d314d1ab320b6572b5bfedfd5d2cb7be15e6be043ac63c1e1d0",
+  "published": "2025-01-06T20:54:46Z"
+ },
+ "reference_parse": {
+  "n_rows": 64,
+  "header": [
+   "CCSD(T) isomerization energies (\u2206Eiso) for the PAH and PAF isomers obtained from G4(MP2) ",
+   "theory. Isomerization energies are calculated relative to the most stable isomer in each subset (in ",
+   "kJ mol\u20131). "
+  ]
+ },
+ "parse_problems": [],
+ "n_geometries_parsed": 128,
+ "reference_rows_unused": [],
+ "independence": {
+  "n_in_QM9": 0,
+  "n_in_X1": 4,
+  "n_in_X2": 0,
+  "excluded": [
+   [
+    "X3-H-C12X8_1",
+    "C1=Cc2cccc3cccc1c23"
+   ],
+   [
+    "X3-H-C12X8_2",
+    "c1ccc2c(c1)-c1ccccc1-2"
+   ],
+   [
+    "X3-H-C14X10_1",
+    "c1ccc2c(c1)ccc1ccccc12"
+   ],
+   [
+    "X3-H-C14X10_2",
+    "c1ccc2cc3ccccc3cc2c1"
+   ]
+  ],
+  "duplicates_within_X3": [],
+  "formulas_in_QM9": [],
+  "formulas_in_X1": [
+   "C12H8",
+   "C14H10"
+  ]
+ }
+}

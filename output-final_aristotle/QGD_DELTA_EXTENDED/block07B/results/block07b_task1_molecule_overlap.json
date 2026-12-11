@@ -1,0 +1,12 @@
+{
+  "task": "molecule_overlap_audit",
+  "n_unique_molecules": 2749,
+  "n_molecules_in_multi_graphs": 0,
+  "frac_molecules_in_multi_graphs": 0.0,
+  "max_graphs_per_molecule": 1,
+  "molecule_graph_count_distribution": {
+    "1": 2749
+  },
+  "molecules_are_graph_disjoint": true,
+  "conclusion": "All molecules appear in exactly one graph - graphs are molecule-disjoint"
+}

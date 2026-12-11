@@ -1,0 +1,667 @@
+{
+  "phase": "coverage_recalculation",
+  "method_documentation": {
+    "edge_level_coverage": "Fraction of edges where s <= bound (cov=True)",
+    "graph_level_coverage": "Fraction of formula graphs where ALL incident edges are covered",
+    "formula_level_coverage": "Fraction of formula groups where ALL graphs are covered",
+    "clopper_pearson_ci": "Exact binomial CI, assumes independent Bernoulli trials (NOT dependence-adjusted)",
+    "graph_cluster_bootstrap": "Percentile bootstrap resampling graphs, assumes graphs are exchangeable",
+    "alpha": 0.05
+  },
+  "models": {
+    "Q1": {
+      "model": "Q1",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1524,
+        "n_total": 1534,
+        "coverage": 0.9934810951760105,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9880442775142821,
+          "upper": 0.9968696363244633
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 174,
+        "n_graphs_total": 181,
+        "coverage": 0.9613259668508287,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9219427654606738,
+          "upper": 0.9843119815522545
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.9337016574585635,
+          "upper": 0.988950276243094,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 174,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9613259668508287,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 352,
+        "n_wrong": 0,
+        "wrong_rate_among_cert": 0.0
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 352,
+        "n_wrong": 0,
+        "graph_coverage": 0.9613259668508287,
+        "graph_coverage_x": 174,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": false,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": false,
+        "ci_excludes_095_graph_bootstrap": false,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": false
+      }
+    },
+    "B0": {
+      "model": "B0",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1522,
+        "n_total": 1534,
+        "coverage": 0.9921773142112125,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9863752511379951,
+          "upper": 0.9959515612645077
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 169,
+        "n_graphs_total": 181,
+        "coverage": 0.9337016574585635,
+        "clopper_pearson_ci_95": {
+          "lower": 0.8870544415089602,
+          "upper": 0.9652761887380827
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.8950276243093923,
+          "upper": 0.9668508287292817,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 169,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9337016574585635,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 287,
+        "n_wrong": 2,
+        "wrong_rate_among_cert": 0.006968641114982578
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 287,
+        "n_wrong": 2,
+        "graph_coverage": 0.9337016574585635,
+        "graph_coverage_x": 169,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": true,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": false,
+        "ci_excludes_095_graph_bootstrap": false,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": false
+      }
+    },
+    "B5MF": {
+      "model": "B5MF",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1520,
+        "n_total": 1534,
+        "coverage": 0.9908735332464146,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9847347061160967,
+          "upper": 0.9950017503585119
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 168,
+        "n_graphs_total": 181,
+        "coverage": 0.9281767955801105,
+        "clopper_pearson_ci_95": {
+          "lower": 0.8803116535862207,
+          "upper": 0.9612050376678083
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.8895027624309392,
+          "upper": 0.9613259668508287,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 168,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9281767955801105,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 358,
+        "n_wrong": 0,
+        "wrong_rate_among_cert": 0.0
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 358,
+        "n_wrong": 0,
+        "graph_coverage": 0.9281767955801105,
+        "graph_coverage_x": 168,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": true,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": false,
+        "ci_excludes_095_graph_bootstrap": false,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": false
+      }
+    },
+    "B5WL": {
+      "model": "B5WL",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1526,
+        "n_total": 1534,
+        "coverage": 0.9947848761408083,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9897501159463074,
+          "upper": 0.9977458716942162
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 174,
+        "n_graphs_total": 181,
+        "coverage": 0.9613259668508287,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9219427654606738,
+          "upper": 0.9843119815522545
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.9281767955801105,
+          "upper": 0.988950276243094,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 174,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9613259668508287,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 523,
+        "n_wrong": 0,
+        "wrong_rate_among_cert": 0.0
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 523,
+        "n_wrong": 0,
+        "graph_coverage": 0.9613259668508287,
+        "graph_coverage_x": 174,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": false,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": false,
+        "ci_excludes_095_graph_bootstrap": false,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": false
+      }
+    },
+    "B4": {
+      "model": "B4",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1514,
+        "n_total": 1534,
+        "coverage": 0.9869621903520208,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9799356731407355,
+          "upper": 0.9920184723496125
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 164,
+        "n_graphs_total": 181,
+        "coverage": 0.9060773480662984,
+        "clopper_pearson_ci_95": {
+          "lower": 0.8538812208645717,
+          "upper": 0.9443304443523369
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.861878453038674,
+          "upper": 0.9447513812154696,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 164,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9060773480662984,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 505,
+        "n_wrong": 1,
+        "wrong_rate_among_cert": 0.0019801980198019802
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 505,
+        "n_wrong": 1,
+        "graph_coverage": 0.9060773480662984,
+        "graph_coverage_x": 164,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": true,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": true,
+        "ci_excludes_095_graph_bootstrap": true,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": true
+      }
+    },
+    "B3": {
+      "model": "B3",
+      "n_edges": 1534,
+      "n_graphs": 181,
+      "edge_level": {
+        "n_covered": 1525,
+        "n_total": 1534,
+        "coverage": 0.9941329856584094,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9888919165922435,
+          "upper": 0.9973138225040127
+        },
+        "ci_assumption": "Independent Bernoulli trials (NOT dependence-adjusted)"
+      },
+      "graph_level": {
+        "n_graphs_covered": 173,
+        "n_graphs_total": 181,
+        "coverage": 0.9558011049723757,
+        "clopper_pearson_ci_95": {
+          "lower": 0.9147705694320076,
+          "upper": 0.9807276789677649
+        },
+        "bootstrap_ci_95": {
+          "lower": 0.9226519337016574,
+          "upper": 0.9834254143646409,
+          "n_boot": 10000,
+          "seed": 12345
+        },
+        "ci_assumption_edge": "Independent Bernoulli trials",
+        "ci_assumption_bootstrap": "Graphs are exchangeable resampling units"
+      },
+      "formula_level": {
+        "n_formulas_covered": 173,
+        "n_formulas_total": 181,
+        "formula_level_coverage": 0.9558011049723757,
+        "formula_details": {
+          "C2H2N4O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H2N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N3O2": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H3N5O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H4N4O": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C2H4N6O": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2H5N5": {
+            "covered": true,
+            "n_graphs": 1
+          },
+          "C2HN3O3": {
+            "covered": false,
+            "n_graphs": 1
+          },
+          "C3H2FN3O": {
+            "covered": true,
+            "n_graphs": 1
+          }
+        }
+      },
+      "certificates": {
+        "n_cert": 615,
+        "n_wrong": 0,
+        "wrong_rate_among_cert": 0.0
+      },
+      "summarize_comparison": {
+        "n_edges": 1534,
+        "n_graphs": 181,
+        "n_cert": 615,
+        "n_wrong": 0,
+        "graph_coverage": 0.9558011049723757,
+        "graph_coverage_x": 173,
+        "match": {
+          "n_edges": true,
+          "n_graphs": true,
+          "n_cert": true,
+          "n_wrong": true,
+          "graph_coverage": true
+        }
+      },
+      "undercoverage_assessment": {
+        "nominal_level": 0.95,
+        "edge_coverage_below_095": false,
+        "graph_coverage_below_095": false,
+        "ci_excludes_095_edge": false,
+        "ci_excludes_095_graph_cp": false,
+        "ci_excludes_095_graph_bootstrap": false,
+        "statistically_significant_undercoverage_edge": false,
+        "statistically_significant_undercoverage_graph": false
+      }
+    }
+  }
+}

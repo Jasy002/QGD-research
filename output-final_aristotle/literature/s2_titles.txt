@@ -1,0 +1,1146 @@
+[8] 1969 | Non-Parametric Estimation of a Multivariate Probability Density | https://openalex.org/W2137295153
+[7] 2017 | CrystalExplorer model energies and energy frameworks: extension to metal coordination compounds, organic salts, solvates and open-shell systems | https://openalex.org/W2731568958
+[7] 2024 | Uncertainty-biased molecular dynamics for learning uniformly accurate interatomic potentials | https://openalex.org/W4396239146
+[7] 2022 | Quantum conformal symmetries for spacetimes in superposition | http://arxiv.org/abs/2207.00021v3
+[7] 2005 | Dark Energy and Cosmic Sound: w(z) Surveys with the Gemini/Subaru Wide-Field Multi-Object Spectrograph | http://arxiv.org/abs/astro-ph/0507457v2
+[7] 2024 | Uncertainty quantification and propagation in atomistic machine learning | https://openalex.org/W4405883509
+[5] 2024 | Real-World Molecular Out-Of-Distribution: Specification and Investigation | https://openalex.org/W4391431291
+[5] 2021 | Calibrated uncertainty for molecular property prediction using ensembles of message passing neural networks | https://openalex.org/W3178323105
+[4] 2020 | Efficient Conformal Prediction via Cascaded Inference with Expanded Admission | http://arxiv.org/abs/2007.03114v3
+[4] 2026 | Hierarchical probabilistic conformal prediction for distributed energy resources adoption | 10.1214/26-aoas2199
+[4] 2017 | Solving the Schwarzian via the conformal bootstrap | https://openalex.org/W2618869271
+[4] 2019 | Recommendations for reporting ion mobility Mass Spectrometry measurements | https://openalex.org/W2913182573
+[4] 2019 | Conformality in atomic layer deposition: Current status overview of analysis and modelling | https://openalex.org/W2931684697
+[4] 2006 | Relaxed Phylogenetics and Dating with Confidence | https://openalex.org/W2094939159
+[4] 2025 | Contrastive Normalizing Flows for Uncertainty-Aware Parameter Estimation | http://arxiv.org/abs/2505.08709v1
+[4] 1999 | Evaluation of the LEP Centre-of-Mass Energy Above the W-Pair Production Threshold | http://arxiv.org/abs/hep-ex/9901002v2
+[4] 2004 | Calibration of centre-of-mass energies at LEP 2 for a precise measurement of the W boson mass | http://arxiv.org/abs/hep-ex/0410026v1
+[4] None | Reliable Molecular Retrieval from Mass Spectra Using Conformal Prediction | 10.1021/acs.jcim.6c00727.s001
+[4] 2025 | Adaptive Conformal Prediction for Quantum Machine Learning | http://arxiv.org/abs/2511.18225v2
+[4] 2024 | Quantum Conformal Prediction for Reliable Uncertainty Quantification in Quantum Machine Learning | 10.1109/tqe.2023.3333224
+[4] 2015 | Methodologies and Advancements in the Calibration of Building Energy Models | https://openalex.org/W2002954424
+[3] 2024 | Inductive Conformal Prediction under Data Scarcity: Exploring the Impacts of Nonconformity Measures | http://arxiv.org/abs/2410.09894v1
+[3] 2013 | Distribution-free Prediction Bands for Non-parametric Regression | https://openalex.org/W1812676967
+[3] 2010 | Conformer Generation with OMEGA: Algorithm and Validation Using High Quality Structures from the Protein Databank and Cambridge Structural Database | https://openalex.org/W2078374001
+[3] 2021 | Deep Learning-Based Conformal Prediction of Toxicity | https://openalex.org/W3165163721
+[3] 2024 | Conformal Prediction Sets Can Cause Disparate Impact | http://arxiv.org/abs/2410.01888v2
+[3] 2026 | Partial Causal Structure Learning for Valid Selective Conformal Inference under Interventions | http://arxiv.org/abs/2603.02204v2
+[3] 2026 | Improving the Sensitivity of Gravitational Wave Detection with Weighted Conformal Prediction | http://arxiv.org/abs/2609.11401v1
+[3] 2026 | Conformal selective prediction with cost aware deferral for safe clinical triage under distribution shift | https://openalex.org/W7130707108
+[3] 2026 | Everywhere Valid Bounds on False Discovery Proportions in Conformal Inference | http://arxiv.org/abs/2605.20726v2
+[3] 2026 | Beyond Fixed False Discovery Rates: Post-Hoc Conformal Selection with E-Variables | http://arxiv.org/abs/2604.11305v3
+[3] 2022 | A Feature Selection Method that Controls the False Discovery Rate | http://arxiv.org/abs/2208.02948v2
+[3] 2014 | Structure-Based Virtual Screening for Drug Discovery: Principles, Applications and Recent Advances | https://openalex.org/W2031390939
+[3] 2025 | Individualised Counterfactual Examples Using Conformal Prediction Intervals | http://arxiv.org/abs/2505.22326v1
+[3] 2024 | Conformal Classification with Equalized Coverage for Adaptively Selected Groups | 10.52202/079017-3454
+[3] 2022 | Bayesian Optimization with Conformal Prediction Sets | http://arxiv.org/abs/2210.12496v4
+[3] 2026 | An Explainable Agentic AI Framework for Uncertainty-Aware and Abstention-Enabled Acute Ischemic Stroke Imaging Decisions | http://arxiv.org/abs/2601.01008v1
+[3] 2018 | Self-testing of Pauli observables for device-independent entanglement certification | http://arxiv.org/abs/1801.10446v4
+[3] 2021 | Quantum vs. noncontextual semi-device-independent randomness certification | http://arxiv.org/abs/2112.09678v1
+[3] 2026 | Top-K Is Not a Budget for Hybrid Retrieval | http://arxiv.org/abs/2609.15143v1
+[3] 1971 | Blending-Function Methods of Bivariate and Multivariate Interpolation and Approximation | https://openalex.org/W2085250598
+[3] 2004 | Model Selection and Model Averaging in Phylogenetics: Advantages of Akaike Information Criterion and Bayesian Approaches Over Likelihood Ratio Tests | https://openalex.org/W2101846955
+[3] 2020 | Machine learning meets mechanistic modelling for accurate prediction of experimental activation energies | https://openalex.org/W3097476496
+[3] 2023 | Physics-Inspired Interpretability Of Machine Learning Models | http://arxiv.org/abs/2304.02381v2
+[3] 2022 | DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking | https://openalex.org/W4302307901
+[3] 2010 | Monte Carlo uncertainty estimation for wavelength calibration | http://arxiv.org/abs/1012.2631v2
+[3] 2024 | How to Deal with Charge in the Ranking of Lewis Acidity: Critical Evaluation of an Extensive Set of Cationic Lewis Acids | https://openalex.org/W4392743657
+[3] 2025 | Joint Scheduling of Workload Demand and Energy Supply in Low-carbon Data Centers with Decision-Dependent Uncertainty Set | http://arxiv.org/abs/2511.22244v2
+[3] 2026 | A certified lower bound on the quantum-capacity threshold of the depolarizing channel | http://arxiv.org/abs/2608.15870v2
+[3] 2025 | AI-driven multi-omics integration in precision oncology: bridging the data deluge to clinical decisions | https://openalex.org/W4416442660
+[3] 2024 | Machine Learning Guided AQFEP: A Fast and Efficient Absolute Free Energy Perturbation Solution for Virtual Screening | https://openalex.org/W4401608934
+[2] 2026 | Particle-Based Conformal Prediction for Contact-Aware Uncertainty Calibration in Stratified Configuration Spaces | http://arxiv.org/abs/2608.09166v1
+[2] 2025 | Semi-Supervised Conformal Prediction With Unlabeled Nonconformity Score | http://arxiv.org/abs/2505.21147v2
+[2] 2026 | A Kernel Nonconformity Score for Multivariate Conformal Prediction | http://arxiv.org/abs/2604.21595v1
+[2] 2023 | Adaptive Conformal Prediction by Reweighting Nonconformity Score | http://arxiv.org/abs/2303.12695v2
+[2] 2026 | AdaptNC: Adaptive Nonconformity Scores for Conformal Prediction under Distribution Shift | http://arxiv.org/abs/2602.01629v2
+[2] 2023 | Evaluating Machine Translation Quality with Conformal Predictive Distributions | http://arxiv.org/abs/2306.01549v1
+[2] 2024 | Conformal Prediction Sets Improve Human Decision Making | http://arxiv.org/abs/2401.13744v3
+[2] 2026 | Scaling-Score Conformal Prediction for Multi-Target Regression | http://arxiv.org/abs/2609.17091v1
+[2] 2024 | Self-Calibrating Conformal Prediction | http://arxiv.org/abs/2402.07307v3
+[2] 2024 | Conformal Predictive Systems Under Covariate Shift | http://arxiv.org/abs/2404.15018v2
+[2] 2024 | Uncertainty quantification for probabilistic machine learning in earth observation using conformal prediction | https://openalex.org/W4400610338
+[2] 2024 | Federated Inference With Reliable Uncertainty Quantification Over Wireless Channels via Conformal Prediction | https://openalex.org/W4391305741
+[2] 2024 | Addressing Uncertainty in Online Alarm Flood Classification Using Conformal Prediction | https://openalex.org/W4404103102
+[2] 2026 | Blockwise Joint Conformal Prediction for Simultaneous Multi-Component Condition Monitoring of Hydraulic Systems. | 10.21203/rs.3.rs-10555501/v1
+[2] 2021 | A Review of the Gumbel-max Trick and its Extensions for Discrete Stochasticity in Machine Learning | http://arxiv.org/abs/2110.01515v2
+[2] 2024 | Multi-label Classification under Uncertainty: A Tree-based Conformal Prediction Approach | http://arxiv.org/abs/2404.19472v1
+[2] 2001 | The power spectrum of galaxies in the 2dF 100k redshift survey | http://arxiv.org/abs/astro-ph/0111575v3
+[2] 2020 | Planck 2018 results | https://openalex.org/W4288079944
+[2] 2013 | Global view of the functional molecular organization of the avian cerebrum: Mirror images and functional columns | https://openalex.org/W1579188694
+[2] 2026 | Rank-Based Functional Conformal Prediction Bands | 10.1007/978-3-032-30877-1_19
+[2] 2022 | Fluid Antenna System: New Insights on Outage Probability and Diversity Gain | http://arxiv.org/abs/2301.00073v2
+[2] 2019 | Mercury 4.0 : from visualization to analysis, design and prediction | https://openalex.org/W2991188715
+[2] 2016 | Hierarchically porous materials: synthesis strategies and structure design | https://openalex.org/W2559171777
+[2] 2009 | Holography from conformal field theory | https://openalex.org/W1965475689
+[2] 1995 | Conformal groups | 10.1017/cbo9780511470912.024
+[2] 2026 | TRACE-CRC: Trajectory-Adaptive Conformal Risk Control for Multi-Step Channel State Information Prediction | http://arxiv.org/abs/2608.27124v1
+[2] 2024 | Accurate structure prediction of biomolecular interactions with AlphaFold 3 | https://openalex.org/W4396721167
+[2] 2003 | Mfold web server for nucleic acid folding and hybridization prediction | https://openalex.org/W2141157874
+[2] 2021 | Clustering on the torus by conformal prediction | https://openalex.org/W4200212602
+[2] 2014 | Pre-nucleation clusters as solute precursors in crystallisation | https://openalex.org/W2120537050
+[2] 2026 | HCPclust: Hierarchical Conformal Prediction for Clustered Data with Missing Responses | 10.32614/cran.package.hcpclust
+[2] 2017 | A look at the density functional theory zoo with the advanced GMTKN55 database for general main group thermochemistry, kinetics and noncovalent interactions | https://openalex.org/W2766033847
+[2] 2017 | Protein interface prediction using graph convolutional networks | https://openalex.org/W2751808960
+[2] 1973 | Group process and productivity | https://openalex.org/W589103863
+[2] 2016 | Report on the sixth blind test of organic crystal structure prediction methods | https://openalex.org/W2482115826
+[2] 2014 | The Scored Society: Due Process for Automated Predictions | https://openalex.org/W1806647190
+[2] 2011 | Open Babel: An open chemical toolbox | https://openalex.org/W2169678694
+[2] 2022 | Graph neural networks for materials science and chemistry | https://openalex.org/W4310273071
+[2] 2024 | Conditional Shift-Robust Conformal Prediction for Graph Neural Network | 10.2139/ssrn.4862107
+[2] 2026 | Calibrated uncertainty for computational drug repurposing via conformal prediction on the Open Targets knowledge graph | 10.2139/ssrn.6669645
+[2] 2026 | Graph-Based Uncertainty-Aware Financial Forecasting via Cross-Asset Conformal Prediction | 10.54097/0qx9bf49
+[2] 2026 | A Topology-Aware Physics-informed Graph Multi-Task Learning Framework with Conformal Prediction for Seasonal Short-circuit Current Assessment in TEIAS Grids | 10.2139/ssrn.7382118
+[2] 2025 | Correction to: Conformal load prediction with transductive graph autoencoders | 10.1007/s10994-025-06762-9
+[2] 2026 | CondSR: Conditional Shift-Robust Conformal Prediction for Graph Neural Networks | 10.1007/s00500-025-11152-3
+[2] 2024 | JANET: Joint Adaptive predictioN-region Estimation for Time-series | http://arxiv.org/abs/2407.06390v2
+[2] 2023 | Calibrating AI Models for Wireless Communications via Conformal Prediction | https://openalex.org/W4387010331
+[2] 2015 | Review of selective laser melting: Materials and applications | https://openalex.org/W2192772080
+[2] 2017 | Numerical and experimental evaluation of a conformally cooled H13 steel injection mould manufactured with selective laser melting | https://openalex.org/W2617921176
+[2] 1980 | Ionic selectivity, saturation, and block in a K+-selective channel from sarcoplasmic reticulum. | https://openalex.org/W2136225082
+[2] 2004 | Representation of Number in Animals and Humans: A Neural Model | https://openalex.org/W2107918548
+[2] 2018 | Near-Ideal Xylene Selectivity in Adaptive Molecular Pillar[ n ]arene Crystals | https://openalex.org/W2802129116
+[2] 2017 | Immigrant health: selectivity and acculturation | https://openalex.org/W2123706145
+[2] 1993 | Transduction of selective recognition by preorganized lonophores; K+ selectivity of the different 1,3-diethoxycalix[4]arene crown ether conformers | https://openalex.org/W1995449371
+[2] 2026 | Conformal Prediction and Multi-Ensemble Gradient Boosting for Subtype-Selective Binding Affinity Estimation Across Human Adenosine Receptors | 10.26434/chemrxiv.15008546/v1
+[2] 2022 | Selective Classification of Sequential Data Using Inductive Conformal Prediction | 10.1109/icaa52185.2022.00015
+[2] 2026 | Distribution-Free Selective Prediction for LLM-RAG Hallucination Detection: Word-Level Conformal Risk Control under Domain Shift | 10.61424/ka6yps02
+[2] 2026 | Hypergraph Variable Selection with False Discovery Rate Control | http://arxiv.org/abs/2606.20514v1
+[2] 2023 | Conformal link prediction for false discovery rate control | 10.1007/s11749-024-00934-w
+[2] 2024 | Estimating the False Discovery Rate of Variable Selection | http://arxiv.org/abs/2408.07231v4
+[2] 2024 | Controlling the False Discovery Rate in Subspace Selection | http://arxiv.org/abs/2404.09142v1
+[2] 2023 | Selective conformal inference with false coverage-statement rate control | http://arxiv.org/abs/2301.00584v5
+[2] 2024 | Selecting informative conformal prediction sets with false coverage rate control | http://arxiv.org/abs/2403.12295v3
+[2] 2009 | False discovery rate and permutation test: An evaluation in ERP data analysis | https://openalex.org/W2160789012
+[2] 2015 | TCGAbiolinks: an R/Bioconductor package for integrative analysis of TCGA data | https://openalex.org/W2230320310
+[2] 2010 | Network discovery with DCM | https://openalex.org/W2021655476
+[2] None | Beyond Fixed False Discovery Rates: Post-Hoc Conformal Selection With E-Variables_supp1-3728067.pdf | 10.1109/tpami.2026.3728067/mm1
+[2] 2019 | Online Control of the False Coverage Rate and False Sign Rate | http://arxiv.org/abs/1905.01059v1
+[2] 2024 | Confidence on the Focal: Conformal Prediction with Selection-Conditional Coverage | http://arxiv.org/abs/2403.03868v3
+[2] 2022 | Conformal Risk Control | http://arxiv.org/abs/2208.02814v4
+[2] 2007 | Upper bounds on the minimum coverage probability of confidence intervals in regression after variable selection | http://arxiv.org/abs/0711.0993v1
+[2] 2015 | Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology | https://openalex.org/W2051978340
+[2] 2018 | Legal Judgment Prediction via Topological Learning | https://openalex.org/W2890026792
+[2] 2021 | ClusTorus: Prediction and Clustering on the Torus by Conformal Prediction | 10.32614/cran.package.clustorus
+[2] 2021 | Distributional conformal prediction | https://openalex.org/W2974095354
+[2] 2013 | Rank-Level duality and Conformal Block divisors | http://arxiv.org/abs/1308.0854v2
+[2] 2015 | The ambient obstruction tensor and conformal holonomy | http://arxiv.org/abs/1511.07214v2
+[2] 2008 | Invariant conformal metrics on S^n | http://arxiv.org/abs/0808.2658v2
+[2] 2026 | Conformal Calibration for Multi-Modal Regression with Missing Modalities | http://arxiv.org/abs/2608.07795v1
+[2] 2004 | Differential equations and conformal structures | http://arxiv.org/abs/math/0406400v3
+[2] 2026 | A Temporal Dual-Layer Knowledge Graph with Conformal Risk-Bounded Alert Ranking for Retail Banking Fraud Detection | 10.2139/ssrn.7479038
+[2] 2025 | Transductive Conformal Inference for Full Ranking | 10.52202/085713-0212
+[2] None | Decision trees in conformal treatment planning | 10.1887/0750303972/b382b1
+[2] 2026 | Conditional-Rank Conformity Scores for Conformal Prediction under Scale-Driven Dependence | 10.2139/ssrn.7020018
+[2] 2021 | Leibniz conformal algebras of rank three | 10.1142/9789811230295_0014
+[2] 2026 | Uncertainty-Aware Generation and Decision-Making Under Ambiguity | http://arxiv.org/abs/2606.30578v1
+[2] 2026 | Uncertainty-Aware Last-Layer Adaptation of RETFound for Referable Diabetic Retinopathy Screening Under Dataset Shift | http://arxiv.org/abs/2607.02569v1
+[2] 2026 | RISC-V Functional Safety for Autonomous Automotive Systems: An Analytical Framework and Research Roadmap for ML-Assisted Certification | http://arxiv.org/abs/2604.17391v1
+[2] 2026 | Uncertainty-Aware Mapping from 3D Keypoints to Anatomical Landmarks for Markerless Biomechanics | http://arxiv.org/abs/2603.26844v1
+[2] 2026 | Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritization, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking | 10.20944/preprints202601.1933.v4
+[2] 2026 | Decision-Grade Risk and Cost Mapping for Illegal Gold Mining at Crucitas, Costa Rica: Prioritisation, Phased Remediation Portfolios, and Uncertainty-Aware Policy Ranking | 10.20944/preprints202601.1933.v2
+[2] 2025 | Learning to Rank with Top-$K$ Fairness | http://arxiv.org/abs/2509.18067v1
+[2] 2018 | SPSA-FSR: Simultaneous Perturbation Stochastic Approximation for Feature Selection and Ranking | http://arxiv.org/abs/1804.05589v1
+[2] 2025 | One-Stage Top-$k$ Learning-to-Defer: Score-Based Surrogates with Theoretical Guarantees | http://arxiv.org/abs/2505.10160v2
+[2] 2025 | LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection | http://arxiv.org/abs/2503.06242v2
+[2] 2017 | FA*IR: A Fair Top-k Ranking Algorithm | http://arxiv.org/abs/1706.06368v3
+[2] 2022 | Top-K Ranking Deep Contextual Bandits for Information Selection Systems | 10.1109/smc52423.2021.9658912
+[2] 2000 | Teacher Quality and Student Achievement | https://openalex.org/W2054028789
+[2] 2016 | Measuring Income and Wealth at the Top Using Administrative and Survey Data | https://openalex.org/W2112948635
+[2] 1977 | Conditional Confidence and Estimated Confidence in Multidecision Problems (With Applications to Selection and Ranking) | 10.1007/978-1-4613-8505-9_52
+[2] 2019 | Fixed Confidence Ranking and Selection Under Input Uncertainty | 10.1109/wsc40007.2019.9004892
+[2] 2023 | Incorporating Data Confidence and Scoring Sensitivity into Site Selection Ranking in Depleted Hydrocarbon Reservoirs | 10.4043/32331-ms
+[2] 2010 | Bootstrapping-based fixed-width confidence intervals for ranking and selection | 10.1109/wsc.2010.5679087
+[2] 2018 | Re-Ranking Matching Algorithm for Direct Certification Eligibility Determination | 10.21275/sr24203222016
+[2] 2025 | Enhanced Upper Confidence Bound Procedure for Large-Scale Ranking and Selection | 10.1109/wsc68292.2025.11338939
+[2] 2014 | On a paired-t confidence interval based ranking and selection method | 10.14809/faim.2014.0889
+[2] 2022 | Ranking Inferences Based on the Top Choice of Multiway Comparisons | http://arxiv.org/abs/2211.11957v3
+[2] 2012 | Rank-based multiple test procedures and simultaneous confidence intervals | https://openalex.org/W2063456204
+[2] 2022 | Family-wise error rate control in Gaussian graphical model selection via Distributionally Robust Optimization | http://arxiv.org/abs/2201.12441v1
+[2] 2023 | Summary Statistics Knockoffs Inference with Family-wise Error Rate Control | http://arxiv.org/abs/2310.09493v1
+[2] 2020 | Bayesian Multivariate Probability of Success Using Historical Data with Strict Control of Family-wise Error Rate | http://arxiv.org/abs/2010.13774v1
+[2] 2017 | Post hoc inference via joint family-wise error rate control | http://arxiv.org/abs/1703.02307v3
+[2] 2018 | Joint Classification and Prediction CNN Framework for Automatic Sleep Stage Classification | https://openalex.org/W2805033630
+[2] 2021 | A dual‐stage attention‐based Conv‐LSTM network for spatio‐temporal correlation and multivariate time series prediction | https://openalex.org/W3125658501
+[2] 2007 | Control of the mean number of false discoveries, Bonferroni and stability of multiple testing | http://arxiv.org/abs/0709.0366v1
+[2] 2026 | Nobody Puts Bonferroni in a Corner | http://arxiv.org/abs/2604.09256v1
+[2] 2024 | Simultaneous Estimation of Elliptic Flow Coefficient and Impact Parameter in Heavy-Ion Collisions using CNN | http://arxiv.org/abs/2411.11001v1
+[2] 2023 | Max-Rank: Efficient Multiple Testing for Conformal Prediction | http://arxiv.org/abs/2311.10900v4
+[2] 2015 | A radiomics model from joint FDG-PET and MRI texture features for the prediction of lung metastases in soft-tissue sarcomas of the extremities | https://openalex.org/W2099698084
+[2] 2021 | Comparative cellular analysis of motor cortex in human, marmoset and mouse | https://openalex.org/W3204443805
+[2] 2013 | Valid post-selection inference | https://openalex.org/W2009462809
+[2] 1995 | Assessment and Propagation of Model Uncertainty | https://openalex.org/W1488022545
+[2] 2006 | A U-band survey of brown dwarfs in the Taurus Molecular Cloud with the XMM-Newton Optical/UV Monitor | http://arxiv.org/abs/astro-ph/0609027v1
+[2] 2013 | Computational error estimates for Born-Oppenheimer molecular dynamics with nearly crossing potential surfaces | http://arxiv.org/abs/1305.3330v5
+[2] 2005 | Prediction error estimation: a comparison of resampling methods | https://openalex.org/W2105981176
+[2] 2012 | Stochastic thermodynamics, fluctuation theorems and molecular machines | https://openalex.org/W2102277728
+[2] 1999 | Effective energy function for proteins in solution | https://openalex.org/W2134731229
+[2] 2012 | How Prediction Errors Shape Perception, Attention, and Motivation | https://openalex.org/W2021306965
+[2] None | Accurate Prediction of Excited-State Energies from Molecular Orbital Energies Based on Graph Neural Network with Transfer Learning | 10.1021/acs.jpclett.5c03616.s001
+[2] 2005 | The Dark Energy Survey | http://arxiv.org/abs/astro-ph/0510346v1
+[2] 2012 | Large Synoptic Survey Telescope: Dark Energy Science Collaboration | http://arxiv.org/abs/1211.0310v1
+[2] 2022 | Chance-Constrained Generic Energy Storage Operations under Decision-Dependent Uncertainty | http://arxiv.org/abs/2201.06407v4
+[2] 2014 | Pairwise quantum and classical correlations in multi-qubits states via linear relative entropy | http://arxiv.org/abs/1412.0398v1
+[2] 2024 | Error Bounds for Open Quantum Systems with Harmonic Bosonic Bath | http://arxiv.org/abs/2408.04009v3
+[2] 2016 | Uncertainty relations: An operational approach to the error-disturbance tradeoff | http://arxiv.org/abs/1612.02051v3
+[2] 2019 | Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization | http://arxiv.org/abs/1902.02134v4
+[2] 1995 | Conventional Quantum Chemical Correlation Energy versus Density-Functional Correlation Energy | http://arxiv.org/abs/atom-ph/9509002v1
+[2] 2013 | Strongly correlated superconductivity | http://arxiv.org/abs/1310.1481v1
+[2] 2010 | Attention, Uncertainty, and Free-Energy | https://openalex.org/W2096962395
+[2] 2005 | The density-matrix renormalization group | https://openalex.org/W2154815292
+[2] 1999 | Measurements of Ω and Λ from 42 High‐Redshift Supernovae | https://openalex.org/W1853767801
+[2] 2019 | The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty | https://openalex.org/W2981104727
+[2] 2013 | Error Estimates for Solid-State Density-Functional Theory Predictions: An Overview by Means of the Ground-State Elemental Crystals | https://openalex.org/W2015421649
+[2] 2004 | Type Ia Supernova Discoveries at z > 1 from the Hubble Space Telescope : Evidence for Past Deceleration and Constraints on Dark Energy Evolution | https://openalex.org/W2139440433
+[2] None | Correlated-Participating-Orbitals Pair-Density Functional Method and Application to Multiplet Energy Splittings of Main-Group Divalent Radicals | 10.1021/acs.jctc.6b00569.s001
+[2] None | Many Density Functional Theory Approaches Fail To Give Reliable Large Hydrocarbon Isomer Energy Differences | 10.1021/ol0610486.s001
+[2] 1987 | Understanding Energy Differences in Density Functional Theory | 10.1007/978-94-009-3855-7_21
+[2] 2015 | Bayesian Variable Selection and Estimation for Group Lasso | http://arxiv.org/abs/1512.01013v1
+[2] 2015 | Bayesian ensemble refinement by replica simulations and reweighting | http://arxiv.org/abs/1509.04447v2
+[2] 2017 | Ensemble Estimation of Generalized Mutual Information with Applications to Genomics | http://arxiv.org/abs/1701.08083v4
+[2] 2005 | Bayesian Error Estimation in Density Functional Theory | 10.1016/b978-0-08-102941-1.00003-1
+[2] 2011 | Functional A Posteriori Error Estimates for Elliptic Problems in Exterior Domains | http://arxiv.org/abs/1105.4101v1
+[2] 2010 | PHENIX : a comprehensive Python-based system for macromolecular structure solution | https://openalex.org/W2180229411
+[2] 2016 | Applying Bayesian parameter estimation to relativistic heavy-ion collisions: Simultaneous characterization of the initial state and quark-gluon plasma medium | https://openalex.org/W2354504395
+[2] 2020 | ATSAS 3.0: expanded functionality and new tools for small-angle scattering data analysis | https://openalex.org/W3109413273
+[2] 2004 | Thermochemistry of disputed soot formation intermediates C4H3 and C4H5 | https://openalex.org/W1501597394
+[2] 2021 | Machine learning of free energies in chemical compound space using ensemble representations: Reaching experimental uncertainty for solvation | https://openalex.org/W3117876228
+[2] 2018 | Isomerism of the Aniline Trimer | https://openalex.org/W2895035794
+[2] 2009 | Assessing the performance of recent density functionals for bulk solids | https://openalex.org/W2111639451
+[2] 2019 | Nine questions on energy decomposition analysis | https://openalex.org/W2952736849
+[2] 2015 | Characterization of the low-lying 0+ and 2+ states in Ni68 via β decay of the low-spin Co68 isomer | https://openalex.org/W2069558175
+[2] 2013 | Imaging breakdown diagrams for bromobutyne isomers with photoelectron–photoion coincidence | https://openalex.org/W2118562366
+[2] 2024 | Classification of electronic structures and state preparation for quantum computation of reaction chemistry | http://arxiv.org/abs/2409.08910v1
+[2] 2007 | Computing quantum phase transitions | http://arxiv.org/abs/0709.0964v1
+[2] 2023 | Three-body recombination in physical chemistry | http://arxiv.org/abs/2304.05272v1
+[2] 2008 | Density Functionals with Broad Applicability in Chemistry | https://openalex.org/W2085336624
+[2] 2007 | The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent interactions, excited states, and transition elements: two new functionals and systematic testing of four M06-class functionals and 12 other functionals | https://openalex.org/W2150697053
+[2] 2020 | Coupled-cluster techniques for computational chemistry: The CFOUR program package | https://openalex.org/W3033607892
+[2] 2013 | The D alton quantum chemistry program system | https://openalex.org/W1508697289
+[2] 2015 | The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies | https://openalex.org/W2278970271
+[2] 2018 | Machine Learning Harnesses Molecular Dynamics to Discover New $μ$ Opioid Chemotypes | http://arxiv.org/abs/1803.04479v1
+[2] 2022 | Prediction of the outcome of a Twenty-20 Cricket Match : A Machine Learning Approach | http://arxiv.org/abs/2209.06346v2
+[2] 2015 | Machine Learning Predictions of Molecular Properties: Accurate Many-Body Potentials and Nonlocality in Chemical Space | https://openalex.org/W1531674615
+[2] 2016 | Machine Learning Energies of 2 Million Elpasolite (ABC2D6) Crystals | https://openalex.org/W1865667476
+[2] 2024 | CREST—A program for the exploration of low-energy molecular chemical space | https://openalex.org/W4393045038
+[2] 2019 | The METLIN small molecule dataset for machine learning-based retention time prediction | https://openalex.org/W2996714860
+[2] 2024 | Structural prediction of carbon cluster isomers with machine-learning potential | 10.15625/0868-3166/20609
+[2] 1975 | Vibrational frequencies, gauche dihedral angle and energy difference between rotational isomers of β chloropropionitrile | 10.1016/0022-2860(75)85004-6
+[2] 1975 | Vibrational frequencies, gauche dihedral angle and energy difference between rotational isomers of β-bromopropionitrile | 10.1016/0022-2860(75)80103-7
+[2] 2023 | Machine learning accelerated photodynamics simulations | https://openalex.org/W4386724221
+[2] 2021 | Breaking the Coupled Cluster Barrier for Machine-Learned Potentials of Large Molecules: The Case of 15-Atom Acetylacetone | https://openalex.org/W3162848891
+[2] 2024 | Biofuel production: exploring renewable energy solutions for a greener future | https://openalex.org/W4403414918
+[2] 2022 | GEOM, energy-annotated molecular conformations for property prediction and molecular generation | https://openalex.org/W3034806393
+[2] 2019 | Transfer learning in hybrid classical-quantum neural networks | http://arxiv.org/abs/1912.08278v2
+[2] 2026 | Deep Delta Learning | http://arxiv.org/abs/2601.00417v4
+[2] 2024 | Quantum Architecture Search with Unsupervised Representation Learning | http://arxiv.org/abs/2401.11576v6
+[2] 2020 | OrbNet: Deep learning for quantum chemistry using symmetry-adapted atomic-orbital features | https://openalex.org/W3043238520
+[2] 2020 | Quantum chemical accuracy from density functional approximations via machine learning | https://openalex.org/W3093036756
+[2] 2023 | Uni-Mol: A Universal 3D Molecular Representation Learning Framework | https://openalex.org/W4281553035
+[2] 2015 | Theoretical Chemical Kinetics in Tropospheric Chemistry: Methodologies and Applications | https://openalex.org/W2036968150
+[2] 2022 | Neural network potentials for chemistry: concepts, applications and prospects | https://openalex.org/W4312043350
+[2] 2022 | Exposing the Limitations of Molecular Machine Learning with Activity Cliffs | https://openalex.org/W4310603653
+[2] 2023 | An Uncertainty-Aware Pseudo-Label Selection Framework using Regularized Conformal Prediction | http://arxiv.org/abs/2309.15963v1
+[2] 2015 | Machine‐learning scoring functions to improve structure‐based binding affinity prediction and virtual screening | https://openalex.org/W1950993160
+[2] 2022 | SELFIES and the future of molecular string representations | https://openalex.org/W4306179830
+[2] 2019 | Electrostatic-field and surface-shape similarity for virtual screening and pose prediction | https://openalex.org/W2981618201
+[2] 2025 | Uncertainty quantification with graph neural networks for efficient molecular design | https://openalex.org/W4409183464
+[2] 2007 | Standardizing methods to address clonality in population studies | https://openalex.org/W2097932845
+[2] 2026 | Reliability-Aware Screening with Subject-Independent Parkinson's Disease Classifiers: Uncertainty, Calibration, Selective Prediction, and Conformal Evaluation | 10.55041/ijsmt.v2i8.091
+[2] 2021 | On the Calibration and Uncertainty of Neural Learning to Rank Models | http://arxiv.org/abs/2101.04356v1
+[2] 2022 | Calibrating Perception Uncertainty for Autonomous Driving | http://arxiv.org/abs/2211.04340v2
+[2] 2026 | When Alpha Breaks: Two-Level Uncertainty for Safe Deployment of Cross-Sectional Stock Rankers | http://arxiv.org/abs/2603.13252v1
+[2] 2013 | Adaptive Feature Ranking for Unsupervised Transfer Learning | http://arxiv.org/abs/1312.6190v2
+[2] 2022 | Best‐Practice DFT Protocols for Basic Molecular Computational Chemistry** | https://openalex.org/W4224298425
+[2] 2024 | The seventh blind test of crystal structure prediction: structure ranking methods | https://openalex.org/W4403508643
+[2] 2011 | Towards crystal structure prediction of complex organic compounds – a report on the fifth blind test | https://openalex.org/W2121288451
+[2] 2023 | Materials property prediction with uncertainty quantification: A benchmark study | https://openalex.org/W4377820623
+[2] 2025 | The Amsterdam Modeling Suite | https://openalex.org/W4409679285
+[2] None | ConfRank+: Extending Conformer Ranking to Charged Molecules | 10.1021/acs.jcim.5c01259.s001
+[2] 2026 | Conformer-Dependent Hydrogen Bonding Interactions in Choline Chloride-Monocarboxylic Acid Deep Eutectic Solvent Clusters: A DFT and Topological Analysis | 10.2139/ssrn.6461822
+[2] 2020 | Canonical and DLPNO-based G4(MP2)XK-inspired composite wavefunction methods parametrized against large and chemically diverse training sets: Are they more accurate and/or robust than double hybrid DFT? | http://arxiv.org/abs/2006.04742v1
+[2] 2020 | Critical Benchmarking of the G4(MP2) Model, the Correlation Consistent Composite Approach and Popular Density Functional Approximations on a Probabilistically Pruned Benchmark Dataset of Formation Enthalpies | 10.26434/chemrxiv.12647033.v1
+[2] 2023 | Benchmark Studies on the Isomerization Enthalpies for Interstellar Molecular Species | http://arxiv.org/abs/2302.05911v1
+[2] 2023 | Can G4-like Composite Ab Initio Methods Accurately Predict Vibrational Harmonic Frequencies? | http://arxiv.org/abs/2308.06079v2
+[2] 2012 | Explicitly correlated benchmark calculations on C8H8 isomer energy separations: how accurate are DFT, double-hybrid, and composite ab initio procedures? | https://openalex.org/W2088037942
+[2] 2017 | Efficient DLPNO–CCSD(T)-Based Estimation of Formation Enthalpies for C-, H-, O-, and N-Containing Closed-Shell Compounds Validated Against Critically Evaluated Experimental Data | https://openalex.org/W2615633377
+[2] 2025 | Good Practices in Database Generation for Benchmarking Density Functional Theory | https://openalex.org/W4406110144
+[2] 2016 | Thermochemistry of icosahedral closo-dicarboranes: a composite ab initio quantum-chemical perspective | https://openalex.org/W2485541473
+[2] 2018 | CCSDT(Q)/CBS thermochemistry for the D5h → D10h isomerization in the C10 carbon cluster: Getting the right answer for the right reason | https://openalex.org/W2803160476
+[2] 2023 | Linear-Scaling Local Natural Orbital CCSD(T) Approach for Open-Shell Systems: Algorithms, Benchmarks, and Large-Scale Applications | https://openalex.org/W4388302790
+[2] 2021 | Artificial intelligence-enhanced quantum chemical method with broad applicability | https://openalex.org/W3216896057
+[2] 2025 | Three decades of quantum science: how quantum chemistry transformed thermochemical database generation for benchmarking DFT and machine learning | https://openalex.org/W4408493239
+[2] 2022 | An overview of the SAMPL8 host–guest binding challenge | https://openalex.org/W4306153550
+[2] 2025 | ASTER: Adaptive Spatio-Temporal Early Decision Model for Dynamic Resource Allocation | http://arxiv.org/abs/2506.17929v1
+[2] 2013 | A Constraint Satisfaction Approach to Decision under Uncertainty | http://arxiv.org/abs/1302.4946v1
+[2] 2026 | Deep Learning for Sequential Decision Making under Uncertainty: Foundations, Frameworks, and Frontiers | http://arxiv.org/abs/2604.11507v2
+[2] 2013 | A Representation of Uncertainty to Aid Insight into Decision Models | http://arxiv.org/abs/1304.2360v1
+[2] 2012 | Quantum decision making by social agents | http://arxiv.org/abs/1202.4918v2
+[2] 2014 | Household energy use: Applying behavioural economics to understand consumer decision-making and behaviour | https://openalex.org/W2013946069
+[2] 2009 | Uncertainty and sensitivity analysis in building performance simulation for decision support and design optimization | https://openalex.org/W1547070141
+[2] 2018 | Global, regional, and national age-sex-specific mortality for 282 causes of death in 195 countries and territories, 1980–2017: a systematic analysis for the Global Burden of Disease Study 2017 | https://openalex.org/W2899736836
+[2] 2026 | Quantum–AI Cognitive Systems for Adaptive Education, Creativity Modelling, and Human Decision Uncertainty | 10.62311/nesx/rb2m-978-81-687299-8-8
+[2] 2026 | SCORE: Statistical Certification of Regions of Attraction via Extreme Value Theory | http://arxiv.org/abs/2603.29658v1
+[2] 2015 | Graph Isomorphism in Quasipolynomial Time | https://openalex.org/W2190928263
+[2] 2019 | Exact Combinatorial Optimization with Graph Convolutional Neural Networks | https://openalex.org/W2948268323
+[2] 2018 | Certified Defenses against Adversarial Examples | https://openalex.org/W2786163515
+[2] 2008 | A classical approach to the graph isomorphism problem using quantum walks | https://openalex.org/W2094509719
+[2] 2018 | SE-Sync: A certifiably correct algorithm for synchronization over the special Euclidean group | https://openalex.org/W2547811925
+[2] 2022 | Local certification of graphs with bounded genus | https://openalex.org/W3043691737
+[2] 2025 | Flexible Noise Based Robustness Certification Against Backdoor Attacks in Graph Neural Networks | 10.5220/0013188700003899
+[2] 2021 | Human-interpretable image features derived from densely mapped cancer pathology slides predict diverse molecular phenotypes | https://openalex.org/W3133782060
+[2] 2014 | Certifying and removing disparate impact | https://openalex.org/W2952092676
+[2] 2014 | Bounding the quantum dimension with contextuality | https://openalex.org/W2054345090
+[2] 2019 | A comparative study of fairness-enhancing interventions in machine learning | https://openalex.org/W2786122898
+[2] 2026 | Certified Pairwise Lateral Safety for Bounded-Speed Aircraft Encounters with Single-Turn Manoeuvres | 10.2139/ssrn.6758380
+[2] 2022 | Joint Planning of Distributed Generations and Energy Storage in Active Distribution Networks: A Bi-Level Programming Approach | http://arxiv.org/abs/2201.05932v1
+[2] 2023 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations | https://openalex.org/W4387639561
+[2] 2021 | Renewable and Sustainable Energy Reviews: Environmental impact networks of renewable energy power plants | https://openalex.org/W3199213971
+[2] 2022 | Neural Network Potentials: A Concise Overview of Methods | https://openalex.org/W3179394515
+[2] 2020 | A Comprehensive Survey on Millimeter Wave Communications for Fifth-Generation Wireless Networks: Feasibility and Challenges | https://openalex.org/W3014787243
+[2] None | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Network of Pairwise Differences | 10.1021/acs.jctc.1c00703.s001
+[2] 2010 | Energy-efficient dynamic pairwise key establishment algorithm for sensor network | 10.3724/sp.j.1087.2009.03194
+[2] 2025 | Multi-fidelity Bayesian Data-Driven Design of Energy Absorbing Spinodoid Cellular Structures | http://arxiv.org/abs/2507.22079v1
+[2] 2025 | Roman Observations Time Allocation Committee: Final Report and Recommendations | http://arxiv.org/abs/2505.10574v2
+[2] 2017 | A guide to using the Theoretical Domains Framework of behaviour change to investigate implementation problems | https://openalex.org/W2674995983
+[2] 2019 | Interventions for preventing obesity in children | https://openalex.org/W2772482629
+[2] 2023 | Towards Comparable Active Learning | http://arxiv.org/abs/2311.18356v2
+[2] 2015 | ALEVS: Active Learning by Statistical Leverage Sampling | http://arxiv.org/abs/1507.04155v1
+[2] 2021 | Active Learning in Incomplete Label Multiple Instance Multiple Label Learning | http://arxiv.org/abs/2107.10804v2
+[2] 2017 | Semi-supervised learning of hierarchical representations of molecules using neural message passing | http://arxiv.org/abs/1711.10168v2
+[2] 2022 | Online Active Learning for Soft Sensor Development using Semi-Supervised Autoencoders | http://arxiv.org/abs/2212.13067v3
+[2] 2025 | Deep learning for property prediction of natural fiber polymer composites | https://openalex.org/W4412740775
+[2] 2023 | Context-enriched molecule representations improve few-shot drug discovery | https://openalex.org/W4377009931
+[2] 2024 | An artificial intelligence accelerated virtual screening platform for drug discovery | https://openalex.org/W4402273478
+[2] 2023 | Uncertainty-aware predictions of molecular x-ray absorption spectra using neural network ensembles | https://openalex.org/W4324351020
+[2] 2022 | Group Fairness in Prediction-Based Decision Making: From Moral Assessment to Implementation | http://arxiv.org/abs/2210.10456v1
+[2] 2012 | Modeling of Mixed Decision Making Process | http://arxiv.org/abs/1203.5452v1
+[2] 2025 | Conformal Prediction and Human Decision Making | http://arxiv.org/abs/2503.11709v2
+[2] None | Contributions to conformal prediction for computer vision-based decision-making in agriculture | 10.70675/1fe8a6f7zb5c4z4df5z9c25z42b446cb6801
+[2] 2020 | Conformal Prediction for Ecotoxicology and Implications for Regulatory Decision-Making | 10.1007/978-1-0716-0150-1_12
+[2] 2024 | Conformal prediction for stochastic decision-making of PV power in electricity markets | 10.1016/j.epsr.2024.110750
+[2] 2025 | Decision letter for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" | 10.1177/25152459251380452/v1/decision1
+[2] 2024 | Decision letter for "Assessing Classification Models of Pharmaceuticals With Conformal Prediction" | 10.1002/cem.70017/v1/decision1
+[2] 2026 | A generic nonparametric value-at-risk estimator for high dimensions | http://arxiv.org/abs/2608.17481v1
+[2] 2021 | On the Selection of Loss Severity Distributions to Model Operational Risk | http://arxiv.org/abs/2107.03979v1
+[2] 1968 | THE PERFORMANCE OF MUTUAL FUNDS IN THE PERIOD 1945–1964 | https://openalex.org/W3122187992
+[2] None | Conformal predictions and risk control in machine learning models to improve performance and human decision-making | 10.70675/73a45389z077bz4f30z84e4zff7efe8baf81
+[1] 2021 | Localized Conformal Prediction: A Generalized Inference Framework for Conformal Prediction | 10.1093/biomet/asac040
+[1] 2025 | Conformal Prediction of Classifiers with Many Classes based on Noisy Labels | http://arxiv.org/abs/2501.12749v2
+[1] 2024 | Evidential Uncertainty Sets in Deep Classifiers Using Conformal Prediction | http://arxiv.org/abs/2406.10787v3
+[1] 2025 | Privacy-Preserving Conformal Prediction Under Local Differential Privacy | http://arxiv.org/abs/2505.15721v2
+[1] 2021 | Copula-based conformal prediction for multi-target regression | https://openalex.org/W3125249710
+[1] 2021 | A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification | http://arxiv.org/abs/2107.07511v6
+[1] 2023 | Conformal Prediction Intervals for Remaining Useful Lifetime Estimation | https://openalex.org/W4385191306
+[1] 2022 | Reliably Filter Drug-Induced Liver Injury Literature With Natural Language Processing and Conformal Prediction | https://openalex.org/W4287889334
+[1] 2023 | Sample-efficient safety assurances using conformal prediction | https://openalex.org/W4389860172
+[1] 2022 | Conformal prediction beyond exchangeability | https://openalex.org/W4226242442
+[1] 2017 | A performance guaranteed indoor positioning system using conformal prediction and the WiFi signal strength | https://openalex.org/W2606756864
+[1] 2023 | Predicting Marine In Situ Heat Flow Using a Geospatial Machine Learning Conformal Prediction | https://openalex.org/W4379184878
+[1] 2023 | Conformal Prediction for Time Series with Modern Hopfield Networks | https://openalex.org/W4360837636
+[1] 2012 | Conformal predictors in early diagnostics of ovarian and breast cancers | https://openalex.org/W2039636933
+[1] 2022 | Conformal Prediction for Text Infilling and Part-of-Speech Prediction | https://openalex.org/W3210790666
+[1] None | Figure 7: Nonconformity score analysis in split conformal prediction: the left side of each subplot shows the histogram of the nonconformity score distribution, and the right side shows the quantile position plot. | 10.7717/peerj-cs.3841/fig-7
+[1] 2024 | Empirical Assessment of Nonconformity Score Functions for Classifiers in Conformal Prediction | 10.14445/22312803/ijctt-v72i7p114
+[1] 2026 | Locally adaptive conformal prediction intervals for polygenic score-based phenotype prediction via residual normalization and data-driven stratification | 10.64898/2026.05.28.26354326
+[1] 2025 | Conformal Prediction for Ensembles: Improving Efficiency via Score-Based Aggregation | 10.52202/085713-5751
+[1] 2025 | conformalForecast: Conformal Prediction Methods for Multistep-Ahead Time Series Forecasting | 10.32614/cran.package.conformalforecast
+[1] 2017 | Model-agnostic nonconformity functions for conformal classification | 10.1109/ijcnn.2017.7966105
+[1] 2014 | Conformal Prediction for Reliable Machine Learning | 10.1016/b978-0-12-398537-8.00014-6
+[1] 2024 | Distribution-free Conformal Prediction for Ordinal Classification | http://arxiv.org/abs/2404.16610v2
+[1] 1996 | The MAX and MAXIMA Experiments | http://arxiv.org/abs/astro-ph/9609098v1
+[1] 2022 | Conformal prediction: A unified review of theory and new challenges | https://openalex.org/W3025031475
+[1] 2013 | A conformal prediction approach to explore functional data | https://openalex.org/W1963600315
+[1] 2021 | The nonperturbative functional renormalization group and its applications | https://openalex.org/W3034337694
+[1] 2020 | A Review on Functionally Graded Materials and Structures via Additive Manufacturing: From Multi‐Scale Design to Versatile Functional Properties | https://openalex.org/W3023525367
+[1] 2013 | Vessel Pattern Knowledge Discovery from AIS Data: A Framework for Anomaly Detection and Route Prediction | https://openalex.org/W2083442964
+[1] 2009 | CHARMM: The biomolecular simulation program | https://openalex.org/W2132262459
+[1] 2019 | Conformal Prediction Under Covariate Shift | https://openalex.org/W2936788460
+[1] 2025 | Conformal Prediction: A Data Perspective | https://openalex.org/W4410548472
+[1] 2008 | Anderson transitions | https://openalex.org/W3037850448
+[1] 2008 | Representational similarity analysis – connecting the branches of systems neuroscience | https://openalex.org/W2160654481
+[1] 2022 | Conformal prediction bands for multivariate functional data | 10.1016/j.jmva.2021.104879
+[1] 2026 | A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction | 10.51224/sportrxiv.959
+[1] 2026 | A multi‐label classification approach for functional data based on conformal prediction bands | 10.1002/cjs.70053
+[1] 2025 | Real-Time Anomaly Detection of Spatial Processes via Functional Conformal-Prediction Bands | 10.1007/978-3-031-64346-0_47
+[1] 2025 | Uncertainty-Calibrated Prediction of Randomly-Timed Biomarker Trajectories with Conformal Bands | 10.52202/085713-3859
+[1] 2021 | Probabilistic Hierarchical Forecasting with Deep Poisson Mixtures | http://arxiv.org/abs/2110.13179v8
+[1] 2014 | Deciphering key features in protein structures with the new ENDscript server | https://openalex.org/W2168974130
+[1] 2009 | Improved prediction of protein side‐chain conformations with SCWRL4 | https://openalex.org/W2106648157
+[1] 2019 | The conformal bootstrap: Theory, numerical techniques, and applications | https://openalex.org/W2807652398
+[1] 1999 | Systematic Social Observation of Public Spaces: A New Look at Disorder in Urban Neighborhoods | https://openalex.org/W2153492338
+[1] 2012 | Predictions not commands: active inference in the motor system | https://openalex.org/W2033422410
+[1] 2004 | Least angle regression | https://openalex.org/W2063978378
+[1] 2007 | Conformal symmetry and the Standard Model | https://openalex.org/W1990828856
+[1] 2026 | Interpretable Hierarchical Transfer and Conformal Interval Forecasting for Small-Sample Electrified Community Load Prediction | 10.2139/ssrn.7132794
+[1] 2025 | Conformal prediction across scales: Finite-sample coverage with hierarchical efficiency | 10.1016/j.rinam.2025.100589
+[1] 2014 | The Basic Conformal Prediction Framework | 10.1016/b978-0-12-398537-8.00001-8
+[1] 2014 | Beyond the Basic Conformal Prediction Framework | 10.1016/b978-0-12-398537-8.00002-x
+[1] 2026 | Reliable hierarchical operating system fingerprinting via conformal prediction | 10.1007/s10207-026-01293-3
+[1] 2024 | Theoretical Foundations of Conformal Prediction | http://arxiv.org/abs/2411.11824v5
+[1] 2007 | A tutorial on conformal prediction | https://openalex.org/W2171585602
+[1] 2021 | HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units | https://openalex.org/W3169320628
+[1] 2015 | Large-scale cluster management at Google with Borg | https://openalex.org/W2141992894
+[1] 2012 | H++ 3.0: automating pK prediction and the preparation of biomolecular structures for atomistic molecular modeling and simulations | https://openalex.org/W2168240189
+[1] 2019 | PAGA: graph abstraction reconciles clustering with trajectory inference through a topology preserving map of single cells | https://openalex.org/W2950372712
+[1] None | ENHANCING ASSET PRICE PREDICTION: CONFORMAL PREDICTION ENSEMBLES | 10.17771/pucrio.acad.71621
+[1] 2026 | Conformal Kelly: Conformal Prediction Intervals as the Scale in Fractional Kelly Position Sizing | 10.2139/ssrn.7221760
+[1] 2006 | Tevatron-for-LHC Report of the QCD Working Group | http://arxiv.org/abs/hep-ph/0610012v1
+[1] 2019 | Schur multipliers of special p-groups of rank 2 | http://arxiv.org/abs/1908.06409v1
+[1] 2006 | On Automorphisms of Finite $p$-groups | http://arxiv.org/abs/math/0608534v2
+[1] 2013 | Andrews-Curtis and Nielsen equivalence relations on some infinite groups | http://arxiv.org/abs/1304.2668v2
+[1] 2013 | Quotients and subgroups of Baumslag-Solitar groups | http://arxiv.org/abs/1308.5122v2
+[1] 2007 | Model-Based Clustering for Social Networks | https://openalex.org/W2096091969
+[1] 2015 | 6d Conformal matter | https://openalex.org/W2101432687
+[1] 2025 | Non-exchangeable Conformal Prediction with Optimal Transport: Tackling Distribution Shift with Unlabeled Data | 10.52202/085713-5278
+[1] None | Titanium-Oxide Host Clusters with Exchangeable Guests | 10.1021/jacs.7b10565.s004
+[1] 2010 | Introduction to quantum noise, measurement, and amplification | https://openalex.org/W2119046658
+[1] 2015 | How Reliable are Measurement Scales? External Factors with Indirect Influence on Reliability Estimators | https://openalex.org/W1974739407
+[1] 1988 | Field methods for measurement of fluvial sediment | https://openalex.org/W1517811736
+[1] 2012 | Prediction of Psilocybin Response in Healthy Volunteers | https://openalex.org/W2003424951
+[1] 2024 | Corporate Climate Risk: Measurements and Responses | https://openalex.org/W4390954288
+[1] 2022 | Overfitting, Model Tuning, and Evaluation of Prediction Performance | https://openalex.org/W4206564180
+[1] 2021 | Knowledge Graphs | https://openalex.org/W3010336026
+[1] 2016 | Deep Neural Networks for Learning Graph Representations | https://openalex.org/W2415243320
+[1] 2014 | Regression conformal prediction with random forests | https://openalex.org/W2163517193
+[1] 2017 | Human Decisions and Machine Predictions | https://openalex.org/W2890416412
+[1] 2026 | Calibrated Uncertainty Quantification for Patient-Level AML Drug Sensitivity Prediction Using Split Conformal Prediction | 10.64898/2026.06.07.730728
+[1] 2026 | ExtremeConformal: Extreme Conformal Prediction Intervals | 10.32614/cran.package.extremeconformal
+[1] 2026 | Regime-Aware Graph Neural Networks for Sector-Level Equity Direction Prediction | 10.2139/ssrn.7177338
+[1] 2025 | Adaptive Coverage Policies in Conformal Prediction | http://arxiv.org/abs/2510.04318v2
+[1] 2010 | Inferential Network Analysis with Exponential Random Graph Models | https://openalex.org/W2323217484
+[1] 2020 | Edge Machine Learning for AI-Enabled IoT Devices: A Review | https://openalex.org/W3023935494
+[1] 2021 | A Survey of Traffic Prediction: from Spatio-Temporal Data to Intelligent Transportation | https://openalex.org/W3125675327
+[1] 2021 | Knowledge Graphs in Manufacturing and Production: A Systematic Literature Review | https://openalex.org/W3111529655
+[1] 2018 | A comprehensive survey on machine learning for networking: evolution, applications and research opportunities | https://openalex.org/W2809684781
+[1] 2018 | Knowledge Graph Embedding with Hierarchical Relation Structure | https://openalex.org/W2891820987
+[1] 2025 | Sample-Conditional Coverage in Split-Conformal Prediction | 10.52202/085713-2903
+[1] 2026 | spconform: Conformal Prediction for Spatially and Spatio-Temporally Dependent Data | 10.32614/cran.package.spconform
+[1] 2026 | Coverage properties of conformal prediction under OWA fusion of heterogeneous uncertainty scores ​ | 10.2139/ssrn.7331507
+[1] 2026 | Sequentially Valid Uncertainty: A Bound on Coverage Degradation for Dropout-Informed Conformal Prediction under Regime Shift | 10.2139/ssrn.7156458
+[1] 2024 | HyperAggregation: Aggregating over Graph Edges with Hypernetworks | 10.1109/ijcnn60899.2024.10650980
+[1] 2026 | Conformal Prediction Sets for Tabular Regression Under Covariate Shift: Finite-Sample Marginal and Conditional Coverage Guarantees for Gradient-Boosted Models | 10.2139/ssrn.6868419
+[1] 2016 | Scrutiny, Norms, and Selective Disclosure: A Global Study of Greenwashing | https://openalex.org/W3121311011
+[1] 2017 | Motivated numeracy and enlightened self-government | https://openalex.org/W3124377921
+[1] 2022 | Local False Discovery Rate Estimation with Competition-Based Procedures for Variable Selection | http://arxiv.org/abs/2206.02692v1
+[1] 2013 | Sequential Selection Procedures and False Discovery Rate Control | http://arxiv.org/abs/1309.5352v3
+[1] 2021 | Adjusting the Benjamini-Hochberg method for controlling the false discovery rate in knockoff assisted variable selection | http://arxiv.org/abs/2102.09080v2
+[1] 2020 | A Pipeline for Variable Selection and False Discovery Rate Control With an Application in Labor Economics | http://arxiv.org/abs/2006.12296v2
+[1] 2018 | Controlling the False Discovery Rate for Binary Feature Selection via Knockoff | http://arxiv.org/abs/1807.00931v3
+[1] 2010 | Gene ontology analysis for RNA-seq: accounting for selection bias | https://openalex.org/W2107060225
+[1] 2016 | The natural selection of bad science | https://openalex.org/W2416241581
+[1] 2018 | Machine learning in chemoinformatics and drug discovery | https://openalex.org/W2801991413
+[1] 2022 | Molecular modeling in drug discovery | https://openalex.org/W4211216582
+[1] 2010 | Statistical Properties of the Branch-Site Test of Positive Selection | https://openalex.org/W2089299751
+[1] 2021 | A False Discovery Rate Approach to Optimal Volatility Forecasting Model Selection | 10.2139/ssrn.3737477
+[1] 2024 | StarTrek: Combinatorial variable selection with false discovery rate control | 10.1214/23-aos2296
+[1] 2018 | FALSE DISCOVERY RATE CONTROL WITH CONCAVE PENALTIES USING STABILITY SELECTION | 10.1109/dsw.2018.8439910
+[1] 2023 | False discovery rate control in cancer biomarker selection | 10.1016/j.gendis.2022.12.010
+[1] 2018 | forestControl: Approximate False Positive Rate Control in Selection Frequency for Random Forest | 10.32614/cran.package.forestcontrol
+[1] 2010 | The coverage probabililty of confidence intervals in regression after a preliminary F test | http://arxiv.org/abs/1003.2439v1
+[1] 2022 | Coverage Properties of Empirical Bayes Intervals | http://arxiv.org/abs/2203.02569v1
+[1] 2012 | The coverage probability of confidence intervals in one-way analysis of covariance after two F tests | http://arxiv.org/abs/1201.3702v2
+[1] 2017 | Confidence intervals for normalised citation counts: Can they delimit underlying research capability? | http://arxiv.org/abs/1710.08708v1
+[1] 2025 | Confidence intervals for empirical convergence rates of randomised quasi-Monte Carlo, with applications to option pricing | http://arxiv.org/abs/2502.17731v2
+[1] 2016 | Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations | https://openalex.org/W2408017125
+[1] 2013 | Estimation of the Spontaneous Mutation Rate per Nucleotide Site in a Drosophila melanogaster Full-Sib Family | https://openalex.org/W2101599114
+[1] 2018 | Optimize the Coverage Probability of Prediction Interval for Anomaly Detection of Sensor-Based Monitoring Series | https://openalex.org/W2790553631
+[1] 2015 | Analytical and Clinical Validation of a Digital Sequencing Panel for Quantitative, Highly Accurate Evaluation of Cell-Free Circulating Tumor DNA | https://openalex.org/W1864344361
+[1] 2020 | Expanded encyclopaedias of DNA elements in the human and mouse genomes | https://openalex.org/W3045910546
+[1] 2021 | General ways to improve false coverage rate-adjusted selective confidence intervals | 10.1093/biomet/asab010
+[1] 2012 | Multiple Confidence Intervals for Selected Ratio Parameters Adjusted for the False Coverage-Statement Rate | 10.1007/978-3-642-24007-2_17
+[1] 2016 | Multiple confidence intervals for selected parameters adjusted for the false coverage rate in monotone dose–response microarray experiments | 10.1002/bimj.201500254
+[1] 2005 | False Discovery Rate–Adjusted Multiple Confidence Intervals for Selected Parameters | 10.1198/016214504000001907
+[1] None | Table 4.3. Coverage rate of private pension plans in selected OECD countries | 10.1787/888932599101
+[1] None | Table 4.1. Gross replacement rate and coverage in public and private pension systems in selected OECD and non-OECD countries | 10.1787/516341584143
+[1] 2008 | Label ranking by learning pairwise preferences | https://openalex.org/W2102705755
+[1] 2014 | SuperPred: update on drug classification and target prediction | https://openalex.org/W2096021562
+[1] 2021 | IUPred3: prediction of protein disorder enhanced with unambiguous experimental annotation and visualization of evolutionary conservation | https://openalex.org/W3165745490
+[1] None | Figure 3: Average pairwise differences-Global populations. | 10.7717/peerj.11149/fig-3
+[1] None | Supplemental Information 3: Average pairwise differences-Pakistan. | 10.7717/peerj.11149/supp-3
+[1] None | Supplemental Information 7: Pairwise environmental differences between all sites. | 10.7717/peerj.4735/supp-7
+[1] None | Table 2: Pairwise comparisons showing significant differences between backgrounds (Bkg). | 10.7717/peerj-cs.2230/table-2
+[1] 2013 | Gender Similarities and Differences | https://openalex.org/W2096101299
+[1] 2001 | Cultural Distance Revisited: Towards a More Rigorous Conceptualization and Measurement of Cultural Differences | https://openalex.org/W4230713850
+[1] 2009 | Fractionated but Not Single-Dose Radiotherapy Induces an Immune-Mediated Abscopal Effect when Combined with Anti–CTLA-4 Antibody | https://openalex.org/W2117878645
+[1] 1994 | Conformal invariance in two-dimensional percolation | https://openalex.org/W2062541756
+[1] 2000 | A Conformal-Mapping Treatment of the Effect of a Semi-Infinite Gate on a Two-Dimensional Electron Gas | 10.21236/ada381329
+[1] 2025 | Adaptive Degree-Based Conformal Prediction for Individual Treatment Effect Estimation on Networked Data | 10.1109/bigdata66926.2025.11402563
+[1] 2018 | PRP treatment of Non-insertional Achilles Tendinopathy two case series: No significant difference in effect between Leukocyte-rich and Leukocyte-poor Platelet-Rich v1 | 10.17504/protocols.io.tk2ekye
+[1] 2026 | A Sequential Regime Framework for U.S. Equity Drawdown Periods: Integration of Two Empirical Classifications and Distribution-Free Validation via Conformal Prediction | 10.2139/ssrn.6883958
+[1] 2015 | Ranking library materials | http://arxiv.org/abs/1511.05806v1
+[1] 2022 | Learning To Rank Diversely At Airbnb | http://arxiv.org/abs/2210.07774v3
+[1] 2020 | DeText: A Deep Text Ranking Framework with BERT | http://arxiv.org/abs/2008.02460v1
+[1] 2023 | Conformal Policy Learning for Sensorimotor Control Under Distribution Shifts | http://arxiv.org/abs/2311.01457v1
+[1] 2013 | On a rigidity result for the first conformal eigenvalue of the Laplacian | http://arxiv.org/abs/1310.4698v3
+[1] 2023 | PromptShots at the FinNLP-2022 ERAI Tasks: Pairwise Comparison and Unsupervised Ranking | http://arxiv.org/abs/2301.06606v1
+[1] 2024 | One-point thermal conformal blocks from four-point conformal integrals | http://arxiv.org/abs/2407.01741v3
+[1] 2020 | CΣu-variable conformal (Novikov) and high-conformal gearing | 10.1016/b978-0-12-821224-0.00010-7
+[1] 2016 | Conformal geometry | 10.1017/cbo9781139523950.006
+[1] None | Constrained conformal/quasi-conformal map and its applications | 10.32657/10356/61764
+[1] 2010 | Conformal holonomy | 10.1007/978-3-7643-9909-2_2
+[1] None | Quality assurance of conformal therapy | 10.1887/0750303972/b382b3
+[1] None | Conformal Transformations and Conformal Killing Fields | 10.1007/978-3-540-70690-8_2
+[1] 2016 | The conformal constraint equations | 10.1017/cbo9781139523950.012
+[1] 2013 | Managing Uncertainty in Rule Based Cognitive Models | http://arxiv.org/abs/1304.1083v1
+[1] 2026 | Semantic Self-Distillation for Language Model Uncertainty | http://arxiv.org/abs/2602.04577v3
+[1] 2023 | SortNet: Learning To Rank By a Neural-Based Sorting Algorithm | http://arxiv.org/abs/2311.01864v1
+[1] 2026 | Multi-Objective Optimization Under Uncertainty of Part Quality in Fused Filament Fabrication | http://arxiv.org/abs/2608.18429v1
+[1] 2015 | Central extensions and conformal derivations of a class of Lie conformal algebras | http://arxiv.org/abs/1502.02770v5
+[1] 2020 | Uncertainty Sets for Image Classifiers using Conformal Prediction | http://arxiv.org/abs/2009.14193v5
+[1] 2025 | Review for "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction" | 10.1177/25152459251380452/v2/review1
+[1] 2024 | Quantifying Deep Learning Model Uncertainty in Conformal Prediction | 10.32920/24132882
+[1] 2026 | Uncertainty-Aware LLM-Guided Policy Shaping for Sparse-Reward Reinforcement Learning | http://arxiv.org/abs/2606.06673v1
+[1] 2026 | Multi-Level Bidirectional Decoder Interaction for Uncertainty-Aware Breast Ultrasound Analysis | http://arxiv.org/abs/2603.01295v1
+[1] 2017 | Towards Bursting Filter Bubble via Contextual Risks and Uncertainties | http://arxiv.org/abs/1706.09985v1
+[1] 2025 | Gain-Sharing Optimization in Randomized Primal--Dual Analysis: Structure and Certification | http://arxiv.org/abs/2503.09508v4
+[1] 2026 | Cross-Granularity Ranking Disagreement for Uncertainty-Aware Image-Text Retrieval | 10.21203/rs.3.rs-10415604/v1
+[1] 2025 | Gaussian Uncertainty-Aware Learn to Ranking | 10.21203/rs.3.rs-8080575/v1
+[1] 2026 | What equal U-values conceal: uncertainty-aware, climate-resolved dynamic ranking of multilayer walls | 10.2139/ssrn.7300705
+[1] 2026 | Scoring vs. Ranking in Cold-Start Fraud Detection: A Premature Top K Rate Metric for Uncertainty-Aware Queue Placement | 10.2139/ssrn.7048938
+[1] 2026 | Score Cloud Analysis for Rule-Aware Ranking Robustness Under Discrete Judgment Uncertainty | 10.3390/stats9050087
+[1] 2026 | Certification-aware uncertainty-guided inverse design of additively manufactured alloys | 10.2139/ssrn.6954541
+[1] 2026 | Dynamic and Uncertainty‑Aware Risk Ranking in Nuclear Cooling Systems Using a BN‑Driven p‑VIKOR Approach | 10.2139/ssrn.6740200
+[1] 2020 | Policy-Aware Unbiased Learning to Rank for Top-k Rankings | http://arxiv.org/abs/2005.09035v2
+[1] 2018 | Simultaneous Confidence Intervals for Ranks With Application to Ranking Institutions | 10.1111/biom.13419
+[1] 2026 | StreamIndex: Memory-Bounded Compressed Sparse Attention via Streaming Top-k | http://arxiv.org/abs/2605.02568v1
+[1] 2025 | Confidence and Dispersity as Signals: Unsupervised Model Evaluation and Ranking | http://arxiv.org/abs/2510.02956v1
+[1] 2019 | Online Boosting for Multilabel Ranking with Top-k Feedback | http://arxiv.org/abs/1910.10937v3
+[1] 2024 | Ranking the Top-K Realizations of Stochastically Known Event Logs | http://arxiv.org/abs/2410.00067v1
+[1] 2009 | Multi-criteria decision making approaches for supplier evaluation and selection: A literature review | https://openalex.org/W2003074920
+[1] 2023 | Creativity, Critical Thinking, Communication, and Collaboration: Assessment, Certification, and Promotion of 21st Century Skills for the Future of Work and Education | https://openalex.org/W4327597860
+[1] 2010 | Statistical ranking and combinatorial Hodge theory | https://openalex.org/W2130406232
+[1] 2020 | Publishing and Promotion in Economics: The Tyranny of the Top Five | https://openalex.org/W2894029326
+[1] 2018 | Top of the Class: The Importance of Ordinal Rank | https://openalex.org/W1758668371
+[1] 2015 | How effective are selection methods in medical education? A systematic review | https://openalex.org/W2202731635
+[1] 2013 | Ranking of delay factors in construction projects after Egyptian revolution | https://openalex.org/W2000721674
+[1] 2020 | Ranking the effectiveness of worldwide COVID-19 government interventions | https://openalex.org/W3041631794
+[1] 2020 | Losing Prosociality in the Quest for Talent? Sorting, Selection, and Productivity in the Delivery of Public Services | https://openalex.org/W2805733263
+[1] 2015 | Research Rankings of Behavior Analytic Graduate Training Programs and Their Faculty | https://openalex.org/W1983039864
+[1] 2020 | Towards a framework for certification of reliable autonomous systems | https://openalex.org/W3108537127
+[1] None | Table 4: Logit scale estimates and 95% confidence intervals for covariate effects from the top-ranking Huggins robust design model for Humboldt’s flying squirrels captured on 16 sites during 2 studies in Oregon, USA. | 10.7717/peerj.7783/table-4
+[1] None | Figure 1: Feature importance ranking—TOP 15. | 10.7717/peerj-cs.3245/fig-1
+[1] 2014 | Fletcher-Turek Model Averaged Profile Likelihood Confidence Intervals | http://arxiv.org/abs/1404.6855v1
+[1] 2007 | Confidence intervals in regression utilizing prior information | http://arxiv.org/abs/0711.3236v3
+[1] 2010 | Large-scale interval and point estimates from an empirical Bayes extension of confidence posteriors | http://arxiv.org/abs/1012.6033v1
+[1] 2013 | On confidence intervals in regression that utilize uncertain prior information about a vector parameter | http://arxiv.org/abs/1303.6744v2
+[1] 2011 | Further properties of frequentist confidence intervals in regression that utilize uncertain prior information | http://arxiv.org/abs/1111.2113v3
+[1] 2021 | Simultaneous confidence intervals for ranks using the partitioning principle | 10.1214/21-ejs1847
+[1] 2008 | Sorafenib in Advanced Hepatocellular Carcinoma | https://openalex.org/W1971837077
+[1] 2014 | Confidence intervals for ranks of age-adjusted rates across states or counties | https://openalex.org/W2170908606
+[1] 2020 | Analysis of compositions of microbiomes with bias correction | https://openalex.org/W3043062835
+[1] 2013 | Industrial activated sludge exhibit unique bacterial community composition at high taxonomic ranks | https://openalex.org/W1967714511
+[1] 2018 | Variable selection – A review and recommendations for the practicing statistician | https://openalex.org/W2782176193
+[1] 1971 | Asymptotic Behavior of a Class of Confidence Regions Based on Ranks in Regression | https://openalex.org/W2051112332
+[1] 2021 | High-confidence structural annotation of metabolites absent from spectral libraries | https://openalex.org/W3206878019
+[1] 2004 | An IV Model of Quantile Treatment Effects | https://openalex.org/W2007856058
+[1] 2017 | ICRanks: Simultaneous Confidence Intervals for Ranks | 10.32614/cran.package.icranks
+[1] 2004 | Simultaneous Confidence Intervals | 10.1002/0471667196.ess2451
+[1] 1978 | CONFIDENCE SETS, SIMULTANEOUS CONFIDENCE INTERVALS, AND MULTIPLE COMPARISONS | 10.1016/b978-0-12-257350-7.50014-8
+[1] 2022 | Good-Bootstrap: Simultaneous Confidence Intervals for Large Alphabet Distributions | 10.21203/rs.3.rs-2005957/v1
+[1] 1985 | Simultaneous Small-Sample Multivariate Bernoulli Confidence Intervals | 10.2307/2530971
+[1] 1973 | Simultaneous Confidence Intervals in Inverse Linear Regression | 10.2307/2334545
+[1] 2021 | Error-rate-agnostic decoding of topological stabilizer codes | http://arxiv.org/abs/2112.01977v2
+[1] 2025 | Most Powerful Test with Exact Family-Wise Error Rate Control: Necessary Conditions and a Path to Fast Computing | http://arxiv.org/abs/2512.14131v1
+[1] 2023 | Multilingual Word Error Rate Estimation: e-WER3 | http://arxiv.org/abs/2304.00649v1
+[1] 2025 | Family-wise error rate control in clinical trials with overlapping populations | http://arxiv.org/abs/2511.09449v1
+[1] 2025 | Family-wise Error Rate Control with E-values | http://arxiv.org/abs/2501.09015v4
+[1] 2020 | New conformal map for the trapezoidal formula for infinite integrals of unilateral rapidly decreasing functions | http://arxiv.org/abs/2005.04577v2
+[1] 2004 | Mutual information, bit error rate and security in Wójcik's scheme | http://arxiv.org/abs/quant-ph/0402151v2
+[1] 2016 | Analysis of family-wise error rates in statistical parametric mapping using random field theory | http://arxiv.org/abs/1606.08199v1
+[1] 2020 | Covariate Adaptive Family-wise Error Rate Control for Genome-Wide Association Studies | http://arxiv.org/abs/2011.01107v2
+[1] 2021 | The Cluster Depth Tests: Toward Point-Wise Strong Control of the Family-Wise Error Rate in Massively Univariate Tests with Application to M/EEG | 10.1016/j.neuroimage.2021.118824
+[1] 2005 | ALE meta‐analysis: Controlling the false discovery rate and performing statistical contrasts | https://openalex.org/W2060259639
+[1] 2017 | Durvalumab after Chemoradiotherapy in Stage III Non–Small-Cell Lung Cancer | https://openalex.org/W2753065806
+[1] 1999 | The pairwise multiple comparison multiplicity problem: An alternative approach to familywise and comparison wise Type I error control. | https://openalex.org/W1967188388
+[1] 2014 | Evaluating the predictive performance of empirical estimators of natural mortality rate using information on over 200 fish species | https://openalex.org/W2019651485
+[1] 2020 | Extended tight‐binding quantum chemistry methods | https://openalex.org/W3048565185
+[1] 2020 | Family-Wise Error Rate | 10.32388/4ykmpt
+[1] 2019 | Multiple testing: correcting for alpha error inflation with false discovery rate (FDR) or family-wise error rate? | 10.1016/j.anbehav.2019.07.001
+[1] 2026 | A permutation-free family-wise error rate for the moderated top-gene scan under gene correlation | 10.64898/2026.08.17.745282
+[1] 2012 | Step-up procedure controlling generalized family-wise error rate | 10.1016/j.spl.2012.01.002
+[1] 2019 | Family-Wise Error Rate Controlling Procedures for Discrete Data | 10.1080/19466315.2019.1654912
+[1] 2008 | Step-Down Multiple Testing Procedures for Controlling the Family-Wise Error Rate | 10.1007/978-0-387-49317-6_5
+[1] 2007 | A semi-parametric approach to estimate the family-wise error rate in fMRI using resting-state data | 10.1016/j.neuroimage.2006.10.025
+[1] 2023 | Bounding the Family-Wise Error Rate in Local Causal Discovery Using Rademacher Averages  (Extended Abstract) | 10.24963/ijcai.2023/726
+[1] 2004 | A Conditional Approach for Multivariate Extreme Values (with Discussion) | https://openalex.org/W2060597638
+[1] 2017 | Melanoma staging: Evidence‐based changes in the American Joint Committee on Cancer eighth edition cancer staging manual | https://openalex.org/W2762347490
+[1] 2016 | The Multivariate Temporal Response Function (mTRF) Toolbox: A MATLAB Toolbox for Relating Neural Signals to Continuous Stimuli | https://openalex.org/W2558802391
+[1] 2014 | Understanding co‐occurrence by modelling species simultaneously with a Joint Species Distribution Model ( JSDM ) | https://openalex.org/W2090686691
+[1] 2010 | Multivariate Granger causality and generalized variance | https://openalex.org/W2129918244
+[1] 2016 | Joint Prediction of Chronic Conditions Onset: Comparing Multivariate Probits with Multiclass Support Vector Machines | 10.1007/978-3-319-33395-3_13
+[1] 2022 | conformalInference.multi: Conformal Inference Tools for Regression with Multivariate Response | 10.32614/cran.package.conformalinference.multi
+[1] 2026 | A MULTIVARIATE WAVELET-LSTM FRAMEWORK WITH CONFORMAL PREDICTION INTERVALS FOR CRYPTOCURRENCY RISK MANAGEMENT | 10.2139/ssrn.6702478
+[1] 2022 | Radiomics-enhanced Deep Multi-task Learning for Outcome Prediction in Head and Neck Cancer | http://arxiv.org/abs/2211.05409v1
+[1] 2019 | DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting | http://arxiv.org/abs/1907.12984v2
+[1] 2021 | Simultaneous Elements Of Prescribed Multiplicative Orders | http://arxiv.org/abs/2103.04822v1
+[1] 2013 | Simultaneous double transformations of functions depending on space and time | http://arxiv.org/abs/1311.3140v2
+[1] 2025 | Simultaneous elections in a polarized society make single-party sweeps more likely | http://arxiv.org/abs/2503.01663v2
+[1] 2022 | Simultaneous Primitive Root Values Of Polynomials | http://arxiv.org/abs/2204.02245v1
+[1] 2024 | Fast and Optimal Changepoint Detection and Localization using Bonferroni Triplets | http://arxiv.org/abs/2410.14866v1
+[1] 2010 | A CHAID Based Performance Prediction Model in Educational Data Mining | http://arxiv.org/abs/1002.1144v1
+[1] 2003 | Multiple Hypothesis Testing in Microarray Experiments | https://openalex.org/W1965138864
+[1] 2013 | Hierarchical Learning Induces Two Simultaneous, But Separable, Prediction Errors in Human Basal Ganglia | https://openalex.org/W1968363585
+[1] 2016 | Iterative Usage of Fixed and Random Effect Models for Powerful and Efficient Genome-Wide Association Studies | https://openalex.org/W2252512272
+[1] 2018 | Ultrafast neuronal imaging of dopamine dynamics with designed genetically encoded sensors | https://openalex.org/W2807588602
+[1] 2011 | Simultaneous confidence bands for nonparametric regression with functional data | https://openalex.org/W1995971754
+[1] 1991 | Simultaneous prediction intervals for multiple forecasts based on Bonferroni and product-type inequalities | 10.1016/0167-7152(91)90164-m
+[1] 2025 | Few-shot Molecular Property Prediction: A Survey | http://arxiv.org/abs/2510.08900v1
+[1] 2017 | Energy flow in biological system: Bioenergy transduction of V1-ATPase molecular rotary motor from E. hirae | http://arxiv.org/abs/1705.09868v1
+[1] 2026 | Loss-Guided Adaptive Scale Refinement for Molecular Force Prediction | http://arxiv.org/abs/2606.09480v1
+[1] 2017 | Molecular recognition of the environment and mechanisms of the origin of species in quantum-like modeling of evolution | http://arxiv.org/abs/1705.09863v1
+[1] 2025 | Deep Learning Surrogate for Fast CIR Prediction in Reactive Molecular Diffusion Advection Channels | http://arxiv.org/abs/2512.18071v1
+[1] 2015 | How to obtain thermostatted ring polymer molecular dynamics from exact quantum dynamics and when to use it | http://arxiv.org/abs/1508.05820v1
+[1] 2014 | Hydration of Clays at the Molecular Scale: The Promising Perspective of Classical Density Functional Theory | http://arxiv.org/abs/1402.2581v2
+[1] 2005 | Discrete differential geometry. Consistency as integrability | http://arxiv.org/abs/math/0504358v1
+[1] 2012 | Stability of a critical nonlinear neutral delay differential equation | http://arxiv.org/abs/1210.5831v1
+[1] 2010 | Optimal Design of a Molecular Recognizer: Molecular Recognition as a Bayesian Signal Detection Problem | http://arxiv.org/abs/1007.4527v1
+[1] 2015 | Disordered vortex matter out of equilibrium: a Langevin molecular dynamics study | http://arxiv.org/abs/1509.02227v2
+[1] 2017 | The HITRAN2016 molecular spectroscopic database | https://openalex.org/W2133151341
+[1] 2018 | Machine learning for molecular and materials science | https://openalex.org/W2884430236
+[1] 2003 | The cosmological constant and dark energy | https://openalex.org/W2073603601
+[1] 1999 | From molecular to modular cell biology | https://openalex.org/W1644749979
+[1] 2012 | From prediction error to incentive salience: mesolimbic computation of reward motivation | https://openalex.org/W2171592792
+[1] 2008 | Metadynamics: a method to simulate rare events and reconstruct the free energy in biophysics, chemistry and material science | https://openalex.org/W2066951434
+[1] 2023 | Hypoxic microenvironment in cancer: molecular mechanisms and therapeutic interventions | https://openalex.org/W4321167021
+[1] 2026 | Quantum error-corrected computation of molecular energies | 10.1103/m7j3-5sk6
+[1] 2019 | Effect of Prediction Error of Machine Learning Schemes on Photovoltaic Power Trading Based on Energy Storage Systems | 10.3390/en12071249
+[1] 2013 | Continuous-time quantum error correction | http://arxiv.org/abs/1311.2485v2
+[1] 2016 | Entanglement-Assisted Quantum Error-Correcting Codes | http://arxiv.org/abs/1610.04013v1
+[1] 2021 | A full circuit-based quantum algorithm for excited-states in quantum chemistry | http://arxiv.org/abs/2112.14193v3
+[1] 2025 | An Empirical Study on Variance-based MC Dropout Uncertainty-Error Correlation in 2D Brain Tumor Segmentation | http://arxiv.org/abs/2510.15541v2
+[1] 2025 | Tianyan: Cloud services with quantum advantage | http://arxiv.org/abs/2512.10504v2
+[1] 2012 | Few-Qubit Magnetic Resonance Quantum Information Processors: Simulating Chemistry and Physics | http://arxiv.org/abs/1210.4994v1
+[1] 2021 | TFermion: A non-Clifford gate cost assessment library of quantum phase estimation algorithms for quantum chemistry | http://arxiv.org/abs/2110.05899v2
+[1] 2020 | An optimal measurement strategy to beat the quantum uncertainty in correlated system | http://arxiv.org/abs/2002.09833v2
+[1] 2026 | Quantum Relative Entropy | 10.1017/9781009579551.011
+[1] 2026 | Quantum Uncertainty: Measured Entropy, Coherence, and the Uncertainty Principle | 10.1017/9781009579551.009
+[1] 2026 | Classical and Quantum Uncertainty: Mixed States and Quantum Entropy | 10.1017/9781009579551.010
+[1] 2013 | Uncertainty Relations Between Error and Disturbance in Quantum Measurements | 10.1007/978-4-431-54493-7_9
+[1] 1994 | A correlation‐energy functional from a correlation‐factor model | 10.1002/qua.560490417
+[1] 2026 | Quantum Information | 10.1017/9781009579551.007
+[1] 2026 | Bipartite Quantum Information | 10.1017/9781009579551.019
+[1] 2013 | Prospects of Turbulence Studies in High-Energy Density Laser-Generated Plasma: Numerical Investigations in Two Dimensions | http://arxiv.org/abs/1312.3555v1
+[1] 2012 | Energy density functional in nuclear physics | http://arxiv.org/abs/1211.2355v4
+[1] 2021 | Review of approximations for the exchange-correlation energy in density-functional theory | http://arxiv.org/abs/2103.02645v2
+[1] 2020 | Weight Dependence of Local Exchange-Correlation Functionals in Ensemble Density-Functional Theory: Double Excitations in Two-Electron Systems | http://arxiv.org/abs/2005.06159v2
+[1] 2022 | The strong-interaction limit of density functional theory | http://arxiv.org/abs/2202.09760v1
+[1] 2000 | A hybrid functional for the exchange-correlation kernel in time-dependent density functional theory | http://arxiv.org/abs/cond-mat/0001153v1
+[1] 2013 | Maximum Lebesgue Extension of Monotone Convex Functions | http://arxiv.org/abs/1304.7934v2
+[1] 2012 | Reduced density matrix functional theory at finite temperature. III. Application to the electron gas: Correlation effects | http://arxiv.org/abs/1208.4707v1
+[1] 2013 | New handbook for standardised measurement of plant functional traits worldwide | https://openalex.org/W2101020813
+[1] 2021 | A review of uncertainty quantification in deep learning: Techniques, applications and challenges | https://openalex.org/W3102100346
+[1] 2002 | The Surface Energy Balance System (SEBS) for estimation of turbulent heat fluxes | https://openalex.org/W2018318189
+[1] 2003 | Galactic Stellar and Substellar Initial Mass Function | https://openalex.org/W2163197622
+[1] None | Electron Density Errors and Density-Driven Exchange-Correlation Energy Errors in Approximate Density Functional Calculations | 10.1021/acs.jctc.7b00550
+[1] 1998 | Using the Exact Kohn-Sham Exchange Energy Density Functional and Potential to Study Errors Introduced by Approximate Correlation Functionals | 10.1016/s0065-3276(08)60434-7
+[1] None | Electronic Energy and Local Property Errors at QTAIM Critical Points while Climbing Perdews Ladder of Density-Functional Approximations | 10.1021/acs.jctc.1c00981.s001
+[1] 2019 | Localizing Electron Density Errors in Density Functional Theory | 10.26434/chemrxiv.8082506.v1
+[1] 2014 | Smoothing and mean-covariance estimation of functional data with a Bayesian hierarchical model | http://arxiv.org/abs/1402.5723v5
+[1] 2013 | Bayesian Nonparametric Weighted Sampling Inference | http://arxiv.org/abs/1309.1799v4
+[1] 2015 | Objective Bayesian Inference for Bilateral Data | http://arxiv.org/abs/1504.06523v1
+[1] 2016 | Ensemble Estimation of Information Divergence | http://arxiv.org/abs/1601.06884v3
+[1] 2014 | mBEEF: An accurate semi-local Bayesian error estimation density functional | https://openalex.org/W2076759175
+[1] 2005 | Position-dependent diffusion coefficients and free energies from Bayesian analysis of equilibrium and replica molecular dynamics simulations | https://openalex.org/W2011189520
+[1] 2008 | Framework for Understanding Structural Errors (FUSE): A modular framework to diagnose differences between hydrological models | https://openalex.org/W1586733597
+[1] 2012 | Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010 | https://openalex.org/W2125065061
+[1] 2005 | Theoretical Description of K-Isomers | http://arxiv.org/abs/nucl-th/0510001v1
+[1] 2018 | Cancellation of homothetic modules | http://arxiv.org/abs/1801.02984v2
+[1] 2013 | Towards Energy Efficiency: Forecasting Indoor Temperature via Multivariate Analysis | http://arxiv.org/abs/1310.5620v2
+[1] 1998 | Vacuum Energy Cancellation in a Non-supersymmetric String | http://arxiv.org/abs/hep-th/9807076v3
+[1] 2021 | Torsion subgroups of small cancellation groups | http://arxiv.org/abs/2112.01912v3
+[1] 2023 | Measurement of the energy of the 8.3-eV isomer of 229mTh with photoelectric effect | http://arxiv.org/abs/2311.03180v1
+[1] 2016 | Negative curvature in graphical small cancellation groups | http://arxiv.org/abs/1602.03767v3
+[1] 2022 | Risk Assessment with Generic Energy Storage under Exogenous and Endogenous Uncertainty | http://arxiv.org/abs/2203.13991v1
+[1] 2008 | Sources of Error in DFT Computations of CC Bond Formation Thermochemistries: π→σ Transformations and Error Cancellation by DFT Methods | https://openalex.org/W2150202960
+[1] 2017 | Multifaceted Quadruplet of Low-Lying Spin-Zero States in Ni66 : Emergence of Shape Isomerism in Light Nuclei | https://openalex.org/W2607263517
+[1] 2018 | Minimal nuclear energy density functional | https://openalex.org/W2753414197
+[1] 2017 | Error Assessment of Computational Models in Chemistry | http://arxiv.org/abs/1702.00867v1
+[1] 2009 | New effective interaction for f5pg9 -shell nuclei | https://openalex.org/W2068084905
+[1] 2016 | Nuclear Quantum Effects in Water and Aqueous Systems: Experiment, Theory, and Current Challenges | https://openalex.org/W2314762912
+[1] None | Estimating Systematic Error and Uncertainty in Ab Initio Thermochemistry. I. Atomization Energies of Hydrocarbons in the ATOMIC(hc) Protocol | 10.1021/acs.jctc.9b00343.s001
+[1] 2025 | Hartree-Fock density functional theory works through error cancellation for the interaction energies of halogen and chalcogen bonded complexes | 10.26434/chemrxiv-2025-wfft9
+[1] 2019 | Explosion Characteristics of Propanol Isomer–Air Mixtures | 10.3390/en12081574
+[1] None | Isomer Stability and Bond-Breaking Energies of N8C8H8 Cages | 10.1021/jp066032b.s001
+[1] 2019 | Composable Rate-Independent Computation in Continuous Chemical Reaction Networks | http://arxiv.org/abs/1907.00053v3
+[1] 2018 | Guest Editorial: Special Topic on Data-enabled Theoretical Chemistry | http://arxiv.org/abs/1806.02690v2
+[1] 2021 | Development and validation of a parameter-free model chemistry for the computation of reliable reaction rates | http://arxiv.org/abs/2106.12999v1
+[1] 2006 | Analysis of systematic errors in the calculation of renormalization constants of the topological susceptibility on the lattice | http://arxiv.org/abs/hep-lat/0604007v2
+[1] 2025 | Multireference error mitigation for quantum computation of chemistry | http://arxiv.org/abs/2505.08291v1
+[1] 2019 | Adjoint computations by algorithmic differentiation of a parallel solver for time-dependent PDEs | http://arxiv.org/abs/1912.11717v3
+[1] 2025 | Evaluating Large Language Models on Multimodal Chemistry Olympiad Exams | http://arxiv.org/abs/2512.14989v1
+[1] 2014 | Coherent view of crystal chemistry and ab initio analyses of Pb(II) and Bi(III) Lone Pair in square planar coordination | http://arxiv.org/abs/1412.6636v2
+[1] 2026 | ChemPro: A Progressive Chemistry Benchmark for Large Language Models | http://arxiv.org/abs/2602.03108v4
+[1] 2026 | A New Paradigm for Computational Chemistry | http://arxiv.org/abs/2604.01360v1
+[1] 1990 | Reaction-rate theory: fifty years after Kramers | https://openalex.org/W2092144432
+[1] 2017 | Atmospheric Chemistry and Physics | https://openalex.org/W4253868351
+[1] 2013 | Jaguar: A high‐performance quantum chemistry software program with strengths in life and materials sciences | https://openalex.org/W2000815209
+[1] 2020 | The Molpro quantum chemistry package | https://openalex.org/W3017284665
+[1] 2000 | High performance computational chemistry: An overview of NWChem a distributed parallel application | https://openalex.org/W2041591938
+[1] 2015 | Big Data Meets Quantum Chemistry Approximations: The Δ-Machine Learning Approach | https://openalex.org/W1971044734
+[1] None | Systematic Error Estimation for Chemical Reaction Energies | 10.1021/acs.jctc.6b00318.s001
+[1] 2015 | Binding energies of tyrosine kinase inhibitors: Error assessment of computational methods for imatinib and nilotinib binding | 10.1016/j.compbiolchem.2015.05.002
+[1] 2018 | Calculation of reaction Free Energies in Solution: A comparison of Current Approaches | 10.19061/iochem-bd-1-61
+[1] None | Systematic Approaches to Predictive Computational Chemistry using the Correlation Consistent Basis Sets | 10.12794/metadc9920
+[1] 2021 | Structures, relative stability, bond dissociation energies, and stabilization energies of alkynes and imines from a homodesmotic reaction | 10.1016/j.comptc.2021.113329
+[1] 1982 | Thermochemical data from <i>ab initio</i> calculations. II. Total correlation energies, Schrödinger energies, and theoretical heats of formation | 10.1002/jcc.540030207
+[1] 2023 | Changing Data Sources in the Age of Machine Learning for Official Statistics | http://arxiv.org/abs/2306.04338v1
+[1] 2020 | DOME: Recommendations for supervised machine learning validation in biology | http://arxiv.org/abs/2006.16189v4
+[1] 2022 | Learning Curves for Decision Making in Supervised Machine Learning: A Survey | http://arxiv.org/abs/2201.12150v2
+[1] 2023 | Active learning for data streams: a survey | http://arxiv.org/abs/2302.08893v4
+[1] 2019 | A Benchmark Study of Machine Learning Models for Online Fake News Detection | http://arxiv.org/abs/1905.04749v2
+[1] 2026 | MerLin: A Discovery Engine for Photonic and Hybrid Quantum Machine Learning | http://arxiv.org/abs/2602.11092v2
+[1] 2017 | Emotion in Reinforcement Learning Agents and Robots: A Survey | http://arxiv.org/abs/1705.05172v1
+[1] 2024 | Generalizing Machine Learning Evaluation through the Integration of Shannon Entropy and Rough Set Theory | http://arxiv.org/abs/2404.12511v1
+[1] 2019 | MEMe: An Accurate Maximum Entropy Method for Efficient Approximations in Large-Scale Machine Learning | http://arxiv.org/abs/1906.01101v1
+[1] 2019 | Machine learning in materials science | https://openalex.org/W2972418846
+[1] 2017 | Machine learning for the structure–energy–property landscapes of molecular crystals | https://openalex.org/W2771888471
+[1] 2020 | Machine learning: Accelerating materials development for energy storage and conversion | https://openalex.org/W3007550778
+[1] 2017 | Quantum-chemical insights from deep tensor neural networks | https://openalex.org/W2527189750
+[1] 2021 | Choosing the right molecular machine learning potential | https://openalex.org/W3200588771
+[1] 2019 | PhysNet: A Neural Network for Predicting Energies, Forces, Dipole Moments, and Partial Charges | https://openalex.org/W2923693308
+[1] 2017 | Energy landscapes for machine learning | https://openalex.org/W2604901683
+[1] 2018 | Applying machine learning techniques to predict the properties of energetic materials | https://openalex.org/W2784006847
+[1] 2025 | QMolPredict: Quantum Machine Learning for Molecular Energy Prediction | 10.2139/ssrn.5540979
+[1] None | Molecular prediction of drug response using machine learning methods | 10.33915/etd.4365
+[1] 2025 | Challenges in Transferable Prediction of Solvation Free Energy: A Comparative Analysis of Molecular Representations and Machine Learning Methods | 10.21203/rs.3.rs-6727155/v1
+[1] None | Prediction of Enzyme Catalysis by Computing Reaction Energy Barriers via Steered QM/MM Molecular Dynamics Simulations and Machine Learning | 10.1021/acs.jcim.3c00772.s001
+[1] 2026 | Machine-Learning Prediction of Chemical Toxicity Using Molecular Fingerprints | 10.26434/chemrxiv.15006466/v1
+[1] 2023 | Traditional Machine Learning Models for Building Energy Performance Prediction: A Comparative Research | 10.11648/j.mlr.20230801.11
+[1] 2026 | Review for "Integrated Machine Learning-Molecular Dynamics Framework for Electrolyte Property Prediction" | 10.1039/d6eb00024j/v3/review1
+[1] 2021 | Teaching Uncertainty Quantification in Machine Learning through Use Cases | http://arxiv.org/abs/2108.08712v1
+[1] 2024 | Data Generation for Machine Learning Interatomic Potentials and Beyond | https://openalex.org/W4404580258
+[1] 2021 | Automatic discovery of photoisomerization mechanisms with nanosecond machine learning photodynamics simulations | https://openalex.org/W3133850053
+[1] 2022 | Δ-Machine Learned Potential Energy Surfaces and Force Fields | https://openalex.org/W4311822110
+[1] 2022 | Excited state non-adiabatic dynamics of large photoswitchable molecules using a chemically transferable machine learning potential | https://openalex.org/W3191686651
+[1] 2023 | Macrocycles in Drug Discovery─Learning from the Past for the Future | https://openalex.org/W4362601182
+[1] 2020 | Neural Network Potential Energy Surfaces for Small Molecules and Reactions | https://openalex.org/W3090555547
+[1] 2022 | Machine intelligence for chemical reaction space | https://openalex.org/W4220747243
+[1] 2023 | Thermal Half-Lives of Azobenzene Derivatives: Virtual Screening Based on Intersystem Crossing Using a Machine Learning Potential | https://openalex.org/W4317936540
+[1] 2025 | Trustworthy Machine Learning for Sector-wise Energy Consumption Forecasting: An Explainable and Uncertainty-aware Framework for Bangladesh’s Energy System | 10.2139/ssrn.5723345
+[1] 2021 | Effects of uncertainty in laser energy on temperature evolutions in directed energy deposition process using machine learning-based stochastic approach | 10.1109/icmlant53170.2021.9690557
+[1] 2026 | Machine Learning and Uncertainty Quantification of Energy-Based Fatigue Crack Growth Life Prediction Model for PRMMCs | 10.2139/ssrn.6331303
+[1] 2026 | Machine learning-based uncertainty quantification for energy consumption and driving range estimation in electric cargo vehicles | 10.1186/s42162-026-00682-1
+[1] 2026 | Does climate policy uncertainty hinder renewable energy investment in developing countries? Evidence from double machine learning method | 10.1016/j.energy.2026.140491
+[1] 2025 | Machine Learning-Assisted Renewable Energy Uncertainty Compensation with Demand Response: An Analysis of Ship Energy Systems | 10.2139/ssrn.5028734
+[1] 2025 | Robust Building Energy Retrofit Evaluation Under Uncertainty: An Interpretable Machine Learning Approach | 10.2139/ssrn.5280146
+[1] 2017 | MoleculeNet: a benchmark for molecular machine learning | https://openalex.org/W2594183968
+[1] 2019 | Molecular Docking: Shifting Paradigms in Drug Discovery | https://openalex.org/W2971801381
+[1] 2017 | Software for molecular docking: a review | https://openalex.org/W2578119541
+[1] 1989 | Molecular modeling of protein-glycosaminoglycan interactions. | https://openalex.org/W2092751827
+[1] 2007 | Toward Quantitative Prediction of Molecular Fluorescence Quantum Efficiency: Role of Duschinsky Rotation | https://openalex.org/W2032411630
+[1] 2027 | Quantifying uncertainty in void swelling prediction: A conformal prediction framework for reactor safety margins | 10.1016/j.anucene.2026.112751
+[1] 2026 | Physics-constrained deep learning with conformal prediction for early knee-point prediction in lithium-ion batteries | 10.1016/j.est.2026.124451
+[1] 2021 | QTN-VQC: An End-to-End Learning framework for Quantum Neural Networks | http://arxiv.org/abs/2110.03861v3
+[1] 2022 | Quantum Optimal Control in Quantum Technologies. Strategic Report on Current Status, Visions and Goals for Research in Europe | https://openalex.org/W4286001073
+[1] 2022 | Δ-Quantum machine-learning for medicinal chemistry | https://openalex.org/W4224950134
+[1] 2018 | Outsmarting Quantum Chemistry Through Transfer Learning | https://openalex.org/W3188900288
+[1] 2021 | A review on machine learning approaches and trends in drug discovery | https://openalex.org/W3194368700
+[1] 2022 | Predictive chemistry: machine learning for reaction deployment, reaction development, and reaction discovery | https://openalex.org/W4311366447
+[1] 2022 | QMugs, quantum mechanical properties of drug-like molecules | https://openalex.org/W4282053982
+[1] 2022 | The ITensor Software Library for Tensor Network Calculations | https://openalex.org/W3045710579
+[1] None | Accurate Amine pKa Prediction for CO2 Capture Solvents Using Improved Solvation Coupled with Quantum-Informed Delta-Learning | 10.1021/acs.iecr.5c03565.s001
+[1] None | Conformal prediction | 10.1007/0-387-25061-1_2
+[1] 2025 | Quantum Convolution for Structure-Based Virtual Screening | http://arxiv.org/abs/2507.09667v1
+[1] 2023 | Fitted avatars: automatic skeleton adjustment for self-avatars in virtual reality | http://arxiv.org/abs/2307.09558v1
+[1] 2016 | Sampling of conformational ensemble for virtual screening using molecular dynamics simulations and normal mode analysis | http://arxiv.org/abs/1602.05177v1
+[1] 2025 | Distribution-Free Uncertainty-Aware Virtual Sensing via Conformalized Neural Operators | http://arxiv.org/abs/2507.11574v1
+[1] 2021 | Accelerating high-throughput virtual screening through molecular pool-based active learning | https://openalex.org/W3112474878
+[1] 2015 | Charting a Path to Success in Virtual Screening | https://openalex.org/W2126275775
+[1] 2017 | Tailored Approaches in Drug Development and Diagnostics: From Molecular Design to Biological Model Systems | https://openalex.org/W2755543132
+[1] 2011 | A Novel Approach for Predicting P-Glycoprotein (ABCB1) Inhibition Using Molecular Interaction Fields | https://openalex.org/W2040651998
+[1] 2026 | Structure-Aware Conformal Calibration for Uncertainty Quantification in RecommenderSystems | 10.2139/ssrn.6755042
+[1] 2005 | Compound Selection for Virtual Screening | 10.1201/9781420028775-8
+[1] 2025 | Machine Learning Based Conformal Predictors for Uncertainty-Aware Concrete Compressive Strength Estimation | 10.2139/ssrn.5227566
+[1] 2026 | Review for "Quantifying and communicating uncertainty in SAR-based flood mapping via density-aware neural networks and conformal risk control" | 10.1109/tgrs.2026.3661208/v1/review1
+[1] 2002 | Lead search, selection and optimization in silico (virtual) screening | 10.1201/9780203219973-24
+[1] 2023 | Calibrated Explanations: with Uncertainty Information and Counterfactuals | http://arxiv.org/abs/2305.02305v3
+[1] 2020 | CRUDE: Calibrating Regression Uncertainty Distributions Empirically | http://arxiv.org/abs/2005.12496v6
+[1] 2020 | Functional Space Variational Inference for Uncertainty Estimation in Computer Aided Diagnosis | http://arxiv.org/abs/2005.11797v2
+[1] 2026 | ConformaDecompose: Explaining Uncertainty via Calibration Localization | http://arxiv.org/abs/2604.27149v1
+[1] 2012 | Really Uncertain Business Cycles | https://openalex.org/W2900296546
+[1] 2023 | Evaluating energy retrofits of historic buildings in a university campus using an urban building energy model that considers uncertainties | https://openalex.org/W4366503283
+[1] 2008 | Energy Efficiency Improvement and Cost Saving Opportunities for Cement Making. An ENERGY STAR Guide for Energy and Plant Managers | https://openalex.org/W2054846725
+[1] 2017 | Smart ventilation energy and indoor air quality performance in residential buildings: A review | https://openalex.org/W2780282308
+[1] 2017 | Emission reduction measures ranking under uncertainty | 10.1016/j.apenergy.2016.11.109
+[1] 2019 | Charm Quark Mass with Calibrated Uncertainty | 10.22323/1.314.0373
+[1] 2026 | Know Thy Limits: Calibrated Uncertainty for Safer Rehabilitation | 10.2139/ssrn.6474538
+[1] 2025 | Review for "Calibrated and uncertain? Evaluating uncertainty estimates in binary classification models" | 10.1088/2632-2153/ae45ed/v1/review1
+[1] None | String Searching with Ranking Constraints and Uncertainty | 10.31390/gradschool_dissertations.1641
+[1] 2022 | Statistical uncertainty in the ranking of journals and universities | 10.47004/wp.cem.2022.0722
+[1] 2026 | Estimated Ranking Tables and Uncertainty | 10.21203/rs.3.rs-9260965/v1
+[1] 2018 | Dealing with Uncertainties in User Feedback: Strategies Between Denying and Accepting | http://arxiv.org/abs/1802.05895v1
+[1] 2024 | Near-field Beam Training with Sparse DFT Codebook | http://arxiv.org/abs/2406.04262v2
+[1] 2018 | Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation | http://arxiv.org/abs/1806.01156v3
+[1] 2024 | SQM2.20: Semiempirical quantum-mechanical scoring function yields DFT-quality protein–ligand binding affinity predictions in minutes | https://openalex.org/W4391560080
+[1] 2021 | Molecule‐Specific Uncertainty Quantification in Quantum Chemical Studies | https://openalex.org/W3196490744
+[1] None | ConfRank: Improving GFN-FF Conformer Ranking with Pairwise Training | 10.1021/acs.jcim.4c01524.s001
+[1] None | Table 3: Top ten scoring compounds showing simultaneous conformer similarity with the reference compounds Olaparib, Tadalafil, and Remdesivir. | 10.7717/peerj.14252/table-3
+[1] None | Figure 4: Ranking of reference genes. | 10.7717/peerj.5226/fig-4
+[1] None | Table 2: Top ten scoring compounds showing simultaneous conformer similarity with the reference compounds Olaparib, Tadalafil, and Ergotamine. | 10.7717/peerj.14252/table-2
+[1] None | Predicting 31P NMR Shifts in Large-Scale Heterogeneous Databases by Gas Phase DFT: Impact of Conformer and Solvent Effects | 10.1021/acsomega.5c13249.s001
+[1] 2021 | MLPerf Tiny Benchmark | http://arxiv.org/abs/2106.07597v4
+[1] 2018 | Relativistic Cholesky-decomposed density matrix MP2 | http://arxiv.org/abs/1810.05232v1
+[1] 2024 | FAIR Universe HiggsML Uncertainty Dataset and Competition | http://arxiv.org/abs/2410.02867v5
+[1] 2025 | DLPNO-MP2 with Periodic Boundary Conditions | http://arxiv.org/abs/2507.09810v1
+[1] 2025 | An Efficient scaled opposite-spin MP2 method for periodic systems | http://arxiv.org/abs/2503.20482v1
+[1] 2011 | W4-11: A high-confidence benchmark dataset for computational thermochemistry derived from first-principles W4 data | https://openalex.org/W2050858126
+[1] 2023 | Accurate Thermochemical and Kinetic Parameters at Affordable Cost by Means of the Pisa Composite Scheme (PCS) | https://openalex.org/W4387161440
+[1] 2015 | On the inclusion of post‐ MP 2 contributions to double‐Hybrid density functionals | https://openalex.org/W2098694880
+[1] 2021 | Evaluation of density functional theory for a large and diverse set of organic and inorganic equilibrium structures | https://openalex.org/W3172275094
+[1] 2019 | Thermochemistry of phosphorus sulfide cages: an extreme challenge for high-level ab initio methods | https://openalex.org/W2947312344
+[1] 2016 | Gas phase enthalpies of formation, isomerization, and disproportionation of mono- through tetra-substituted tetrahedranes: A G4(MP2)/G4 theoretical study | 10.1016/j.comptc.2015.11.009
+[1] None | G4(MP2)-XK: A Variant of the G4(MP2)-6X Composite Method with Expanded Applicability for Main-Group Elements up to Radon | 10.1021/acs.jctc.9b00449.s001
+[1] 2022 | Performance of local G4(MP2) composite ab initio procedures for fullerene isomerization energies | 10.1016/j.comptc.2022.113874
+[1] 2020 | IPPOG : Bridging the gap between science education at school and modern scientific research | http://arxiv.org/abs/2011.14743v1
+[1] 2013 | Decision under Uncertainty | http://arxiv.org/abs/1304.1527v1
+[1] 2025 | Interfacing adaptive optics simulations with the optical model: a powerful tool for MORFEO | http://arxiv.org/abs/2512.14523v1
+[1] 2025 | Robust Adaptive Discrete-Time Control Barrier Certificate | http://arxiv.org/abs/2508.08153v3
+[1] 2006 | The ecological dynamics of decision making in sport | https://openalex.org/W2087226873
+[1] 2012 | Decision Making in Advanced Heart Failure | https://openalex.org/W1996710573
+[1] 2020 | Agile and adaptive governance in crisis response: Lessons from the COVID-19 pandemic | https://openalex.org/W3036345900
+[1] 2017 | Strategic Silence: Withholding Certification Status as a Hypocrisy Avoidance Tactic | https://openalex.org/W2588891407
+[1] 2015 | Certification considerations for adaptive systems | https://openalex.org/W1920062304
+[1] 2016 | Brazil’s Market for Trading Forest Certificates | https://openalex.org/W2319146593
+[1] 2020 | Explainability for artificial intelligence in healthcare: a multidisciplinary perspective | https://openalex.org/W3109650690
+[1] 2026 | EXPLAINABLE ROBUSTNESS FOR ADAPTIVE DECISION SUPPORT UNDER DEEP UNCERTAINTY | 10.59982/18294359-26.1-as-33
+[1] None | Making Decision Adaptive to Price Uncertainty and Risk Preference: A New Decision-Making Model for Forest Management | 10.31390/gradschool_dissertations.5091
+[1] 2016 | Decision letter: Adaptive learning and decision-making under uncertainty by metaplastic synapses guided by a surprise detection system | 10.7554/elife.18073.011
+[1] 2013 | Identifying and Reducing Uncertainty in Decision Making | 10.1002/9781118506196.ch7
+[1] 1976 | The uncertainty threshold principle: Fundamental limitations of optimal decision making under dynamic uncertainty | 10.1109/cdc.1976.267656
+[1] 2026 | Robust Fake Information Detection via Semantics-Preserving Adversarial Training and Uncertainty-Aware Adaptive Decision | 10.21203/rs.3.rs-10216617/v1
+[1] None | Exploratory assessment of adaptive pathways toward renewable energy systems | 10.12681/eadd/56358
+[1] 2021 | Improving Graph-based Sentence Ordering with Iteratively Predicted Pairwise Orderings | 10.18653/v1/2021.emnlp-main.186
+[1] 2014 | On the Achievable Rates of Pairwise Multiway Relay Channels | http://arxiv.org/abs/1406.4610v1
+[1] 2015 | A different perspective on a scale for pairwise comparisons | http://arxiv.org/abs/1508.01191v1
+[1] 2014 | Graph-based Anomaly Detection and Description: A Survey | http://arxiv.org/abs/1404.4679v2
+[1] 2018 | Efficient Graph-based Word Sense Induction by Distributional Inclusion Vector Embeddings | http://arxiv.org/abs/1804.03257v2
+[1] 2021 | Batch-Softmax Contrastive Loss for Pairwise Sentence Scoring Tasks | http://arxiv.org/abs/2110.15725v1
+[1] 2015 | Inconsistency indicator maps on groups for pairwise comparisons | http://arxiv.org/abs/1502.06160v4
+[1] 2020 | On Orthogonal Projections on the Space of Consistent Pairwise Comparisons Matrices | http://arxiv.org/abs/2002.06607v1
+[1] 2012 | Cryptanalysis and Improvements on Some Graph-based Authentication Schemes | http://arxiv.org/abs/1209.6337v1
+[1] 2013 | On Axiomatization of Inconsistency Indicators for Pairwise Comparisons | http://arxiv.org/abs/1307.6272v4
+[1] 1983 | Canonical labeling of graphs | https://openalex.org/W1973322735
+[1] 2005 | A Branch-and-Cut algorithm for graph coloring | https://openalex.org/W2052435807
+[1] 2005 | Generating bicliques of a graph in lexicographic order | https://openalex.org/W1979312971
+[1] 1999 | Modular decomposition and transitive orientation | https://openalex.org/W2170633983
+[1] 2021 | First-Order Transductions of Graphs (Invited Talk) | https://openalex.org/W3129130258
+[1] 2005 | Lower Bounds on Quantum Query Complexity | https://openalex.org/W2950838192
+[1] 2026 | Eccentricity-Based Bounds for the Spectral Radius of Graph Matrices | 10.21275/sr26109233300
+[1] 2005 | Nonlinear Operations for Colour Images Based on Pairwise Vector Ordering | 10.1109/dicta.2005.1578159
+[1] 2022 | Local and global context-based pairwise models for sentence ordering | 10.1016/j.knosys.2022.108453
+[1] 2009 | Pairwise Similarity Propagation Based Graph Clustering for Scalable Object Indexing and Retrieval | 10.1007/978-3-642-02124-4_19
+[1] 2009 | A new graph-based method for pairwise global network alignment | 10.1186/1471-2105-10-s1-s59
+[1] 2024 | CrossGCL: Cross-pairwise graph contrastive learning for unbiased recommendation | 10.1016/j.knosys.2024.111963
+[1] 2026 | Clustering structure identification with ordering graph | 10.1016/j.knosys.2026.115999
+[1] 2020 | Ladder operators and a second--order difference equation for general discrete Sobolev orthogonal polynomials | http://arxiv.org/abs/2006.14391v3
+[1] 2026 | On the Pólya Frequency Order of the de Bruijn--Newman Kernel: Certified Failure at Order Five | http://arxiv.org/abs/2602.20313v2
+[1] 2009 | New Stability Conditions for Linear Difference Equations using Bohl-Perron Type Theorems | http://arxiv.org/abs/0906.3239v1
+[1] 2011 | Persistence for stochastic difference equations: A mini-review | http://arxiv.org/abs/1109.5967v1
+[1] 2013 | Semiconjugate Factorizations of Higher Order Linear Difference Equations in Rings | http://arxiv.org/abs/1301.2804v1
+[1] 2010 | Bohl-Perron type stability theorems for linear difference equations with infinite delay | http://arxiv.org/abs/1009.6163v1
+[1] 2012 | First order non-homogeneous q-difference equation for Stieltjes function characterizing q-orthogonal polynomials | http://arxiv.org/abs/1205.2103v1
+[1] 2015 | $q$-Borel-Laplace summation for $q$-difference equations with two slopes | http://arxiv.org/abs/1501.02994v3
+[1] 2025 | Jamming of Elastoviscoplastic fluids in Elastic Turbulence | http://arxiv.org/abs/2503.13774v1
+[1] 2016 | Polynomial Bounds for the Grid-Minor Theorem | https://openalex.org/W2563767922
+[1] 2022 | Higher-order motif analysis in hypergraphs | https://openalex.org/W3190196337
+[1] 2020 | Quantum SDP-Solvers: Better upper and lower bounds | https://openalex.org/W2610498683
+[1] 2015 | Lagrangian bounds from decision diagrams | https://openalex.org/W2099452584
+[1] 2021 | Improved Bounds for Centered Colorings | https://openalex.org/W2958527737
+[1] 2016 | Spike detection: Inter-reader agreement and a statistical Turing test on a large data set | https://openalex.org/W2553360915
+[1] 2020 | Lifting sum-of-squares lower bounds: degree-2 to degree-4 | https://openalex.org/W3034256405
+[1] 2013 | LS+ Lower Bounds from Pairwise Independence | 10.1109/ccc.2013.21
+[1] None | Certified Cost Bounds in Agda: A Step Towards Automated Complexity Analysis | 10.14418/wes01.1.1184
+[1] None | Table 2: Results of pairwise incongruence length difference tests. | 10.7717/peerj.7178/table-2
+[1] 2026 | Geometric reliability and certified error bounds for prescribed-interface capillary Stokes flow | 10.2139/ssrn.7498246
+[1] None | Supplemental Information 2: Pairwise mean difference plots for all possible tracers | 10.7717/peerj.20220/supp-2
+[1] 2020 | Tight Probability Bounds with Pairwise Independence | 10.2139/ssrn.3622258
+[1] 2015 | Free energy and equilibrium states for families of interval maps | http://arxiv.org/abs/1512.09245v3
+[1] 2024 | Delay-Aware Robust Edge Network Hardening Under Decision-Dependent Uncertainty | http://arxiv.org/abs/2407.06142v2
+[1] 2021 | Free energy calculation of crystalline solids using normalizing flow | http://arxiv.org/abs/2111.01292v2
+[1] 2005 | The FoldX web server: an online force field | https://openalex.org/W2023490488
+[1] 2022 | METABOLIC: high-throughput profiling of microbial genomes for functional traits, metabolism, biogeochemistry, and community-scale functional networks | https://openalex.org/W4220951604
+[1] 2023 | AmberTools | https://openalex.org/W4387440676
+[1] 2019 | Physically informed artificial neural networks for atomistic modeling of materials | https://openalex.org/W2886802770
+[1] None | QuantumBind-RBFE: Accurate Relative Binding Free Energy Calculations Using Neural Network Potentials | 10.1021/acs.jcim.5c00033.s001
+[1] 2026 | What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network | 10.26434/chemrxiv.15007931/v1
+[1] None | Uncertainty-driven Sampling for Efficient Pairwise Comparison Subjective Assessment_supp1-3613160.pdf | 10.1109/tmm.2025.3613160/mm1
+[1] 2017 | Optimizing scoring function of dynamic programming of pairwise profile alignment using derivative free neural network | 10.1101/182493
+[1] 2017 | Multi-Fidelity Surrogate Based on Single Linear Regression | http://arxiv.org/abs/1705.02956v1
+[1] 2010 | Heuristic Decision Making | https://openalex.org/W2096016260
+[1] 2010 | Application of systematic review methodology to food and feed safety assessments to support decision making | https://openalex.org/W2179263580
+[1] 2020 | Digital Twin: Values, Challenges and Enablers From a Modeling Perspective | https://openalex.org/W3003667836
+[1] 1998 | Screening for speech and language delay: a systematic review of the literature. | https://openalex.org/W137645517
+[1] 2013 | Evaluating individual intervention components: making decisions based on the results of a factorial screening experiment | https://openalex.org/W2039433490
+[1] 2017 | Uncertainty assessment in ecosystem services analyses: Seven challenges and practical responses | https://openalex.org/W2587918629
+[1] 2014 | Beyond optimality: Multistakeholder robustness tradeoffs for regional water portfolio planning under deep uncertainty | https://openalex.org/W1975408755
+[1] 2016 | Decision support systems for personalized and participative radiation oncology | https://openalex.org/W2236433007
+[1] 2022 | An integrated multi-criteria decision-making and multi-objective optimization framework for green supplier evaluation and optimal order allocation under uncertainty | 10.1016/j.dajour.2022.100087
+[1] 2022 | Single-Period Capacity and Demand Allocation Decision Making under Uncertainty | 10.5772/intechopen.98777
+[1] 2015 | Analysis of Stopping Active Learning based on Stabilizing Predictions | http://arxiv.org/abs/1504.06329v1
+[1] 2021 | Knowledge-driven Active Learning | http://arxiv.org/abs/2110.08265v4
+[1] 2020 | Efficient Graph-Based Active Learning with Probit Likelihood via Gaussian Approximations | http://arxiv.org/abs/2007.11126v1
+[1] 2024 | Compute-Efficient Active Learning | http://arxiv.org/abs/2401.07639v1
+[1] 2013 | Efficient Modeling and Active Learning Discovery of Biological Responses | https://openalex.org/W2166311977
+[1] 2004 | Hybrid Genetic Relational Search for Inductive Learning | https://openalex.org/W1570400458
+[1] 2022 | Relational tree ensembles and feature rankings | https://openalex.org/W4283076788
+[1] 2025 | Learning and actioning general principles of cancer cell drug sensitivity | https://openalex.org/W4407570641
+[1] 2019 | Attentional multilabel learning over graphs: a message passing approach | https://openalex.org/W2962949667
+[1] 2020 | AutonoML: Towards an Integrated Framework for Autonomous Machine Learning | https://openalex.org/W4287549287
+[1] 2026 | BPS2026 – PRISM: Preference-guided refinement in small molecules via active learning | 10.1016/j.bpj.2025.11.1537
+[1] 2026 | Active Learning–Based Surrogate Optimization Algorithm for Calibrating Computationally Expensive Geophysical Models | 10.5194/egusphere-egu26-6713
+[1] 2004 | Active learning of label ranking functions | 10.1145/1015330.1015331
+[1] 2023 | The Expected Loss Optimization Framework for Active Learning for Ranking | 10.48047/nq.2021.19.7.nq21126
+[1] 2015 | Review-based Entity-ranking Refinement | 10.5220/0005428604020410
+[1] 2020 | Deep learning for ranking response surfaces with applications to optimal stopping problems | 10.1080/14697688.2020.1741669
+[1] 2021 | Ethics-Based Auditing of Automated Decision-Making Systems: Nature, Scope, and Limitations | http://arxiv.org/abs/2110.10980v1
+[1] 2021 | Ethics-Based Auditing of Automated Decision-Making Systems: Intervention Points and Policy Implications | http://arxiv.org/abs/2111.04380v1
+[1] 2023 | Risk-based decision making: estimands for sequential prediction under interventions | http://arxiv.org/abs/2311.17547v1
+[1] 2019 | Modeling and Interpreting Real-world Human Risk Decision Making with Inverse Reinforcement Learning | http://arxiv.org/abs/1906.05803v1
+[1] 2016 | Decision Making and Sequential Sampling from Memory | https://openalex.org/W2416094133
+[1] 2009 | Validation of Decision-Making Models and Analysis of Decision Variables in the Rat Basal Ganglia | https://openalex.org/W2044924321
+[1] 2005 | Neural Activity in Macaque Parietal Cortex Reflects Temporal Integration of Visual Motion Signals during Perceptual Decision Making | https://openalex.org/W1992230893
+[1] 2015 | Moral Judgment and Decision Making | https://openalex.org/W1935585888
+[1] 2019 | A survey of methods for explaining black box models | https://openalex.org/W2962772482
+[1] 2019 | Regimes of Expectations: An Active Inference Model of Social Conformity and Human Decision Making | https://openalex.org/W2933899145
+[1] 2015 | Deep learning applications and challenges in big data analytics | https://openalex.org/W2118023920
+[1] 2014 | Time Series Outlier Detection Based on Sliding Window Prediction | https://openalex.org/W2055865901
+[1] 2024 | Confusion Matrix Design for Downstream Decision-making | 10.2139/ssrn.4950758
+[1] 2026 | An uncertainty-aware approach to postoperative knee satisfaction prediction after total knee arthroplasty: nested cross-fitted ensemble learning with conformal prediction intervals | 10.1186/s12911-026-03771-z
+[1] None | Epithelial cell death decision-making downstream of the effector caspases in vivo | 10.70675/42f46478z6076z4f0bz9468z0c14b0b8a9b6
+[1] 2014 | Individual risk in mean-field control models for decentralized control, with application to automated demand response | http://arxiv.org/abs/1409.6941v1
+[1] 2019 | Risk-averse risk-constrained optimal control | http://arxiv.org/abs/1903.06749v1
+[1] 2019 | Evaluating Range Value at Risk Forecasts | http://arxiv.org/abs/1902.04489v3
+[1] 2020 | Control of a Rigid Wing Pumping Airborne Wind Energy System in all Operational Phases | http://arxiv.org/abs/2006.11141v1
+[1] 2011 | A Control-Oriented Notion of Finite State Approximation | http://arxiv.org/abs/1105.3788v3
+[1] 2025 | A Quantum-Compliant Formulation for Network Epidemic Control | http://arxiv.org/abs/2509.00337v1
+[1] 2007 | Rankings and Reactivity: How Public Measures Recreate Social Worlds | https://openalex.org/W1945197361
+[1] 2009 | When Knowledge Wins: Transcending the Sense and Nonsense of Academic Rankings | https://openalex.org/W2135547856
+[1] 2023 | Global Pricing of Carbon‐Transition Risk | https://openalex.org/W4385782790
+[1] 2021 | Breast Cancer—Epidemiology, Risk Factors, Classification, Prognostic Markers, and Current Treatment Strategies—An Updated Review | https://openalex.org/W3193347331
+[1] 1955 | Social Control in the Newsroom: A Functional Analysis | https://openalex.org/W2058348392
+[1] 2014 | The evolution of self-control | https://openalex.org/W2100359507
+[1] 2017 | Conforming or transforming? How organizations respond to multiple rankings | https://openalex.org/W2766653204
+[1] 2025 | Conformal Risk Training: End-to-End Optimization of Conformal Risk Control | 10.52202/085713-2355
+[1] 2026 | Taming Tail Risk in Financial Markets: Conformal Risk Control for Nonstationary Portfolio VaR | 10.2139/ssrn.6172999
+[1] 2026 | Differentiable Optimization Layered Safety-Critical Control for Risk-Aware Navigation via Conformal Prediction | 10.2139/ssrn.6742618
+[0] 2022 | Valid prediction intervals for regression problems | https://openalex.org/W4224213141
+[0] 2016 | Evaluation of a Variance-Based Nonconformity Measure for Regression Forests | 10.1007/978-3-319-33395-3_6
+[0] 2017 | Neurons along the auditory pathway exhibit a hierarchical organization of prediction error | https://openalex.org/W2774201964
+[0] 2019 | Delineation of pentatricopeptide repeat codes for target RNA prediction | https://openalex.org/W2914932395
+[0] 1991 | Designing Prediction Bands | 10.1007/978-94-011-3222-0_43
+[0] 2016 | The hierarchical generalized linear model and the bootstrap estimator of the error of prediction of loss reserves in a non-life insurance company | http://arxiv.org/abs/1612.04126v1
+[0] 2013 | Whatever next? Predictive brains, situated agents, and the future of cognitive science | https://openalex.org/W2153791616
+[0] 2015 | Resilient 3D hierarchical architected metamaterials | https://openalex.org/W1917020151
+[0] 2009 | Jalview Version 2—a multiple sequence alignment editor and analysis workbench | https://openalex.org/W2120772351
+[0] 2020 | Improved protein structure prediction using potentials from deep learning | https://openalex.org/W2999044305
+[0] 2006 | RNAhybrid: microRNA target prediction easy, fast and flexible | https://openalex.org/W2154085311
+[0] 2025 | pintervals: Model Agnostic Prediction Intervals | 10.32614/cran.package.pintervals
+[0] 2018 | Large-scale comparison of machine learning methods for drug target prediction on ChEMBL | https://openalex.org/W2806547269
+[0] 1956 | An introduction to cybernetics | https://openalex.org/W2111030512
+[0] 2010 | Equilibrium Contrast Cardiovascular Magnetic Resonance for the Measurement of Diffuse Myocardial Fibrosis | https://openalex.org/W2039057919
+[0] 2020 | Safety and recommendations for TMS use in healthy subjects and patient populations, with updates on training, ethical and regulatory issues: Expert Guidelines | https://openalex.org/W3093743108
+[0] 2000 | The spectral sensitivities of the middle- and long-wavelength-sensitive cones derived from measurements in observers of known genotype | https://openalex.org/W2140164635
+[0] 2008 | A Dual Role for Prediction Error in Associative Learning | https://openalex.org/W2125055052
+[0] 1963 | On the analysis of repeated measurements of the same subjects | 10.1016/0021-9681(63)90054-7
+[0] 2003 | Efficiency of General Estimating Equations Estimators of Slopes in Repeated Measurements: Adding Subjects or Adding Measurements? | 10.1177/009286150303700306
+[0] 2019 | Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI | https://openalex.org/W2981731882
+[0] 2023 | Autonomous Vehicles Enabled by the Integration of IoT, Edge Intelligence, 5G, and Blockchain | https://openalex.org/W4319983517
+[0] 2022 | A Survey on Mobile Edge Computing Infrastructure: Design, Resource Management, and Optimization Approaches | https://openalex.org/W4213117259
+[0] 2022 | PIGNet: a physics-informed deep learning model toward generalized drug–target interaction predictions | https://openalex.org/W3080588469
+[0] 2020 | Drug discovery with explainable artificial intelligence | https://openalex.org/W3039995705
+[0] 1982 | A Guide to the Use of the ITS Irregular Terrain Model in the Area Prediction Mode | https://openalex.org/W1668653520
+[0] 2013 | Monotone false discovery rate | http://arxiv.org/abs/1305.6340v3
+[0] 2020 | Explainable Machine Learning for Scientific Insights and Discoveries | https://openalex.org/W2945526235
+[0] 2018 | Detection and accurate false discovery rate control of differentially methylated regions from whole genome bisulfite sequencing | https://openalex.org/W2949522488
+[0] 2012 | Structure-Based Virtual Screening for Drug Discovery: a Problem-Centric Review | https://openalex.org/W1973974137
+[0] 2023 | Artificial intelligence for natural product drug discovery | https://openalex.org/W4386607677
+[0] 2018 | CorrectedFDR: Correcting False Discovery Rates | 10.32614/cran.package.correctedfdr
+[0] None | False Discovery Rate | 10.1007/springerreference_205332
+[0] 2004 | False Discovery Rate Control (False Discovery Rate,
+            <scp>FDR</scp>
+            ) | 10.1002/9780471650126.dob0900
+[0] 2014 | The impact of a Hausman pretest, applied to panel data, on the coverage probability of confidence intervals | http://arxiv.org/abs/1412.5262v2
+[0] 2019 | Survey on Coverage Path Planning with Unmanned Aerial Vehicles | https://openalex.org/W2906764419
+[0] 2016 | Direct estimate of the rate of germline mutation in a bird | https://openalex.org/W2471617370
+[0] 2017 | Breathing Rate Estimation From the Electrocardiogram and Photoplethysmogram: A Review | https://openalex.org/W2760212863
+[0] 2016 | How to talk about protein‐level false discovery rates in shotgun proteomics | https://openalex.org/W2482286228
+[0] 2025 | Improving the false coverage rate adjusted confidence intervals | 10.1093/jrsssb/qkaf024
+[0] 2012 | Empirical Bayes False Coverage Rate Controlling Confidence Intervals | 10.1111/j.1467-9868.2012.01033.x
+[0] 2024 | An FDR‐Based Analogue of the Confidence Interval | 10.1002/9781119889809.ch10
+[0] 2014 | Correcting for Optimistic Prediction in Small Data Sets | https://openalex.org/W2159704023
+[0] 2016 | The Ensembl Variant Effect Predictor | https://openalex.org/W2417483443
+[0] 2019 | Alzheimer Disease: An Update on Pathobiology and Treatment Strategies | https://openalex.org/W2976163884
+[0] 2007 | Malignant astrocytic glioma: genetics, biology, and paths to treatment | https://openalex.org/W2151335185
+[0] 2018 | Machine learning in major depression: From classification to treatment outcome prediction | https://openalex.org/W2888505821
+[0] 2002 | New Generation of Parton Distributions with Uncertainties from Global QCD Analysis | https://openalex.org/W2082138120
+[0] 2017 | Early and locally advanced non-small-cell lung cancer (NSCLC): ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up | https://openalex.org/W2153169173
+[0] 2022 | Metastatic colorectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up | https://openalex.org/W4307401860
+[0] 2026 | UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration | http://arxiv.org/abs/2604.00381v1
+[0] 2019 | Early coauthorship with top scientists predicts success in academic careers | https://openalex.org/W2949684159
+[0] 2005 | A survey of trust and reputation systems for online service provision | https://openalex.org/W2097726984
+[0] 2015 | The Performance of the Turek-Fletcher Model Averaged Confidence Interval | http://arxiv.org/abs/1512.02764v1
+[0] 2015 | Conditional assessment of the impact of a Hausman pretest on confidence intervals | http://arxiv.org/abs/1511.08291v1
+[0] 2011 | Effect of a preliminary test of homogeneity of stratum-specific odds ratios on their confidence intervals | http://arxiv.org/abs/1109.3950v2
+[0] 2014 | Confidence intervals with a priori parameter bounds | http://arxiv.org/abs/1403.5429v2
+[0] 2016 | Confidence intervals for correlations when data are not normal | https://openalex.org/W2266594083
+[0] 2004 | Robust, Accurate Confidence Intervals with a Weak Instrument: Quarter of Birth and Education | https://openalex.org/W2107937969
+[0] 2007 | Experimental uncertainty estimation and statistics for data having interval uncertainty. | https://openalex.org/W2145703530
+[0] 2016 | Conforming and nonconforming virtual element methods for elliptic problems | https://openalex.org/W1923524812
+[0] 2017 | A posteriori error estimates for the virtual element method | https://openalex.org/W2300243767
+[0] 2009 | Circular analysis in systems neuroscience: the dangers of double dipping | https://openalex.org/W2015866962
+[0] 2010 | Error Effects in Anterior Cingulate Cortex Reverse when Error Likelihood Is High | https://openalex.org/W2012699239
+[0] 2014 | Bypassing the Combinatorial Explosion: Using Similarity to Generate and Prioritize T-Wise Test Configurations for Software Product Lines | https://openalex.org/W2126210726
+[0] 2018 | The Gendered Family Process Model: An Integrative Framework of Gender in the Family | https://openalex.org/W2792939651
+[0] 2021 | Introduction to Multiple Testing and Methods for Error Rate Control | 10.4135/9781529778205
+[0] 2011 | The multivariate Piecing-Together approach revisited | http://arxiv.org/abs/1108.0920v4
+[0] 2009 | Moment properties of multivariate infinitely divisible laws and criteria for self-decomposability | http://arxiv.org/abs/0909.5289v1
+[0] 2019 | On Weighted Multivariate Sign Functions | http://arxiv.org/abs/1905.02700v3
+[0] 2019 | Genomic structural equation modelling provides insights into the multivariate genetic architecture of complex traits | https://openalex.org/W2937611850
+[0] 2019 | A Combined Deep Learning-Gradient Boosting Machine Framework for Fluid Intelligence Prediction | http://arxiv.org/abs/1910.07640v1
+[0] 2017 | On the Approximation Method and the P versus NP Problem | http://arxiv.org/abs/1708.03486v3
+[0] 2019 | Deep convolutional models improve predictions of macaque V1 responses to natural images | https://openalex.org/W2949449018
+[0] 2018 | Invariant Causal Prediction for Sequential Data | https://openalex.org/W2963062793
+[0] 1984 | Residuals and Influence in Regression | https://openalex.org/W2145147745
+[0] 2015 | … and the Cross-Section of Expected Returns | https://openalex.org/W4211170237
+[0] 2010 | Striatal Muscarinic Receptors Promote Activity Dependence of Dopamine Transmission via Distinct Receptor Subtypes on Cholinergic Interneurons in Ventral versus Dorsal Striatum | https://openalex.org/W2007860377
+[0] 2016 | Multivariate Bonferroni-Type Inequalities | 10.1201/b17163
+[0] 2016 | Fundamentals | 10.1201/b17163-7
+[0] 2016 | Introduction | 10.1201/b17163-6
+[0] 2016 | Bivariate Upper Bounds | 10.1201/b17163-10
+[0] 2016 | Bivariate Lower Bounds | 10.1201/b17163-12
+[0] 2016 | Case Studies | 10.1201/b17163-14
+[0] 2014 | Confidence Bands for Impulse Responses: Bonferroni versus Wald | 10.2139/ssrn.2388130
+[0] 2016 | Multivariate Linear Programming Framework | 10.1201/b17163-9
+[0] 2016 | Multivariate Indicator Functions | 10.1201/b17163-8
+[0] 2023 | Error-rate Prediction for Mouse-based Rectangular-target Pointing with no Knowledge of Movement Angles | http://arxiv.org/abs/2302.03103v1
+[0] 2008 | Reduced Basis Approximation and a Posteriori Error Estimation for Affinely Parametrized Elliptic Coercive Partial Differential Equations | https://openalex.org/W2052690618
+[0] 2013 | Prediction error in reinforcement learning: A meta-analysis of neuroimaging studies | https://openalex.org/W2051226132
+[0] 2007 | AGGRESCAN: a server for the prediction and evaluation of "hot spots" of aggregation in polypeptides | https://openalex.org/W2133425057
+[0] 2021 | Estimation of Prediction Error in Regression Air Quality Models | 10.3390/en14217387
+[0] 2025 | Day-Ahead Electricity Price Prediction and Error Correction Method Based on Feature Construction–Singular Spectrum Analysis–Long Short-Term Memory | 10.3390/en18040919
+[0] 2022 | Research on Multi-Step Prediction of Short-Term Wind Power Based on Combination Model and Error Correction | 10.3390/en15228417
+[0] 2020 | Branch and Bound Algorithm Based on Prediction Error of Metamodel for Computational Electromagnetics | 10.3390/en13246749
+[0] 2014 | Remaining Useful Life Prediction of Lithium-Ion Batteries Based on the Wiener Process with Measurement Error | 10.3390/en7020520
+[0] 2024 | Improved Error-Based Ensemble Learning Model for Compressor Performance Parameter Prediction | 10.3390/en17092113
+[0] 2020 | Occupancy Prediction Using Differential Evolution Online Sequential Extreme Learning Machine Model | 10.3390/en13154033
+[0] 2026 | Relative Entropy | 10.1017/9781009579551.006
+[0] 2026 | Uncertainty Quantification and Measurement Error Correlation in Linear State Estimation | 10.1109/pesgm58988.2026.11693390
+[0] 2026 | Uncertainty, Information, and Entropy | 10.1017/9781009579551.003
+[0] 2015 | Asymptotic Properties of Bayesian Predictive Densities When the Distributions of Data and Target Variables are Different | http://arxiv.org/abs/1503.07643v1
+[0] 2019 | Functional a posteriori error estimates for boundary element methods | http://arxiv.org/abs/1912.05789v2
+[0] 2015 | Convergent Bayesian formulations of blind source separation and electromagnetic source estimation | http://arxiv.org/abs/1501.05069v1
+[0] 2016 | Solution Theory, Variational Formulations, and Functional A Posteriori Error Estimates for General First Order Systems with Applications to Electro-Magneto-Statics and More | http://arxiv.org/abs/1611.02993v2
+[0] 2022 | Ensemble deep learning: A review | https://openalex.org/W3149839747
+[0] 2022 | A Survey of Ensemble Learning: Concepts, Algorithms, Applications, and Prospects | https://openalex.org/W4296079469
+[0] 2001 | A family of algorithms for approximate bayesian inference | https://openalex.org/W1515272691
+[0] 2019 | Data-driven health estimation and lifetime prediction of lithium-ion batteries: A review | https://openalex.org/W2957056027
+[0] 2018 | Using Stacking to Average Bayesian Predictive Distributions (with Discussion) | https://openalex.org/W2605947465
+[0] 2015 | Bayesian MMSE Error Estimation | 10.1002/9781119079507.ch8
+[0] 2020 | Optimal Bayesian Error Estimation | 10.1117/3.2540669.ch2
+[0] 2004 | Bayesian Ensemble Approach to Error Estimation of Interatomic Potentials | 10.1103/physrevlett.93.165501
+[0] 2023 | A BAYESIAN ESTIMATION METHOD FOR THE FUNCTIONAL SPATIAL ERROR MODEL | 10.17654/0972086324006
+[0] 2025 | An Axiomatisation of Error Intolerant Estimation | 10.1214/24-ba1450
+[0] 2009 | Bounds on Error in Signal Parameter Estimation | 10.1109/9780470544198.ch16
+[0] 2009 | The Bayesian Abel Bound on the Mean Square Error | 10.1109/9780470544198.ch12
+[0] 2020 | Classification and Error Estimation | 10.1117/3.2540669.ch1
+[0] 2009 | Lower Bounds on the Mean Square Estimation Error | 10.1109/9780470544198.ch9
+[0] 2008 | Cancellation Meadows: a Generic Basis Theorem and Some Applications | http://arxiv.org/abs/0803.3969v3
+[0] 2022 | An Adaptive Tracking-Extended Kalman Filter for SOC Estimation of Batteries with Model Uncertainty and Sensor Error | 10.3390/en15103499
+[0] 2019 | Uncertainty and Interpretive Error | 10.1093/med/9780190665395.003.0001
+[0] 1999 | REFERENCE AND ERROR SENSING | 10.1201/9781482267570-7
+[0] 2019 | Real-Time Idle Time Cancellation by Means of Miniterm 4.0 | 10.3390/en12071230
+[0] 2022 | Effective Harmonic Cancellation Technique for a Three-Phase Four-Wire System | 10.3390/en15207526
+[0] 2020 | Dark matter or correlated errors: Systematics of the AMS-02 antiproton excess | http://arxiv.org/abs/2005.04237v2
+[0] 2025 | Error-based correlation coefficient: An alternative to combine error and coefficient of correlation and its application in geophysical data | 10.1016/j.jocs.2025.102611
+[0] 2019 | Investigation of Systematic Error Characteristics and Error Elimination Method in Digital Image Correlation | 10.1007/978-3-030-27053-7_1
+[0] 2022 | Individuation of Wind Turbine Systematic Yaw Error through SCADA Data | 10.3390/en15218165
+[0] 2023 | Privacy-preserving machine learning for healthcare: open challenges and future perspectives | http://arxiv.org/abs/2303.15563v1
+[0] 2025 | Fourier Learning Machines: Nonharmonic Fourier-Based Neural Networks for Scientific Machine Learning | http://arxiv.org/abs/2509.08759v3
+[0] 2018 | Automatically Explaining Machine Learning Prediction Results: A Demonstration on Type 2 Diabetes Risk Prediction | http://arxiv.org/abs/1812.02852v1
+[0] 2022 | Recent advances and applications of deep learning methods in materials science | https://openalex.org/W3208687975
+[0] 2025 | U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection | http://arxiv.org/abs/2501.09687v1
+[0] 2024 | ALERT-Transformer: Bridging Asynchronous and Synchronous Machine Learning for Real-Time Event-based Spatio-Temporal Data | http://arxiv.org/abs/2402.01393v3
+[0] 2022 | Machine learning in scanning transmission electron microscopy | https://openalex.org/W4214843102
+[0] 2017 | Accurate prediction of X-ray pulse properties from a free-electron laser using machine learning | https://openalex.org/W2531046554
+[0] 2024 | Uncertainty quantification of reservoir performance using machine learning algorithms and structured expert judgment | 10.1016/j.energy.2023.129906
+[0] 2014 | Prediction Quality Assessment | 10.1016/b978-0-12-398537-8.00008-0
+[0] 2014 | Copyright | 10.1016/b978-0-12-398537-8.00016-x
+[0] 2013 | Fragment Descriptors in Virtual Screening | http://arxiv.org/abs/1311.3723v1
+[0] 2026 | TWCS++: Uncertainty-Aware Consensus Scoring for Data-Scarce Virtual Screening | 10.26434/chemrxiv.15001750/v1
+[0] 2026 | Boosting Virtual Screening via Uncertainty-Aware Retrieval Augmentation | 10.2139/ssrn.7270414
+[0] 1983 | Uncertainty and Forecasting of Water Quality | https://openalex.org/W611685476
+[0] 2024 | A review of predictive uncertainty estimation with machine learning | https://openalex.org/W4392896772
+[0] 2024 | Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis | https://openalex.org/W4304195579
+[0] 2019 | The Importance of Climate Risks for Institutional Investors | https://openalex.org/W2906323621
+[0] 2023 | A review of risk and uncertainty assessment for geologic carbon storage | https://openalex.org/W4388285350
+[0] 2024 | Efficient and Robust Long-Form Speech Recognition with Hybrid H3-Conformer | http://arxiv.org/abs/2410.04159v1
+[0] 2025 | Uncertainty-o: One Model-agnostic Framework for Unveiling Uncertainty in Large Multimodal Models | http://arxiv.org/abs/2506.07575v1
+[0] 2014 | Interaction between celestial and terrestrial reference frames and some considerations for the next VLBI-based ICRF | http://arxiv.org/abs/1406.2406v1
+[0] 2023 | Single-model uncertainty quantification in neural network potentials does not consistently outperform model ensembles | https://openalex.org/W4389831747
+[0] None | Figure 1: MultiRef3D screening method diagram for multi-conformer and multi-reference screening procedure. | 10.7717/peerj.14252/fig-1
+[0] 2024 | G4-Attention: Deep Learning Model with Attention for predicting DNA G-Quadruplexes | http://arxiv.org/abs/2403.02765v1
+[0] 2026 | Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation | http://arxiv.org/abs/2609.11115v3
+[0] 2010 | G4-SP, G4(MP2)-SP, G4-sc, and G4(MP2)-sc: Modifications to G4 and G4(MP2) for the Treatment of Medium-Sized Radicals | 10.1021/ct100266u
+[0] 2010 | G4(MP2)-6X: A Cost-Effective Improvement to G4(MP2) | 10.1021/ct100542x
+[0] None | Restricted-Open-Shell G4(MP2)-Type Procedures | 10.1021/acs.jpca.6b09361.s001
+[0] None | Unification of the W1X and G4(MP2)-6X Composite Protocols | 10.1021/acs.jctc.7b00219.s001
+[0] 2017 | Requirements-Driven Dynamic Adaptation to Mitigate Runtime Uncertainties for Self-Adaptive Systems | http://arxiv.org/abs/1704.00419v1
+[0] 2025 | A Novel Framework for Uncertainty-Driven Adaptive Exploration | http://arxiv.org/abs/2509.03219v6
+[0] 2023 | UnScientify: Detecting Scientific Uncertainty in Scholarly Full Text | http://arxiv.org/abs/2307.14236v1
+[0] 2020 | A global outlook to the interruption of education due to COVID-19 pandemic: Navigating in a time of uncertainty and crisis | https://openalex.org/W3033694598
+[0] 2004 | Basic concepts and taxonomy of dependable and secure computing | https://openalex.org/W2145071552
+[0] 2014 | The concept of ecosystem services in adaptive urban planning and design: A framework for supporting innovation | https://openalex.org/W2154496507
+[0] 1994 | On the complexity of the parity argument and other inefficient proofs of existence | https://openalex.org/W2169359757
+[0] 2017 | Sum of squares lower bounds for refuting any CSP | https://openalex.org/W2574497079
+[0] 2022 | Conserving elastic turbulence numerically using artificial diffusivity | http://arxiv.org/abs/2203.12962v2
+[0] 2010 | Decorous Lower Bounds for Minimum Linear Arrangement | https://openalex.org/W2172284060
+[0] 2020 | Order, ordering and disorder | 10.4324/9781315756233-5
+[0] 2026 | Midterm Status Report of the ILC Technology Network Activities | http://arxiv.org/abs/2603.01172v1
+[0] 2025 | A Study on 5G Network Slice Isolation Based on Native Cloud and Edge Computing Tools | http://arxiv.org/abs/2502.02842v2
+[0] 2015 | Epidemic processes in complex networks | https://openalex.org/W1878853999
+[0] 2021 | 6G networks: Beyond Shannon towards semantic and goal-oriented communications | https://openalex.org/W3107013237
+[0] 2017 | Alignment-free sequence comparison: benefits, applications, and tools | https://openalex.org/W2761430568
+[0] 2018 | Network Psychometrics | https://openalex.org/W2807270404
+[0] 2018 | Deep Learning for Computer Vision: A Brief Review | https://openalex.org/W2794284562
+[0] 2024 | Multi-Fidelity Residual Neural Processes for Scalable Surrogate Modeling | http://arxiv.org/abs/2402.18846v2
+[0] 2024 | MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures | http://arxiv.org/abs/2410.09188v4
+[0] 2026 | Reduced-Space Multi-Fidelity Bayesian Optimization of Process Simulation Models | http://arxiv.org/abs/2609.17440v1
+[0] 2015 | Propagation of Input Uncertainty in Presence of Model-Form Uncertainty: A Multi-fidelity Approach for CFD Applications | http://arxiv.org/abs/1501.03189v2
+[0] 2026 | The Limits of AI-Driven Allocation: Optimal Screening under Aleatoric Uncertainty | http://arxiv.org/abs/2605.07979v1
+[0] 2022 | Power systems optimization under uncertainty: A review of methods and applications | https://openalex.org/W4298152141
+[0] 2023 | Multi-material additive manufacturing: A systematic review of design, properties, applications, challenges, and 3D printing of materials and cellular metamaterials | https://openalex.org/W4318205606
+[0] 2020 | Bayesian Optimization for Adaptive Experimental Design: A Review | https://openalex.org/W2998788451
+[0] 2025 | Adaptive allocation of Monte Carlo samples for efficient, multi-fidelity computational screening of metal-organic frameworks | 10.26434/chemrxiv-2025-0mclm
+[0] 2021 | Mission Level Uncertainty in Multi-Agent Resource Allocation | 10.1109/cdc45484.2021.9683156
+[0] None | A Robust Hierarchical Approach To Multi-stage Task Allocation Under Uncertainty | 10.1109/cdc.2005.1582683
+[0] 2004 | Multi-stage resource allocation under uncertainty | 10.1109/cdc.2004.1428665
+[0] 2023 | Multi-Fidelity Data Fusion for Aerodynamic Prediction Including Parametric Uncertainty | 10.21236/ad1214017
+[0] 2023 | Quantification of Aleatory Uncertainty Based on Multi- Fidelity Deep Neural Networks | 10.2139/ssrn.4554463
+[0] None | Multi-fidelity surrogate modeling adapted to functional outputs for uncertainty quantification of complex models | 10.70675/e296e0adz17b9z4da9zac54z5736e246bfe1
+[0] 2023 | Surrogate Modelling and Uncertainty Quantification Based on Multi-Fidelity Deep Neural Network | 10.2139/ssrn.4332506
+[0] 2014 | A Method for Stopping Active Learning Based on Stabilizing Predictions and the Need for User-Adjustable Stopping | 10.3115/1596374.1596384
+[0] 2011 | On the Evaluation Criterions for the Active Learning Processes | http://arxiv.org/abs/1108.0453v1
+[0] 2023 | Optimal Linear Decay Learning Rate Schedules and Further Refinements | http://arxiv.org/abs/2310.07831v2
+[0] 2012 | Efficient Active Learning of Halfspaces: an Aggressive Approach | http://arxiv.org/abs/1208.3561v3
+[0] 2021 | DeepAL: Deep Active Learning in Python | http://arxiv.org/abs/2111.15258v1
+[0] 2008 | Learning Instance Weights in Multi-Instance Learning | https://openalex.org/W2122105408
+[0] 2017 | EL_PSSM-RT: DNA-binding residue prediction by integrating ensemble learning with PSSM Relation Transformation | https://openalex.org/W2752956856
+[0] 2004 | Active learning with kernel machines | https://openalex.org/W2399825415
+[0] None | Constraint-oriented refinement-efficacious memetic algorithms for efficient optimization of computationally-expensive problems | 10.32657/10356/54901
+[0] None | 4. Pre-Test and Theory Refinement | 10.3726/978-3-653-03418-9/10
+[0] 2023 | An active learning-oriented error-based stopping criterion for efficient structural reliability analysis | 10.54985/peeref.2305p9520990
+[0] 2016 | Rationalizing Neural Predictions | https://openalex.org/W2440159969
+[0] 2022 | End-to-end design of wearable sensors | https://openalex.org/W4286560842
+[0] 2022 | Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing | https://openalex.org/W3185341429
+[0] 2017 | Sequential Design and Spatial Modeling for Portfolio Tail Risk Measurement | http://arxiv.org/abs/1710.05204v2
+[0] 2015 | Statistical Emulators for Pricing and Hedging Longevity Risk Products | http://arxiv.org/abs/1508.00310v2
+[0] 2017 | A Framework for Time-Consistent, Risk-Sensitive Model Predictive Control: Theory and Algorithms | http://arxiv.org/abs/1703.01029v2
+[0] 2015 | Risk Sensitive Control of the Lifetime Ruin Problem | http://arxiv.org/abs/1503.05769v5
+[0] 2021 | Safe Control Synthesis via Input Constrained Control Barrier Functions | http://arxiv.org/abs/2104.01704v1
+[0] 2020 | Exponential input-to-state stabilization of a class of diagonal boundary control systems with delay boundary control | http://arxiv.org/abs/2003.05711v1
+[0] 2002 | Risk management guide for information technology systems : | https://openalex.org/W2369295637
+[0] 2003 | Risk-sharing networks in rural Philippines | https://openalex.org/W3121506901
+[0] 2013 | Recommendations for the quantitative analysis of landslide risk | https://openalex.org/W2090091295
+[0] 2006 | A Dual-Self Model of Impulse Control | https://openalex.org/W3123702851
+[0] 2011 | The impact of norm‐conforming behaviors on firm reputation | https://openalex.org/W2010913949

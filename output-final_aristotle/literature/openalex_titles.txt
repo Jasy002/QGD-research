@@ -1,0 +1,226 @@
+## certified_ranking_uncertainty
+  - 2026 | Call or Caution? Benchmarking Diagnostic Judgment and Safety of Multimodal AI in LMIC (Low- and Midd | SSRN Electronic Journal | //doi.org/10.2139/ssrn.7165623
+## necessary_possible_topk
+  - 2010 | Two Novel Semantics of Top-k Queries Processing in Uncertain Database |  | //doi.org/10.1109/cit.2010.130
+  - 2022 | Intrahepatic cholestasis of pregnancy | BJOG An International Jou | oi.org/10.1111/1471-0528.17206
+  - 2015 | Adrenal Histopathology in Primary Aldosteronism | Hypertension | 1161/hypertensionaha.115.05873
+  - 2015 | Questions and answers on antithrombotic therapy: a companion document of the 2015 ESC Guidelines for | European Heart Journal | i.org/10.1093/eurheartj/ehv407
+  - 2017 | 18 F-Fluorodeoxyglucose Positron Emission Tomography-Computed Tomography in Cardiac Implantable Elec | Circulation Cardiovascula | 10.1161/circimaging.117.006321
+  - 2016 | Model Building as an Educational Hobby | Circulation Heart Failure | 61/circheartfailure.116.003457
+## robust_ordinal_regression_necessary
+  - 2007 | Ordinal regression revisited: Multiple criteria ranking using a set of additive value functions | European Journal of Opera | org/10.1016/j.ejor.2007.08.013
+  - 2009 | Non-additive robust ordinal regression: A multiple criteria decision model based on the Choquet inte | European Journal of Opera | org/10.1016/j.ejor.2009.02.023
+  - 2012 | Multiple Criteria Hierarchy Process in Robust Ordinal Regression | Decision Support Systems | .org/10.1016/j.dss.2012.03.004
+  - 2011 | ELECTREGKMS: Robust ordinal regression for outranking methods | European Journal of Opera | org/10.1016/j.ejor.2011.03.045
+  - 2014 | Robust ordinal regression for value functions handling interacting criteria | European Journal of Opera | org/10.1016/j.ejor.2014.05.022
+  - 2013 | Stochastic ordinal regression for multiple criteria sorting problems | Decision Support Systems | .org/10.1016/j.dss.2012.12.030
+  - 2014 | Robust Ordinal Regression | Wiley Encyclopedia of Ope | 0.1002/9780470400531.eorms1090
+  - 2012 | Putting Dominance-based Rough Set Approach and robust ordinal regression together | Decision Support Systems | .org/10.1016/j.dss.2012.09.013
+  - 2013 | Robust multi-criteria ranking with additive value models and holistic pair-wise preference statement | European Journal of Opera | org/10.1016/j.ejor.2013.01.022
+  - 2011 | Selection of a representative value function in robust multiple criteria ranking and choice | European Journal of Opera | org/10.1016/j.ejor.2011.09.032
+  - 2019 | Towards sophisticated decision models: Nonadditive robust ordinal regression for preference modeling | Knowledge-Based Systems | g/10.1016/j.knosys.2019.105351
+  - 2012 | Multiple Criteria Hierarchy Process with ELECTRE and PROMETHEE | Omega | rg/10.1016/j.omega.2012.10.009
+  - 2016 | Robust ordinal regression for decision under risk and uncertainty | Journal of Business Econo | .org/10.1007/s11573-015-0801-5
+  - 2010 | The Most Representative Utility Function for Non-Additive Robust Ordinal Regression | Lecture notes in computer | g/10.1007/978-3-642-14049-5_23
+  - 2014 | Preferential reducts and constructs in robust multiple criteria ranking and sorting | OR Spectrum | .org/10.1007/s00291-014-0361-z
+## partial_identification_ranking
+  - 2014 | The Evolution of Phylogenetic Systematics.-- Edited by Andrew Hamilton. | Systematic Biology | /doi.org/10.1093/sysbio/syu013
+  - 2013 | Development of an Equipment Failure Identification Expert System with Multiple Reasoning Approaches | Applied Mechanics and Mat | cientific.net/amm.479-480.1001
+## inference_on_ranks
+  - 2023 | Inference for Ranks with Applications to Mobility across Neighbourhoods and Academic Achievement acr | The Review of Economic St | doi.org/10.1093/restud/rdad006
+  - 2020 | Inference for Ranks with Applications to Mobility across Neighborhoods and Academic Achievement acro | National Bureau of Econom | https://doi.org/10.3386/w26883
+  - 2020 | Inference for Ranks with Applications to Mobility across Neighborhoods and Academic Achievement acro | SSRN Electronic Journal | //doi.org/10.2139/ssrn.3599663
+  - 2020 | Inference for Ranks with Applications to Mobility Across Neighborhoods and Academic Achievement Acro | SSRN Electronic Journal | //doi.org/10.2139/ssrn.3557282
+  - 2018 | Inference on a distribution function from ranked set samples | Annals of the Institute o | .org/10.1007/s10463-018-0680-y
+  - 2024 | csranks: An R Package for Estimation and Inference Involving Ranks | RePEc: Research Papers in | .org/10.48550/arxiv.2401.15205
+  - 2020 | Inference for ranks with applications to mobility across neighborhoods and academic achievement acro |  | i.org/10.1920/wp.cem.2020.1020
+  - 2021 | Finite- and Large-Sample Inference for Ranks using Multinomial Data with an Application to Ranking P | National Bureau of Econom | https://doi.org/10.3386/w29519
+  - 2022 | Inference for ranks with applications to mobility across neighbourhoods and academic achievement acr |  | .org/10.47004/wp.cem.2022.0422
+  - 2021 | Inference for ranks with applications to mobility across neighborhoods and academic achievement acro |  | .org/10.47004/wp.cem.2021.1721
+  - 2021 | Finite- and Large-Sample Inference for Ranks using Multinomial Data with an Application to Ranking P | SSRN Electronic Journal | //doi.org/10.2139/ssrn.3962302
+  - 2015 | Criteria for assessing the quality of Middle Pleistocene to Holocene vertebrate fossil ages | Quaternary Geochronology | g/10.1016/j.quageo.2015.08.002
+  - 2023 | Inference for ranks with applications to mobility across neighborhoods and academic achievement acro |  | .org/10.47004/wp.cem.2023.0323
+  - 2013 | Inference on a Distribution Function from Ranked Set Samples | arXiv (Cornell University | i.org/10.48550/arxiv.1304.6950
+  - 1996 | Nonequivariant Simultaneous Confidence Intervals Less Likely to Contain Zero | Journal of the American S | ttps://doi.org/10.2307/2291411
+## decision_focused_uq
+  - 2007 | Confidence, uncertainty and decision-support relevance in climate predictions | Philosophical Transaction | doi.org/10.1098/rsta.2007.2074
+  - 2019 | Uncertainty quantification using Bayesian neural networks in classification: Application to biomedic | Computational Statistics  | org/10.1016/j.csda.2019.106816
+  - 2009 | Uncertainty in ensemble forecasting of species distribution | Global Change Biology | .1111/j.1365-2486.2009.02000.x
+  - 2022 | Geotechnical uncertainty, modeling, and decision making | SOILS AND FOUNDATIONS | rg/10.1016/j.sandf.2022.101189
+  - 2023 | Uncertainty quantification in machine learning for engineering design and health prognostics: A tuto | Mechanical Systems and Si | rg/10.1016/j.ymssp.2023.110796
+  - 2003 | Approaches and uncertainties in nutrient budgets: implications for nutrient management and environme | European Journal of Agron | /10.1016/s1161-0301(03)00067-4
+  - 2023 | Application of uncertainty quantification to artificial intelligence in healthcare: A review of last | Computers in Biology and  | .1016/j.compbiomed.2023.107441
+  - 2011 | Uncertainty and risk in wildland fire management: A review | Journal of Environmental  | /10.1016/j.jenvman.2011.03.015
+  - 2020 | Uncertainty quantification in drug design | Drug Discovery Today | g/10.1016/j.drudis.2020.11.027
+  - 2008 | From Uncertainty Quantification to Decision Making in the Oil and Gas Industry | Energy Exploration & Expl | org/10.1260/014459808787945344
+  - 2019 | Decision Support Modeling: Data Assimilation, Uncertainty Quantification, and Strategic Abstraction | Ground Water | s://doi.org/10.1111/gwat.12969
+  - 2010 | Uncertainty in regional climate modelling: A review | Progress in Physical Geog | i.org/10.1177/0309133310375654
+  - 2020 | Estimating Uncertainty and Interpretability in Deep Learning for Coronavirus (COVID-19) Detection | Brunel University Researc | .org/10.48550/arxiv.2003.10769
+  - 2023 | Quantifying Uncertainty in Deep Learning of Radiologic Images | Radiology | /doi.org/10.1148/radiol.222217
+  - 2022 | A comprehensive review of digital twin—part 2: roles of uncertainty quantification and optimization, | Structural and Multidisci | org/10.1007/s00158-022-03410-x
+## topk_identification_bandit
+  - 2017 | The Simulator: Understanding Adaptive Sampling in the Moderate-Confidence Regime | arXiv (Cornell University | .org/10.48550/arxiv.1702.05186
+  - 2025 | Representative Arm Identification: A fixed confidence approach to identify cluster representatives |  | 1109/icassp49660.2025.10890622
+  - 2017 | The Simulator: Understanding Adaptive Sampling in the\n Moderate-Confidence Regime | arXiv (Cornell University | .org/10.48550/arxiv.1702.05186
+  - 2026 | The Price of Decentralization in Top-$K$ Arm Identification | arXiv (Cornell University | .org/10.48550/arxiv.2608.22120
+  - 2024 | Representative Arm Identification: A fixed confidence approach to identify cluster representatives | arXiv (Cornell University | .org/10.48550/arxiv.2408.14195
+  - 2019 | Quantification of Dynamic Protein Interactions and Phosphorylation in LPS Signaling Pathway by SWATH | Molecular & Cellular Prot | i.org/10.1074/mcp.ra119.001380
+## misspecified_bai
+  - 2014 | Commentary | Epidemiology | g/10.1097/ede.0000000000000178
+  - 2026 | Towards Robust Causal Deep Learning | Digital Access to Scholar | tps://openalex.org/W7164268137
+## partially_identifiable_bai
+  - 2018 | Best Arm Identification for Contaminated Bandits | arXiv (Cornell University | .org/10.48550/arxiv.1802.09514
+  - 2021 | Mean-based Best Arm Identification in Stochastic Bandits under Reward\n Contamination | arXiv (Cornell University | .org/10.48550/arxiv.2111.07458
+  - 2021 | Mean-based Best Arm Identification in Stochastic Bandits under Reward Contamination | arXiv (Cornell University | .org/10.48550/arxiv.2111.07458
+## correlated_arms_bai
+  - 2005 | Recommendations for Blood Pressure Measurement in Humans: An AHA Scientific Statement from the Counc | Journal of Clinical Hyper | .1111/j.1524-6175.2005.04377.x
+  - 2000 | Genome Relationships: The Grass Model in Current Research | The Plant Cell | //doi.org/10.1105/tpc.12.5.637
+  - 2001 | British HIV Association (BHIVA) guidelines for the treatment of HIV‐infected adults with antiretrovi | HIV Medicine | .1046/j.1464-2662.2001.00083.x
+  - 2007 | Vaginal microbicides: moving ahead after an unexpected setback | AIDS | g/10.1097/qad.0b013e3282ef83fd
+  - 2004 | Novel Agents in the Treatment of Lung Cancer | Clinical Cancer Research | g/10.1158/1078-0432.ccr-040021
+  - 2009 | Respirology year‐in‐review 2008: Clinical science | Respirology | .1111/j.1440-1843.2008.01471.x
+  - 2022 | Free Poster Paper Session | Indian Journal of Physica | i.org/10.4103/0973-2209.352470
+## crn_ranking_selection
+  - 2015 | A minimal switching procedure for constrained ranking and selection under independent or common rand | IIE Transactions | /10.1080/0740817x.2015.1009198
+  - 2011 | Using genetic algorithms and an indifference-zone ranking and selection procedure under common rando | Journal of Simulation | ://doi.org/10.1057/jos.2011.14
+  - 2014 | Ranking and Selection: A New Sequential Bayesian Procedure for Use with Common Random Numbers | arXiv (Cornell University | i.org/10.48550/arxiv.1410.6782
+  - 2021 | Knockout-Tournament Procedures for Large-Scale Ranking and Selection in Parallel Computing Environme | Operations Research | doi.org/10.1287/opre.2020.2065
+  - 2004 | Using Ordinal Optimization Approach to Improve Efficiency of Selection Procedures | Discrete Event Dynamic Sy | 023/b:disc.0000018569.95048.af
+  - 2016 | General-purpose ranking and selection for computer simulation | IIE Transactions | /10.1080/0740817x.2015.1125043
+  - 2004 | Ranking and Selection Procedures for Bernoulli and Multinomial Data | UPT. Syiah Kuala Universi | tps://openalex.org/W2523722340
+  - 2005 | Performance of variance updating ranking and selection procedures | Winter Simulation Confere | oi.org/10.5555/1162708.1162852
+  - 2006 | Performance of Variance Updating Ranking and Selection Procedures |  | i.org/10.1109/wsc.2005.1574328
+  - 2001 | A genetic algorithm and an indifference-zone ranking and selection framework for simulation optimiza | Journal of International  | /doi.org/10.5555/564124.564183
+  - 2014 | Bootstrap ranking & selection revisited | Winter Simulation Confere | oi.org/10.5555/2693848.2694328
+  - 2014 | Bootstrap ranking & selection revisited |  | i.org/10.1109/wsc.2014.7020212
+  - 2002 | A genetic algorithm and an indifference-zone ranking and selection framework for simulation optimiza |  | oi.org/10.1109/wsc.2001.977313
+  - 2005 | Simultaneous Ranking, Selection and Multiple Comparisons for Simulation |  | oi.org/10.1109/wsc.1993.718076
+  - 2019 | Ranking and Selection | ACM Transactions on Model | ttps://doi.org/10.1145/3241042
+## pairwise_topk_active
+  - 2019 | Active ranking from pairwise comparisons and when parametric assumptions do not help | The Annals of Statistics | s://doi.org/10.1214/18-aos1772
+  - 2016 | Active Ranking from Pairwise Comparisons and when Parametric Assumptions Don't Help | arXiv (Cornell University | .org/10.48550/arxiv.1606.08842
+  - 2018 | A Nearly Instance Optimal Algorithm for Top-k Ranking under the Multinomial Logit Model | Society for Industrial an | rg/10.1137/1.9781611975031.160
+  - 2016 | Active top-K ranking from noisy comparisons |  | /10.1109/allerton.2016.7852326
+  - 2017 | Competitive analysis of the top-K ranking problem | arXiv (Cornell University | oi.org/10.5555/3039686.3039767
+  - 2018 | Approximate Ranking from Pairwise Comparisons | arXiv (Cornell University | .org/10.48550/arxiv.1801.01253
+  - 2017 | Competitive analysis of the top-K ranking problem |  | org/10.1137/1.9781611974782.81
+  - 2018 | PAC Ranking from Pairwise and Listwise Queries: Lower Bounds and Upper Bounds | arXiv (Cornell University | .org/10.48550/arxiv.1806.02970
+  - 2017 | A Nearly Instance Optimal Algorithm for Top-k Ranking under the Multinomial Logit Model | arXiv (Cornell University | .org/10.48550/arxiv.1707.08238
+  - 2018 | Active Ranking with Subset-wise Preferences | NOT FOUND REPOSITORY (Ind | .org/10.48550/arxiv.1810.10321
+  - 2016 | Competitive analysis of the top-K ranking problem | arXiv (Cornell University | .org/10.48550/arxiv.1605.03933
+  - 2026 | Active Learners as Efficient PRP Rerankers | arXiv (Cornell University | .org/10.48550/arxiv.2605.14236
+  - 2026 | The Chaos Score: A Validated Composite Warehouse Risk Index, with a Benchmarked Customer-Analytics P | SSRN Electronic Journal | //doi.org/10.2139/ssrn.7457538
+## dueling_bandit_topk
+  - 2024 | Towards Scalability and Robustness for Ranking, Clustering, and Multi-Armed Bandits | ScholarlyCommons (Univers | tps://openalex.org/W7135283230
+## mf_bai
+  - 2022 | Multi-Fidelity Best-Arm Identification |  | //doi.org/10.52202/068431-1298
+  - 2024 | Optimal Multi-Fidelity Best-Arm Identification |  | //doi.org/10.52202/079017-3874
+  - 2024 | Optimal Multi-Fidelity Best-Arm Identification | arXiv (Cornell University | .org/10.48550/arxiv.2406.03033
+  - 2020 | C-arm orbits for metal artifact avoidance (MAA) in cone-beam CT | Physics in Medicine and B | i.org/10.1088/1361-6560/ab9454
+  - 2024 | Efficient Best Arm Identification in Stochastic Bandits: Beyond β−Optimality | IEEE Transactions on Info | i.org/10.1109/tit.2024.3485543
+  - 2026 | Best Arm Identification with LLM Judges and Limited Human | arXiv (Cornell University | .org/10.48550/arxiv.2601.21471
+  - 2024 | BAI in Exponential Family: Efficiency and Optimality |  | 0.1109/isit57864.2024.10619690
+  - 2026 | Best Arm Identification with LLM Judges and Limited Human Audits | SSRN Electronic Journal | //doi.org/10.2139/ssrn.6147806
+  - 2023 | Multi-Fidelity Multi-Armed Bandits Revisited | arXiv (Cornell University | .org/10.48550/arxiv.2306.07761
+  - 2023 | Best Arm Identification in Stochastic Bandits: Beyond $β-$optimality | arXiv (Cornell University | .org/10.48550/arxiv.2301.03785
+  - 2023 | Certified Multi-Fidelity Zeroth-Order Optimization | arXiv (Cornell University | .org/10.48550/arxiv.2308.00978
+  - 2026 | Provably Reduced Sample Cost in Prior-Guided Hyperparameter Optimization | arXiv (Cornell University | .org/10.48550/arxiv.2606.04866
+  - 2026 | Assessing Cross-Domain Adversarial Robustness at Inference Time via Differentiable Spatial-Spectral  | SSRN Electronic Journal | //doi.org/10.2139/ssrn.6539931
+  - 2026 | Query-Efficient Cross-Domain Black-Box Adversarial Robustness Assessment Without Retraining via Diff | Applied Sciences | ://doi.org/10.3390/app16178835
+## mf_biased_all_levels
+  - 2020 | Author Reply to “Placebo Trials in Orthopaedic Surgery” and “Review of Randomized Placebo‐Controlled | Arthroscopy The Journal o | g/10.1016/j.arthro.2020.08.017
+  - 2018 | Protocol for a systematic review: Universal school‐based programmes for improving social and emotion | Campbell Systematic Revie | ttps://doi.org/10.1002/cl2.210
+  - 2017 | Protocol for a systematic review: 21st century adaptive teaching and individualized learning operati | Campbell Systematic Revie | ttps://doi.org/10.1002/cl2.180
+  - 2002 | BEST OF THE BEST | The Hearing Journal | 1097/01.hj.0000324175.97101.b6
+## mf_ranking_selection
+  - 2024 | A novel vortex-based velocity sampling method for the actuator-line modeling of floating offshore wi | Renewable Energy | g/10.1016/j.renene.2024.120927
+  - 2023 | A Novel Vortex-Based Velocity Sampling Method for the Actuator-Line Modeling of Floating Offshore Wi | SSRN Electronic Journal | //doi.org/10.2139/ssrn.4625595
+  - 2025 | Quadratic Genomic Selection Index Boosts Multi-Trait Genetic Gain in Modern Plant Breeding | Research Square | rg/10.21203/rs.3.rs-7557747/v1
+  - 2024 | Efficient Simulation-Assisted Service System Design |  | 0.1109/soli63266.2024.10956090
+  - 2024 | A multicriteria decision-making framework for Hybrid Light Fidelity network | Universiti Putra Malaysia | tps://openalex.org/W7112571386
+  - 2025 | Simulation Credibility Enhancement for Aircraft Systems |  | 1109/aicsip65423.2025.11427244
+  - 2026 | Feature selection from Multi-Angular TECIS data for forest biomass estimation using a Model-driven s | International Journal of  | .org/10.1016/j.jag.2026.105519
+  - 2026 | CORDEX-CORE2 Model Selection Framework for Regional Downscaling |  | g/10.5194/egusphere-egu26-8492
+  - 2025 | Statistical Strategies for Contemporary Data Problems: A Generalized Subsampling Winner Algorithm (S |  | ://doi.org/10.13021/mars/15438
+  - 2026 | Surrogate-assisted multi-objective optimization of cooling technology combinations for MWD in high-t | SSRN Electronic Journal | //doi.org/10.2139/ssrn.6806686
+  - 2025 | Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficien | arXiv (Cornell University | tps://openalex.org/W7117079342
+  - 2025 | Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficien | arXiv (Cornell University | .org/10.48550/arxiv.2512.17659
+  - 2025 | A Data-Driven Multi-Model Fusion Framework for Critical Load Case Screening and Real-Time Prediction | SSRN Electronic Journal | //doi.org/10.2139/ssrn.5414856
+  - 2026 | Physics-informed machine learning for constitutive modeling of austenitic and ferritic stainless ste | International Journal of  | 10.1016/j.ijsolstr.2026.114179
+  - 2026 | A Browser-Native Digital Test Range for Benchmarking 4D Ocean-Glider Planning Algorithms | arXiv (Cornell University | .org/10.48550/arxiv.2608.13511
+## mf_bo_molecules
+  - 2025 | Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficien | arXiv (Cornell University | tps://openalex.org/W7117079342
+  - 2025 | Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficien | arXiv (Cornell University | .org/10.48550/arxiv.2512.17659
+  - 2025 | Best practices for multi-fidelity Bayesian optimization in materials and molecular research | Nature Computational Scie | org/10.1038/s43588-025-00822-9
+  - 2024 | Best Practices for Multi-Fidelity Bayesian Optimization in Materials and Molecular Research | arXiv (Cornell University | .org/10.48550/arxiv.2410.00544
+  - 2024 | Towards accelerating physical discovery via non-interactive and interactive multi-fidelity Bayesian  | arXiv (Cornell University | .org/10.48550/arxiv.2402.13402
+  - 2025 | Bayesian Optimization in Polymer Modeling: From Coarse‐Graining Foundations to Autonomous Inverse De | Macromolecular Theory and | doi.org/10.1002/mats.202500081
+  - 2023 | Atlas: A Brain for Self-driving Laboratories | ChemRxiv | g/10.26434/chemrxiv-2023-8nrxx
+  - 2025 | Assessing the accuracy of Bayesian-optimized CGMD in predicting polymer miscibility | ChemRxiv | g/10.26434/chemrxiv-2025-p14dx
+  - 2025 | AI-Driven and Quantum-Informed Design of Functional Nanomaterials: Bridging Catalysis, Drug Discover | Scholars Journal of Physi | 10.36347/sjpms.2025.v12i09.002
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20018356
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20018355
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in |  | /doi.org/10.17605/osf.io/z8m9t
+  - 2026 | Surrogate and Global Optimization in Chemistry: Fundamentals, Methods, and Applications in Drug Disc | Zenodo (CERN European Org | oi.org/10.5281/zenodo.19365322
+  - 2026 | Surrogate and Global Optimization in Chemistry: Fundamentals, Methods, and Applications in Drug Disc | Zenodo (CERN European Org | oi.org/10.5281/zenodo.19365323
+  - 2026 | A Multi-Target Bayesian-Optimization and Nash-Equilibrium Drug-Discovery Pipeline: Validated on KPC- | Zenodo (CERN European Org | oi.org/10.5281/zenodo.21287095
+## mf_active_learning_chem
+  - 1969 | Non-Parametric Estimation of a Multivariate Probability Density | Theory of Probability and | ttps://doi.org/10.1137/1114019
+  - 2026 | Mixed Quantum–Classical Dynamics for Molecular Excited States: Reliability, Scalability, and Represe | Wiley Interdisciplinary R | s://doi.org/10.1002/wcms.70079
+  - 2026 | AI-driven innovation for organics in energy storage materials: Recent advances and near-term researc | MRS Energy & Sustainabili | org/10.1557/s43581-026-00162-9
+  - 2026 | (Invited) Autonomous, Data-Driven Acceleration of Energy Storage Technology, from Electrons to Devic | ECS Meeting Abstracts | rg/10.1149/ma2026-016651mtgabs
+  - 2023 | Materials Informatics | Zenodo (CERN European Org | doi.org/10.5281/zenodo.7898264
+## mf_cost_aware_screening
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20018356
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20018355
+  - 2026 | Cost-Aware Multi-Fidelity Bayesian Optimization with Runtime-Gated Cascading Tiers for Autonomous in |  | /doi.org/10.17605/osf.io/z8m9t
+  - 2022 | Age‐Friendly Health Systems: Improving care for older adults in the Veterans Health Administration | Health Services Research | oi.org/10.1111/1475-6773.14110
+## systematic_error_cancellation_ranking
+  - 2020 | Application of XDM to ionic solids: The importance of dispersion for bulk moduli and crystal geometr | The Journal of Chemical P | ps://doi.org/10.1063/5.0015133
+  - 2026 | The Topology of Thought Governance A Cybernetic Diagnostics of the Philosophical King and the Philos | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20440894
+  - 2026 | The Topology of Thought Governance A Cybernetic Diagnostics of the Philosophical King and the Philos | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20440895
+## error_cancellation_dft_similar
+  - 2024 | Sorting drug conformers in enzyme active sites: the XTB way | Physical Chemistry Chemic | s://doi.org/10.1039/d4cp00930d
+  - 2014 | Determination of Structure and Properties of Molecular Crystals from First Principles | Accounts of Chemical Rese | ps://doi.org/10.1021/ar500275m
+## bias_aware_confidence_interval
+  - 2023 | Robust estimation and inference in panels with interactive fixed effects |  | .org/10.47004/wp.cem.2023.1423
+  - 2022 | Robust Estimation and Inference in Panels with Interactive Fixed Effects | RePEc: Research Papers in | .org/10.48550/arxiv.2210.06639
+  - 2025 | On the Asymptotics of the Minimax Linear Estimator | arXiv (Cornell University | .org/10.48550/arxiv.2510.16661
+  - 2024 | Robust estimation and inference in panels with interactive fixed effects |  | .org/10.47004/wp.cem.2024.2824
+## optimal_recovery_linear_functional
+  - 2026 | Correction: Efficient communication channel for smart contact lens with resonant magnetoquasistatic  | Frontiers in Electronics | org/10.3389/felec.2026.1836642
+## shot_allocation_decision
+  - 2026 | Observation as Access: A Quantum Traction Theory Dissolution of the Measurement Problem | Zenodo (CERN European Org | oi.org/10.5281/zenodo.20114403
+  - 2026 | Adaptive Shot Allocation for Recursive QAOA via Reinforcement Learning | arXiv (Cornell University | .org/10.48550/arxiv.2605.26544
+  - 2026 | ECI Framework v5.9.0 (Ecosystem Justice): A Quantum-Computing, Operational Consciousness-Metrics, an | Zenodo (CERN European Org | oi.org/10.5281/zenodo.22308356
+  - 2026 | ECI Framework v5.9.0 (Ecosystem Justice): A Quantum-Computing, Operational Consciousness-Metrics, an | Zenodo (CERN European Org | oi.org/10.5281/zenodo.22308355
+## decision_aware_qem
+  - 2025 | Noise-Aware Detectable Byzantine Agreement for Consensus-based Distributed Quantum Computing |  | g/10.1109/qcnc64685.2025.00042
+  - 2005 | Epidemiology of Tropical Cyclones: The Dynamics of Disaster, Disease, and Development | Epidemiologic Reviews | /doi.org/10.1093/epirev/mxi011
+  - 2026 | Decision Kernels for Quantum Error Mitigation: Why Accuracy Gains Need Not Improve Downstream Decisi | arXiv (Cornell University | .org/10.48550/arxiv.2607.02888
+  - 2026 | Decision Kernels for Quantum Error Mitigation: Why Accuracy Gains Need Not Improve Downstream Decisi | arXiv (Cornell University | tps://openalex.org/W7167749000
+  - 2026 | Structure-Sensitive Quantum Runtime (SSQR): An Adaptive Runtime Framework for Structure-Aware Error  | Zenodo (CERN European Org | oi.org/10.5281/zenodo.21130532
+  - 2026 | Structure-Sensitive Quantum Runtime (SSQR): An Adaptive Runtime Framework for Structure-Aware Error  | Zenodo (CERN European Org | oi.org/10.5281/zenodo.21130531
+  - 2015 | Safe anaesthetic care: further improvements require a focus on resilience | British Journal of Anaest | s://doi.org/10.1093/bja/aev153
+  - 2025 | AI-Driven Framework to Optimize Smart Grid Operations, Enhance Energy Efficiency, and Facilitate Sea | Journal of Information Sy | rg/10.52783/jisem.v10i35s.5947
+  - 2026 | Error-Corrected Quantum Machine Learning in Financial Forecasting | Communications in compute | g/10.1007/978-3-032-39708-9_23
+  - 2025 | Quantum AI: Harnessing the Power of Quantum Computing for Scalable and Adaptive Learning |  | .1109/iolts65288.2025.11116947
+  - 2026 | Towards Continuous Profiling and Optimization of Quantum-Classical Pipelines | arXiv (Cornell University | .org/10.48550/arxiv.2609.05814
+  - 2025 | Quantum-Enhanced AI for Predictive Analytics in Manufacturing |  | .1109/giest66547.2025.11387579
+  - 2026 | Adaptive V16: Cost-Aware Reinforcement Learning Control for Robust NISQ Variational Optimization |  | 1109/ickecs70176.2026.11527763
+  - 2025 | TRAM: A Transverse Relaxation Time-Aware Qubit Mapping Algorithm for NISQ Devices | arXiv (Cornell University | .org/10.48550/arxiv.2511.16051
+  - 2026 | Role-Aligned Quantum–Classical Feature Interaction for Privacy-Bounded Women-Centric Wearable Servic | SSRN Electronic Journal | //doi.org/10.2139/ssrn.7477255
+## zne_shot_allocation
+  - 2026 | Classically Augmented Zero-Noise Extrapolation | arXiv (Cornell University | .org/10.48550/arxiv.2607.25746
+  - 2026 | Hybrid physical/logical zero-noise extrapolation with limited logical executions | arXiv (Cornell University | .org/10.48550/arxiv.2604.15014
+  - 2026 | Robust Design Under Uncertainty in Quantum Error Mitigation | IEEE Transactions on Quan | i.org/10.1109/tqe.2026.3680641
+  - 2026 | Robust Design Under Uncertainty in Quantum Error Mitigation | IEEE Transactions on Quan | i.org/10.1109/tqe.2026.3680641
+## richardson_extrapolation_qem_optimization
+  - 2022 | Optimization of Richardson extrapolation for quantum error mitigation | Physical Review A | rg/10.1103/physreva.106.062436
+  - 2022 | Optimization of Richardson extrapolation for quantum error mitigation | arXiv (Cornell University | .org/10.48550/arxiv.2201.08080
+## vqe_energy_differences
+  - 2021 | Ab initio molecular dynamics on quantum computers | The Journal of Chemical P | ps://doi.org/10.1063/5.0046930
+  - 2020 | Ab Initio Molecular Dynamics on Quantum Computers | arXiv (Cornell University | .org/10.48550/arxiv.2008.06562
+## quantum_bandit_measurement
+  - 2020 | Entangled N-photon states for fair and optimal social decision making | Scientific Reports | org/10.1038/s41598-020-77340-3
+  - 2020 | Entangled N-photon states for fair and optimal social decision making | arXiv (Cornell University | .org/10.48550/arxiv.2007.09146

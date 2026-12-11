@@ -1,0 +1,198 @@
+## s4_decision_kernels
+ - 2026-07 2607.02888v1 | Decision Kernels for Quantum Error Mitigation: Why Accuracy Gains Need Not Improve Downstream Decisi
+## s4_shared_bias_ranking
+ - 2026-07 2607.28890v1 | Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding When Human C
+ - 2026-07 2607.20232v1 | DINS-IO: Learned Inertial Odometry via Differentiable INS Consistency
+## s4_common_mode_ranking
+ - 2026-08 2608.08002v1 | Evaluator Ensembles Under Reward Hacking: Covariance Geometry and Finite-Search Guarantees
+ - 2026-09 2609.23957v1 | Divergent strategies and convergent outcomes in autonomous materials discovery
+ - 2016-11 1611.06868v1 | High-Frequency Modeling and Simulation of a Single-Phase Three-Winding Transformer Including Taps in
+ - 2024-10 2410.18450v1 | Low-resolution Transit Spectroscopy of Three Hot Jupiters Using the 2m Himalayan Chandra Telescope
+## s4_relative_systematic_error_certify
+ - 2025-05 2505.16608v3 | Accounting for Measurement Bias: A New Framework for Reliable Country Ranking in Large-Scale Educati
+ - 2026-06 2606.13221v2 | From Uncertain Judgments to Calibrated Rankings: Conformal Elo Estimation for LLM Evaluation
+ - 2024-07 2407.02464v1 | Reliable Confidence Intervals for Information Retrieval Evaluation Using Generative A.I
+## s4_cycle_closure
+ - 2026-03 2603.13553v1 | Matching Rules as Cocycle Conditions: Discrete Potentials on Penrose and Canonical Projection Tiling
+ - 2026-01 2601.12194v1 | Coherent Comparison as Information Cost: A Cost-First Ledger Framework for Discrete Dynamics
+ - 2025-07 2507.10149v1 | A Coincidence of Wants Mechanism for Swap Trade Execution in Decentralized Exchanges
+ - 2022-09 2209.13025v2 | Laser spectroscopy of aromatic molecules with optical cycling centers: strontium (I) phenoxides
+ - 2024-11 2411.03199v1 | Bottom-up approach to scalable growth of molecules capable of optical cycling
+ - 2026-06 2606.03827v2 | Conditional Latent Diffusion Model with Fourier-based Motion Modelling for Virtual Population Synthe
+ - 2020-10 2010.07217v5 | Back to the Future: Cycle Encoding Prediction for Self-supervised Contrastive Video Representation L
+ - 2026-04 2604.19682v2 | Cycle holonomy captures higher-order compatibility constraints in remote synchronization
+ - 2024-08 2408.11038v1 | Multiple Topology Replica Exchange of Expanded Ensembles (MT-REXEE) for Multidimensional Alchemical 
+ - 2026-08 2608.06784v1 | UniCycleFlow: Bidirectional Unpaired Image Translation with a Shared Rectified Flow
+ - 2025-09 2509.21340v1 | Cycle is All You Need: More Is Different
+ - 2026-08 2608.28025v1 | Model-free Reconstruction of Molecular Energy Levels by Broadband Kilohertz-accurate Cavity-enhanced
+## s4_hodgerank_bias
+ - 2018-03 1803.02509v1 | An Application of HodgeRank to Online Peer Assessment
+ - 2025-05 2505.02862v3 | Cannot See the Forest for the Trees: Invoking Heuristics and Biases to Elicit Irrational Choices of 
+## s4_difference_constraints_confidence
+ - 2026-05 2605.10318v1 | Extending Confidence-Based Text2Cypher with Grammar and Schema Aware Filtering
+ - 2019-07 1907.06668v2 | Unitarization effects in EFT predictions of WZ scattering at the LHC
+ - 2018-12 1812.08449v1 | Environment Perception Framework Fusing Multi-Object Tracking, Dynamic Occupancy Grid Maps and Digit
+ - 2024-06 2406.13539v2 | Robust Lambda-quantiles and extremal distributions
+ - 2025-10 2510.10563v2 | Covert Waveform Design for Integrated Sensing and Communication System in Clutter Environment
+ - 2025-10 2510.25368v1 | Position: Biology is the Challenge Physics-Informed ML Needs to Evolve
+ - 2022-12 2212.06079v2 | Robust Perception through Equivariance
+ - 2000-07 hep-ph/0007273v1 | Uncertainty of Predicted High Q2 Structure Functions due to Parametrization Assumptions
+ - 2012-06 1206.3722v1 | Data Mining Application to Attract Students in HEI
+ - 2022-07 2207.04747v1 | Enhanced graph-learning schemes driven by similar distributions of motifs
+ - 2022-05 2205.03744v1 | Provable Probabilistic Safety and Feasibility-Assured Control for Autonomous Vehicles using Exponent
+ - 2024-02 2402.09164v3 | Less is More: Fewer Interpretable Region via Submodular Subset Selection
+## s4_bias_aware_ranking
+ - 2026-07 2607.10558v2 | Local Asymptotic Power of Honest Confidence Intervals
+ - 2024-03 2403.13725v1 | Robust Inference in Locally Misspecified Bipartite Networks
+ - 2026-05 2605.03781v7 | Safe and Sharp Honest Inference for Nonparametric Estimation via Empirical Bernstein Calibration
+ - 2022-10 2210.06639v4 | Robust Estimation and Inference in Panels with Interactive Fixed Effects
+ - 2025-10 2510.16661v1 | On the Asymptotics of the Minimax Linear Estimator
+ - 2020-12 2012.14823v2 | Bias-Aware Inference in Regularized Regression Models
+ - 2026-02 2602.02319v6 | Leave-One-Out Neighborhood Smoothing for Graphons: Berry--Esseen Bounds, Confidence Intervals, and E
+ - 2023-08 2308.14464v2 | Donut Regression Discontinuity Designs
+ - 2024-04 2404.06471v2 | Regression Discontinuity Design with Spillovers
+ - 2026-02 2602.02589v1 | PeerRank: Autonomous LLM Evaluation Through Web-Grounded, Bias-Controlled Peer Review
+ - 2020-06 2006.16742v2 | FairRec: Fairness-aware News Recommendation with Decomposed Adversarial Learning
+ - 2025-12 2602.00013v1 | Linear-PAL: A Lightweight Ranker for Mitigating Shortcut Learning in Personalized, High-Bias Tabular
+## s4_delta_learning_ranking
+ - 2026-01 2601.05304v1 | Ontology Neural Networks for Topologically Conditioned Constraint Satisfaction
+ - 2025-06 2506.02475v5 | Comba: Improving Bilinear RNNs with Closed-loop Control
+ - 2026-01 2601.01014v3 | Geometric and Dynamic Scaling in Deep Transformers
+ - 2026-01 2601.00417v4 | Deep Delta Learning
+ - 2025-05 2505.06462v2 | Efficient Long-Range Machine Learning Force Fields for Liquid and Materials Properties
+ - 2022-10 2210.06184v2 | Images as Weight Matrices: Sequential Image Generation Through Synaptic Learning Rules
+## s4_misspecified_lipschitz_bandit
+ - 2020-12 2012.06076v1 | Smooth Bandit Optimization: Generalization to Hölder Space
+## s4_quantum_energy_differences_mitigation
+ - 2022-12 2212.11036v4 | Algorithmic Shadow Spectroscopy
+ - 2025-11 2511.04434v1 | Estimating ground-state properties in quantum simulators with global control
+ - 2023-12 2312.05426v1 | Enhancing the Electron Pair Approximation with Measurements on Trapped Ion Quantum Computers
+## s4_quantum_relative_energies_noise
+ - 2022-12 2212.02482v1 | Orbital-optimized pair-correlated electron simulations on trapped-ion quantum computers
+## s4_quantum_free_energy_pairwise
+ - 2025-07 2507.09667v1 | Quantum Convolution for Structure-Based Virtual Screening
+ - 2025-07 2507.18425v1 | Quantum Machine Learning for Predicting Binding Free Energies in Structure-Based Virtual Screening
+## s4_partial_identification_ranking
+ - 2026-06 2606.20912v1 | Root Cause Analysis with Latent Confounders using Partial Ancestral Graphs
+ - 2014-11 1411.2056v1 | Partial Identification of Distributional Parameters in Triangular Systems
+ - 2025-10 2510.08709v3 | Prior-Free Blackwell
+ - 2020-10 2010.15960v1 | Preference Estimation in Deferred Acceptance with Partial School Rankings
+ - 2020-12 2012.02390v2 | Sharp Bounds in the Latent Index Selection Model
+ - 2026-01 2601.20405v2 | A Distributional Perspective on Pearl's Causal Hierarchy: From Marginal to Joint and Individualized 
+ - 2026-04 2604.21548v1 | Nonparametric Point Identification of Treatment Effect Distributions via Rank Stickiness
+ - 2026-08 2608.14735v1 | AccretionLink: On-Device Auditing of Exposure-Control Attacks on Attribute Inference
+ - 2019-12 1912.10014v4 | Optimal Dynamic Treatment Regimes and Partial Welfare Ordering
+ - 2016-10 1610.08909v1 | Rationalization and Identification of Binary Games with Correlated Types
+ - 2026-05 2605.12840v1 | Decision Support for Marketplace Policies under Incomplete Evidence: From Replay to Launch Readiness
+## s4_possible_winners_uncertain_scores
+ - 2023-02 2302.08929v2 | Spatial Voting with Incomplete Voter Information
+ - 2014-01 1401.3876v1 | Determining Possible and Necessary Winners Given Partial Orders
+ - 2023-01 2301.04009v3 | On the Complexity of the Two-Stage Majoritarian Rule
+ - 2020-05 2005.08962v3 | Computing the Extremal Possible Ranks with Incomplete Preferences
+ - 2018-05 1805.04156v1 | Computational Social Choice Meets Databases
+ - 2024-08 2408.12927v2 | Abductive and Contrastive Explanations for Scoring Rules in Voting
+ - 2020-05 2005.06779v1 | Algorithmic Techniques for Necessary and Possible Winners
+ - 2021-04 2104.14317v1 | Computing Possible and Necessary Equilibrium Actions (and Bipartisan Set Winners)
+ - 2025-09 2509.09312v5 | Explaining Tournament Solutions with Minimal Supports
+## s4_shortest_path_identified_set
+ - 2019-02 1902.02750v1 | Identification of epileptic regions from electroencephalographic data: Feigenbaum graphs
+## s4_active_learning_fep_topk
+ - 2023-01 2301.09931v2 | Accurate Energy Barriers for Catalytic Reaction Pathways: An Automatic Training Protocol for Machine
+## s4_active_space_ranking
+ - 2025-07 2507.12678v2 | Exponential speed-up in VQE molecular energy ranking with Sridhara-compressed Hamiltonians
+ - 2024-07 2407.21134v1 | Efficient and Scalable Wave Function Compression Using Corner Hierarchical Matrices
+ - 2025-01 2501.03524v1 | Quantum simulations of defects near the (0001) surface of $α$-Al$_2$O$_3$
+ - 2014-07 1407.2040v1 | The density matrix renormalization group for ab initio quantum chemistry
+ - 2019-02 1902.02134v4 | Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization
+ - 2025-02 2502.21081v1 | Auxiliary-field quantum Monte Carlo method with quantum selected configuration interaction
+ - 2026-05 2605.01016v1 | Quantum Flow algorithm: quantum simulations of chemical systems using reduced quantum resources and 
+ - 2025-05 2505.22398v4 | Numerical Optimization Strategies for the Variational Hamiltonian Ansatz in Noisy Quantum Environmen
+ - 2014-05 1405.1225v1 | Accurate variational electronic structure calculations with the density matrix renormalization group
+ - 2026-06 2606.26912v2 | A Givens-exchange ansatz for molecular variational eigensolvers
+## s4_error_mitigation_ranking_molecules
+ - 2023-10 2310.08468v1 | Machine Learning Assisted Cognitive Construction of a Shallow Depth Dynamic Ansatz for Noisy Quantum
+ - 2021-04 2104.08957v1 | Quantum Filter Diagonalization with Double-Factorized Hamiltonians
+ - 2019-07 1907.13117v4 | Efficient and Noise Resilient Measurements for Quantum Chemistry on Near-Term Quantum Computers
+## s4_vqe_ligand_binding_ranking
+ - 2021-10 2110.08163v1 | Quantum Computational Quantification of Protein-Ligand Interactions
+ - 2025-12 2512.06141v1 | Synergistic Computational Approaches for Accelerated Drug Discovery: Integrating Quantum Mechanics, 
+ - 2026-07 2607.09761v1 | SlaKoNet-VQD: A universal Slater-Koster tight-binding Hamiltonian for variational quantum band-struc
+ - 2025-09 2509.13826v1 | Quantum Simulations of Battery Electrolytes with VQE-qEOM and SQD: Active-Space Design, Dissociation
+## s4_certified_ranking
+ - 2016-04 1604.06837v1 | Certifiably Optimal Low Rank Factor Analysis
+ - 2022-09 2209.06691v1 | Certified Robustness to Word Substitution Ranking Attack for Neural Ranking Models
+ - 2023-09 2309.05735v2 | Certifying sets of quantum observables with any full-rank state
+ - 2023-05 2305.12292v4 | Disjunctive Branch-and-Bound for Certifiably Optimal Low-Rank Matrix Completion
+ - 2026-05 2605.21993v1 | ECPO: Evidence-Coupled Policy Optimization for Evidence-Certified Candidate Ranking
+ - 2026-09 2609.27369v1 | Spectral-NFP: Certified Low-Rank Curvature Majorization for Accelerating WMMSE
+ - 2026-09 2609.13596v1 | Certified local rank and uniqueness barriers for a 48-term matrix-multiplication decomposition
+ - 2022-05 2205.09638v1 | Certified Error Control of Candidate Set Pruning for Two-Stage Relevance Ranking
+ - 2026-05 2605.11356v1 | RankGuardPolar Private Public Finite Length Polar Codes with Rank-Certified Leakage
+ - 2025-12 2512.23307v1 | RobustMask: Certified Robustness against Adversarial Neural Ranking Attack via Randomized Masking
+ - 2026-06 2606.15022v1 | Comparison Patrols on Drifting Orders: Certified Rank Maintenance, Evolving Planar Maxima, and Selec
+ - 2026-09 2609.09557v1 | From Certifying Rank $k$ Projectors To Non-Positivity, Entanglement, And Non-Hermitian Witnesses Thr
+## s4_worst_case_bias_linear_estimator_graph
+ - 2026-08 2608.10177v1 | Graph-Laplacian Variance Estimators for Finely Stratified Experiments
+## s4_mf_ground_truth_unavailable
+ - 2026-01 2601.21471v1 | Best Arm Identification with LLM Judges and Limited Human
+ - 2024-02 2402.18846v2 | Multi-Fidelity Residual Neural Processes for Scalable Surrogate Modeling
+ - 2025-09 2509.16601v1 | The Good, the Bad, and the Ugly of Atomistic Learning for "Clusters-to-Bulk" Generalization
+ - 2025-11 2511.08231v1 | Real-Time Performance Analysis of Multi-Fidelity Residual Physics-Informed Neural Process-Based Stat
+## s4_rbfe_network_bias
+ - 2019-06 1906.10528v1 | Beneficial perturbation network for continual learning
+ - 2021-09 2109.09649v1 | Data Augmentation Through Monte Carlo Arithmetic Leads to More Generalizable Classification in Conne
+## s4_pareto_bandit_fixed_confidence
+ - 2025-06 2506.08127v1 | Constrained Pareto Set Identification with Bandit Feedback
+ - 2023-07 2307.00424v2 | Adaptive Algorithms for Relaxed Pareto Set Identification
+ - 2025-05 2505.17869v1 | Best Group Identification in Multi-Objective Bandits
+ - 2025-07 2507.04255v1 | Bandit Pareto Set Identification in a Multi-Output Linear Model
+ - 2025-06 2506.22253v2 | Risk-Averse Best Arm Set Identification with Fixed Budget and Fixed Confidence
+ - 2025-01 2501.13607v1 | Optimal Multi-Objective Best Arm Identification with Fixed Confidence
+ - 2026-06 2606.18785v1 | Bayesian Anytime Pareto Set Identification for Multi-Objective Multi-Armed Bandits
+ - 2020-06 2006.14061v4 | Beyond Grids: Multi-objective Bayesian Optimization With Adaptive Discretization
+ - 2024-11 2411.04939v1 | Pareto Set Identification With Posterior Sampling
+ - 2023-11 2311.03992v2 | Bandit Pareto Set Identification: the Fixed Budget Setting
+ - 2022-06 2206.02666v2 | Robust Pareto Set Identification with Contaminated Bandit Feedback
+ - 2021-10 2110.12311v4 | Vector Optimization with Stochastic Bandit Feedback
+## s4_mf_knowledge_gradient_chem
+ - 2026-01 2602.00788v1 | Multi-Objective Multi-Fidelity Bayesian Optimization with Causal Priors
+ - 2019-03 1903.04703v1 | Practical Multi-fidelity Bayesian Optimization for Hyperparameter Tuning
+ - 2024-06 2406.04308v2 | Approximation-Aware Bayesian Optimization
+ - 2018-07 1807.02811v1 | A Tutorial on Bayesian Optimization
+## s4_transfer_bias_similarity
+ - 2006-01 cond-mat/0601130v1 | On the theory underlying the Car-Parrinello method and the role of the fictitious mass parameter
+ - 2013-03 1303.6357v2 | Exponential scaling of clock stability with atom number
+ - 2003-10 physics/0310035v1 | Zero-Variance Zero-Bias Principle for Observables in quantum Monte Carlo: Application to Forces
+ - 2021-12 2112.05819v1 | Fundamental physics with ESPRESSO: Precise limit on variations in the fine-structure constant toward
+ - 2010-05 1005.3422v1 | Cool gas and dust in M33: Results from the Herschel M33 extended survey (HERM33ES)
+ - 2017-02 1702.00957v1 | The Elephant in the Room of Density Functional Theory Calculations
+ - 2023-01 2301.06746v1 | Filaments in the OMC-3 cloud and uncertainties in estimates of filament profiles
+ - 2022-04 2204.03933v1 | Estimation of Nitrogen-to-Iron Abundance Ratios From Low-Resolution Spectra
+ - 2016-12 1612.05847v1 | Methanol absorption in PKS B1830-211 at milliarcsecond scales
+ - 2010-06 1007.0014v1 | Ionization corrections in a multi-phase interstellar medium: Lessons from a z~2 sub-DLA
+ - 2025-05 2505.15350v1 | Multiplexed holographic molecular binding assays with internal calibration standards
+ - 2019-03 1903.11911v2 | $Λ_b$ decays into $Λ_c^*\ell\barν_\ell$ and $Λ_c^*π^-$ $[Λ_c^*=Λ_c(2595)$ \&amp; $Λ_c(2625)]$ and he
+## s4_zne_decision
+ - 2026-03 2603.13949v1 | Folding-Free Zero-Noise Extrapolation by Layout-induced Noise Diversity
+ - 2026-06 2606.04955v1 | Expressibility, Noise, and Error Mitigation in VQE Ansatz Selection
+ - 2026-09 2609.17501v1 | A Case Study on Noise Resilient Operator Selection in Adaptive Variational Quantum Algorithms
+ - 2026-05 2605.02966v1 | QBalance: A Reproducible Multi-Objective Workflow for Quantum Compilation, Noise Suppression, and Er
+ - 2026-09 2609.18219v1 | APGEM: Adaptive Policy-Guided Error Mitigation for Quantum Reinforcement Learning on a Real-World CV
+ - 2026-06 2606.02697v1 | Machine Learning-based Quantum Error Mitigation for Variational Algorithms
+ - 2024-03 2403.06340v2 | Error-Mitigated Quantum Random Access Memory
+ - 2026-08 2608.28535v1 | Hardware-Efficient Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware
+ - 2023-11 2311.15408v4 | Techniques for learning sparse Pauli-Lindblad noise models
+ - 2026-05 2605.27640v2 | Additive binding energies in asphalt on a quantum processor via quantum-selected configuration inter
+ - 2025-12 2512.09863v1 | Error Mitigation of Fault-Tolerant Quantum Circuits with Soft Information
+ - 2026-03 2603.13060v1 | Noise mitigation of quantum observables via learning from Hamiltonian symmetry decays
+## s4_quantum_screening_certify
+ - 2025-12 2512.20588v1 | Certified Lower Bounds and Efficient Estimation of Minimum Accuracy in Quantum Kernel Methods
+ - 2026-03 2603.12183v2 | Proof-Carrying Materials: Falsifiable Safety Certificates for Machine-Learned Interatomic Potentials
+ - 2025-03 2503.12224v2 | Bounding Eigenstate Overlap from Hamiltonian Moments: Success Probability Guarantees for Quantum Pha
+ - 2026-07 2607.15815v1 | The Fourier Wall: Why Public Tabular Datasets Refuse Quantum Advantage, and a Certified Recipe for W
+ - 2026-07 2607.14308v2 | An end-to-end quantum algorithm for weakly nonlinear plasma physics with superquadratic speedup
+ - 2026-07 2607.06230v1 | Entanglement as a Structural Complexity Axis: A PAC-Bayesian View of Generalization in Quantum Polic
+ - 2026-06 2606.02418v1 | Evolutionary Discovery of Bivariate Bicycle Codes with LLM-Guided Search
+ - 2026-07 2607.17219v2 | Auditing Question-Order Effects in Large Language Models with the QQ Equality: Mechanism Characteriz
+ - 2026-09 2609.23059v1 | clifford qc: A Python Toolkit for Quantum Simulation
+ - 2026-03 2603.06963v1 | Qronecker: A Certifiable Kronecker Compression Primitive for Quantum-Chemistry Hamiltonians

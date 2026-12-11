@@ -1,0 +1,104 @@
+[A_quantum_delta_learning] quantum kernel delta learning: arxiv=1/1, openalex=20/5667
+[A_quantum_delta_learning] quantum machine learning correction semiempirical: arxiv=1/1, openalex=20/2528
+[A_quantum_delta_learning] quantum machine learning delta learning molecular energy: arxiv=3/3, openalex=20/5861
+[A_quantum_delta_learning] variational quantum circuit delta machine learning chemistry: arxiv=0/0, openalex=20/1560
+[B_quantum_residual_discrepancy] quantum model discrepancy learning: arxiv=20/57, openalex=20/43188
+[B_quantum_residual_discrepancy] quantum neural network residual correction physics model: arxiv=10/10, openalex=20/9699
+[B_quantum_residual_discrepancy] quantum machine learning error correction force field: arxiv=3/3, openalex=20/19942
+[B_quantum_residual_discrepancy] hybrid quantum residual learning: arxiv=20/44, openalex=20/29889
+[C_quantum_electronic_structure_error] quantum machine learning electronic structure error: arxiv=20/40, openalex=20/54524
+[C_quantum_electronic_structure_error] quantum computing correction density functional error: arxiv=20/45, openalex=20/66007
+[C_quantum_electronic_structure_error] quantum machine learning correlation energy prediction: arxiv=20/87, openalex=20/57238
+[C_quantum_electronic_structure_error] quantum kernel molecular energy prediction: arxiv=20/24, openalex=20/19413
+[D_qgnn_quantum_graph] quantum graph neural network molecular: arxiv=20/119, openalex=20/32915
+[D_qgnn_quantum_graph] quantum evolution kernel graph: arxiv=11/11, openalex=20/21656
+[D_qgnn_quantum_graph] quantum walk graph kernel molecules: arxiv=0/0, openalex=20/1690
+[D_qgnn_quantum_graph] Rydberg graph kernel molecules: arxiv=0/0, openalex=20/460
+[D_qgnn_quantum_graph] equivariant quantum graph neural network: arxiv=20/48, openalex=20/6147
+[E_complementary_information] quantum classical complementary features: arxiv=20/94, openalex=20/61973
+[E_complementary_information] quantum features beyond classical representations molecules: arxiv=3/3, openalex=20/13701
+[E_complementary_information] dequantization quantum machine learning: arxiv=20/29, openalex=20/723
+[E_complementary_information] classical surrogate quantum machine learning model: arxiv=20/50, openalex=20/7804
+[E_complementary_information] quantum reservoir classical simulability: arxiv=20/89, openalex=20/10813
+[F_quantum_feature_augmentation] quantum feature augmentation classical model: arxiv=20/30, openalex=20/9324
+[F_quantum_feature_augmentation] hybrid quantum classical kernel combination: arxiv=20/25, openalex=20/13875
+[F_quantum_feature_augmentation] quantum reservoir computing molecular property: arxiv=10/10, openalex=20/17733
+[F_quantum_feature_augmentation] projected quantum kernel chemistry: arxiv=4/4, openalex=20/18988
+[G_decision_aware_qml] decision-focused learning quantum: arxiv=15/15, openalex=20/134557
+[G_decision_aware_qml] task-aware quantum machine learning: arxiv=20/68, openalex=20/57422
+[G_decision_aware_qml] quantum machine learning ranking objective: arxiv=8/8, openalex=20/18664
+[G_decision_aware_qml] decision-focused learning molecular screening: arxiv=1/1, openalex=20/118496
+[H_qml_conformal_uncertainty] quantum conformal prediction: arxiv=20/1012, openalex=20/72307
+[H_qml_conformal_uncertainty] conformal prediction quantum machine learning shots: arxiv=5/5, openalex=20/2211
+[H_qml_conformal_uncertainty] uncertainty quantification quantum neural network: arxiv=20/34, openalex=20/30916
+[H_qml_conformal_uncertainty] quantum machine learning calibration uncertainty shot noise: arxiv=2/2, openalex=20/2927
+[H_qml_conformal_uncertainty] Bayesian quantum machine learning uncertainty: arxiv=20/61, openalex=20/20347
+[I_selective_molecular_computation] selective computation molecules uncertainty escalation: arxiv=0/0, openalex=20/2890
+[I_selective_molecular_computation] selective prediction molecular property abstention: arxiv=0/0, openalex=20/291
+[I_selective_molecular_computation] learning to defer chemistry: arxiv=0/0, openalex=20/13922
+[I_selective_molecular_computation] adaptive computation budget virtual screening: arxiv=0/0, openalex=20/9532
+[J_multifidelity_quantum_chemistry] multi-fidelity machine learning quantum chemistry: arxiv=6/6, openalex=20/9171
+[J_multifidelity_quantum_chemistry] multifidelity Gaussian process molecular energies: arxiv=0/0, openalex=20/561
+[J_multifidelity_quantum_chemistry] multi-level quantum chemistry cost accuracy: arxiv=4/4, openalex=20/50220
+[J_multifidelity_quantum_chemistry] multi-fidelity quantum computing chemistry: arxiv=10/10, openalex=20/12739
+[K_isomer_energy_ranking] isomer energy ranking machine learning: arxiv=0/0, openalex=20/1743
+[K_isomer_energy_ranking] conformer energy ranking uncertainty: arxiv=7/7, openalex=20/26892
+[K_isomer_energy_ranking] isomerization energies machine learning QM9: arxiv=0/0, openalex=20/68
+[K_isomer_energy_ranking] relative energies ranking semiempirical GFN2-xTB accuracy: arxiv=0/0, openalex=20/217
+[L_excited_states_nonadiabatic] quantum computing conical intersection: arxiv=20/60, openalex=20/8035
+[L_excited_states_nonadiabatic] quantum machine learning excited states molecules: arxiv=20/39, openalex=20/12920
+[L_excited_states_nonadiabatic] machine learning nonadiabatic dynamics conical intersections: arxiv=9/9, openalex=20/511
+[L_excited_states_nonadiabatic] variational quantum excited states nonadiabatic coupling: arxiv=3/3, openalex=20/5840
+[M_reaction_barriers] quantum computing reaction barrier: arxiv=20/74, openalex=20/70428
+[M_reaction_barriers] machine learning transition state barrier prediction uncertainty: arxiv=1/1, openalex=20/58099
+[M_reaction_barriers] delta learning reaction barrier semiempirical: arxiv=1/1, openalex=20/219
+[N_distribution_shift] molecular property prediction distribution shift: arxiv=20/37, openalex=20/365805
+[N_distribution_shift] out-of-distribution molecular machine learning benchmark: arxiv=20/51, openalex=20/78514
+[N_distribution_shift] quantum machine learning generalization distribution shift: arxiv=20/30, openalex=20/22942
+[N_distribution_shift] conformal prediction covariate shift molecules: arxiv=1/1, openalex=20/949
+[O_low_data] low data molecular property prediction: arxiv=20/179, openalex=20/906777
+[O_low_data] quantum machine learning small data advantage: arxiv=20/68, openalex=20/115073
+[O_low_data] few-shot molecular property prediction quantum: arxiv=1/1, openalex=20/11866
+[P_active_learning_adaptive_fidelity] active learning quantum chemistry high fidelity: arxiv=0/0, openalex=20/8413
+[P_active_learning_adaptive_fidelity] adaptive fidelity selection molecular simulation: arxiv=6/6, openalex=20/25318
+[P_active_learning_adaptive_fidelity] Bayesian optimization multi-fidelity molecules: arxiv=4/4, openalex=20/6035
+[P_active_learning_adaptive_fidelity] active learning quantum computer chemistry: arxiv=20/43, openalex=20/35575
+[Q_drug_discovery_qml_bottlenecks] quantum computing drug discovery bottleneck: arxiv=5/5, openalex=20/5656
+[Q_drug_discovery_qml_bottlenecks] quantum computing drug discovery review: arxiv=8/8, openalex=20/37353
+[Q_drug_discovery_qml_bottlenecks] quantum computing binding free energy: arxiv=20/56, openalex=20/98941
+[Q_drug_discovery_qml_bottlenecks] quantum computing cytochrome P450 multireference: arxiv=1/1, openalex=20/128
+[Q_drug_discovery_qml_bottlenecks] quantum advantage chemistry practical: arxiv=20/83, openalex=20/116363
+[X1_shot_budget_decision] adaptive shot allocation: arxiv=20/134, openalex=20/65070
+[X1_shot_budget_decision] shot allocation variational quantum eigensolver: arxiv=7/7, openalex=20/547
+[X1_shot_budget_decision] shot frugal quantum kernel: arxiv=1/1, openalex=20/114
+[X1_shot_budget_decision] measurement budget quantum kernel estimation: arxiv=5/5, openalex=20/4049
+[X1_shot_budget_decision] exponential concentration quantum kernels shots: arxiv=2/2, openalex=20/1540
+[X1_shot_budget_decision] finite shot quantum machine learning inference: arxiv=6/6, openalex=20/3787
+[X1_shot_budget_decision] shot noise quantum reservoir computing: arxiv=10/10, openalex=20/4285
+[X1_shot_budget_decision] adaptive measurement quantum machine learning inference cost: arxiv=5/5, openalex=20/17041
+[X2_quantum_oracle_ranking] energy differences quantum computer measurement: arxiv=20/589, openalex=20/164995
+[X2_quantum_oracle_ranking] quantum phase estimation energy gap ranking: arxiv=1/1, openalex=20/5860
+[X2_quantum_oracle_ranking] sequential testing quantum measurements stopping: arxiv=3/3, openalex=20/7540
+[X2_quantum_oracle_ranking] best arm identification quantum measurement: arxiv=1/1, openalex=20/13125
+[X2_quantum_oracle_ranking] quantum computing conformer ranking: arxiv=20/31, openalex=20/5170
+[X2_quantum_oracle_ranking] quantum computing isomer energies: arxiv=20/34, openalex_error:HTTPError
+[X2_quantum_oracle_ranking] correlated sampling energy differences quantum Monte Carlo: arxiv=20/31, openalex_error:HTTPError
+[X2_quantum_oracle_ranking] confidence sequence stopping rule measurement: arxiv=4/4, openalex_error:HTTPError
+[X3_multireference_escalation] machine learning multireference character diagnostic: arxiv=2/2, openalex_error:HTTPError
+[X3_multireference_escalation] strong correlation diagnostic machine learning: arxiv=20/54, openalex_error:HTTPError
+[X3_multireference_escalation] which molecules need quantum computer: arxiv=20/86, openalex_error:HTTPError
+[X3_multireference_escalation] quantum computing active space selection strongly correlated molecules: arxiv=6/6, openalex_error:HTTPError
+[X3_multireference_escalation] sample-based quantum diagonalization chemistry: arxiv=20/27, openalex_error:HTTPError
+[X4_conformal_adaptive] conformal prediction adaptive data collection: arxiv=15/15, openalex_error:HTTPError
+[X4_conformal_adaptive] conformal prediction noisy features: arxiv=12/12, openalex_error:HTTPError
+[X4_conformal_adaptive] conformal prediction measurement error covariates: arxiv=7/7, openalex_error:HTTPError
+[X4_conformal_adaptive] conformal prediction with missing or noisy inputs: arxiv=0/0, openalex_error:HTTPError
+[X4_conformal_adaptive] anytime valid conformal prediction: arxiv_error:HTTPError, openalex_error:HTTPError
+[X4_conformal_adaptive] conformal prediction active sampling budget: arxiv_error:HTTPError, openalex_error:HTTPError
+[X5_classical_surrogate_theory] Pauli propagation classical simulation: arxiv_error:HTTPError, openalex_error:HTTPError
+[X5_classical_surrogate_theory] classical shadows surrogate quantum model: arxiv_error:HTTPError, openalex_error:HTTPError
+[X5_classical_surrogate_theory] mean-field classical simulation quantum dynamics features: arxiv_error:HTTPError, openalex_error:HTTPError
+[X5_classical_surrogate_theory] quantum reservoir computing dequantization: arxiv_error:HTTPError, openalex_error:HTTPError
+[X6_reference_uncertainty] reference data uncertainty benchmark quantum chemistry: arxiv_error:TimeoutError, openalex_error:HTTPError
+[X6_reference_uncertainty] G4(MP2) error multireference: arxiv_error:TimeoutError, openalex_error:HTTPError
+[X6_reference_uncertainty] label noise quantum chemistry reference errors machine learning: arxiv_error:HTTPError, openalex_error:HTTPError

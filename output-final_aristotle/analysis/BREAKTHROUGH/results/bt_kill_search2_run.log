@@ -1,0 +1,16 @@
+0 abs:"ground spin state" AND abs:consensus AND abs:functionals
+0 abs:"spin state" AND abs:"machine learning" AND abs:"multireference" AND abs:"ground state"
+1 abs:"phase estimation" AND abs:"stopping"
+0 abs:"phase estimation" AND abs:"hypothesis testing" AND abs:energy
+2 abs:"phase estimation" AND abs:"energy differences" AND abs:"spin"
+8 abs:"quantum computer" AND abs:"spin-state" AND abs:"resource"
+0 abs:"quantum computing" AND abs:"high-throughput" AND abs:"phase estimation"
+2 abs:"quantum advantage" AND abs:"decision"  AND abs:chemistry
+0 abs:"chemical accuracy" AND abs:"misleading"
+0 abs:"chemical accuracy" AND abs:"relative energies" AND abs:"quantum computers" AND abs:target
+1 abs:"quantum" AND abs:"triage" AND abs:molecules
+0 abs:"active space" AND abs:"uncertainty" AND abs:"spin state"
+0 abs:"quantum phase estimation" AND abs:"active space" AND abs:"basis set" AND abs:"error budget"
+0 abs:"error budget" AND abs:"quantum chemistry" AND abs:"fault-tolerant"
+2 abs:"guided local Hamiltonian" AND abs:chemistry
+1 abs:"energy distribution" AND abs:"phase estimation" AND abs:"classical estimates"

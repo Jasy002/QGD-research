@@ -1,0 +1,225 @@
+{
+ "s1_script_sha256": "04cd9ca296c9f021d158cec6f4096c5f6239609c1479c624ad13f19e35ce972f",
+ "s1_lines_executed": 457,
+ "data_sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+ "frozen_data_sha256": "3b0729673bdb2dbbbcd7253c2f2cd5505d75d1867ec484f8b79f4439335d4fba",
+ "leakage": {
+  "formulas_disjoint": true,
+  "features_allowed": true,
+  "edges_within_portion": true,
+  "isomer_edges_same_formula": true,
+  "A_halves_disjoint_molecules": true,
+  "arom_graphs_all_aromatic": true
+ },
+ "levels": {
+  "GFN2-xTB": {
+   "M0": {
+    "reproduced": {
+     "gcov": 0.994475138121547,
+     "ncert": 42,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "frozen": {
+     "gcov": 0.9944751381,
+     "ncert": 42,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "match": true
+   },
+   "BF": {
+    "reproduced": {
+     "gcov": 0.9613259668508287,
+     "ncert": 185,
+     "nwrong": 0,
+     "nnew": 167
+    },
+    "frozen": {
+     "gcov": 0.9613259669,
+     "ncert": 185,
+     "nwrong": 0,
+     "nnew": 167
+    },
+    "match": true
+   },
+   "GM": {
+    "reproduced": {
+     "gcov": 0.9337016574585635,
+     "ncert": 287,
+     "nwrong": 2,
+     "nnew": 263
+    },
+    "frozen": {
+     "gcov": 0.9337016575,
+     "ncert": 287,
+     "nwrong": 2,
+     "nnew": 263
+    },
+    "match": true
+   },
+   "qGM": {
+    "reproduced": 7.701492415846844,
+    "frozen": 7.701492416,
+    "match": true
+   }
+  },
+  "PBE/SZ": {
+   "M0": {
+    "reproduced": {
+     "gcov": 1.0,
+     "ncert": 11,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "frozen": {
+     "gcov": 1.0,
+     "ncert": 11,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "match": true
+   },
+   "BF": {
+    "reproduced": {
+     "gcov": 0.9447513812154696,
+     "ncert": 41,
+     "nwrong": 0,
+     "nnew": 36
+    },
+    "frozen": {
+     "gcov": 0.9447513812,
+     "ncert": 41,
+     "nwrong": 0,
+     "nnew": 36
+    },
+    "match": true
+   },
+   "GM": {
+    "reproduced": {
+     "gcov": 0.9447513812154696,
+     "ncert": 41,
+     "nwrong": 0,
+     "nnew": 36
+    },
+    "frozen": {
+     "gcov": 0.9447513812,
+     "ncert": 41,
+     "nwrong": 0,
+     "nnew": 36
+    },
+    "match": true
+   },
+   "qGM": {
+    "reproduced": 10.474386283619666,
+    "frozen": 10.47438628,
+    "match": true
+   }
+  },
+  "PBE/DZP": {
+   "M0": {
+    "reproduced": {
+     "gcov": 0.994475138121547,
+     "ncert": 483,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "frozen": {
+     "gcov": 0.9944751381,
+     "ncert": 483,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "match": true
+   },
+   "BF": {
+    "reproduced": {
+     "gcov": 0.9558011049723757,
+     "ncert": 666,
+     "nwrong": 0,
+     "nnew": 205
+    },
+    "frozen": {
+     "gcov": 0.955801105,
+     "ncert": 666,
+     "nwrong": 0,
+     "nnew": 205
+    },
+    "match": true
+   },
+   "GM": {
+    "reproduced": {
+     "gcov": 0.9668508287292817,
+     "ncert": 679,
+     "nwrong": 0,
+     "nnew": 217
+    },
+    "frozen": {
+     "gcov": 0.9668508287,
+     "ncert": 679,
+     "nwrong": 0,
+     "nnew": 217
+    },
+    "match": true
+   },
+   "qGM": {
+    "reproduced": 7.0143994320069565,
+    "frozen": 7.014399432,
+    "match": true
+   }
+  },
+  "B3LYP/TZP": {
+   "M0": {
+    "reproduced": {
+     "gcov": 0.994475138121547,
+     "ncert": 485,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "frozen": {
+     "gcov": 0.9944751381,
+     "ncert": 485,
+     "nwrong": 0,
+     "nnew": 0
+    },
+    "match": true
+   },
+   "BF": {
+    "reproduced": {
+     "gcov": 0.9337016574585635,
+     "ncert": 736,
+     "nwrong": 0,
+     "nnew": 262
+    },
+    "frozen": {
+     "gcov": 0.9337016575,
+     "ncert": 736,
+     "nwrong": 0,
+     "nnew": 262
+    },
+    "match": true
+   },
+   "GM": {
+    "reproduced": {
+     "gcov": 0.9226519337016574,
+     "ncert": 830,
+     "nwrong": 0,
+     "nnew": 352
+    },
+    "frozen": {
+     "gcov": 0.9226519337,
+     "ncert": 830,
+     "nwrong": 0,
+     "nnew": 352
+    },
+    "match": true
+   },
+   "qGM": {
+    "reproduced": 5.7187338591348995,
+    "frozen": 5.718733859,
+    "match": true
+   }
+  }
+ },
+ "all_match": true
+}

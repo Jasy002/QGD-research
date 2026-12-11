@@ -1,0 +1,232 @@
+{
+ "sample_size": 12,
+ "molecules": [
+  {
+   "smiles": "O=C1C=C[C@@H](O)C[C@H]1O",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 7.216449660063518e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.8362193593700624e-08,
+   "meanfield_dt_convergence_max_abs": 3.5451597213409514e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.47416862734713144,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 720,
+    "depth": 440
+   },
+   "seconds_independent": 3.6614511013031006
+  },
+  {
+   "smiles": "CCN1[C@@H]2[C@H]3O[C@@H]2[C@]31C",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 7.771561172376096e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.801481646663717e-08,
+   "meanfield_dt_convergence_max_abs": 3.323251673847949e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.33144036414301925,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 880,
+    "depth": 560
+   },
+   "seconds_independent": 3.95788836479187
+  },
+  {
+   "smiles": "C#C[C@H]1[C@H]2CO[C@@H]12",
+   "qubits": 7,
+   "heavy_atoms": 7,
+   "max_abs_diff_independent_vs_qgd": 6.661338147750939e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.9350499586300316e-08,
+   "meanfield_dt_convergence_max_abs": 2.7852770090319723e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.3069968216145989,
+   "trotter": {
+    "qubits": 7,
+    "trotter_steps": 40,
+    "two_qubit_gates": 640,
+    "depth": 560
+   },
+   "seconds_independent": 2.587521553039551
+  },
+  {
+   "smiles": "C[C@]1(O)[C@@H]2C[C@H]1[C@@H]1N[C@@H]12",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 1.7763568394002505e-15,
+   "max_abs_diff_stored_float32_vs_qgd": 2.4379085750148022e-08,
+   "meanfield_dt_convergence_max_abs": 3.0116548144221156e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.23642165015287303,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 880,
+    "depth": 560
+   },
+   "seconds_independent": 4.341388940811157
+  },
+  {
+   "smiles": "CCC1(C#N)CC=CC1",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 6.661338147750939e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.8164249599171853e-08,
+   "meanfield_dt_convergence_max_abs": 3.505183365781761e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.387196008915401,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 720,
+    "depth": 560
+   },
+   "seconds_independent": 3.8948781490325928
+  },
+  {
+   "smiles": "CC(C)[C@@]1(C)N[C@H]1CO",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 7.771561172376096e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.8839165833183245e-08,
+   "meanfield_dt_convergence_max_abs": 3.6207425946344074e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.35189779887127276,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 720,
+    "depth": 560
+   },
+   "seconds_independent": 3.7476706504821777
+  },
+  {
+   "smiles": "O=CC1=CCC=CC=C1",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 1.5543122344752192e-15,
+   "max_abs_diff_stored_float32_vs_qgd": 2.6740075931286356e-08,
+   "meanfield_dt_convergence_max_abs": 3.486843036526466e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.5116084839418548,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 720,
+    "depth": 440
+   },
+   "seconds_independent": 4.4188032150268555
+  },
+  {
+   "smiles": "C[C@@]1(CO)C[C@H]1CO",
+   "qubits": 8,
+   "heavy_atoms": 8,
+   "max_abs_diff_independent_vs_qgd": 1.7763568394002505e-15,
+   "max_abs_diff_stored_float32_vs_qgd": 2.9328963924157847e-08,
+   "meanfield_dt_convergence_max_abs": 3.979344631588333e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.21508610771502645,
+   "trotter": {
+    "qubits": 8,
+    "trotter_steps": 40,
+    "two_qubit_gates": 640,
+    "depth": 560
+   },
+   "seconds_independent": 2.665863037109375
+  },
+  {
+   "smiles": "C[C@@]12C/C(=N\\O)[C@@H](C1)O2",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 1.5543122344752192e-15,
+   "max_abs_diff_stored_float32_vs_qgd": 2.8242342242634777e-08,
+   "meanfield_dt_convergence_max_abs": 8.652641936279792e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.3114022418497374,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 800,
+    "depth": 560
+   },
+   "seconds_independent": 3.8931398391723633
+  },
+  {
+   "smiles": "N#CC#C[C@@H]1O[C@@H]1C=O",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 6.661338147750939e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.7181680017918097e-08,
+   "meanfield_dt_convergence_max_abs": 2.910329199856676e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.5195111067664813,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 720,
+    "depth": 440
+   },
+   "seconds_independent": 4.001499176025391
+  },
+  {
+   "smiles": "O=C1CCCCN2C[C@@H]12",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 7.771561172376096e-16,
+   "max_abs_diff_stored_float32_vs_qgd": 2.8181343258992797e-08,
+   "meanfield_dt_convergence_max_abs": 4.013975263283953e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.4854005284123914,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 800,
+    "depth": 560
+   },
+   "seconds_independent": 3.8922207355499268
+  },
+  {
+   "smiles": "C[C@@H]1[C@H]([C@H]2CN2)O[C@@H]1C",
+   "qubits": 9,
+   "heavy_atoms": 9,
+   "max_abs_diff_independent_vs_qgd": 1.4432899320127035e-15,
+   "max_abs_diff_stored_float32_vs_qgd": 2.7654156853351708e-08,
+   "meanfield_dt_convergence_max_abs": 1.0568357300400066e-10,
+   "max_abs_exact_minus_meanfield_occupation": 0.30663981287308884,
+   "trotter": {
+    "qubits": 9,
+    "trotter_steps": 40,
+    "two_qubit_gates": 800,
+    "depth": 440
+   },
+   "seconds_independent": 4.103072881698608
+  }
+ ],
+ "U0_exact_vs_meanfield_feature_max_abs": 3.193612041485494e-11,
+ "nq_equals_heavy_atom_count_all_universe": true,
+ "nq_range_universe": [
+  1,
+  9
+ ],
+ "trotter_estimate_2000_random": {
+  "qubits": {
+   "mean": 8.789,
+   "max": 9
+  },
+  "trotter_steps": {
+   "mean": 40.0,
+   "max": 40
+  },
+  "two_qubit_gates": {
+   "mean": 748.76,
+   "max": 1040
+  },
+  "depth": {
+   "mean": 517.94,
+   "max": 680
+  }
+ },
+ "simulator": {
+  "method": "dense Hermitian eigendecomposition (numpy.linalg.eigh) for n<=10, scipy expm_multiply for n>10",
+  "dtype": "complex128 amplitudes; features stored as float32",
+  "shots": "none (exact Born probabilities) in the primary model",
+  "noise": "none in the primary model",
+  "qiskit_used": false,
+  "hardware_used": false,
+  "memory_statevector_bytes_n9": 8192,
+  "memory_dense_H_bytes_n9": 4194304,
+  "memory_statevector_bytes_n14": 262144
+ }
+}

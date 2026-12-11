@@ -1,0 +1,394 @@
+{
+  "audit": {
+    "block": "06",
+    "title": "Classical Baseline Fairness and Comparative Robustness Audit",
+    "date": "2026-10-24",
+    "status": "complete",
+    "read_only": true,
+    "no_training_executed": true
+  },
+  "baseline_overview": {
+    "baselines": [
+      {
+        "name": "B0",
+        "full_name": "Frozen certification graph (no Delta-learning)",
+        "model_class": "Baseline certifier",
+        "kernel": "N/A",
+        "n_train": null,
+        "n_cert_frozen": 287,
+        "n_wrong_frozen": 2,
+        "coverage": "0.934 [0.887, 0.965]",
+        "source": "Bundled observations"
+      },
+      {
+        "name": "Q1",
+        "full_name": "QGD-Delta (QGD)",
+        "model_class": "Kernel",
+        "kernel": "RBF",
+        "n_train": 8000,
+        "n_cert_frozen": 352,
+        "n_wrong_frozen": 0,
+        "coverage": "0.961 [0.922, 0.984]",
+        "source": "Bundled observations"
+      },
+      {
+        "name": "B5MF",
+        "full_name": "Mean-field control",
+        "model_class": "Kernel",
+        "kernel": "RBF",
+        "n_train": 8000,
+        "n_cert_frozen": 358,
+        "n_wrong_frozen": 0,
+        "coverage": "0.928 [0.880, 0.961]",
+        "source": "Bundled observations"
+      },
+      {
+        "name": "B5WL",
+        "full_name": "Weisfeiler-Lehmann kernel",
+        "model_class": "Kernel",
+        "kernel": "RBF",
+        "n_train": 8000,
+        "n_cert_frozen": 523,
+        "n_wrong_frozen": 0,
+        "coverage": "0.961 [0.922, 0.984]",
+        "source": "Bundled observations"
+      },
+      {
+        "name": "B4",
+        "full_name": "Morgan fingerprint Tanimoto kernel",
+        "model_class": "Kernel",
+        "kernel": "Tanimoto",
+        "n_train": 8000,
+        "n_cert_frozen": 505,
+        "n_wrong_frozen": 1,
+        "coverage": "0.906 [0.854, 0.944]",
+        "source": "Bundled observations"
+      },
+      {
+        "name": "B3",
+        "full_name": "Gradient boosting",
+        "model_class": "HGB (Gradient Boosting)",
+        "kernel": "N/A",
+        "n_train": 34610,
+        "n_cert_frozen": 615,
+        "n_wrong_frozen": 0,
+        "coverage": "0.956 [0.915, 0.981]",
+        "source": "Bundled observations"
+      }
+    ]
+  },
+  "training_set_size": {
+    "train_split": {
+      "n_formulas": 127,
+      "n_molecules": 34610,
+      "n_p1_graphs": 88,
+      "n_p1_edges": 742
+    },
+    "cal_split": {
+      "n_formulas": 219,
+      "n_molecules": 52532,
+      "n_p1_graphs": 143,
+      "n_p1_edges": 1197
+    },
+    "test_split": {
+      "n_formulas": 271,
+      "n_molecules": 45913,
+      "n_p1_graphs": 181,
+      "n_p1_edges": 1534
+    },
+    "baseline_train_sizes": {
+      "Q1": 8000,
+      "B5MF": 8000,
+      "B5WL": 8000,
+      "B4": 8000,
+      "B3": 34610,
+      "B0": null
+    },
+    "b3_vs_q1_ratio": 4.3
+  },
+  "feature_dimensions": {
+    "Q1": {
+      "dimension": 144,
+      "type": "QGD quantum features",
+      "source": "features_ideal.npz.QGD"
+    },
+    "B5MF": {
+      "dimension": 144,
+      "type": "Mean-field quantum features",
+      "source": "features_ideal.npz.MF"
+    },
+    "B5WL": {
+      "dimension": 80490,
+      "type": "Weisfeiler-Lehmann kernel features",
+      "source": "features_ideal.npz.WL"
+    },
+    "B4": {
+      "dimension": 2048,
+      "type": "Morgan fingerprint (radius=2)",
+      "source": "features_ideal.npz.MB"
+    },
+    "B3": {
+      "dimension": 1241,
+      "type": "Gradient boosting internal features",
+      "source": "features_ideal.npz.B3"
+    },
+    "B0": {
+      "dimension": null,
+      "type": "No features",
+      "source": "N/A"
+    }
+  },
+  "feature_dimension_ratios_vs_q1": {
+    "B5MF": 1.0,
+    "B4": 14.2,
+    "B5WL": 559.0,
+    "B3": 8.6
+  },
+  "hyperparameter_selection": {
+    "Q1": {
+      "kernel": "RBF",
+      "grid_points": 16,
+      "cv_folds": 5,
+      "selection": "Cross-validation over C, gamma"
+    },
+    "B5MF": {
+      "kernel": "RBF",
+      "grid_points": 16,
+      "cv_folds": 5,
+      "selection": "Cross-validation over C, gamma"
+    },
+    "B5WL": {
+      "kernel": "RBF",
+      "grid_points": 16,
+      "cv_folds": 5,
+      "selection": "Cross-validation over C, gamma"
+    },
+    "B4": {
+      "kernel": "Tanimoto",
+      "grid_points": 16,
+      "cv_folds": 5,
+      "selection": "Cross-validation over C, gamma"
+    },
+    "B3": {
+      "kernel": "HGB",
+      "grid_points": "Internal",
+      "cv_folds": "Internal",
+      "selection": "Gradient boosting internal validation"
+    },
+    "B0": {
+      "kernel": "N/A",
+      "grid_points": null,
+      "cv_folds": null,
+      "selection": "No training"
+    }
+  },
+  "calibration_coverage": {
+    "alpha": 0.05,
+    "cal_graphs": 143,
+    "cal_edges": 1197,
+    "baselines": {
+      "Q1": {
+        "coverage": 0.961,
+        "cp_upper": 0.984,
+        "gate_passed": true
+      },
+      "B5MF": {
+        "coverage": 0.928,
+        "cp_upper": 0.961,
+        "gate_passed": true
+      },
+      "B5WL": {
+        "coverage": 0.961,
+        "cp_upper": 0.984,
+        "gate_passed": true
+      },
+      "B4": {
+        "coverage": 0.906,
+        "cp_upper": 0.944,
+        "gate_passed": false
+      },
+      "B3": {
+        "coverage": 0.956,
+        "cp_upper": 0.981,
+        "gate_passed": true
+      },
+      "B0": {
+        "coverage": 0.934,
+        "cp_upper": 0.965,
+        "gate_passed": true
+      }
+    }
+  },
+  "test_edge_equivalence": {
+    "all_baselines_same_test_edges": true,
+    "test_edges": 1534,
+    "test_graphs": 181,
+    "edge_source": "s1_qm9_final_edges.csv.gz"
+  },
+  "certification_criteria": {
+    "decision_rule": "cert = |dhat| > bound",
+    "bound_construction": "sigma * q from CAL conformal quantile",
+    "all_baselines_same": true
+  },
+  "computational_budget": {
+    "training_time_seconds": {
+      "Q1": 96.14,
+      "B5MF": 134.45,
+      "B5WL": 195.19,
+      "B4": 164.59,
+      "B3": 1353.67,
+      "B0": null
+    },
+    "b3_vs_q1_time_ratio": 14.1,
+    "source": "preds_meta.json"
+  },
+  "fairness_classification": {
+    "class_definitions": {
+      "Fair": "Equivalent test edges, same split, same certification criteria, equivalent computational budget",
+      "Partially fair": "Same test edges/split/criteria but different training size or feature dimension",
+      "Not directly comparable": "Different training data size, different feature dimension, different model class, different computational budget"
+    },
+    "comparisons": [
+      {
+        "comparison": "Q1 vs B0",
+        "class": "Partially fair",
+        "primary_reason": "Same test edges, same certification criteria",
+        "secondary_reasons": [
+          "B0 has no training - different purpose"
+        ]
+      },
+      {
+        "comparison": "Q1 vs B5MF",
+        "class": "Partially fair",
+        "primary_reason": "Same training size (8,000), same test edges, same certification criteria, same feature dimension (144)",
+        "secondary_reasons": [
+          "Different feature generation (exact QGD vs mean-field product state)"
+        ]
+      },
+      {
+        "comparison": "Q1 vs B5WL",
+        "class": "Partially fair",
+        "primary_reason": "Same training size, same test edges, same certification criteria",
+        "secondary_reasons": [
+          "559x more features (80,490 vs 144) - significant capacity asymmetry"
+        ]
+      },
+      {
+        "comparison": "Q1 vs B4",
+        "class": "Partially fair",
+        "primary_reason": "Same training size, same test edges, same certification criteria",
+        "secondary_reasons": [
+          "Coverage gate failed (0.906 < 0.95) - under-calibration invalidates direct comparison"
+        ]
+      },
+      {
+        "comparison": "Q1 vs B3",
+        "class": "Not directly comparable",
+        "primary_reason": "4.3x more training data (34,610 vs 8,000)",
+        "secondary_reasons": [
+          "Different model class (HGB vs kernel)",
+          "14.1x more training time",
+          "Different feature dimension"
+        ]
+      }
+    ]
+  },
+  "fair_scientific_comparisons": {
+    "supported": [
+      {
+        "comparison": "Q1 vs B5MF",
+        "evidence": "Same n_train, same test edges, same criteria, same feature dim",
+        "result": "QGD-Delta (352) vs Mean-field (358): roughly equivalent, Q1 slightly fewer certs, same wrong count (0)"
+      },
+      {
+        "comparison": "Q1 vs B0",
+        "evidence": "Same test edges, same criteria",
+        "result": "QGD-Delta (352) vs B0 (287): QGD-Delta certifies +65 more pairs"
+      }
+    ],
+    "partially_fair_with_caveats": [
+      {
+        "comparison": "Q1 vs B5WL",
+        "caveat": "559x feature dimension asymmetry",
+        "interpretation": "WL's higher certificates (523 vs 352) may reflect capacity, not superiority"
+      },
+      {
+        "comparison": "Q1 vs B4",
+        "caveat": "Coverage gate failed (0.906 < 0.95)",
+        "interpretation": "B4's certificates (505 vs 352) may reflect under-coverage, not superior performance"
+      }
+    ],
+    "not_comparable": [
+      {
+        "comparison": "Q1 vs B3",
+        "reason": "4.3x training data, different model class, 14x training time"
+      }
+    ]
+  },
+  "supported_claims": [
+    {
+      "claim": "QGD-Delta certifies more pairs than B0",
+      "evidence": "352 vs 287, +65 [39, 92], exact sign-flip test, Holm p = 4.39e-6",
+      "fair": true
+    },
+    {
+      "claim": "QGD-Delta approx. Mean-field (B5MF)",
+      "evidence": "352 vs 358, exact p = 0.622",
+      "fair": true
+    },
+    {
+      "claim": "QGD-Delta < WL kernel (B5WL)",
+      "evidence": "352 vs 523",
+      "fair": false,
+      "reason": "559x feature asymmetry"
+    },
+    {
+      "claim": "QGD-Delta < Morgan kernel (B4)",
+      "evidence": "352 vs 505",
+      "fair": false,
+      "reason": "Coverage gate failed"
+    },
+    {
+      "claim": "QGD-Delta < Gradient Boosting (B3)",
+      "evidence": "352 vs 615",
+      "fair": false,
+      "reason": "4.3x training data, different model class"
+    }
+  ],
+  "limitations": [
+    "B3 is not directly comparable to Q1 - 4.3x more training data, different model class, 14x training time",
+    "B4 fails the calibration coverage gate - coverage 0.906 < CP upper 0.944 < 0.95 invalidates certificate count comparison",
+    "B5WL has 559x more features than Q1 - capacity asymmetry may explain higher certificates",
+    "All comparisons use a single frozen training draw - results may not generalize to other training subsamples",
+    "No quantum hardware was used - all QGD features computed exactly on classical computers"
+  ],
+  "recommendations": [
+    "Retrain B3 on 8,000 molecules to match Q1's training size for a fair comparison",
+    "Recalibrate B4 to achieve coverage >= 0.95 before comparing certificate counts",
+    "Reduce WL feature dimension to match Q1's 144 features for a capacity-controlled comparison",
+    "Repeat with multiple training draws to assess result stability",
+    "Report coverage alongside certificate counts for all baselines"
+  ],
+  "constraints_observed": {
+    "preserve_frozen_results": true,
+    "no_invented_training_configs": true,
+    "no_equal_training_claim_without_evidence": true,
+    "no_model_training_executed": true,
+    "distinguish_observed_from_causal": true,
+    "save_under_qgd_delta_extended": true
+  },
+  "conclusion": {
+    "fair_comparisons_possible": [
+      "Q1 vs B5MF",
+      "Q1 vs B0"
+    ],
+    "partially_fair_comparisons": [
+      "Q1 vs B5WL",
+      "Q1 vs B4"
+    ],
+    "not_comparable": [
+      "Q1 vs B3"
+    ],
+    "main_valid_claim": "QGD-Delta certifies +65 more pairs than B0 (frozen certifier), exact sign-flip test, Holm p = 4.39e-6"
+  }
+}

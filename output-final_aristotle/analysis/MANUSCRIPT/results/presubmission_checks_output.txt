@@ -1,0 +1,35 @@
+== 1. overclaim scan ==
+L32 [\bexactly\b] nominal per-edge level. In an earlier stage of this project (reported in the supplementary history) exactly this
+L60 [\bexact\b] We state the limits up front. The certificates concern agreement with G4(MP2), not with exact energies. The
+L63 [superior] superiority over it was not shown. Savings in expensive evaluations are conditional on treating an existing
+L71 [\bexact\b] conditional on the calibration set holds only with a probability given by a Beta law [vovk2012]. Exact
+L106 [causes?\b] calibration and order certificates for selective reference evaluation. Because our literature audit was limited
+L106 [because] calibration and order certificates for selective reference evaluation. Because our literature audit was limited
+L135 [\bexact\b] Throughout, a "correct" order is the G4(MP2) order; exact-energy correctness is a different and stronger
+L144 [never] and ten edges. The rule uses structure only; it never looks at an energy.
+L207 [causes?\b] edges of the test graph selected after seeing the approximate energies, because simultaneous coverage of all
+L207 [because] edges of the test graph selected after seeing the approximate energies, because simultaneous coverage of all
+L224 [\bexactly\b] facts; we include them because they delimit exactly what the experiments can and cannot show (C14).
+L224 [causes?\b] facts; we include them because they delimit exactly what the experiments can and cannot show (C14).
+L224 [because] facts; we include them because they delimit exactly what the experiments can and cannot show (C14).
+L274 [causes?\b] use TRAIN only; thresholds use CAL only; TEST is used once. Because the hash ignores all outcomes, CAL and TEST
+L274 [because] use TRAIN only; thresholds use CAL only; TEST is used once. Because the hash ignores all outcomes, CAL and TEST
+L280 [\bexact\b] Graph coverage is the fraction of test graphs in which every edge is covered; we report exact Clopper–Pearson
+L284 [\bexact\b] the exact one-sided binomial test of H0: coverage ≥ 0.95 at level 0.05 against true coverage 0.90. Comparisons
+L303 [causes?\b] 0.919). Because the formula split is random, this agreement is expected by construction; it is a consistency
+L303 [because] 0.919). Because the formula split is random, this agreement is expected by construction; it is a consistency
+L340 [superior] alternative; graph-max was not shown to be superior (C6).
+L361 [never] non-benzenoid C22 isomers; the predicted order was nevertheless correct on all three. Bonferroni issued the same
+L362 [\bexact\b] 11 certificates. The power to distinguish 0.95 from 0.90 was 0.211 (exact one-sided test of H0: coverage ≥ 0.95,
+L385 [\bexact\b] interpreting this as an error rate of G4(MP2). Validity against exact energies is therefore not established.
+L392 [causes?\b] while the number of certificates fell from 287 to 190 (wrong: 2 → 0). Because it calibrates within bands, the
+L392 [because] while the number of certificates fell from 287 to 190 (wrong: 2 → 0). Because it calibrates within bands, the
+L421 [causes?\b] * density-ratio shift weighting — vacuous, because calibration and deployment chemistry did not overlap (a
+L421 [because] * density-ratio shift weighting — vacuous, because calibration and deployment chemistry did not overlap (a
+L476 [quantum advantage] Section 6, and Section 9.4 shows that such terms cannot be bounded conformally from only 15 comparison pairs at any level α < 1/16 (C10, C15). No quan
+L480 [\bexact\b] 1. **Reference-relative correctness.** Under the stated assumptions, certificates concern agreement with G4(MP2), not with exact or
+hits: 29
+== 2. number trace ==
+untraced numbers: 0
+== 3. abstract ==
+placeholder present: True

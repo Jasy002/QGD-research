@@ -1,0 +1,98 @@
+{
+ "Quantum algorithm for vibronic dynamics singlet fission": [
+  [
+   "2411.13669v3",
+   "Quantum Algorithm for Vibronic Dynamics: Case Study on Singlet Fission Solar Cell Design",
+   "2024-11-20"
+  ]
+ ],
+ "Seeking a quantum advantage with trapped-ion quantum simulations of condensed-phase chemical dynamics": [],
+ "Direct observation of geometric phase in dynamics around a conical intersection": [
+  [
+   "2211.07320v3",
+   "Direct observation of geometric phase in dynamics around a conical intersection",
+   "2022-11-14"
+  ]
+ ],
+ "Quantum simulation of conical intersections using trapped ions": [],
+ "Nonadiabatic molecular quantum dynamics with quantum computers": [],
+ "Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry": [],
+ "Quantum computation of molecular geometry via many-body nuclear spin echoes": [
+  [
+   "2510.19550v1",
+   "Quantum computation of molecular geometry via many-body nuclear spin echoes",
+   "2025-10-22"
+  ]
+ ],
+ "Quantum approximate Bayesian computation for NMR model inference": [
+  [
+   "1910.14221v2",
+   "Quantum approximate Bayesian computation for NMR model inference",
+   "2019-10-31"
+  ]
+ ],
+ "Focus beyond quadratic speedups for error-corrected quantum advantage": [
+  [
+   "2011.04149v2",
+   "Focus beyond quadratic speedups for error-corrected quantum advantage",
+   "2020-11-09"
+  ]
+ ],
+ "Simulating X-ray absorption spectroscopy of battery materials on a quantum computer": [
+  [
+   "2405.11015v1",
+   "Simulating X-ray absorption spectroscopy of battery materials on a quantum computer",
+   "2024-05-17"
+  ],
+  [
+   "2506.15784v2",
+   "Fast simulations of X-ray absorption spectroscopy for battery materials on a quantum computer",
+   "2025-06-18"
+  ]
+ ],
+ "Drug design on quantum computers": [
+  [
+   "2301.04114v1",
+   "Drug design on quantum computers",
+   "2023-01-10"
+  ],
+  [
+   "2506.01177v2",
+   "Bridging Quantum and Classical Computing in Drug Design: Architecture Principles for Improved Molecule Generation",
+   "2025-06-01"
+  ]
+ ],
+ "Prediction challenge cyclobutanone": [
+  [
+   "2604.12749v3",
+   "Perspective on a challenge: predicting the photochemistry of cyclobutanone",
+   "2026-04-14"
+  ],
+  [
+   "2401.08069v2",
+   "Prediction challenge: First principles simulation of the ultrafast electron diffraction spectrum of cyclobutanone",
+   "2024-01-16"
+  ],
+  [
+   "2402.09890v1",
+   "Prediction Challenge: Simulating Rydberg Photoexcited Cyclobutanone with Surface Hopping Dynamics based on Different Electronic Structure Methods",
+   "2024-02-15"
+  ]
+ ],
+ "Digital quantum simulation of NMR experiments": [
+  [
+   "2109.13298v2",
+   "Digital quantum simulation of NMR experiments",
+   "2021-09-27"
+  ]
+ ],
+ "Fault-tolerant resource estimation vibronic coupling Hamiltonians": [],
+ "Quantum simulation of open quantum system dynamics chemistry": [],
+ "Constructive interference at the edge of quantum ergodic dynamics": [
+  [
+   "2506.10191v1",
+   "Constructive interference at the edge of quantum ergodic dynamics",
+   "2025-06-11"
+  ]
+ ]
+}

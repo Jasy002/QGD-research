@@ -1,0 +1,979 @@
+## cr_necessary_possible_topk
+ - 2015 | Trustworthy answers for top-k queries on uncertain Big Data in decision making | Information Sciences | 10.1016/j.ins.2014.08.065
+ - 2009 | Top-
+            <i>k</i>
+            queries on uncertain data | Proceedings of the 200 | 10.1145/1559845.1559886
+ - 2017 | Processing TOP-K Queries Over Uncertain Data | International Journal  | 10.21884/ijmter.2017.4310.imfys
+ - 2023 | Efficient Approximation of Certain and Possible Answers for Ranking and Window Queries over Unc | Proceedings of the VLD | 10.14778/3583140.3583151
+ - 2011 | Top-k Typicality Queries on Uncertain Data | Advances in Database S | 10.1007/978-1-4419-9380-9_4
+ - None | Possible Answers | SpringerReference | 10.1007/springerreference_64180
+ - 2013 | Top-K oracle: A new way to present top-k tuples for uncertain data | 2013 IEEE 29th Interna | 10.1109/icde.2013.6544821
+ - 2023 | Creep rupture data assessment – new uncertain challenges require new uncertain answers | Materials at High Temp | 10.1080/09603409.2023.2268334
+ - None | Certain (and Possible) Answers | SpringerReference | 10.1007/springerreference_64169
+ - 2012 | Top-&lt;I&gt;K&lt;/I&gt; Query Processing Techniques on Uncertain Data | Journal of Software | 10.3724/sp.j.1001.2012.04200
+ - 2004 | Arithmetic with uncertain numbers: rigorous and (often) best possible answers | Reliability Engineerin | 10.1016/j.ress.2004.03.008
+ - 2024 | Learning from Uncertain Data: From Possible Worlds to Possible Models | Advances in Neural Inf | 10.52202/079017-3396
+## cr_robust_ordinal_regression
+ - 2020 | Towards sophisticated decision models: Nonadditive robust ordinal regression for preference mod | Knowledge-Based System | 10.1016/j.knosys.2019.105351
+ - 2013 | Robust ordinal regression in preference learning and ranking | Machine Learning | 10.1007/s10994-013-5365-4
+ - 2016 | Robust Ordinal Regression and Stochastic Multiobjective Acceptability Analysis in multiple crit | Omega | 10.1016/j.omega.2015.10.010
+ - 2010 | A Survey on ROC-based Ordinal Regression | Preference Learning | 10.1007/978-3-642-14125-6_7
+ - 2016 | Beyond Ordinal Logistic Regression Models: Ordinal Probit Regression Models and Multinomial Log | Applied Ordinal Logist | 10.4135/9781071878972.n12
+ - None | Cardinal-Ordinal Consistency Adjustment Driven Group Consensus Decision Making With Distributed |  | 10.1109/tcss.2026.3694094/mm1
+ - 2023 | Robust Ordinal Regression for Collaborative Preference Learning with Opinion Synergies | International Joint Co | 10.65109/hyrn1371
+ - 2012 | Extreme ranking analysis in robust ordinal regression | Omega | 10.1016/j.omega.2011.09.003
+ - 2014 | Robust Ordinal Regression | Wiley Encyclopedia of  | 10.1002/9780470400531.eorms1090
+ - 2024 | Distributed robust support vector ordinal regression under label noise | Neurocomputing | 10.1016/j.neucom.2024.128057
+ - 2025 | Robust support vector ordinal regression | Information Sciences | 10.1016/j.ins.2025.122277
+ - 2024 | Noise-Robust Preference Losses for Deep Regression Models |  | 10.2139/ssrn.4983028
+## cr_inference_on_ranks
+ - None | MELD-Bracket Ranks Binding Affinities of Diverse Sets of Ligands |  | 10.1021/acs.jcim.3c00243.s001
+ - 1989 | Asymptotic equivalence of statistical inference based on aligned ranks and on within-block rank | Journal of Statistical | 10.1016/0378-3758(89)90052-9
+ - 2022 | Percentile Ranks/Scores | Percentile Ranks/Score | 10.4324/9780367198459-reprw158-1
+ - 2023 | Inference for ranks with applications to mobility across neighborhoods and academic achievement |  | 10.47004/wp.cem.2023.0323
+ - 2022 | Inference for ranks with applications to mobility across neighbourhoods and academic achievemen |  | 10.47004/wp.cem.2022.0422
+ - 2021 | Inference for ranks with applications to mobility across neighborhoods and academic achievement |  | 10.47004/wp.cem.2021.1721
+ - None | Table 6: The average ranks of thirteen methods using Friedman test on real-world data sets. |  | 10.7717/peerj-cs.2247/table-6
+ - 2021 | Finite- and large-sample inference for ranks using multinomial data with an application to rank |  | 10.47004/wp.cem.2021.4021
+ - 1993 | Ranks of Boolean matrices | Fuzzy Sets and Systems | 10.1016/0165-0114(93)90232-7
+ - 1994 | Ranks of Boolean matrices | Fuzzy Sets and Systems | 10.1016/0165-0114(94)90342-5
+ - 2026 | Order Statistics and Ranks | Nonparametric Inferenc | 10.1201/9781003585770-3
+ - 2009 | Ranks of additive generators | Fuzzy Sets and Systems | 10.1016/j.fss.2008.12.015
+## cr_partial_identification_ranking
+ - 2024 | SVARs Identification through Bounds on the Forecast Error Variance |  | 10.2139/ssrn.4972842
+ - 2025 | Some lower bounds for the quotients of normalized error function and their partial sums | Archivum Mathematicum | 10.5817/am2025-2-73
+ - 2011 | Channel ranking algorithm and ranking error bounds: A two channel case | 2011 IEEE 22nd Interna | 10.1109/pimrc.2011.6139661
+ - 2022 | Error bounds of adversarial bipartite ranking | Neurocomputing | 10.1016/j.neucom.2021.12.078
+ - 1991 | Error bounds for numerical solution of partial differential equations | Numerical Methods for  | 10.1002/num.1690070404
+ - None | Theoretical Study of Neural Network Models:  Error Bounds on Approximation, Generalization,  an |  | 10.14711/thesis-hdl152378
+ - 1995 | MIMO-systems identification by minimum error bounds | Control Engineering Pr | 10.1016/0967-0661(95)90131-0
+ - 1995 | Guaranteed Error Bounds for Ordinary Differential Equations | Theory and Numerics of | 10.1093/oso/9780198511939.003.0001
+ - 1996 | Function identification from noisy data with recursive error bounds | Erkenntnis | 10.1007/bf00226372
+ - 1981 | Exponential error bounds for an erasure scheme for partial received information | Information Sciences | 10.1016/0020-0255(81)90016-5
+ - 2017 | Error bounds of singular boundary method for potential problems | Numerical Methods for  | 10.1002/num.22176
+ - 2024 | Improved error bounds on a time splitting method for the nonlinear Schrödinger equation with wa | Numerical Methods for  | 10.1002/num.23139
+## cr_decision_focused_uq
+ - 2016 | Decision Analytic and Bayesian Uncertainty Quantification for Decision Support | Handbook of Uncertaint | 10.1007/978-3-319-11259-6_41-1
+ - 2017 | Decision Analytic and Bayesian Uncertainty Quantification for Decision Support | Handbook of Uncertaint | 10.1007/978-3-319-12385-1_41
+ - 2025 | Uncertainty quantification for engineering decision making | Fundamentals of Uncert | 10.1016/b978-0-44-313661-0.00008-9
+ - 2024 | Measurement Uncertainty and Decision | Quantification, Valida | 10.1002/9783527845279.ch8
+ - 2024 | Decision letter for "Uncertainty quantification by direct propagation of shallow ensembles" |  | 10.1088/2632-2153/ad594a/v1/decision1
+ - 2024 | Decision letter for "Uncertainty quantification by direct propagation of shallow ensembles" |  | 10.1088/2632-2153/ad594a/v2/decision1
+ - 2025 |  |  | 10.54499/2024.18497.prt
+ - 2018 | Experimental Design for Partially Observed Markov Decision Processes | SIAM/ASA Journal on Un | 10.1137/16m1084924
+ - 2025 | Decision: Prediction and uncertainty quantification of drought in North Benin — R0/PR5 |  | 10.1017/eds.2025.10025.pr5
+ - 2022 | Decision letter for "Uncertainty quantification for ecological models with random parameters" |  | 10.1111/ele.14095/v2/decision1
+ - 2025 | Decision: Prediction and uncertainty quantification of drought in North Benin — R2/PR14 |  | 10.1017/eds.2025.10025.pr14
+ - 2025 | Decision: Prediction and uncertainty quantification of drought in North Benin — R1/PR10 |  | 10.1017/eds.2025.10025.pr10
+## cr_topk_fixed_confidence
+ - 2024 | Fair Best Arm Identification with Fixed Confidence | 2024 IEEE 63rd Confere | 10.1109/cdc56724.2024.10886570
+ - 2024 | Fixed Confidence Best Arm Identification in the Bayesian Setting | Advances in Neural Inf | 10.52202/079017-0566
+ - 2023 | An $\varepsilon$-Best-Arm Identification Algorithm for Fixed-Confidence and Beyond | Advances in Neural Inf | 10.52202/075280-0727
+ - 2025 | Fixed-Confidence Best Arm Identification with Decreasing Variance | 2025 National Conferen | 10.1109/ncc63735.2025.10982930
+ - 2014 | Best-arm identification algorithms for multi-armed bandits in the fixed confidence setting | 2014 48th Annual Confe | 10.1109/ciss.2014.6814096
+ - 2023 | On the Complexity of Differentially Private Best-Arm Identification with Fixed Confidence | Advances in Neural Inf | 10.52202/075280-3116
+ - 2026 | Optimal Best-Arm Identification Under Fixed Confidence With Multiple Optima | IEEE Transactions on I | 10.1109/tit.2026.3671607
+ - 2025 | Representative Arm Identification: A fixed confidence approach to identify cluster representati | ICASSP 2025 - 2025 IEE | 10.1109/icassp49660.2025.10890622
+ - 2026 | Fundamental Limitations of Fixed-Budget Best-Arm Identification |  | 10.2139/ssrn.6858879
+ - 2024 | Optimal Best Arm Identification With Fixed Confidence in Restless Bandits | IEEE Transactions on I | 10.1109/tit.2024.3419924
+ - 2025 | An Algorithm for Fixed Budget Best Arm Identification with Combinatorial Exploration |  | 10.36227/techrxiv.173893282.28439921/v1
+ - 2020 | Improved Confidence Intervals for Fixed Term Survival Probabilities in a Small Two-Arm Trial |  | 10.21203/rs.3.rs-109278/v1
+## cr_mf_bai
+ - 2014 | Best-arm identification algorithms for multi-armed bandits in the fixed confidence setting | 2014 48th Annual Confe | 10.1109/ciss.2014.6814096
+ - 2026 | Fundamental Limitations of Fixed-Budget Best-Arm Identification |  | 10.2139/ssrn.6858879
+ - 2025 | An Algorithm for Fixed Budget Best Arm Identification with Combinatorial Exploration |  | 10.36227/techrxiv.173893282.28439921/v1
+ - 2025 | Multi-Task Best Arm Identification with Risk Constraints |  | 10.2139/ssrn.5214504
+ - 2024 | Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identificatio |  | 10.2139/ssrn.5018835
+ - 2021 |  |  | 10.61686/aoanx82074
+ - 2022 | Multi-Fidelity Best-Arm Identification | Advances in Neural Inf | 10.52202/068431-1298
+ - 2024 | Optimal Multi-Fidelity Best-Arm Identification | Advances in Neural Inf | 10.52202/079017-3874
+ - 2019 | Overlapping Multi-Bandit Best Arm Identification | 2019 IEEE Internationa | 10.1109/isit.2019.8849327
+ - 2018 | Best Arm Identification for Both Stochastic and Adversarial Multi-armed Bandits | 2018 IEEE Information  | 10.1109/itw.2018.8613513
+ - 2022 | Collaborative Best Arm Identification in Multi-armed Bandits | 2022 14th Internationa | 10.1109/comsnets53615.2022.9668527
+ - 2017 | Risk Control of Best Arm Identification in Multi-armed Bandits via Successive Rejects | 2017 IEEE Internationa | 10.1109/icdm.2017.153
+## cr_misspecified_bai
+ - 2026 | Fundamental Limitations of Fixed-Budget Best-Arm Identification |  | 10.2139/ssrn.6858879
+ - 2025 | An Algorithm for Fixed Budget Best Arm Identification with Combinatorial Exploration |  | 10.36227/techrxiv.173893282.28439921/v1
+ - 2021 | Discordant relaxations of misspecified models |  | 10.47004/wp.cem.2021.1921
+ - 2025 | Multi-Task Best Arm Identification with Risk Constraints |  | 10.2139/ssrn.5214504
+ - 2024 | Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identificatio |  | 10.2139/ssrn.5018835
+ - None | Cost-Aware Best Arm Identification via Dueling Feedback with Applications to Large Language Mod | Proceedings of the 25t | 10.65109/geka7634
+ - None | BAYESIAN ANALYSIS OF MISSPECIFIED MODELS WITH FIXED EFFECTS | Advances in Econometri | 10.1016/s0731-9053(03)17011-9
+ - 2021 |  |  | 10.61686/aoanx82074
+ - 2024 | Asymptotic Optimality of the Neyman Allocation in Best Arm Identification with Unknown Variance |  | 10.2139/ssrn.5005167
+ - 2024 | Fixed Budget Bayesian Best Arm Identification in Unimodal Bandits |  | 10.36227/techrxiv.173144384.41325846/v1
+ - None | Inference With Misspecified Linear Mixed Effects Models |  | 10.22215/etd/2017-12064
+ - None | Service Placement in Small Cell Networks Using Distributed Best Arm Identification in Linear Ba |  | 10.1109/tmc.2026.3670034/mm1
+## cr_contaminated_bai
+ - 2026 | Fundamental Limitations of Fixed-Budget Best-Arm Identification |  | 10.2139/ssrn.6858879
+ - 2025 | An Algorithm for Fixed Budget Best Arm Identification with Combinatorial Exploration |  | 10.36227/techrxiv.173893282.28439921/v1
+ - 2025 | Multi-Task Best Arm Identification with Risk Constraints |  | 10.2139/ssrn.5214504
+ - 2024 | Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identificatio |  | 10.2139/ssrn.5018835
+ - 2021 |  |  | 10.61686/aoanx82074
+ - 2024 | Asymptotic Optimality of the Neyman Allocation in Best Arm Identification with Unknown Variance |  | 10.2139/ssrn.5005167
+ - 2024 | Fixed Budget Bayesian Best Arm Identification in Unimodal Bandits |  | 10.36227/techrxiv.173144384.41325846/v1
+ - None | Service Placement in Small Cell Networks Using Distributed Best Arm Identification in Linear Ba |  | 10.1109/tmc.2026.3670034/mm1
+ - 2025 | Factored-reward bandits with intermediate observations: Regret minimization and best arm identi | Artificial Intelligenc | 10.1016/j.artint.2025.104362
+ - 2024 | Multi-Reward Best Policy Identification | Advances in Neural Inf | 10.52202/079017-3351
+ - 2024 | Best Arm Identification with Arm Erasures | 2024 IEEE Internationa | 10.1109/isit57864.2024.10619688
+ - 2025 | Constrained Best Arm Identification | Advances in Neural Inf | 10.52202/085713-3366
+## cr_structured_bai_graph
+ - 2026 | Fundamental Limitations of Fixed-Budget Best-Arm Identification |  | 10.2139/ssrn.6858879
+ - 2025 | An Algorithm for Fixed Budget Best Arm Identification with Combinatorial Exploration |  | 10.36227/techrxiv.173893282.28439921/v1
+ - 2025 | Multi-Task Best Arm Identification with Risk Constraints |  | 10.2139/ssrn.5214504
+ - 2024 | Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identificatio |  | 10.2139/ssrn.5018835
+ - 2021 |  |  | 10.61686/aoanx82074
+ - 2024 | Asymptotic Optimality of the Neyman Allocation in Best Arm Identification with Unknown Variance |  | 10.2139/ssrn.5005167
+ - 2024 | Fixed Budget Bayesian Best Arm Identification in Unimodal Bandits |  | 10.36227/techrxiv.173144384.41325846/v1
+ - None | Service Placement in Small Cell Networks Using Distributed Best Arm Identification in Linear Ba |  | 10.1109/tmc.2026.3670034/mm1
+ - 2024 | Best Arm Identification with Arm Erasures | 2024 IEEE Internationa | 10.1109/isit57864.2024.10619688
+ - 2025 | Constrained Best Arm Identification | Advances in Neural Inf | 10.52202/085713-3366
+ - 2026 | Quantum spatial best-arm identification on a complete bipartite graph | Quantum Information Pr | 10.1007/s11128-026-05189-y
+ - 1993 | ChemInform Abstract: Automatic Identification of Molecular Similarity Using Reduced‐Graph Repre | ChemInform | 10.1002/chin.199312275
+## cr_quantum_gambling_vqe
+ - 2024 | Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identificatio |  | 10.2139/ssrn.5018835
+ - 2026 | Quantum Gambling: Best-Arm Strategies for Generator Selection in Adaptive Variational Algorithm | Journal of Chemical Th | 10.1021/acs.jctc.6c00568
+ - 2002 | Best Possible Odds: Contemporary Treatment Strategies for Gambling Disorders | Journal of Gambling Is | 10.4309/jgi.2002.7.13
+ - 2025 | Genetic–multi–initial generalized VQE: Advanced VQE method using genetic algorithms then local  | International Journal  | 10.1142/s0219749925500388
+ - 2025 | Review for "Limitations of Quantum Hardware for Molecular Energy Estimation Using VQE" |  | 10.1039/d5cp03907j/v2/review2
+ - 2025 | Review for "Limitations of Quantum Hardware for Molecular Energy Estimation Using VQE" |  | 10.1039/d5cp03907j/v2/review1
+ - 2020 | Quantum Monte Carlo-inspired wavefunctions for improved convergence in the VQE algorithm |  | 10.1021/scimeetings.0c05355
+ - 2025 | Review for "Limitations of Quantum Hardware for Molecular Energy Estimation Using VQE" |  | 10.1039/d5cp03907j/v1/review2
+ - 2025 | Review for "Limitations of Quantum Hardware for Molecular Energy Estimation Using VQE" |  | 10.1039/d5cp03907j/v1/review1
+ - 2021 | Qubit-ADAPT-VQE: An Adaptive Algorithm for Constructing Hardware-Efficient Ansätze on a Quantum | PRX Quantum | 10.1103/prxquantum.2.020310
+ - 2020 | Quantum Monte Carlo-inspired wavefunctions for improved convergence in the VQE algorithm |  | 10.1021/scimeetings.0c05069
+ - 2020 | Quantum Monte Carlo-inspired wavefunctions for improved convergence in the VQE algorithm |  | 10.1021/scimeetings.0c05068
+## cr_crn_rs
+ - 2016 | Using Common Random Numbers with Selection Procedures | Crafts of Simulation P | 10.1142/9789814740180_0012
+ - 2012 | Some insights of using common random numbers in selection procedures | Discrete Event Dynamic | 10.1007/s10626-012-0142-2
+ - 2015 | A minimal switching procedure for constrained ranking and selection under independent or common | IIE Transactions | 10.1080/0740817x.2015.1009198
+ - 2019 | Ranking and Selection | ACM Transactions on Mo | 10.1145/3241042
+ - 2012 | Using genetic algorithms and an indifference-zone ranking and selection procedure under common  | Journal of Simulation | 10.1057/jos.2011.14
+ - 2026 | Paired Quantum Trajectories: Common Random Numbers for Protocol Selection in Continuously Monit |  | 10.20944/preprints202608.2297.v2
+ - 2026 | Paired Quantum Trajectories: Common Random Numbers for Protocol Selection in Continuously Monit |  | 10.20944/preprints202608.2297.v1
+ - 1966 | RANKING AND SELECTION PROCEDURES |  | 10.21236/ad0652847
+ - None | Ranking and Selection Procedures and Related Inference Problems | SpringerReference | 10.1007/springerreference_205559
+ - None | Using common random numbers for indifference-zone selection | Proceeding of the 2001 | 10.1109/wsc.2001.977312
+ - 2002 | 10. Bayesian Selection and Ranking Procedures | Multiple Decision Proc | 10.1137/1.9780898719161.ch10
+ - 1981 | Multiple-Decision Selection and Ranking Procedures. |  | 10.21236/ada103687
+## cr_active_ranking_pairwise
+ - 2026 | Minimum Weighted Feedback Arc Sets for Ranking from Pairwise Comparisons |  | 10.21203/rs.3.rs-8585949/v1
+ - 2020 | Active Ranking from Pairwise Comparisons with Dynamically Arriving Items and Voters | Proceedings of the 7th | 10.1145/3371158.3371192
+ - 2025 | On Strict Ranking by Pairwise Comparisons |  | 10.2139/ssrn.5081659
+ - 2026 | Learning-Free Ranking from Pairwise Comparisons via Feedback-Arc-Set Pruning and Add-Back |  | 10.21203/rs.3.rs-9281720/v1
+ - 2019 | Active ranking from pairwise comparisons and when parametric assumptions do not help | The Annals of Statisti | 10.1214/18-aos1772
+ - 2026 | Training-free ranking from pairwise comparisons via acyclic graph construction | The Journal of Superco | 10.1007/s11227-026-08852-4
+ - 2023 | Grouped rank centrality: Ranking and grouping from pairwise comparisons simultaneously | Stat | 10.1002/sta4.626
+ - 2022 | Optimal full ranking from pairwise comparisons | The Annals of Statisti | 10.1214/22-aos2175
+ - 2026 | Noisy Nonreciprocal Pairwise Comparisons: Scale Variation, Noise Calibration, and Admissible Ra |  | 10.2139/ssrn.7321647
+ - 2021 | Joint Clustering and Ranking from Heterogeneous Pairwise Comparisons | 2021 IEEE Internationa | 10.1109/isit45174.2021.9517936
+ - 2015 | SRCS: Statistical Ranking Color Scheme for Multiple Pairwise Comparisons | CRAN: Contributed Pack | 10.32614/cran.package.srcs
+ - 2016 | Pairwise comparisons in spectral ranking | Neurocomputing | 10.1016/j.neucom.2016.08.029
+## cr_dueling_topk
+ - None | Dueling bandits for online ranker evaluation |  | 10.3990/1.9789036543026
+ - None | Dueling bandits for online ranker evaluation |  | 10.3990/1.9789036542876
+ - None | Constrained Dueling Bandits for Edge Intelligence_supp1-3524362.pdf |  | 10.1109/tnse.2024.3524362/mm1
+ - 2026 | Sample Complexity of Identifying the Nonredundancy of Nontransitive Games in Dueling Bandits | Proceedings of the 18t | 10.5220/0014400600004052
+ - 2023 | Green Dueling Bandits | ICC 2023 - IEEE Intern | 10.1109/icc45041.2023.10279518
+ - 2022 | Learning to Identify Top Elo Ratings: A Dueling Bandits Approach | Proceedings of the AAA | 10.1609/aaai.v36i8.20860
+ - 2020 | Dueling Bandits: From Two-dueling to Multi-dueling | International Joint Co | 10.65109/ywct4176
+ - 2025 | Tackling Biased Evaluators in Dueling Bandits | Advances in Neural Inf | 10.52202/085713-2520
+ - 2023 | When Can We Track Significant Preference Shifts in Dueling Bandits? | Advances in Neural Inf | 10.52202/075280-1666
+ - 2024 | On Weak Regret Analysis for Dueling Bandits | Advances in Neural Inf | 10.52202/079017-1289
+ - 2018 | Advancements in Dueling Bandits | Proceedings of the Twe | 10.24963/ijcai.2018/776
+ - 2025 | Efficient and Near-Optimal Algorithm for Contextual Dueling Bandits with Offline Regression Ora | Advances in Neural Inf | 10.52202/085713-4872
+## cr_rs_bias
+ - None | Discrepancy-based algorithms for best-subset model selection |  | 10.17077/etd.j6r5my5q
+ - None | Design and implementation of parallel simulation ranking and selection procedures |  | 10.14711/thesis-b1255580
+ - 2016 | Bayesian ranking and selection model for the Second-best Network Pricing Problem | 2016 Winter Simulation | 10.1109/wsc.2016.7822287
+ - 2016 | Ranking and Selection | Crafts of Simulation P | 10.1142/9789814740180_0010
+ - None | Supplemental Information 6: Selection of model structure by qAIC ranking. |  | 10.7717/peerj.12245/supp-6
+ - None | Simulation ranking and selection procedures and applications in network reliability design |  | 10.17077/etd.kj7we6st
+ - None | Ranking, selection and multiple comparisons in computer simulation | Proceedings of Winter  | 10.1109/wsc.1994.717120
+ - 2022 | Let's Do Ranking &amp; Selection | 2022 Winter Simulation | 10.1109/wsc57314.2022.10015501
+ - 2019 | Predicting the Simulation Budget in Ranking and Selection Procedures | ACM Transactions on Mo | 10.1145/3323715
+ - None | Simultaneous Ranking, Selection and Multiple Comparisons for Simulation | Proceedings of 1993 Wi | 10.1109/wsc.1993.718076
+ - 2006 | Ranking and Selection Procedures for Simulation | Proceedings of the 200 | 10.1109/wsc.2006.323071
+ - None | Supplemental Information 8: Selection of model structure by qAIC ranking for taxonomic analyses |  | 10.7717/peerj.12245/supp-8
+## cr_mf_rs
+ - 2017 | A multi-objective perspective on robust ranking and selection | 2017 Winter Simulation | 10.1109/wsc.2017.8248226
+ - 2026 | Consensus Ranking via Entropy-Based Multi-Objective Optimization: Application of Selection of B | Proceedings of the 19t | 10.5220/0014209800004070
+ - 2026 | Quantifying Accuracy and Robustness to Guide Fidelity Selection for Multi-Fidelity Vehicle Dyna | SAE Technical Paper Se | 10.4271/2026-01-0149
+ - 2017 | A multi-objective perspective on robust ranking and selection | 2017 Winter Simulation | 10.1109/wsc.2017.8247944
+ - 2025 | Investors’ Subjective Utility Preferences and Optimal Portfolio Selection: A Dominance Ranking- |  | 10.2139/ssrn.5128154
+ - 2021 | Selection and Ranking of the Most Suitable Drones for Sustainable Traffic Management Using Mult |  | 10.21203/rs.3.rs-999357/v1
+ - 2019 | Adaptive objective selection for multi-fidelity optimization | Proceedings of the Gen | 10.1145/3321707.3321709
+ - 2020 | Teknik Personalisasi Halaman Web dalam lingkup Metodologi Page Ranking menggunakan Pendekatan K | FIDELITY : Jurnal Tekn | 10.52005/fidelity.v2i2.113
+ - 2017 | Multi-label feature selection algorithm based on label pairwise ranking comparison transformati | 2017 International Joi | 10.1109/ijcnn.2017.7965990
+ - 2017 | Phantom pareto systems for multi-objective ranking and selection | 2017 Winter Simulation | 10.1109/wsc.2017.8248212
+ - None | Table 8: Comprehensive ranking results on feature selection. |  | 10.7717/peerjcs.1760/table-8
+ - None | Table 2: Information gain ratio attribute selection ranking. |  | 10.7717/peerjcs.487/table-2
+## cr_mf_bo_molecules
+ - None | Advances in multi-fidelity Bayesian optimization for multi-disciplinary drone design |  | 10.70675/cdb657aaze2cbz4fe3za5ebz676456953146
+ - 2025 | Guidelines for multi-fidelity Bayesian optimization of molecules and materials | Nature Computational S | 10.1038/s43588-025-00833-6
+ - 2023 | Review for "Multi-fidelity Bayesian optimization of covalent organic frameworks for xenon/krypt |  | 10.1039/d3dd00117b/v1/review3
+ - None | Multi-Fidelity Bayesian Optimization for Nash Equilibria with Black-Box Utilities_supp1-3670206 |  | 10.1109/tsp.2026.3670206/mm1
+ - 2023 | Review for "Multi-fidelity Bayesian optimization of covalent organic frameworks for xenon/krypt |  | 10.1039/d3dd00117b/v1/review1
+ - 2023 | Review for "Multi-fidelity Bayesian optimization of covalent organic frameworks for xenon/krypt |  | 10.1039/d3dd00117b/v1/review2
+ - None | Multi-Fidelity Bayesian Optimization With Across-Task Transferable Max-Value Entropy Search_sup |  | 10.1109/tsp.2025.3528252/mm1
+ - 2022 | Multi-Fidelity Cost-Aware Bayesian Optimization |  | 10.2139/ssrn.4268166
+ - 2026 | Enhancing Multi-Fidelity Bayesian Optimization for Mixed-Variable, Multi-Objective Multi-Discip | AIAA SCITECH 2026 Foru | 10.2514/6.2026-2013
+ - 2026 | Multi-fidelity Bayesian optimization of population-robust near-infrared sensors for skeletal mu |  | 10.64898/2026.07.08.26357539
+ - 2023 | Decision letter for "Multi-fidelity Bayesian optimization of covalent organic frameworks for xe |  | 10.1039/d3dd00117b/v1/decision1
+ - 2024 | Multi-Fidelity &amp; Multi-Objective Bayesian Optimization of Hydrogen-Air Injectors for Aircra |  | 10.2139/ssrn.4779093
+## cr_mf_active_learning_chem
+ - 2025 | Bayesian updating using Multi-fidelity active learning Kriging models |  | 10.2139/ssrn.5497569
+ - 2026 | Review for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory high-entropy |  | 10.1088/2515-7639/ae44d1/v2/review1
+ - 2025 | Review for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory high-entropy |  | 10.1088/2515-7639/ae44d1/v1/review1
+ - 2026 | Review for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory high-entropy |  | 10.1088/2515-7639/ae44d1/v2/review2
+ - 2025 | Review for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory high-entropy |  | 10.1088/2515-7639/ae44d1/v1/review2
+ - 2025 | Decision letter for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory hig |  | 10.1088/2515-7639/ae44d1/v1/decision1
+ - 2026 | Decision letter for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory hig |  | 10.1088/2515-7639/ae44d1/v2/decision1
+ - 2026 | Staged active-learning-based multi-fidelity Kriging method for reliability analysis with small  |  | 10.2139/ssrn.6247791
+ - 2026 | Decision letter for "Multi-fidelity, active-learning assisted design of TaNbMoVW refractory hig |  | 10.1088/2515-7639/ae44d1/v3/decision1
+ - 2026 | An active learning multi-fidelity metamodel method considering arbitrary fidelity level | Aerospace Science and  | 10.1016/j.ast.2026.112054
+ - 2026 | Active Learning with Bayesian Multi-Fidelity Laplace Neural Operators for Oscillatory Parametri |  | 10.2139/ssrn.7439023
+ - 2024 | Multi-Fidelity Transfer Learning for Quantum Chemical Data Using A Robust Density Functional Ti |  | 10.26434/chemrxiv-2024-9734b
+## cr_mf_screening
+ - 2022 | Multi-fidelity machine learning models for improved high-throughput screening predictions |  | 10.26434/chemrxiv-2022-dsbm5-v2
+ - 2022 | Multi-fidelity machine learning models for improved high-throughput screening predictions |  | 10.26434/chemrxiv-2022-dsbm5
+ - 2022 | MF-PCBA: Multi-fidelity high-throughput screening benchmarks for drug discovery and machine lea |  | 10.26434/chemrxiv-2022-cb3tz
+ - 2005 | Using Pharmacophore Multiplet Fingerprints for Virtual High Throughput Screening | Virtual Screening in D | 10.1201/9781420028775-12
+ - 2009 | Bayesian Modeling in Virtual High Throughput Screening | Combinatorial Chemistr | 10.2174/138620709788489046
+ - 2002 | Virtual Screening: An Alternative or Complement to High Throughput Screening? |  | 10.1007/0-306-46883-2
+ - None | High-Throughput Virtual Screening of BiometalOrganic Frameworks for O2/N2 Separation |  | 10.1021/acs.iecr.3c04185.s001
+ - None | Discovery of P2Y2 Receptor Antagonist Scaffolds through Virtual High-Throughput Screening |  | 10.1021/acs.jcim.1c01235.s001
+ - 2011 | Virtual High Throughput Screening in New Lead Identification | Combinatorial Chemistr | 10.2174/138620711797537102
+ - None | Identification of Unknown Inverted Singlet-Triplet Cores by High-Throughput Virtual Screening |  | 10.1021/jacs.3c05452.s001
+ - None | Protein Binding Pocket Optimization for Virtual High-Throughput Screening (vHTS) Drug Discovery |  | 10.1021/acsomega.0c00522.s001
+ - None | From Concept to Synthesis: Developing Heat-Resistant High Explosives through Automated High-Thr |  | 10.1021/acs.jpcc.3c04039.s003
+## cr_htvs_decision
+ - 2005 | Using Pharmacophore Multiplet Fingerprints for Virtual High Throughput Screening | Virtual Screening in D | 10.1201/9781420028775-12
+ - 2009 | Bayesian Modeling in Virtual High Throughput Screening | Combinatorial Chemistr | 10.2174/138620709788489046
+ - 2002 | Virtual Screening: An Alternative or Complement to High Throughput Screening? |  | 10.1007/0-306-46883-2
+ - None | High-Throughput Virtual Screening of BiometalOrganic Frameworks for O2/N2 Separation |  | 10.1021/acs.iecr.3c04185.s001
+ - None | Discovery of P2Y2 Receptor Antagonist Scaffolds through Virtual High-Throughput Screening |  | 10.1021/acs.jcim.1c01235.s001
+ - 2011 | Virtual High Throughput Screening in New Lead Identification | Combinatorial Chemistr | 10.2174/138620711797537102
+ - 2023 | Optimal decision-making in high-throughput virtual screening pipelines | Patterns | 10.1016/j.patter.2023.100875
+ - None | Machine Learning-Driven Data Valuation for Optimizing High-Throughput Screening Pipelines |  | 10.1021/acs.jcim.4c01547.s001
+ - 2025 | Decision letter for "Discovery of Energetic Ionic Cocrystals via High-Throughput Virtual Screen |  | 10.1039/d5ta08487c/v2/decision1
+ - 2025 | Decision letter for "Discovery of Energetic Ionic Cocrystals via High-Throughput Virtual Screen |  | 10.1039/d5ta08487c/v3/decision1
+ - 2025 | Decision letter for "Discovery of Energetic Ionic Cocrystals via High-Throughput Virtual Screen |  | 10.1039/d5ta08487c/v1/decision1
+ - 2009 | Statistics and Decision Making in High-Throughput Screening | Methods in Molecular B | 10.1007/978-1-60327-258-2_4
+## cr_mf_no_ground_truth
+ - 2017 | Singing Truth, Fidelity, and Play in Czech Bluegrass Gospel | Czech Bluegrass | 10.5622/illinois/9780252041457.003.0005
+ - 2023 | Rethinking fidelity: Alain Badiou’s fidelity in the service of truth | The Great Gatsby meets | 10.4102/aosis.2023.bk421.02
+ - 2026 | Evolution of the highest fidelity DNA replication systems |  | 10.64898/2026.04.16.719065
+ - 2004 | Multi-Fidelity Optimization with High-Fidelity Analysis and Low-Fidelity Gradients | 10th AIAA/ISSMO Multid | 10.2514/6.2004-4459
+ - 2022 |  |  | 10.3030/101059320
+ - 2019 | A radial basis function-based multi-fidelity surrogate model: exploring correlation between hig | Structural and Multidi | 10.1007/s00158-019-02248-0
+ - 2022 | A multi-output multi-fidelity Gaussian process model for non-hierarchical low-fidelity data fus | Knowledge-Based System | 10.1016/j.knosys.2022.109645
+ - None | Table 5: Multi-fidelity RL configuration. |  | 10.7717/peerj-cs.3429/table-5
+ - 2026 | High-Fidelity Fundus Image Restoration Beyond Ground Truth | 2026 IEEE Internationa | 10.1109/icip61757.2026.11630028
+ - None | Multi-fidelity Bayesian inference of hypersonic flow free-stream conditions and heterogeneous c |  | 10.70675/97e69d60z66b9z4227z80b5z47d3d8ed843d
+ - 2022 | Faith, Truth, Fidelity |  | 10.13109/9783666364303
+ - None | Radial fidelity Bioprint Model 2 |  | 10.1088/1748-605x/ae6aea/data4
+## cr_mf_knowledge_gradient
+ - 2022 | A multi-output multi-fidelity Gaussian process model for non-hierarchical low-fidelity data fus | Knowledge-Based System | 10.1016/j.knosys.2022.109645
+ - 2025 | Multi-Fidelity Gradient-Based Aerostructural Optimization With Flutter Constraints | AIAA SCITECH 2025 Foru | 10.2514/6.2025-0139
+ - 2026 | Multi-Fidelity Gradient-based Approach to the Aerostructural Optimization Benchmark Problem | AIAA SCITECH 2026 Foru | 10.2514/6.2026-1009
+ - 2026 | Non-hierarchical multi-output multi-fidelity Gaussian processes using a structure-aware composi | Knowledge-Based System | 10.1016/j.knosys.2026.116634
+ - 2021 | Hierarchical regression framework for multi-fidelity modeling | Knowledge-Based System | 10.1016/j.knosys.2020.106587
+ - 2020 | Multi-Fidelity Gradient-Based Strategy for Robust Optimization in Computational Fluid Dynamics | Algorithms | 10.3390/a13100248
+ - 2026 | Enhancing seismic inversion fidelity via adaptive multi-frequency and multi-scale fusion | Knowledge-Based System | 10.1016/j.knosys.2026.115562
+ - 2026 | Queue-Scheduled Multi-Fidelity Bayesian Optimisation with Cross-Fidelity Anomaly Resolution for | Machine Learning and K | 10.3390/make8090268
+ - 2020 | High-Dimensional Nonlinear Multi-Fidelity Model with Gradient-Free Active Subspace Method | Communications in Comp | 10.4208/cicp.oa-2020-0195
+ - 2025 | Enhanced Multi-Fidelity Neural Networks with Orthogonal Decomposition and First-Order Gradient  |  | 10.2139/ssrn.5311825
+ - 2025 | Enhanced Multi-Fidelity Neural Networks with Orthogonal Decomposition and First-Order Gradient  |  | 10.2139/ssrn.5204891
+ - 2022 | Multi-Fidelity Gradient-Based Optimization for High-Dimensional Aeroelastic Configurations | Algorithms | 10.3390/a15040131
+## cr_kennedy_ohagan
+ - 2000 | Predicting the output from a complex computer code when fast approximations are available | Biometrika | 10.1093/biomet/87.1.1
+ - 2020 | Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Av | Journal of Computation | 10.1080/10618600.2020.1750416
+ - 1982 | Development and verification of the LIFE-GCFR computer code for predicting gas-cooled fast-reac |  | 10.2172/7095358
+ - 1969 | ASPRIN:  A COMPUTER CODE FOR PREDICTING REACTOR VESSEL RESPONSE TO HYPOTHETICAL MAXIMUM ACCIDEN |  | 10.2172/4185461
+ - 1993 | Code-breaking program freely available | Computer Audit Update | 10.1016/0960-2593(93)90116-i
+ - 2025 | Code and Data for "Fast Gaussian Process Approximations for Autocorrelated Data" | INFORMS Journal on Dat | 10.1287/ijds.2025.0087.cd
+ - None | Supplemental Information 4: Code and output from running code associated with the third Case St |  | 10.7717/peerj.9089/supp-4
+ - None | Supplemental Information 3: Code and output from running code associated with the second Case S |  | 10.7717/peerj.9089/supp-3
+ - None | Supplemental Information 2: Code and output from running code associated with the first Case St |  | 10.7717/peerj.9089/supp-2
+ - 2017 | Fatigue assessment of a wind turbine blade when output from multiple aero-elastic simulators ar | Procedia Engineering | 10.1016/j.proeng.2017.09.509
+ - 1958 | IBM 650 COMPUTER--PROGRAM NUMBER 655 COLLATION OF ROC CODE OUTPUT |  | 10.2172/4278543
+ - 2022 | When Should Data and Code be Made Available? | Significance | 10.1111/1740-9713.01623
+## cr_error_cancellation_relative
+ - None | Systematic Error Estimation for Chemical Reaction Energies |  | 10.1021/acs.jctc.6b00318.s002
+ - None | Systematic Error Estimation for Chemical Reaction Energies |  | 10.1021/acs.jctc.6b00318.s001
+ - 2020 | G4 accuracy at DFT cost: unlocking accurate redox potentials for organic molecules using system | Physical Chemistry Che | 10.1039/c9cp06622e
+ - 2022 | Individuation of Wind Turbine Systematic Yaw Error through SCADA Data | Energies | 10.3390/en15218165
+ - None | Estimating Systematic Error and Uncertainty in Ab Initio Thermochemistry. I. Atomization Energi |  | 10.1021/acs.jctc.9b00343.s001
+ - 2025 | Hartree-Fock density functional theory works through error cancellation for the interaction ene |  | 10.26434/chemrxiv-2025-wfft9-v2
+ - 2025 | Hartree-Fock density functional theory works through error cancellation for the interaction ene |  | 10.26434/chemrxiv-2025-wfft9
+ - 1968 | The ionization energies of some phenothiazine tranquillizers and molecules of similar structure | Australian Journal of  | 10.1071/ch9680873
+ - 1977 | ChemInform Abstract: RELATIVE ENERGIES OF DIPROTONATION OF SMALL NEUTRAL MOLECULES | Chemischer Information | 10.1002/chin.197723081
+ - None | relative error | SpringerReference | 10.1007/springerreference_23352
+ - 2017 | A novel method for calculating relative free energy of similar molecules in two environments | Computer Physics Commu | 10.1016/j.cpc.2016.10.022
+ - 1999 | REFERENCE AND ERROR SENSING | Understanding Active N | 10.1201/9781482267570-7
+## cr_dft_error_ranking
+ - None | Systematic Error Estimation for Chemical Reaction Energies |  | 10.1021/acs.jctc.6b00318.s002
+ - None | Systematic Error Estimation for Chemical Reaction Energies |  | 10.1021/acs.jctc.6b00318.s001
+ - None | Accurate Quantum Chemical Reaction Energies for Lithium-Mediated Electrolyte Decomposition and  |  | 10.1021/acs.jpca.3c04369.s003
+ - None | Temperature-Dependent Gibbs Free Energies of Reaction of Uranyl-Containing Materials Based on D |  | 10.1021/acs.jpcc.7b12368.s001
+ - None | Accurate Quantum Chemical Reaction Energies for Lithium-Mediated Electrolyte Decomposition and  |  | 10.1021/acs.jpca.3c04369.s001
+ - None | The Open-Shell Organic Systems Database: Diverse CCSD(T)/CBS Reaction Energies for Assessing De |  | 10.1021/acs.jpca.6c03915.s001
+ - None | Density Functional Theory for Reaction Energies: Test of Meta and Hybrid Meta Functionals, Rang |  | 10.1021/ct1006604.s001
+ - None | The Open-Shell Organic Systems Database: Diverse CCSD(T)/CBS Reaction Energies for Assessing De |  | 10.1021/acs.jpca.6c03915.s002
+ - None | BH9, a New Comprehensive Benchmark Data Set for Barrier Heights and Reaction Energies: Assessme |  | 10.1021/acs.jctc.1c00694.s002
+ - None | BH9, a New Comprehensive Benchmark Data Set for Barrier Heights and Reaction Energies: Assessme |  | 10.1021/acs.jctc.1c00694.s001
+ - None | Gas-Phase Ozone Reactions with a Structurally Diverse Set of Molecules: Barrier Heights and Rea |  | 10.1021/acs.jpca.8b10323.s001
+ - None | Solvation Free Energies in Subsystem Density Functional Theory |  | 10.1021/acs.jctc.1c00864.s001
+## cr_kill_cancellation_certify
+ - 1999 | REFERENCE AND ERROR SENSING | Understanding Active N | 10.1201/9781482267570-7
+ - None | Accurate Thermochemistry for Organic Cations via Error Cancellation using Connectivity-Based Hi |  | 10.1021/acs.jpca.7b12202.s001
+ - None | Table 4: Error rates of different traditional time series classification methods with wins, AVG |  | 10.7717/peerj-cs.3460/table-4
+ - None | Table 5: Error rates of different deep learning time series classification methods with wins, A |  | 10.7717/peerj-cs.3460/table-5
+ - 2013 | How different are ranking methods for fuzzy numbers? A numerical study | International Journal  | 10.1016/j.ijar.2013.01.009
+ - 1989 | On the approximate identification of the leading coefficient of a linear elliptic equation by o | Optimal Control Applic | 10.1002/oca.4660100303
+ - 2022 | Improved grammatical error correction by ranking elementary edits | Proceedings of the 202 | 10.18653/v1/2022.emnlp-main.785
+ - 2015 | Ranking Methods | Contest Theory | 10.1017/cbo9781139519366.011
+ - None | Video for Low-Power Approximate Multiplier with Error Recovery using a New Approximate 4-2 Comp |  | 10.1109/iscas45731.2020.9180767/video
+ - 2008 | Sources of Error in DFT Computations of CC Bond Formation Thermochemistries: π→σ Transformatio | Angewandte Chemie | 10.1002/ange.200801843
+ - 1989 | On the error evaluation of approximate solutions of discrete equations | Nonlinear Analysis: Th | 10.1016/0362-546x(89)90015-1
+ - 2024 | Innovative approximate solution methods and error estimation for the knapsack problem | Informatics and Contro | 10.54381/icp.2024.1.04
+## cr_isodesmic_error_cancellation
+ - None | Accurate Thermochemistry for Organic Cations via Error Cancellation using Connectivity-Based Hi |  | 10.1021/acs.jpca.7b12202.s001
+ - 2018 | Accurate Thermochemistry for Organic Cations via Error Cancellation using Connectivity-Based Hi | The Journal of Physica | 10.1021/acs.jpca.7b12202
+ - None | Isodesmic Reactions for Transition States: Reactions of Cl Atoms With Methane and Halogenated M |  | 10.1021/jp036281p.s001
+ - None | Deoxygenation of Phosphine Oxides by PIII/PVO Redox Catalysis via Successive Isodesmic Reaction |  | 10.1021/jacs.3c05270.s001
+ - None | Reactivity Extrapolation from Small to Large Molecular Systems via Isodesmic Reactions for Tran |  | 10.1021/jp046953r.s001
+ - None | Ring Conserved Isodesmic Reactions: A New Method for Estimating the Heats of Formation of Aroma |  | 10.1021/jp045076m.s003
+ - None | Ring Conserved Isodesmic Reactions: A New Method for Estimating the Heats of Formation of Aroma |  | 10.1021/jp045076m.s005
+ - None | Stepping-Stone CBH: Benchmark and Application of a Multilayered Isodesmic-Based Correction Sche |  | 10.1021/acs.jctc.3c01330.s001
+ - None | Ring Conserved Isodesmic Reactions: A New Method for Estimating the Heats of Formation of Aroma |  | 10.1021/jp045076m.s001
+ - None | Ring Conserved Isodesmic Reactions: A New Method for Estimating the Heats of Formation of Aroma |  | 10.1021/jp045076m.s004
+ - None | Accurate Kinetics of Cyclization Reactions of the Large-Size Hydroperoxy Methyl-Ester Radicals  |  | 10.1021/acs.jpca.3c06089.s001
+ - None | Eliminating Systematic Errors in DFT via Connectivity-Based Hierarchy: Accurate Bond Dissociati |  | 10.1021/acs.jpca.9b01478.s001
+## cr_optimal_inference_class
+ - 2017 | Optimal Inference in a Class of Regression Models | SSRN Electronic Journa | 10.2139/ssrn.3087413
+ - 2017 | Optimal Inference in a Class of Regression Models | SSRN Electronic Journa | 10.2139/ssrn.2998236
+ - 2018 | Optimal Inference in a Class of Regression Models | Econometrica | 10.3982/ecta14434
+ - 2004 | Optimal Inference in Regression Models with Nearly Integrated Regressors |  | 10.3386/t0303
+ - 2004 | Optimal Inference in Regression Models with Nearly Integrated Regressors |  | 10.2139/ssrn.617357
+ - 2008 | Valid Inference for a Class of Models Where Standard Inference Performs Poorly; Including Nonli |  | 10.2139/ssrn.1270227
+ - 1989 | Optimal designs for regression models with possible bias | Journal of Statistical | 10.1016/0378-3758(89)90063-3
+ - 2006 | Locally D-optimal designs for multistage models and heteroscedastic polynomial regression model | Journal of Statistical | 10.1016/j.jspi.2004.11.015
+ - 2007 | Optimal discrimination designs for exponential regression models | Journal of Statistical | 10.1016/j.jspi.2006.03.015
+ - 2011 | Optimal designs for trigonometric regression models | Journal of Statistical | 10.1016/j.jspi.2010.10.010
+ - 1997 | Bayesian D-optimal designs for exponential regression models | Journal of Statistical | 10.1016/s0378-3758(96)00131-0
+ - 2010 | Comparison of Two Regression Models | Simultaneous Inference | 10.1201/b10289-10
+## cr_donoho_minimax_linear
+ - 1994 | Statistical Estimation and Optimal Recovery | The Annals of Statisti | 10.1214/aos/1176325367
+ - 2004 | Estimation, Testing Hypotheses, and Linear Statistical Models | Optimal Statistical De | 10.1002/0471729000.ch11
+ - 1977 | Computational Aspects of Optimal Recovery | Optimal Estimation in  | 10.1007/978-1-4684-2388-4_3
+ - 2020 | Signal Recovery by Linear Estimation | Statistical Inference  | 10.2307/j.ctvqsdxqd.12
+ - 2019 | Signal Recovery by Linear Estimation | Statistical Inference  | 10.23943/princeton/9780691197296.003.0004
+ - 2020 | 4. Signal Recovery by Linear Estimation | Statistical Inference  | 10.1515/9780691200316-010
+ - 2003 | Bayesian Estimation. Optimal Interpolation. Statistical Linear Estimation | Data Assimilation for  | 10.1007/978-94-010-0029-1_3
+ - 1977 | A Survey of Optimal Recovery | Optimal Estimation in  | 10.1007/978-1-4684-2388-4_1
+ - 2010 | Fundamentals of estimation theory | Optimal Combining and  | 10.1017/cbo9781139193535.004
+ - 1977 | Interpolation Operators as Optimal Recovery Schemes for Classes of Analytic Functions | Optimal Estimation in  | 10.1007/978-1-4684-2388-4_4
+ - 1994 | Optimal Recursive Estimation of Dynamic Models | Journal of the America | 10.2307/2290903
+ - 1984 | Optimal nonparametric function estimation | Journal of Statistical | 10.1016/0378-3758(84)90012-0
+## cr_sensitivity_bounds_bias
+ - 2024 | Nonparametric worst-case bounds for publication bias on the summary receiver operating characte | Biometrics | 10.1093/biomtc/ujae080
+ - 2024 | Linear programming sensitivity measured by the optimal value worst-case analysis | Optimization Methods a | 10.1080/10556788.2024.2329590
+ - 2008 | Improvement of sensitivity band technique for worst case tolerance analysis of linear circuits | 2008 5th International | 10.1109/ecticon.2008.4600530
+ - None | Worst-case analysis of linear analog circuits using sensitivity bands | ISCAS '98. Proceedings | 10.1109/iscas.1998.705224
+ - 2014 | Beyond Worst Case Sensitivity in Private Data Analysis | Encyclopedia of Algori | 10.1007/978-3-642-27848-8_547-1
+ - 2021 | Multiple-bias Sensitivity Analysis Using Bounds | Epidemiology | 10.1097/ede.0000000000001380
+ - 1977 | Bounds for the Bias of the Least Squares Estimator of @s^2 in the Case of a First-Order Autoreg | Econometrica | 10.2307/1914071
+ - 2016 | Beyond Worst Case Sensitivity in Private Data Analysis | Encyclopedia of Algori | 10.1007/978-1-4939-2864-4_547
+ - 1977 | Bounds for the Bias of the Least Squares Estimator of @s^2 in the Case of a First-Order Autoreg | Econometrica | 10.2307/1914129
+ - 1984 | Worst case reliability bounds | Microelectronics Relia | 10.1016/0026-2714(84)90055-6
+ - 2025 | Optimal Estimator Design and Worst-case Stealthy Innovation-Based Linear Attack for Interconnec | 2025 International Con | 10.1109/ciotsc67482.2025.11413157
+ - 2010 | Tight Performance Bounds in the Worst-Case Analysis of Feed-Forward Networks | 2010 Proceedings IEEE  | 10.1109/infcom.2010.5461912
+## cr_decision_aware_qem
+ - 2025 | Decision letter for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v1/decision1
+ - 2025 | Decision letter for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v2/decision1
+ - 2025 | Calibration-Aware Graph Neural Networks for Robust and Scalable Quantum Error Mitigation |  | 10.21203/rs.3.rs-8236164/v1
+ - 2026 | Budget-Aware Neural Error Mitigation forVariational Quantum Algorithms |  | 10.21203/rs.3.rs-10093362/v1
+ - 2024 | Decision letter for "Optimal Design of Multidimensional SAR System Using Application-Aware Inve |  | 10.1109/tgrs.2025.3529478/v1/decision1
+ - 2025 | Decision letter for "Optimal Design of Multidimensional SAR System Using Application-Aware Inve |  | 10.1109/tgrs.2025.3529478/v2/decision1
+ - 2024 | Error Correction Framework | Synthesis Lectures on  | 10.1007/978-3-031-71036-0_7
+ - 2025 | Q-Cluster: Quantum Error Mitigation Through Noise-Aware Unsupervised Learning | 2025 IEEE Internationa | 10.1109/qce65121.2025.00097
+ - None | Quantum error mitigation via quantum principal component analysis |  | 10.14711/thesis-991013340357203412
+ - 2024 | Quantum Circuit Simulation With Decision Diagrams | Synthesis Lectures on  | 10.1007/978-3-031-71036-0_3
+ - 2016 | Soft-Error Aware Power Optimization | Soft Error Mechanisms, | 10.1007/978-3-319-30607-0_8
+ - 2021 | Quantum Error Mitigation using Symmetry Expansion | Quantum | 10.22331/q-2021-09-21-548
+## cr_qem_energy_differences
+ - 2025 | Decision letter for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v1/decision1
+ - 2025 | Decision letter for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v2/decision1
+ - None | Quantum error mitigation via quantum principal component analysis |  | 10.14711/thesis-991013340357203412
+ - 2021 | Quantum Error Mitigation using Symmetry Expansion | Quantum | 10.22331/q-2021-09-21-548
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v2/review3
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v1/review2
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v2/review1
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v1/review1
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v1/review3
+ - 2025 | Review for "Multireference error mitigation for quantum computation of chemistry" |  | 10.1039/d5dd00202h/v2/review2
+ - None | Reference-State Error Mitigation: A Strategy for High Accuracy Quantum Computation of Chemistry |  | 10.1021/acs.jctc.2c00807.s001
+ - 2025 | Reduced Sampling Overhead for Probabilistic Error Cancellation by Pauli Error Propagation | Quantum | 10.22331/q-2025-08-29-1840
+## cr_shot_allocation
+ - None | Circuit-Efficient Qubit Excitation-Based Variational Quantum Eigensolver |  | 10.1021/acs.jctc.5c00119.s001
+ - 2020 | Measurement optimization in variational quantum eigensolver |  | 10.1021/scimeetings.0c01047
+ - None | Qubit-Efficient Quantum Chemistry with the ADAPT Variational Quantum Eigensolver and Double Uni |  | 10.1021/acs.jctc.5c00896.s001
+ - None | Symmetry Breaking Slows Convergence of the ADAPT Variational Quantum Eigensolver |  | 10.1021/acs.jctc.2c00709.s001
+ - 2020 | Measurement optimization in variational quantum eigensolver |  | 10.1021/scimeetings.0c01046
+ - 2026 | Quantum Tunneling in Adenine Deamination Using Variational Quantum Eigensolver | Proceedings of the 19t | 10.5220/0014289200004070
+ - None | Nonunitary Variational Quantum Eigensolver with the Localized Active Space Method and Cost Miti |  | 10.1021/acs.jpca.5c03028.s001
+ - None | Unitary Partitioning Approach to the Measurement Problem in the Variational Quantum Eigensolver |  | 10.1021/acs.jctc.9b00791.s001
+ - None | Many-Body-Expansion Based on Variational Quantum Eigensolver and Deflation for Dynamical Correl |  | 10.1021/acs.jpca.4c00351.s001
+ - None | How an Equi-Ensemble Description Systematically Outperforms the Weighted Ensemble Variational Q |  | 10.1021/acs.jpca.6c01225.s001
+ - 2026 | DVQE: Discrete variational quantum eigensolver for memory allocation in continual learning | Neurocomputing | 10.1016/j.neucom.2026.134086
+ - None | Ground-State Energy Estimation on Current Quantum Hardware through the Variational Quantum Eige |  | 10.1021/acs.jctc.4c01657.s001
+## cr_zne_richardson_opt
+ - 2022 | Optimization of Richardson extrapolation for quantum error mitigation | Physical Review A | 10.1103/physreva.106.062436
+ - 2024 | Quantum error mitigation by layerwise Richardson extrapolation | Physical Review A | 10.1103/physreva.110.062420
+ - 2021 | Multi-exponential error extrapolation and combining error mitigation techniques for NISQ applic | npj Quantum Informatio | 10.1038/s41534-021-00404-3
+ - 2025 | Direct Analysis of Zero-Noise Extrapolation: Polynomial Methods, Error Bounds, and Simultaneous | Quantum | 10.22331/q-2025-11-14-1909
+ - 2023 | Synergetic quantum error mitigation by randomized compiling and zero-noise extrapolation for th | Quantum | 10.22331/q-2023-11-20-1184
+ - 2026 | Enhanced extrapolation-based quantum error mitigation using repetitive structure in quantum alg | Quantum Science and Te | 10.1088/2058-9565/ae7f48
+ - 2024 | Purity‐Assisted Zero‐Noise Extrapolation for Quantum Error Mitigation | Advanced Quantum Techn | 10.1002/qute.202400150
+ - 2020 | Digital zero noise extrapolation for quantum error mitigation | 2020 IEEE Internationa | 10.1109/qce49297.2020.00045
+ - 2023 | Best Practices for Quantum Error Mitigation with Digital Zero-Noise Extrapolation | 2023 IEEE Internationa | 10.1109/qce57702.2023.00102
+ - 2024 | Pauli Check Extrapolation for Quantum Error Mitigation | 2024 IEEE Internationa | 10.1109/qce60285.2024.10334
+ - 2024 | Back Cover: Purity‐Assisted Zero‐Noise Extrapolation for Quantum Error Mitigation (Adv. Quantum | Advanced Quantum Techn | 10.1002/qute.202470037
+ - 2026 | Improving Zero-Noise Extrapolation for Quantum-Gate Error Mitigation Using a Noise-Aware Foldin | IEEE Access | 10.1109/access.2026.3672056
+## cr_zne_shot
+ - 2026 | Improving Zero-Noise Extrapolation for Quantum-Gate Error Mitigation Using a Noise-Aware Foldin | IEEE Access | 10.1109/access.2026.3672056
+ - None | Transformées stabilisatrices de variance pour l'estimation de l'intensité du Shot Noise : appli |  | 10.70675/c992d918z2709z4ae3z8d55zea82dae22f3a
+ - 2026 | QNBAD: Quantum Noise-induced Backdoor Attacks against Zero Noise Extrapolation | Proceedings 2026 Netwo | 10.14722/ndss.2026.241665
+ - 2011 | On the zero crossings of a generalized shot noise process | 2011 21st Internationa | 10.1109/icnf.2011.5994290
+ - 2026 | Entropy-Based Portfolio Allocation as a Robust Alternative to Mean-Variance Optimization Under  |  | 10.2139/ssrn.6171129
+ - 2025 | ML-Driven Quantum Portfolio Optimization: Hybrid CNN-LSTM Architecture with Adaptive Zero-Noise |  | 10.21203/rs.3.rs-8423464/v1
+ - 2025 | A Novel Approach for Mitigating Gate- Level Noise in IBM Quantum Hardware via Zero Noise Extrap |  | 10.21203/rs.3.rs-7883122/v1
+ - 2024 | Robust Fine-tuning of Zero-shot Models via Variance Reduction | Advances in Neural Inf | 10.52202/079017-2448
+ - 2022 | Learning Zero Noise Extrapolation for Deterministic Quantum Circuits | 2022 IEEE Internationa | 10.1109/qce53715.2022.00046
+ - 2024 | Zero-Sharpen: A universal pansharpening method across satellites for reducing scale-variance ga | Information Fusion | 10.1016/j.inffus.2023.102003
+ - 2025 | Digital Zero-Noise Extrapolation with Quantum Circuit Unoptimization | 2025 IEEE Internationa | 10.1109/qce65121.2025.00020
+ - 2018 | Photon Flux and Bunching Noise from Measurement of the Shot Noise Variance | The Astrophysical Jour | 10.3847/1538-4357/aac330
+## cr_quantum_bandit_measurement
+ - None | Online resource allocation for service platforms and bandit experiments |  | 10.14711/thesis-991013222944203412
+ - 2011 | Front Matter | Multi‐Armed Bandit All | 10.1002/9780470980033.fmatter
+ - 2011 | Index | Multi‐Armed Bandit All | 10.1002/9780470980033.index
+ - 2011 | Tables | Multi‐Armed Bandit All | 10.1002/9780470980033.lot
+ - 2011 | References | Multi‐Armed Bandit All | 10.1002/9780470980033.refs
+ - 2011 | Further Exploitation | Multi‐Armed Bandit All | 10.1002/9780470980033.ch9
+ - None | Decentralized Many-to-One Resource Allocation: The Competing Bandit Approach_supp1-3641175.pdf |  | 10.1109/ton.2025.3641175/mm1
+ - 2011 | Introduction or Exploration | Multi‐Armed Bandit All | 10.1002/9780470980033.ch1
+ - 2011 | The Achievable Region Methodology | Multi‐Armed Bandit All | 10.1002/9780470980033.ch5
+ - 2011 | Necessary Assumptions for Indices | Multi‐Armed Bandit All | 10.1002/9780470980033.ch3
+ - 2011 | Main Ideas: Gittins Index | Multi‐Armed Bandit All | 10.1002/9780470980033.ch2
+ - 2024 | Optimal Allocation Strategies in a Discrete-Time Exponential Bandit Problem |  | 10.2139/ssrn.4959012
+## cr_pareto_bai
+ - 2011 | Front Matter | Multi‐Armed Bandit All | 10.1002/9780470980033.fmatter
+ - 2015 | Approximative Pareto Front Identification | 2015 IEEE Symposium Se | 10.1109/ssci.2015.128
+ - 2013 | Pareto Front Identification via Objective Vector Jacobian Matrix Singularity | Volume 3B: 39th Design | 10.1115/detc2013-12271
+ - 2013 | Jacobian matrix singularity based pareto front identification for multi-objective problems | 2013 American Control  | 10.1109/acc.2013.6580448
+ - 2014 | Annealing-pareto multi-objective multi-armed bandit algorithm | 2014 IEEE Symposium on | 10.1109/adprl.2014.7010619
+ - 2002 | A GRS method for Pareto-optimal front identification in electromagnetic multiobjective synthesi | Proceedings of CEM 200 | 10.1049/ic:20020161
+ - None | Figure 1: Illustration of a two-objective MMOP with global Pareto optimal set (PS) and global P |  | 10.7717/peerjcs.1839/fig-1
+ - None | Front Matter | Bandit Narratives in L | 10.2307/j.ctt1qnw8hc.1
+ - None | Fig. 5. Pareto front with indicated working fluids. |  | 10.17816/rf679783-4387812
+ - None | Figure 10: The Pareto front obtained from each algorithm. |  | 10.7717/peerj-cs.844/fig-10
+ - None | Figure 13: The true Pareto optimal front on DTLZ1. |  | 10.7717/peerj-cs.370/fig-13
+ - None | Figure 17: The true Pareto optimal front on DTLZ3. |  | 10.7717/peerj-cs.370/fig-17
+## cr_correlated_sampling_energy_diff
+ - 2012 | Correlated Sampling for Energy Differences in Diffusion Quantum Monte Carlo | ACS Symposium Series | 10.1021/bk-2012-1094.ch001
+ - 2016 | Correlated sampling | Quantum Monte Carlo Me | 10.1017/cbo9780511902581.028
+ - None | Molecular Properties in Quantum-Classical Auxiliary-Field Quantum Monte Carlo: Correlated Sampl |  | 10.1021/acs.jctc.5c01351.s001
+ - None | Monte Carlo Sampling and Markov Chains | Quantum Monte Carlo Ap | 10.1017/9781316417041.004
+ - 1999 | Sampling differences in quantum Monte Carlo: A generalized reweighting method | Computer Physics Commu | 10.1016/s0010-4655(99)00383-5
+ - None | A Scalable Route to First-Order Response Properties with Correlated Sampling Phaseless Auxiliar |  | 10.1021/acs.jpclett.5c02964.s001
+ - 2020 | Towards Neuromorphic Sampling of Quantum States | Springer Theses | 10.1007/978-3-030-52715-0_7
+ - 2013 | A Quantum Protocol for Sampling Correlated Equilibria Unconditionally and without a Mediator | Lecture Notes in Compu | 10.1007/978-3-642-35656-8_2
+ - 2002 | INTERATOMIC FORCES AND CORRELATED SAMPLING IN QUANTUM MONTE CARLO | Recent Advances in Com | 10.1142/9789812775696_0002
+ - 2020 | Simulating high-energy physics on a quantum computer | Simulating high-energy | 10.2172/1770984
+ - 2022 | Adjoint-weighted correlated sampling for k-eigenvalue perturbation in Monte Carlo calculation | Annals of Nuclear Ener | 10.1016/j.anucene.2021.108919
+ - 2000 | Correlated sampling in quantum Monte Carlo: A route to forces | Physical Review B | 10.1103/physrevb.61.r16291
+## cr_quantum_drug_pipeline
+ - 2025 | Prioritizing quantum computing use cases in the drug discovery and development pipeline | Drug Discovery Today | 10.1016/j.drudis.2025.104323
+ - 2024 | A hybrid quantum computing pipeline for real world drug discovery | Scientific Reports | 10.1038/s41598-024-67897-8
+ - 2023 | At The Intersection of Medical Robotic Surgery and Drug Discovery with Quantum Computing | Journal of Electrical  | 10.33140/jeee.02.03.10
+ - 2023 | Accelerating Drug Discovery with Quantum Computing | Evolution and Applicat | 10.1002/9781119905172.ch11
+ - 2024 | A Quantum Computing Pipeline for Real World Drug Discovery: From Algorithm to Quantum Hardware |  | 10.1101/2024.01.08.574600
+ - 2026 | Quantum computing in drug discovery | Frontiers in Drug Disc | 10.3389/fddsv.2026.1815176
+ - 2025 | Hybrid Quantum and AI Techniques for Ophthalmology Drug Discovery and Early Diagnosis | 2025 4th International | 10.1109/icacrs67045.2025.11324135
+ - None | FASTDock: A Pipeline for Allosteric Drug Discovery |  | 10.1021/acs.jcim.3c00895.s001
+ - None | FASTDock: A Pipeline for Allosteric Drug Discovery |  | 10.1021/acs.jcim.3c00895.s002
+ - 2024 | Quantum Computing and Its Promise in Drug Discovery | Drug Delivery Systems  | 10.1002/9781394159338.ch3
+ - 2025 | Quantum-Enhanced Drug Discovery Using HybridAI and Quantum Computing for Molecular Property Pre | Proceedings of the 1st | 10.5220/0014531300005061
+ - None | AMPL: A Data-Driven Modeling Pipeline for Drug Discovery |  | 10.1021/acs.jcim.9b01053.s001
+## cr_quantum_resource_binding
+ - 2023 | Resource Estimation of Quantum Multiplication Algorithms | 2023 IEEE Internationa | 10.1109/qce57702.2023.10211
+ - 2024 | Utilizing Resource Estimation for the Development of Quantum Computing Applications | 2024 IEEE Internationa | 10.1109/qce60285.2024.00036
+ - 2023 | Quantum Resource Estimation of Arithmetic Primitives | 2023 IEEE Internationa | 10.1109/qce57702.2023.10290
+ - 2025 | Resource-Optimized Grouping Shadow for Efficient Energy Estimation | Quantum | 10.22331/q-2025-04-07-1694
+ - 2025 | Quantum Arithmetic Algorithms: Implementation, Resource Estimation, and Comparison | 2025 IEEE Internationa | 10.1109/qce65121.2025.00047
+ - 2026 | Review for "Estimation of deuteron binding energy with renormalization group-based effective in |  | 10.1088/1402-4896/ae6a4b/v2/review2
+ - 2026 | Review for "Estimation of deuteron binding energy with renormalization group-based effective in |  | 10.1088/1402-4896/ae6a4b/v3/review1
+ - 2026 | Review for "Estimation of deuteron binding energy with renormalization group-based effective in |  | 10.1088/1402-4896/ae6a4b/v2/review1
+ - 2022 | Quantum Resource Estimation for Quantum Chemistry Algorithms | 2022 IEEE Internationa | 10.1109/qce53715.2022.00144
+ - 2025 | Hamiltonian simulation and ground state energy estimation | Quantum Computing | 10.1093/9780191964381.003.0011
+ - 2026 | Decision letter for "Estimation of deuteron binding energy with renormalization group-based eff |  | 10.1088/1402-4896/ae6a4b/v2/decision1
+ - 2026 | Decision letter for "Estimation of deuteron binding energy with renormalization group-based eff |  | 10.1088/1402-4896/ae6a4b/v3/decision1
+## cr_quantum_chem_screening
+ - None | Ultrafast Computational Screening of Molecules with Inverted SingletTriplet Energy Gaps Using t |  | 10.1021/acs.jpca.3c06357.s001
+ - 2021 | Predicting Accurate Lead Structures for Screening Molecular Libraries: A Quantum Crystallograph | Molecules | 10.3390/molecules26092605
+ - 2017 | Quantum probability ranking principle for ligand-based virtual screening | Journal of Computer-Ai | 10.1007/s10822-016-0003-4
+ - None | ConfRank+: Extending Conformer Ranking to Charged Molecules |  | 10.1021/acs.jcim.5c01259.s001
+ - 2015 | A Quantum-Based Similarity Method in Virtual Screening | Molecules | 10.3390/molecules201018107
+ - 2005 | L52043 SCC Initiation Susceptibility Ranking-Screening |  | 10.55274/r0011149
+ - 2017 | Molecular Quantum Similarity, Chemical Reactivity and Database Screening of 3D Pharmacophores o | Molecules | 10.3390/molecules22061027
+ - 2004 | Giving Molecules an Identity. On the Interplay Between QSARs and Partial Order Ranking | Molecules | 10.3390/91201010
+ - 2026 | CITRUS: Screening the Past, Ranking the Future | Proceedings of the 15t | 10.5220/0015134100004091
+ - None | Accelerated Computer-Aided Screening of Optical Materials: Investigating the Potential of SCF M |  | 10.1021/acs.jpca.4c02848.s001
+ - None | Accelerated Computer-Aided Screening of Optical Materials: Investigating the Potential of SCF M |  | 10.1021/acs.jpca.4c02848.s002
+ - 2011 | Quantum Mechanics of Molecules | Quantum Physics for Sc | 10.1002/9780470917121.ch9
+## cr_cbs_uncertainty
+ - None | Single-Point Extrapolation to the Complete Basis Set Limit through Deep Learning |  | 10.1021/acs.jctc.2c01298.s001
+ - None | Evaluating Cost and Accuracy in Two-Point Complete Basis Set Extrapolation Schemes Using Effici |  | 10.1021/acs.jpca.4c04710.s001
+ - None | Globally Accurate Potential Energy Surface for HCS(A2A) by Extrapolation to the Complete Basis  |  | 10.1021/acs.jpca.8b02131.s001
+ - None | Globally Accurate Potential Energy Surface for HCS(A2A) by Extrapolation to the Complete Basis  |  | 10.1021/acs.jpca.8b02131.s002
+ - 2017 | Extrapolation of Atomic Natural Orbitals of basis set to complete basis set limit | Acta Chimica Slovaca | 10.1515/acs-2017-0026
+ - None | Quantum Chemical Estimation of Acetone Physisorption on Graphene Using Combined Basis Set and S |  | 10.1021/acs.jpcc.6b13002.s001
+ - 2024 | Evaluating Cost and Accuracy in Two-Point Complete Basis Set Extrapolation Schemes Using Effici |  | 10.26434/chemrxiv-2024-7vs8f
+ - 2020 | Canonical versus explicitly correlated coupled cluster: Post‐complete‐basis‐set extrapolation a | International Journal  | 10.1002/qua.26598
+ - None | Basis Set Extrapolation of Vibrational Frequencies |  | 10.1021/acs.jpca.3c00064.s001
+ - None | Building a New Platform for Significantly Improving Performance of HartreeFock and CCSD(T) Corr |  | 10.1021/acs.jpca.4c01712.s001
+ - 2017 | Online complete basis set limit extrapolation calculator | Computational and Theo | 10.1016/j.comptc.2017.06.001
+ - None | Basis Set Extrapolation from the Vanishing Counterpoise Correction Condition |  | 10.1021/acs.jpca.4c03012.s001
+## cr_active_space_auto
+ - None | Automated Active Space Selection with Dipole Moments |  | 10.1021/acs.jctc.2c01128.s001
+ - None | Automated Active Space Selection with Dipole Moments |  | 10.1021/acs.jctc.2c01128.s002
+ - None | Automated Active Space Selection with CASCI Dipole Moments |  | 10.1021/acs.jctc.6c00473.s001
+ - 2026 | Automated Active Space Selection with CASCI Dipole Moments |  | 10.26434/chemrxiv.15000921/v2
+ - 2026 | Automated Active Space Selection with CASCI Dipole Moments |  | 10.26434/chemrxiv.15000921/v1
+ - None | Automated Selection of Active Orbital Spaces |  | 10.1021/acs.jctc.6b00156.s001
+ - 2022 | Large-Scale Benchmarking of Multireference Vertical-Excitation Calculations via Automated Activ |  | 10.26434/chemrxiv-2022-9g7fd
+ - 2026 | Automated Active
+Space Selection with CASCI Dipole
+Moments | Journal of Chemical Th | 10.1021/acs.jctc.6c00473
+ - None | Automated, Consistent, and Even-Handed Selection of Active Orbital Spaces for Quantum Embedding |  | 10.1021/acs.jctc.3c00653.s001
+ - None | Variational Active Space Selection with Multiconfiguration Pair-Density Functional Theory |  | 10.1021/acs.jctc.3c00792.s001
+ - None | Variational Active Space Selection with Multiconfiguration Pair-Density Functional Theory |  | 10.1021/acs.jctc.3c00792.s002
+ - None | Extending the ASS1ST Active Space Selection Scheme to Large Molecules and Excited States |  | 10.1021/acs.jctc.0c00332.s001
+## cr_qc_error_estimation
+ - 2013 | Uncertainty Relations Between Error and Disturbance in Quantum Measurements | Springer Theses | 10.1007/978-4-431-54493-7_9
+ - 2013 | Quantum Estimation Theory | Springer Theses | 10.1007/978-4-431-54493-7_4
+ - 2013 | Error and Disturbance in Quantum Measurements | Springer Theses | 10.1007/978-4-431-54493-7_7
+ - 2013 | Reviews of Uncertainty Relations | Springer Theses | 10.1007/978-4-431-54493-7_2
+ - 2013 | Classical Estimation Theory | Springer Theses | 10.1007/978-4-431-54493-7_3
+ - 2013 | Introduction | Springer Theses | 10.1007/978-4-431-54493-7_1
+ - 2014 | Formulation of Uncertainty Relation Between Error and Disturbance in Quantum Measurement by Usi | Springer Theses | 10.1007/978-4-431-54493-7
+ - 2013 | Uncertainty Relations Between Measurement Errors of Two Observables | Springer Theses | 10.1007/978-4-431-54493-7_8
+ - 2013 | Summary and Discussion | Springer Theses | 10.1007/978-4-431-54493-7_10
+ - 1981 | Ghost orbitals in semiempirical methods. Estimation of basis set superposition error | International Journal  | 10.1002/qua.560190518
+ - 2021 | Two-Level a Posteriori Error Estimation for Adaptive Multilevel Stochastic Galerkin Finite Elem | SIAM/ASA Journal on Un | 10.1137/20m1342586
+ - 2024 | Error tradeoff uncertainty relations for three observables | Quantum Information Pr | 10.1007/s11128-024-04353-6
+## cr_diffnet
+ - None | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Ne |  | 10.1021/acs.jctc.1c00703.s002
+ - None | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Ne |  | 10.1021/acs.jctc.1c00703.s001
+ - 2019 | Optimal Measurement Network of Pairwise Differences | Journal of Chemical In | 10.1021/acs.jcim.9b00528
+ - 2021 | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Ne | Journal of Chemical Th | 10.1021/acs.jctc.1c00703
+ - None | Figure 3: Average pairwise differences-Global populations. |  | 10.7717/peerj.11149/fig-3
+ - None | Supplemental Information 3: Average pairwise differences-Pakistan. |  | 10.7717/peerj.11149/supp-3
+ - 2020 | Pairwise Comparison, Proximity, Response Time, and Network Models | Measurement Models for | 10.1201/9780429112447-6
+ - None | Supplemental Information 7: Pairwise environmental differences between all sites. |  | 10.7717/peerj.4735/supp-7
+ - 2010 | Cheat-Proof and Optimal Access Controls in a Pairwise Interaction Network | 2010 IEEE Wireless Com | 10.1109/wcnc.2010.5506223
+ - None | Estimating Optimal Treatment Regimes using Pairwise Comparison |  | 10.23860/thesis-cao-wenqiu-2022
+ - None | Table 2: Pairwise comparisons showing significant differences between backgrounds (Bkg). |  | 10.7717/peerj-cs.2230/table-2
+ - None | Optimal Pairwise Alignment | Introduction to Comput | 10.1007/3-7643-7387-3_2
+## cr_rbfe_design
+ - None | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Ne |  | 10.1021/acs.jctc.1c00703.s002
+ - None | Precise Binding Free Energy Calculations for Multiple Molecules Using an Optimal Measurement Ne |  | 10.1021/acs.jctc.1c00703.s001
+ - 2019 | Optimal Designs of Pairwise Calculation: an Application to Free Energy Perturbation in Minimizi |  | 10.26434/chemrxiv.7965140.v1
+ - 2019 | Optimal Designs of Pairwise Calculation: an Application to Free Energy Perturbation in Minimizi |  | 10.26434/chemrxiv.7965140.v2
+ - 2019 | Optimal designs for pairwise calculation: An application to free energy perturbation in minimiz | Journal of Computation | 10.1002/jcc.26095
+ - None | Accelerating and Automating the Free Energy Perturbation Absolute Binding Free Energy Calculati |  | 10.1021/acs.jcim.3c01670.s002
+ - None | Accelerating and Automating the Free Energy Perturbation Absolute Binding Free Energy Calculati |  | 10.1021/acs.jcim.3c01670.s001
+ - None | To Design Scalable Free Energy Perturbation Networks Optimal Is Not Enough |  | 10.1021/acs.jcim.2c01579.s002
+ - None | To Design Scalable Free Energy Perturbation Networks Optimal Is Not Enough |  | 10.1021/acs.jcim.2c01579.s001
+ - None | Development of a Quantum Mechanics-Based Free-Energy Perturbation Method: Use in the Calculatio |  | 10.1021/ja049281r.s001
+ - 2021 | Binding free energy calculation of human beta defensin 3 with negatively charged lipid bilayer  | Biophysical Chemistry | 10.1016/j.bpc.2021.106662
+ - None | Figure 3: Calculation of optimal number of reference gene during gene normalization by pairwise |  | 10.7717/peerj.7925/fig-3
+## cr_kill_synchronization_graph
+ - None | Figure 3: Average pairwise differences-Global populations. |  | 10.7717/peerj.11149/fig-3
+ - None | Supplemental Information 3: Average pairwise differences-Pakistan. |  | 10.7717/peerj.11149/supp-3
+ - 2009 | PAIRWISE BROADCAST SYNCHRONIZATION (PBS) | Synchronization in Wir | 10.1017/cbo9780511627194.009
+ - 2009 | Threshold Region Determination of ML Estimation in Known Phase DataAided Frequency Synchronizat | Bayesian Bounds for Pa | 10.1109/9780470544198.ch27
+ - 2013 | LS+ Lower Bounds from Pairwise Independence | 2013 IEEE Conference o | 10.1109/ccc.2013.21
+ - 2018 | Joint Alignment from Pairwise Differences with a Noisy Oracle | Lecture Notes in Compu | 10.1007/978-3-319-92871-5_5
+ - 2014 | Reliable clock estimation using linear weighted fusion based on pairwise broadcast synchronizat | AIP Conference Proceed | 10.1063/1.4897771
+ - 1999 | Estimation of Past Demographic Parameters From the Distribution of Pairwise Differences When th | Genetics | 10.1093/genetics/152.3.1079
+ - None | Table 2: Pairwise similarity estimation. |  | 10.7717/peerjcs.262/table-2
+ - 2019 | Robust Cylinder Estimation in Point Clouds from Pairwise Axes Similarities | Proceedings of the 8th | 10.5220/0007401706400647
+ - 2006 | Estimation Bounds for Automated Object Recognition | Pattern Theory | 10.1093/oso/9780198505709.003.0014
+ - 2023 | Finding pairwise disjoint vector pairs in F_2^n with a prescribed sequence of differences | Proceedings of the 12t | 10.5817/cz.muni.eurocomb23-092
+## cr_cycle_closure
+ - None | Accelerating and Automating the Free Energy Perturbation Absolute Binding Free Energy Calculati |  | 10.1021/acs.jcim.3c01670.s002
+ - None | Accelerating and Automating the Free Energy Perturbation Absolute Binding Free Energy Calculati |  | 10.1021/acs.jcim.3c01670.s001
+ - 2026 | What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network |  | 10.26434/chemrxiv.15007931/v3
+ - 2026 | What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network |  | 10.26434/chemrxiv.15007931/v1
+ - 2026 | What Cycle Closure Can and Cannot See in a Relative Binding Free Energy Network |  | 10.26434/chemrxiv.15007931/v2
+ - None | Free Energy Perturbation | SpringerReference | 10.1007/springerreference_35228
+ - 2020 | Evaluation of energy balance closure correction methods for multiple eddy-covariance sites in d |  | 10.5194/egusphere-egu2020-9319
+ - 1973 | Perturbation Correction for the Free Energy and Structure of Simple Fluids | Physical Review A | 10.1103/physreva.8.2548
+ - None | Predicting Activity Cliffs with Free-Energy Perturbation |  | 10.1021/acs.jctc.8b01290.s001
+ - None | Computational Fluorine Scanning Using Free-Energy Perturbation |  | 10.1021/acs.jcim.9b00228.s001
+ - None | Targeted Free Energy Perturbation Revisited: Accurate Free Energies from Mapped Reference Poten |  | 10.1021/acs.jpclett.1c02135.s001
+ - None | Boltz-ABFE: Free Energy Perturbation without Crystal Structures |  | 10.1021/acs.jctc.5c01451.s001
+## cr_himap
+ - None | Predicting the Relative Binding Affinity for Reversible Covalent Inhibitors by Free Energy Pert |  | 10.1021/acs.jcim.1c00515.s002
+ - None | Predicting the Relative Binding Affinity for Reversible Covalent Inhibitors by Free Energy Pert |  | 10.1021/acs.jcim.1c00515.s001
+ - 2022 | Review for "Data-driven generation of perturbation networks for relative binding free energy ca |  | 10.1039/d2dd00083k/v1/review1
+ - 2022 | Review for "Data-driven generation of perturbation networks for relative binding free energy ca |  | 10.1039/d2dd00083k/v1/review3
+ - 2022 | Review for "Data-driven generation of perturbation networks for relative binding free energy ca |  | 10.1039/d2dd00083k/v2/review1
+ - 2022 | Review for "Data-driven generation of perturbation networks for relative binding free energy ca |  | 10.1039/d2dd00083k/v1/review2
+ - 2022 | Review for "Data-driven generation of perturbation networks for relative binding free energy ca |  | 10.1039/d2dd00083k/v2/review2
+ - None | Alchemical Free Energy Perturbation Predicts Relative Binding Affinities of Propofol Analogs an |  | 10.1021/acsomega.6c08745.s001
+ - None | Rigorous Free Energy Perturbation Approach to Estimating Relative Binding Affinities between Li |  | 10.1021/acs.jctc.8b00826.s001
+ - None | Relative Binding Affinities of Fructose-1,6-Bisphosphatase Inhibitors Calculated Using a Quantu |  | 10.1021/ja072905j.s001
+ - 2022 | Data-driven Generation of Perturbation Networks for Relative Binding Free Energy Calculations |  | 10.26434/chemrxiv-2022-z4j2p-v2
+ - 2022 | Data-driven Generation of Perturbation Networks for Relative Binding Free Energy Calculations |  | 10.26434/chemrxiv-2022-z4j2p
+## cr_fep_error_size
+ - None | Free Energy Perturbation | SpringerReference | 10.1007/springerreference_35228
+ - None | Predicting Activity Cliffs with Free-Energy Perturbation |  | 10.1021/acs.jctc.8b01290.s001
+ - None | Computational Fluorine Scanning Using Free-Energy Perturbation |  | 10.1021/acs.jcim.9b00228.s001
+ - None | Targeted Free Energy Perturbation Revisited: Accurate Free Energies from Mapped Reference Poten |  | 10.1021/acs.jpclett.1c02135.s001
+ - None | Boltz-ABFE: Free Energy Perturbation without Crystal Structures |  | 10.1021/acs.jctc.5c01451.s001
+ - None | Cosmological perturbation theory : scale-free models and cosmology dependence |  | 10.70675/b328fc4bzfffcz4865z8332z47524882fbd0
+ - None | Perturbation Free-Energy Toolkit: An Automated Alchemical Topology Builder |  | 10.1021/acs.jcim.1c00428.s001
+ - None | CL-FEP: An End-State Free Energy Perturbation Approach |  | 10.1021/acs.jctc.9b00725.s002
+ - None | CL-FEP: An End-State Free Energy Perturbation Approach |  | 10.1021/acs.jctc.9b00725.s001
+ - None | Boosting Free-Energy Perturbation Calculations with GPU-Accelerated NAMD |  | 10.1021/acs.jcim.0c00745.s001
+ - None | Free Energy Perturbation Approach for Accurate Crystalline Aqueous Solubility Predictions |  | 10.1021/acs.jmedchem.3c01339.s003
+ - None | Acceleration of the GROMACS Free-Energy Perturbation Calculations on GPUs |  | 10.1021/acsomega.5c00151.s001
+## cr_fep_benchmark
+ - 2015 | Faculty Opinions recommendation of Accurate and reliable prediction of relative ligand binding  | Faculty Opinions – Pos | 10.3410/f.725328142.793509117
+ - 2015 | Faculty Opinions recommendation of Accurate and reliable prediction of relative ligand binding  | Faculty Opinions – Pos | 10.3410/f.725328142.793503553
+ - 2016 | Faculty Opinions recommendation of Accurate and reliable prediction of relative ligand binding  | Faculty Opinions – Pos | 10.3410/f.725328142.793526543
+ - 2015 | Faculty Opinions recommendation of Accurate and reliable prediction of relative ligand binding  | Faculty Opinions – Pos | 10.3410/f.725328142.793512272
+ - None | Rapid, Accurate, Precise, and Reliable Relative Free Energy Prediction Using Ensemble Based The |  | 10.1021/acs.jctc.6b00979.s001
+ - None | Accurate Prediction of GPCR Ligand Binding Affinity with Free Energy Perturbation |  | 10.1021/acs.jcim.0c00449.s001
+ - None | Accurate Prediction of GPCR Ligand Binding Affinity with Free Energy Perturbation |  | 10.1021/acs.jcim.0c00449.s002
+ - None | Accurate and Reliable Prediction of the Binding Affinities of Macrocycles to Their Protein Targ |  | 10.1021/acs.jctc.7b00885.s001
+ - None | More Accurate Binding Affinity Prediction Using Protein Homology and Ligand-Based Transfer Lear |  | 10.1021/acs.jcim.5c02334.s001
+ - None | Accurate prediction of ligand-binding affinities in solution by molecular dynamics simulations |  | 10.70675/d0f67867z6057z43b8z95eaz7ad075ae900e
+ - None | CATransUnetLBP: Accurate Prediction of Protein-ligand Binding Pockets Using a Hybrid Network_su |  | 10.1109/tcbbio.2024.3521466/mm1
+ - 2024 | Harnessing Pre-trained Models for Accurate Prediction of Protein-Ligand Binding Affinity |  | 10.21203/rs.3.rs-5382178/v1
+## cr_fep_max_accuracy
+ - 2022 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations |  | 10.21203/rs.3.rs-2179899/v1
+ - 2023 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations |  | 10.26434/chemrxiv-2022-p2vpg-v2
+ - 2022 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations |  | 10.26434/chemrxiv-2022-p2vpg
+ - 2023 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations | Communications Chemist | 10.1038/s42004-023-01019-9
+ - 2010 | Towards Accurate Free Energy Calculations in Ligand Protein-Binding Studies | Current Medicinal Chem | 10.2174/092986710790514453
+ - None | Unraveling the Coupling between Conformational Changes and Ligand Binding in Ribose Binding Pro |  | 10.1021/acs.jpcb.0c11600.s001
+ - None | Predictions of Ligand Selectivity from Absolute Binding Free Energy Calculations |  | 10.1021/jacs.6b11467.s001
+ - None | Predictions of Ligand Selectivity from Absolute Binding Free Energy Calculations |  | 10.1021/jacs.6b11467.s002
+ - None | Enhanced Ligand Sampling for Relative ProteinLigand Binding Free Energy Calculations |  | 10.1021/acs.jpcb.5b02348.s001
+ - None | Simple, Intuitive Calculations of Free Energy of Binding for Protein-Ligand Complexes. 3. The F |  | 10.1021/jm030596b.s001
+ - 2010 | Absolute binding free energy calculations: On the accuracy of computational scoring of protein– | Proteins: Structure, F | 10.1002/prot.22687
+ - 2015 | - Free Energy Calculations of Ligand–Protein Binding | In Silico Drug Discove | 10.1201/b18799-18
+## cr_active_learning_fep
+ - None | Enhanced Ligand Sampling for Relative ProteinLigand Binding Free Energy Calculations |  | 10.1021/acs.jpcb.5b02348.s001
+ - None | Active Learning Guided Drug Design Lead Optimization Based on Relative Binding Free Energy Mode |  | 10.1021/acs.jcim.2c01052.s001
+ - None | Active Learning Guided Drug Design Lead Optimization Based on Relative Binding Free Energy Mode |  | 10.1021/acs.jcim.2c01052.s002
+ - 2022 | Active learning guided drug design lead optimization based on relative binding free energy mode |  | 10.26434/chemrxiv-2022-krs1t
+ - None | Optimal Molecular Design: Generative Active Learning Combining REINVENT with Precise Binding Fr |  | 10.1021/acs.jctc.4c00576.s001
+ - None | Benchmarking Alchemical Relative Binding Free Energy Calculations for Nucleotide Binding to Mul |  | 10.1021/acs.jctc.5c01069.s001
+ - None | A Relative Binding Free Energy Framework for Structurally Dissimilar Molecules |  | 10.1021/acs.jcim.5c02204.s001
+ - None | A Relative Binding Free Energy Framework for Structurally Dissimilar Molecules |  | 10.1021/acs.jcim.5c02204.s002
+ - None | Impact of Different Automated Binding Pose Generation Approaches on Relative Binding Free Energ |  | 10.1021/acs.jcim.9b01118.s002
+ - None | Relative Binding Free Energy Calculations Applied to Protein Homology Models |  | 10.1021/acs.jcim.6b00362.s001
+ - None | Impact of Different Automated Binding Pose Generation Approaches on Relative Binding Free Energ |  | 10.1021/acs.jcim.9b01118.s001
+ - None | How To Deal with Multiple Binding Poses in Alchemical Relative ProteinLigand Binding Free Energ |  | 10.1021/acs.jctc.5b00214.s001
+## cr_multixc_qm9
+ - 2023 | MultiXC-QM9: Large dataset of molecular and reaction energies from multi-level quantum chemical | Scientific Data | 10.1038/s41597-023-02690-2
+ - 2022 | Large dataset of molecular and reaction energies from multi-level quantum chemical methods |  | 10.26434/chemrxiv-2022-fs70n-v2
+ - 2022 | Large dataset of molecular and reaction energies from multi-level quantum chemical methods |  | 10.26434/chemrxiv-2022-fs70n
+ - None | Machine Learning Prediction of Nine Molecular Properties Based on the SMILES Representation of  |  | 10.1021/acs.jpca.0c05969.s001
+ - 2025 | Predicting Molecular Properties With Quantum Kernels: a Study on the Qm9 Dataset | 2025 IEEE Internationa | 10.1109/icwite64848.2025.11307106
+ - 2023 | Review for "Bridging the Gap Between High-Level Quantum Chemical Methods and Deep Learning Mode |  | 10.1088/2632-2153/ad27e1/v1/review2
+ - 2023 | Review for "Bridging the Gap Between High-Level Quantum Chemical Methods and Deep Learning Mode |  | 10.1088/2632-2153/ad27e1/v1/review1
+ - 2019 | Energy refinement and analysis of structures in the QM9 database via a highly accurate quantum  | Scientific Data | 10.1038/s41597-019-0121-7
+ - 2023 | Review for "Bridging the Gap Between High-Level Quantum Chemical Methods and Deep Learning Mode |  | 10.1088/2632-2153/ad27e1/v2/review1
+ - 2024 | Decision letter for "Bridging the Gap Between High-Level Quantum Chemical Methods and Deep Lear |  | 10.1088/2632-2153/ad27e1/v2/decision1
+ - 2023 | Decision letter for "Bridging the Gap Between High-Level Quantum Chemical Methods and Deep Lear |  | 10.1088/2632-2153/ad27e1/v1/decision1
+ - None | Systematic Investigation of Error Distribution in Machine Learning Algorithms Applied to the Qu |  | 10.1021/acs.jcim.1c00503.s001
+## cr_gmtkn55
+ - 2017 | A look at the density functional theory zoo with the advanced GMTKN55 database for general main | Physical Chemistry Che | 10.1039/c7cp04913g
+ - None | Analysis of Recent BLYP- and PBE-Based Range-Separated Double-Hybrid Density Functional Approxi |  | 10.1021/acs.jpca.1c02549.s001
+ - 2009 | A General Database for Main Group Thermochemistry, Kinetics, and Noncovalent Interactions − Ass | Journal of Chemical Th | 10.1021/ct900489g
+ - 2010 | Efficient and Accurate Double-Hybrid-Meta-GGA Density Functionals—Evaluation with the Extended  | Journal of Chemical Th | 10.1021/ct100466k
+ - 2011 | A thorough benchmark of density functional methods for general main group thermochemistry, kine | Physical Chemistry Che | 10.1039/c0cp02984j
+ - 2021 | An Analysis of Recent BLYP and PBE-Based Range-Separated Double-Hybrid Density Functional Appro |  | 10.26434/chemrxiv.14257274.v1
+ - 2006 | A new local density functional for main-group thermochemistry, transition metal bonding, thermo | The Journal of Chemica | 10.1063/1.2370993
+ - None | How Accurate Are the Minnesota Density Functionals for Noncovalent Interactions, Isomerization  |  | 10.1021/acs.jctc.6b00637.s001
+ - 2021 | Density functionals with full nonlocal exchange, nonlocal rung‐3.5 correlation, and <scp>D3</sc | Journal of Computation | 10.1002/jcc.26728
+ - 2012 | Performance of meta-GGA Functionals on General Main Group Thermochemistry, Kinetics, and Noncov | Journal of Chemical Th | 10.1021/ct300868x
+ - 2008 | Exploring the Limit of Accuracy of the Global Hybrid Meta Density Functional for Main-Group The | Journal of Chemical Th | 10.1021/ct800246v
+ - 2021 | Analysis of Recent BLYP- and PBE-Based Range-Separated Double-Hybrid Density Functional Approxi | The Journal of Physica | 10.1021/acs.jpca.1c02549
+## cr_robust_pareto_uncertain
+ - 2022 | Pareto-Based Guaranteed Cost Control of the Uncertain Mean-Field Stochastic Systems | Essays on Pareto Optim | 10.1007/978-981-19-5049-0_6
+ - 2022 | Application of Pareto optimality-based adaptive PSO to solve multicast type routing issues with |  | 10.21203/rs.3.rs-1772133/v1
+ - 2026 | A Dynamic interval Constraint-Pareto Dominance Guided Co-Evolutionary Algorithm for Interval Co |  | 10.2139/ssrn.6098263
+ - None | Figure 2: Pareto optimality and pareto fronts. |  | 10.7717/peerjcs.1587/fig-2
+ - 2020 | Pareto Optimality and Equilibria in Noncooperative Games | Multicriteria Optimiza | 10.5772/intechopen.88184
+ - None | Pareto Optimality | SpringerReference | 10.1007/springerreference_224402
+ - 1976 | Permanent Differential Games : Pareto-Optimality and Dynamic Dominance Conditions | IFAC Proceedings Volum | 10.1016/s1474-6670(17)67365-8
+ - 1998 | Stochastic Dominance, Pareto Optimality, and Equilibrium Asset Pricing | Review of Economic Stu | 10.1111/1467-937x.00047
+ - 2026 | Optimality for Uncertain Semi-infinite Multiobjective Interval-valued Optimization Problems | Pacific Journal of Opt | 10.61208/pjo-2026-012
+ - 2001 | Pareto-Front Exploration with Uncertain Objectives | Lecture Notes in Compu | 10.1007/3-540-44719-9_22
+ - 2008 | Pareto Optimality | Springer Optimization  | 10.1007/978-0-387-77247-9_18
+ - 1983 | On evaluating income distributions: Rank dominance, the Suppes-Sen grading principle of justice | Public Choice | 10.1007/bf00114529
+## cr_mo_molecular
+ - 2020 | Uncertainty Modelling in Risk-averse Supply Chain Systems Using Multi-objective Pareto Optimiza |  | 10.20944/preprints202001.0226.v1
+ - None | Uncertainty quantification on pareto fronts and high-dimensional strategies in bayesian optimiz |  | 10.70675/32be2644z1c96z4ca0z800dz9eec22ebc1ff
+ - None | Multi-objective Optimization: Pareto Optimal Solutions, Properties | SpringerReference | 10.1007/springerreference_72504
+ - 2025 | Multi-objective robust optimization using active learning Gaussian process model considering un | Optimization and Engin | 10.1007/s11081-025-10004-1
+ - 2016 | Pareto surface construction for multi-objective optimization under uncertainty | Structural and Multidi | 10.1007/s00158-016-1619-7
+ - 2023 | Molecular Generator for Multi-objective Optimization Based on the Pareto Algorithm | MEDS Clinical Medicine | 10.23977/medsc.2023.040809
+ - None | Pareto-Optimal Experimentation: Human-Guided Multi-Objective Bayesian Optimization in Scanning  |  | 10.1021/acs.nanolett.5c05373.s001
+ - None | Parametric Pareto Set Learning: Amortizing Multi-Objective Optimization With Parameters_supp1-3 |  | 10.1109/tevc.2025.3630787/mm1
+ - 2001 | Multi-Objective Optimization: Pareto Optimal Solutions, Properties | Encyclopedia of Optimi | 10.1007/0-306-48332-7_315
+ - 2008 | Multi-objective Optimization: Pareto Optimal Solutions, Properties | Encyclopedia of Optimi | 10.1007/978-0-387-74759-0_426
+ - None | Multi-objective Bayesian Optimization for Experimental Design in Copolymerization and Revealing |  | 10.1021/acsaenm.5c00309.s001
+ - 2024 | Gradient-Informed Pareto-Based Multi-Objective Binary Topology Optimization |  | 10.36227/techrxiv.173532261.17738065/v1
+## cr_knowledge_gradient
+ - 2008 | A Knowledge-Gradient Policy for Sequential Information Collection | SIAM Journal on Contro | 10.1137/070693424
+ - 2011 | Simultaneous versus sequential knowledge transfer in an organization | Information Economics  | 10.1016/j.infoecopol.2011.07.003
+ - 1992 | Policy information or information policy? information types in economics and policy | Knowledge and Policy | 10.1007/bf02692776
+ - 1997 | Information Policy or Knowledge Policy? | Understanding Informat | 10.1515/9783110959680.74
+ - 2025 | Knowledge guided deep deterministic policy gradient | Knowledge-Based System | 10.1016/j.knosys.2025.113087
+ - 2021 | Policy Rollout Action Selection with Knowledge Gradient for Sensor Path Planning | 2021 IEEE 24th Interna | 10.23919/fusion49465.2021.9626874
+ - 2023 | Direct RL with Policy Gradient | Reinforcement Learning | 10.1007/978-981-19-7784-8_7
+ - None | Actions, Knowledge, and Information | The Frontiers Collecti | 10.1007/978-3-540-72414-8_3
+ - 2020 | Knowledge-Enhanced Graph Neural Networks for Sequential Recommendation | Information | 10.3390/info11080388
+ - 2024 | Multi-stage knowledge distillation for sequential recommendation with interest knowledge | Information Sciences | 10.1016/j.ins.2023.119841
+ - 2022 | Stochastic cubic-regularized policy gradient method | Knowledge-Based System | 10.1016/j.knosys.2022.109687
+ - 1989 | Knowledge of growth and the growth of knowledge | Information Economics  | 10.1016/0167-6245(89)90020-6
+## cr_decision_focused_al
+ - None | Active Learning and Decision Making | F1000Research Collecti | 10.12688/f1000research.collections.14
+ - 2021 | Decision letter for "The development and construction of an AR ‐guided learning model with focu |  | 10.1111/jcal.12583/v2/decision1
+ - 2021 | Decision letter for "The development and construction of an AR ‐guided learning model with focu |  | 10.1111/jcal.12583/v1/decision1
+ - 2022 | Decision-Focused Learning Without Decision-Making: Learning Locally Optimized Decision Losses | Advances in Neural Inf | 10.52202/068431-0097
+ - None | Combinatorial optimization and decision-focused learning : algorithms, implementations, and app |  | 10.70675/70deb091z7703z4046z8b06z04295ca6a3af
+ - 2022 | Is Active Learning Enough? The Contributions of Misconception-Focused Instruction and Active-Le | BioScience | 10.1093/biosci/biac073
+ - 2023 | Decision letter for "Improving molecular machine learning through adaptive subsampling with act |  | 10.1039/d3dd00037k/v2/decision1
+ - 2022 | Learning Focused Leadership | Learning Focused Leade | 10.4324/9781138609877-ree229-1
+ - 2023 | Decision letter for "Improving molecular machine learning through adaptive subsampling with act |  | 10.1039/d3dd00037k/v1/decision1
+ - 2023 | Decision letter for "Improving molecular machine learning through adaptive subsampling with act |  | 10.1039/d3dd00037k/v3/decision1
+ - 2023 | ACTIVE LEARNING IN A SUSTAINABILITY-FOCUSED COURSE | Proceedings of the 61t | 10.20472/iac.2023.061.003
+ - 2026 | 3D-Learning: Diffusion-Augmented Distributionally Robust Decision-Focused Learning | IEEE INFOCOM 2026 - IE | 10.1109/infocom59046.2026.11571436
+## cr_kill_shared_bias_ranking
+ - 2015 | Computing a journal meta-ranking using paired comparisons and adaptive lasso estimators | Scientometrics | 10.1007/s11192-015-1772-6
+ - 1973 | Ranking by maximum likelihood under a model foe paired comparisons | Communications in Stat | 10.1080/03610927308827035
+ - 2026 | Weak instrument bias in impulse response estimators |  | 10.47004/wp.cem.2026.0126
+ - 2014 | Ranking Intraday Volatility Estimators Using Empirical Criteria |  | 10.2139/ssrn.2481770
+ - 2005 | Bias of Equilibrium-Based Estimators under Biological and Fishery Disequilibria | Fisheries Assessment a | 10.4027/famdis.2005.37
+ - 2020 | Probabilistic performance estimators for computational chemistry methods: Systematic improvemen | The Journal of Chemica | 10.1063/5.0006204
+ - 2020 | Probabilistic performance estimators for computational chemistry methods: Systematic improvemen | The Journal of Chemica | 10.1063/5.0006202
+ - 2014 | Correlation Analysis of Paired Ranking Data | Statistical Methods fo | 10.1007/978-1-4939-1471-5_3
+ - 2026 | Codon usage bias for prose |  | 10.59350/q5pjt-kz952
+ - 2026 | Codon usage bias for prose |  | 10.59350/spckw-2fr91
+ - 1988 | On the asymptotic bias of estimators under parameter drift | Statistics &amp; Proba | 10.1016/0167-7152(88)90054-5
+ - None | Second order bias of geometric fitting estimators |  | 10.11606/t.45.2025.tde-11032025-092129
+## cr_kill_lipschitz_bias_ranking
+ - None | Table 4: Error rates of different traditional time series classification methods with wins, AVG |  | 10.7717/peerj-cs.3460/table-4
+ - None | Table 5: Error rates of different deep learning time series classification methods with wins, A |  | 10.7717/peerj-cs.3460/table-5
+ - 2015 | Funneling funds to elite universities won’t guarantee world ranking success |  | 10.64628/ab.6gqvaxvhp
+ - 2018 | FULLY SEQUENTIAL RANKING AND SELECTION PROCEDURES WITH PAC GUARANTEE | 2018 Winter Simulation | 10.1109/wsc.2018.8632439
+ - 2026 | Beyond Lipschitz: Ranking Binding Affinity in Hyperbolic Space |  | 10.64898/2026.02.01.703164
+ - 2011 | Injection of aggregated error flags as a means to guarantee consistent error detection in CAN | ETFA2011 | 10.1109/etfa.2011.6059172
+ - 2026 | Error Bars for the Arrow of Time: A Transferable Coverage Guarantee for Learned Entropy-Product |  | 10.2139/ssrn.7107018
+ - 1965 | Sorting-Procedure Effects on Ranking Error | PsycEXTRA Dataset | 10.1037/e469432008-010
+ - 2012 | A note on upper Lipschitz stability, error bounds, and critical multipliers for Lipschitz-conti | Mathematical Programmi | 10.1007/s10107-012-0586-z
+ - 2021 | Uganda Systematic Country Diagnostic Update |  | 10.1596/36734
+ - 2024 | Volume guarantee on high-frequency oscillatory ventilation in preterm infants: a systematic rev |  | 10.22541/au.172114948.88561598/v1
+ - 2020 | Additive Systematic Error |  | 10.4135/9781036215194
+## cr_kill_difference_constraints_inference
+ - None |  |  | 10.61686/ztdma35695
+ - 2024 | Polynomial Time Algorithm for Shortest Paths in Interval Temporal Graphs | Algorithms | 10.3390/a17100468
+ - 2011 | Euclidean Shortest Paths | Euclidean Shortest Pat | 10.1007/978-1-4471-2256-2_1
+ - 2024 | Shortest Paths In Interval Temporal Graphs | Proceedings of the 202 | 10.1145/3675888.3678103
+ - None | Shortest Paths | SpringerReference | 10.1007/springerreference_62863
+ - None | Interval Order Representation via Shortest Paths | Studies in Choice and  | 10.1007/978-3-540-79128-7_17
+ - None | Finding shortest gentle paths |  | 10.14711/thesis-b1115261
+ - 2001 | Characterization results of all shortest paths interval routing schemes | Networks | 10.1002/net.1017
+ - 2004 | Shortest paths in simple polygons with polygon-meet constraints | Information Processing | 10.1016/j.ipl.2004.04.010
+ - None | Shortest Paths Among Dynamic Obstacles |  | 10.22215/etd/2019-13533
+ - 2011 | Shortest paths between shortest paths | Theoretical Computer S | 10.1016/j.tcs.2011.05.021
+ - None | Single-Source Shortest Paths, 1999; Thorup | SpringerReference | 10.1007/springerreference_57896
+## cr_kill_bias_graph_measurement
+ - None | On Massey's bound on the worst-case probability of undetected error | Proceedings of 1994 IE | 10.1109/isit.1994.394982
+ - 2019 | Implementation of energy-efficient approximate multiplier with guaranteed worst case relative e | Microelectronics Journ | 10.1016/j.mejo.2019.04.006
+ - 2006 | A lower bound for the worst-case cubature error on spheres of arbitrary dimension | Numerische Mathematik | 10.1007/s00211-006-0686-x
+ - 2022 | Position error vs. signal measurements: An analysis towards lower error bound in sensor network | Digital Signal Process | 10.1016/j.dsp.2022.103637
+ - 2023 | LUT-based Arithmetic Circuit Approximation with Formal Guarantee on Worst Case Relative Error | 2023 IEEE 24th Latin A | 10.1109/lats58125.2023.10154494
+ - 2024 | Worst-Case Per-User Error Bound for Asynchronous Unsourced Multiple Access | 2024 IEEE Internationa | 10.1109/isit57864.2024.10619374
+ - 2024 | Compressive sensing of Internet traffic data using relative-error bound tensor-CUR decompositio | Journal of Network and | 10.1016/j.jnca.2024.103830
+ - 2008 | A power allocation game in a four node relay network: An upper bound on the worst-case equilibr | 2008 International Con | 10.1109/ictel.2008.4652675
+ - None | The worst-case norm of uncertain linear systems under inputs with magnitude bound and rate limi |  | 10.58837/chula.the.2006.1595
+ - None | Exact worst-case communication delay analysis of AFDX network |  | 10.70675/ab27708cz2dcez4457zb91ez684b73b38ce0
+ - 2021 | Theory meets Practice at the Median: A Worst Case Comparison of Relative Error Quantile Algorit | Proceedings of the 27t | 10.1145/3447548.3467152
+ - 2013 | Front Matter | Continuous Soil Gas Me | 10.1520/stp15702013fm
+## cr_kill_coupled_fidelity
+ - None | Toward the Rational Design of Molecular Field-Coupled Nanocomputing Candidates |  | 10.1021/acs.nanolett.6c02459.s001
+ - 2018 | Selecting Candidates Online in Europe: A Comparison Among the Cases of M5S, Podemos and Europea | Democratizing Candidat | 10.1007/978-3-319-76550-1_5
+ - None | AutoTuner: High Fidelity and Robust Parameter Selection for Metabolomics Data Processing |  | 10.1021/acs.analchem.9b04804.s001
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/1uwjki
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/dq3in6
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/jhmm2k
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/wqe019
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/s6zequ
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/tq104p
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/0ieh1m
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/n57wtf
+ - 2023 | Review of: "Correlated noise enhances coherence and fidelity in coupled qubits" |  | 10.32388/65qge5
+## cr_kill_bounded_lipschitz_dual
+ - 1992 | Kantorovich-Rubinstein Norm and Its Application in the Theory of Lipschitz Spaces | Proceedings of the Ame | 10.2307/2159251
+ - 1992 | Kantorovich-Rubinstein norm and its application in the theory of Lipschitz spaces | Proceedings of the Ame | 10.1090/s0002-9939-1992-1097344-5
+ - 2005 | On the Kantorovich–Rubinstein maximum principle for the Fortet–Mourier norm | Annales Polonici Mathe | 10.4064/ap86-2-2
+ - 2022 | Sign intermixing for Riesz bases and frames measured in the Kantorovich–Rubinstein norm | Journal of Approximati | 10.1016/j.jat.2022.105798
+ - 1985 | Lipschitz condition in minimum norm problems on bounded functions | Journal of Approximati | 10.1016/0021-9045(85)90046-2
+ - 2021 | Optimal transport in full-waveform inversion: analysis and practice of the multidimensional Kan | Inverse Problems | 10.1088/1361-6420/abfb4c
+ - None | Relative Gain Array for Norm-Bounded Uncertain Systems |  | 10.1021/ie050790r.s001
+ - None | Relative Gain Array for Norm-Bounded Uncertain Systems |  | 10.1021/ie050790r.s003
+ - None | Relative Gain Array for Norm-Bounded Uncertain Systems |  | 10.1021/ie050790r.s002
+ - 2023 | The Lipschitz Norm for the Vector Space of Lipschitz Real-Valued Functions | Bornologies and Lipsch | 10.1201/9781003047377-5
+ - 2001 | A generalized almost flat manifold under a bounded¶ weak C0, $ \alpha $-norm | Archiv der Mathematik | 10.1007/pl00000513
+ - None | On the stable norm of flat surfaces |  | 10.70675/06ddfab4zdbcez4721zbee1z860b7b5385ef
+## cr_kill_decision_identifiability
+ - 2020 | Local Network Identifiability with Partial Excitation and Measurement | 2020 59th IEEE Confere | 10.1109/cdc42340.2020.9303890
+ - 2024 | Nonlinear identifiability of directed acyclic graphs with partial excitation and measurement | 2024 IEEE 63rd Confere | 10.1109/cdc56724.2024.10886435
+ - 2015 | Identification in dynamic networks: Identifiability and experiment design issues | 2015 54th IEEE Confere | 10.1109/cdc.2015.7402842
+ - None | Identifiability implies robust identifiability | Proceedings of 32nd IE | 10.1109/cdc.1993.325084
+ - 2023 | Combinatorial Characterization for Global Identifiability of Separable Networks with Partial Ex | 2023 62nd IEEE Confere | 10.1109/cdc49753.2023.10383708
+ - 1987 | Decision responsibility, task responsibility, identifiability, and social loafing | Organizational Behavio | 10.1016/0749-5978(87)90020-3
+ - 1974 | Bounds for identification error and a quantitative measure of identifiability | 1974 IEEE Conference o | 10.1109/cdc.1974.270475
+ - 2026 | Identifiability-Guided Bound Tightening for Parameter Identification Under Plant-Model Mismatch | 2026 12th Internationa | 10.1109/codit70676.2026.11630848
+ - 2025 | Decision letter for "Bias and Identifiability in the Bounded Confidence Model" |  | 10.1098/rsos.251253/v2/decision1
+ - 2025 | Decision letter for "Bias and Identifiability in the Bounded Confidence Model" |  | 10.1098/rsos.251253/v1/decision1
+ - 2022 | On Necessary and Sufficient Conditions for Identifiability and Identification of Switching Dyna | 2022 IEEE 61st Confere | 10.1109/cdc51059.2022.9992813
+ - 2021 | Individualized Decision Making Under Partial Identification: ThreePerspectives, Two Optimality  | Harvard Data Science R | 10.1162/99608f92.d07b8d16
+## ep_rbfe_graph_design
+ - 2026 | On the generalization and usability of cofolding models for GPCR drug discovery. | npj drug discovery | 10.1038/s44386-026-00066-1
+ - 2026 | Strategic utilization of chicken bones immobilized by Aspergillus terreus for sustainable biore | Journal of biological  | 10.1186/s13036-025-00599-5
+ - 2025 | Development of a Novel Bionanocomposite Adsorbent for Adsorptive Separation of Dyestuff from Wa | ACS omega | 10.1021/acsomega.5c03133
+ - 2023 | Accelerating Alchemical Free Energy Prediction Using a Multistate Method: Application to Multip | Journal of chemical in | 10.1021/acs.jcim.3c01469
+ - 2023 | The maximal and current accuracy of rigorous protein-ligand binding free energy calculations. | Communications chemist | 10.1038/s42004-023-01019-9
+ - 2020 | Optimal designs for pairwise calculation: An application to free energy perturbation in minimiz | Journal of computation | 10.1002/jcc.26095
+ - 2019 | Optimal Designs of Pairwise Calculation: an Application to Free Energy Perturbation in Minimizi | ChemRxiv | 10.26434/chemrxiv.7965140.v2
+ - 2023 | Improving adsorption performance of L-ascorbic acid from aqueous solution using magnetic rice h | Scientific reports | 10.1038/s41598-023-38093-x
+ - 2024 | Tailoring magnetic Sn-MOFs for efficient amoxicillin antibiotic removal through process optimiz | RSC advances | 10.1039/d3ra08676c
+ - 2019 | Using AMBER18 for Relative Free Energy Calculations. | Journal of chemical in | 10.1021/acs.jcim.9b00105
+ - 2023 | Combinatorial Effects of miRNAs in HSV-2 Infection of Macrophages: An In Silico and In Vitro In | Vaccines | 10.3390/vaccines11091488
+ - 2020 | Optimization and Experimental Design of the Pb<sup>2+</sup> Adsorption Process on a Nano-Fe<sub | ACS omega | 10.1021/acsomega.0c04284
+## ep_cycle_closure
+ - 2026 | Dual-Coordinate Relative Free Energy Simulations Using Machine-Learned Interatomic Potentials. | Journal of chemical th | 10.1021/acs.jctc.6c00824
+ - 2026 | Efficient Binding Affinity Estimation for Fragment-Based Compounds Using a Separated Topologies | Journal of chemical in | 10.1021/acs.jcim.5c03091
+ - 2026 | A Relative Binding Free Energy Framework for Structurally Dissimilar Molecules. | Journal of chemical in | 10.1021/acs.jcim.5c02204
+ - 2025 | Architecture-Independent Absolute Solvation Free Energy Calculations with Neural Network Potent | The journal of physica | 10.1021/acs.jpclett.5c02980
+ - 2026 | One Blob to Rule Them All: A Universal Dual-Topology Nonequilibrium Framework for Relative and  | Journal of chemical th | 10.1021/acs.jctc.6c00932
+ - 2025 | In silico-driven protocol for hit-to-lead optimization: a case study on PDE9A inhibitors. | Journal of computer-ai | 10.1007/s10822-025-00729-7
+ - 2026 | Molecular Dynamics and Free Energy Calculations Predict Binding Mode and Affinity Determinants  | ACS omega | 10.1021/acsomega.5c13583
+ - 2025 | Decoding BCL6 Inhibitors: Computational Insights into the Impact of Water Networks on Potency. | Journal of chemical in | 10.1021/acs.jcim.5c01188
+ - 2026 | Dual-LAO for calculating fast and robust relative binding free energies of simple and complex t | Communications chemist | 10.1038/s42004-026-02022-6
+ - 2026 | Doing More with Less: Accurate and Scalable Ligand Free Energy Calculations by Focusing on the  | Journal of chemical in | 10.1021/acs.jcim.5c02932
+ - 2025 | State Function-Based Correction: A Simple and Efficient Free-Energy Correction Algorithm for La | The journal of physica | 10.1021/acs.jpclett.5c01119
+ - 2026 | Unveiling the KRAS Relationship between Affinity and Dynamics: A Molecular Simulations Study. | Journal of chemical in | 10.1021/acs.jcim.6c01239
+## ep_fep_uncertainty_ranking
+ - 2026 | Efficient Binding Affinity Estimation for Fragment-Based Compounds Using a Separated Topologies | Journal of chemical in | 10.1021/acs.jcim.5c03091
+ - 2026 | One Blob to Rule Them All: A Universal Dual-Topology Nonequilibrium Framework for Relative and  | Journal of chemical th | 10.1021/acs.jctc.6c00932
+ - 2026 | BindFlow: A Free, User-Friendly Pipeline for Absolute Binding Free Energy Calculations Using Fr | Journal of chemical th | 10.1021/acs.jctc.5c02026
+ - 2026 | Bridging between Structure-Based and Data-Driven Affinity Prediction. | Journal of chemical in | 10.1021/acs.jcim.6c00697
+ - 2026 | Reliability of AI Methods in Drug Discovery: Evaluation of Boltz-2 for Structure and Binding Af | Journal of chemical th | 10.1021/acs.jctc.6c01334
+ - 2026 | Reproducibility, validation, and failure modes across classical and AI-driven molecular docking | Journal of computer-ai | 10.1007/s10822-026-00849-8
+ - 2026 | Large-Scale Collaborative Assessment of Binding Free Energy Calculations for Drug Discovery Usi | Journal of chemical in | 10.1021/acs.jcim.6c00089
+ - 2026 | Solvent-Driven Conformational Landscapes of a Tetradentate Schiff Base Ligand and Its Metal Com | Chemistry (Weinheim an | 10.1002/chem.202503460
+ - 2026 | A Deep Learning Framework for the Discovery of Natural-Product Candidate Binders of Acetyl-CoA  | Pharmaceuticals (Basel | 10.3390/ph19071123
+ - 2026 | Evaluating AI-Generated Molecules for Drug Discovery: From Generic Metrics to Translational Rea | International journal  | 10.3390/ijms27135916
+ - 2026 | NEMAT: An Automated Nonequilibrium Free-Energy Framework for Predicting Ligand Affinity in Memb | Journal of chemical in | 10.1021/acs.jcim.5c03089
+ - 2026 | Integrative Computational Chemistry Approaches in Modern Drug Discovery: Advances in Docking, P | Pharmaceutics | 10.3390/pharmaceutics18050565
+## ep_error_cancellation
+ - 2026 | Benchmarking 26 DFT Functionals for Zeolites: Structural Metrics, Tetrahedron-Normalized Proper | Research Square | 10.21203/rs.3.rs-10237727/v1
+ - 2026 | Best practices in `0 K' DFT energy calculations on molecular crystal structures. | Acta crystallographica | 10.1107/s2053229626006169
+ - 2026 | MolCryst-MLIPs: A Machine-Learned Interatomic Potentials Database for Molecular Crystals. | Journal of chemical th | 10.1021/acs.jctc.6c00735
+ - 2026 | Large-Scale Quantum Computing Emulation for Accurate Triplet States of Ir(III) and Pt(II) Phosp | Journal of the America | 10.1021/jacs.6c04752
+ - 2026 | Adiabatic Connection Correlation Functionals in Metallic Solids from Hartree-Fock Gaussian Basi | The journal of physica | 10.1021/acs.jpclett.6c00976
+ - 2026 | A Tutorial on Mechanistic Modeling of Nonstatistical Reactivity: Example of Light and Heat Effe | ACS physical chemistry | 10.1021/acsphyschemau.6c00003
+ - 2026 | Crystal Structure Prediction for Aprotic Ionic Liquids - Searching for the Unknown. | Crystal growth & desig | 10.1021/acs.cgd.5c01674
+ - 2026 | Resolving the trifecta of discrepancies regarding the phosphorus suboxide P&lt;sub&gt;4&lt;/sub | Physical chemistry che | 10.1039/d6cp00698a
+ - 2026 | Intermolecular Interactions of Large Systems: Boron Nitrides, Acenes, and Coronenes. | The journal of physica | 10.1021/acs.jpca.6c01896
+ - 2026 | Solvent Stabilization of Protic Oxonium/Ammonium Intermediates in Cation Radical Cyclization Re | The Journal of organic | 10.1021/acs.joc.6c00258
+ - 2026 | Benchmarking Nanoscale Noncovalent Complexes at the Two-Hundred-Atom Scale with Converged Local | The journal of physica | 10.1021/acs.jpca.6c01097
+ - 2026 | Projection-Based DMRG-in-DFT Embedding Corrected by Nonadditive Exchange-Correlation. | Journal of chemical th | 10.1021/acs.jctc.5c01930
+## ep_quantum_drug
+ - 2026 | Quantum bioinformatics: a systematic review of methods, trends, and challenges. | Briefings in bioinform | 10.1093/bib/bbag383
+ - 2026 | Quantum computing applications in drug discovery. | Briefings in bioinform | 10.1093/bib/bbag274
+ - 2026 | Resource Estimation for VQE on Small Molecules: Impact of Fermion Mappings and Hamiltonian Redu | Journal of computation | 10.1002/jcc.70379
+ - 2026 | Quantum Computing in Drug Discovery Techniques, Challenges, and Emerging Opportunities. | Current drug discovery | 10.2174/0115701638371707250729040426
+ - 2026 | Quantum Computing Calculations of Protein-Ligand Binding Energies Using Decomposition Methods o | Journal of chemical in | 10.1021/acs.jcim.6c00544
+ - 2026 | Exploring quantum frontiers in protein structure prediction: techniques, challenges, and opport | Methods (San Diego, Ca | 10.1016/j.ymeth.2026.04.006
+ - 2026 | Quantum Computing and Quantum Technologies in Drug Discovery and Therapeutics: Evidence, Benchm | Drug design, developme | 10.2147/dddt.s590730
+ - 2026 | QuPepFold: A python package for hybrid quantum-classical protein folding simulations with CVaR- | PloS one | 10.1371/journal.pone.0342012
+ - 2026 | Quantum-enhanced generative artificial intelligence: a critical review of classical limitations | Frontiers in artificia | 10.3389/frai.2026.1836641
+ - 2026 | Quantum medicine: A quantum-mechanical framework for redox biology, disease and precision medic | Clinical and translati | 10.1002/ctm2.70598
+ - 2026 | A Quantum Framework for Protein Binding-Site Structure Prediction on Utility-Level Quantum Proc | Advanced science (Wein | 10.1002/advs.202513641
+ - 2025 | Harnessing AI and Quantum Computing for Revolutionizing Drug Discovery and Approval Processes:  | JMIR bioinformatics an | 10.2196/69800
+## ep_quantum_ranking_ligands
+ - 2026 | Quantum computing applications in drug discovery. | Briefings in bioinform | 10.1093/bib/bbag274
+ - 2026 | Quantum Computing Calculations of Protein-Ligand Binding Energies Using Decomposition Methods o | Journal of chemical in | 10.1021/acs.jcim.6c00544
+ - 2026 | A Quantum Framework for Protein Binding-Site Structure Prediction on Utility-Level Quantum Proc | Advanced science (Wein | 10.1002/advs.202513641
+ - 2026 | Quantum-machine-assisted drug discovery. | npj drug discovery | 10.1038/s44386-025-00033-2
+ - 2026 | Q-CaDD: accelerating in silico methodologies with quantum computation and machine learning for  | Scientific reports | 10.1038/s41598-026-44978-4
+ - 2026 | Benchmarking Classical and Quantum Machine Learning for Potency Prediction across Ten Therapeut | ACS medicinal chemistr | 10.1021/acsmedchemlett.5c00724
+ - 2025 | Coalition of explainable artificial intelligence and quantum computing in precision medicine. | Computational and stru | 10.1016/j.csbj.2025.11.031
+ - 2026 | FLOWR.ROOT - A flow matching-based foundation model for joint multi-purpose structure-aware 3D  | Nature communications | 10.1038/s41467-026-74130-9
+ - 2026 | Topological deep learning for drug-target interaction, virtual screening, and docking scoring:  | Briefings in bioinform | 10.1093/bib/bbag370
+ - 2026 | Diffusion-Based Protein Structure Design: Geometric Modelling, Validation Strategies, and Therm | International journal  | 10.3390/ijms27167151
+ - 2026 | AI-driven computational drug design: tools, workflow and challenges. | RSC advances | 10.1039/d6ra02374f
+ - 2026 | An equivariant pretrained transformer for unified 3D molecular representation learning. | Nature communications | 10.1038/s41467-026-69185-7
+## ep_mf_active_learning
+ - 2026 | A multi-fidelity tabular prior-data fitted network model for accurate prediction and uncertaint | Nature communications | 10.1038/s41467-026-75163-w
+ - 2026 | Machine learning approaches for electrocatalyst design in water splitting: a review for green h | Frontiers in chemistry | 10.3389/fchem.2026.1894425
+ - 2026 | Machine Learning-Empowered Electromagnetic Wave Absorbing Materials: From Forward Prediction to | Molecules (Basel, Swit | 10.3390/molecules31142408
+ - 2025 | Best practices for multi-fidelity Bayesian optimization in materials and molecular research. | Nature computational s | 10.1038/s43588-025-00822-9
+ - 2026 | A Guide to Bayesian Optimization in Bioprocess Engineering. | Biotechnology and bioe | 10.1002/bit.70129
+ - 2026 | Mechanistically Interpretable Artificial Intelligence for Designing Oxygen Electrocatalysts. | Advanced materials (De | 10.1002/adma.74212
+ - 2025 | Guidelines for multi-fidelity Bayesian optimization of molecules and materials. | Nature computational s | 10.1038/s43588-025-00833-6
+ - 2025 | From biomass waste to CO&lt;sub&gt;2&lt;/sub&gt; capture: a multi-fidelity machine learning wor | npj computational mate | 10.1038/s41524-025-01786-0
+ - 2026 | Sustainable Materials Design With Multi-Modal Artificial Intelligence. | Advanced science (Wein | 10.1002/advs.202524273
+ - 2026 | Intelligent Computing for Future Layered Cathodes in Sodium-Ion Batteries. | Small (Weinheim an der | 10.1002/smll.74619
+ - 2025 | Navigating chemical space: multi-level Bayesian optimization with hierarchical coarse-graining. | Chemical science | 10.1039/d5sc03855c
+ - 2025 | Engineering multispecific antibodies with complete killing selectivity through the closed-loop  | mAbs | 10.1080/19420862.2025.2598093
+## ep_fep_active_learning
+ - 2025 | Integrating Machine Learning into Free Energy Perturbation Workflows. | Journal of chemical in | 10.1021/acs.jcim.5c01449
+ - 2025 | Acceleration of the GROMACS Free-Energy Perturbation Calculations on GPUs. | ACS omega | 10.1021/acsomega.5c00151
+ - 2026 | BindFlow: A Free, User-Friendly Pipeline for Absolute Binding Free Energy Calculations Using Fr | Journal of chemical th | 10.1021/acs.jctc.5c02026
+ - 2024 | Machine Learning Guided AQFEP: A Fast and Efficient Absolute Free Energy Perturbation Solution  | Journal of chemical th | 10.1021/acs.jctc.4c00399
+ - 2023 | FEP Protocol Builder: Optimization of Free Energy Perturbation Protocols Using Active Learning. | Journal of chemical in | 10.1021/acs.jcim.3c00681
+ - 2026 | How to Use Quantum Computers for Biomolecular Free Energies. | Journal of chemical th | 10.1021/acs.jctc.5c02088
+ - 2025 | Active Learning FEP Using 3D-QSAR for Prioritizing Bioisosteres in Medicinal Chemistry. | ACS medicinal chemistr | 10.1021/acsmedchemlett.4c00554
+ - 2025 | How does machine learning augment alchemical binding free energy calculations? | Future medicinal chemi | 10.1080/17568919.2025.2463870
+ - 2025 | Hierarchical affinity landscape navigation through learning a shared pocket-ligand space. | Patterns (New York, N. | 10.1016/j.patter.2025.101371
+ - 2026 | Quantum mechanics in drug design: Progress, challenges, and future frontiers. | Communicative & integr | 10.1080/19420889.2025.2603140
+ - 2026 | Free energy calculations in molecular modeling: from classical methods to machine learning. | Journal of molecular m | 10.1007/s00894-026-06678-8
+ - 2026 | The Chemical Imitation Game: Navigating Spaces of Meaning in Language and Chemistry. | Journal of chemical in | 10.1021/acs.jcim.6c01773
+## ep_decision_identifiability
+ - 2026 | TRuE-XAI: causal and explainable ai framework for trustworthy corporate earnings growth forecas | Frontiers in artificia | 10.3389/frai.2026.1885910
+ - 2026 | Knowledge graph representation of the mappings between seizure semiology and epileptogenic zone | Scientific reports | 10.1038/s41598-025-32920-z
+ - 2026 | Understanding nursing graduates' intention to work with older adults: An exploratory structural | International journal  | 10.1016/j.ijnsa.2026.100628
+ - 2025 | Predicting visual aesthetic preferences in Tehran city universities campuses using machine lear | Scientific reports | 10.1038/s41598-025-20922-w
+ - 2026 | Unlocking precision diagnostics: A multimodal framework integrating metabolomics with advanced  | PloS one | 10.1371/journal.pone.0318473
+ - 2025 | Logistics-client stable matching under 4PL to reduce the empty-loaded rate. | PloS one | 10.1371/journal.pone.0308951
+ - 2024 | Comparison of three rapid diagnostic tests for bloodstream infections using Benefit-risk Evalua | Journal of clinical mi | 10.1128/jcm.01096-23
+ - 2025 | A recent survey on instance-dependent positive and unlabeled learning. | Fundamental research | 10.1016/j.fmre.2022.09.019
+ - 2025 | Does Schooling Improve Cognitive Abilities at Older Ages? Causal Evidence From Nonparametric Bo | Demography | 10.1215/00703370-11865131
+ - 2024 | Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compar | PeerJ | 10.7717/peerj.17967
+ - 2021 | Comparison of machine-learning methodologies for accurate diagnosis of sepsis using microarray  | PloS one | 10.1371/journal.pone.0251800
+ - 2023 | Intrageneric cross-reactivity of monospecific rabbit antisera against venoms of the medically m | PLoS neglected tropica | 10.1371/journal.pntd.0011545

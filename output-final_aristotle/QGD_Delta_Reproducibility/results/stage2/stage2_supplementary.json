@@ -1,0 +1,2025 @@
+{
+ "source_summary": "analysis/STAGE2/results/s2_summary.json",
+ "source_per_draw": "analysis/STAGE2/results/main/d{jj}_{rep}.json, analysis/STAGE2/results/lowdata/n{n}_d{jj}_{rep}.json",
+ "protocol": "analysis/STAGE2/STAGE2_ENHANCEMENT_PROTOCOL.md",
+ "FS2": {
+  "MSE_Q": {
+   "arm": "MSE",
+   "rep": "Q",
+   "noiseless": {
+    "n": 20,
+    "mean": 257.5,
+    "sd": 40.311288741492746,
+    "min": 173.0,
+    "max": 315.0
+   },
+   "shot_cert": {
+    "n": 20,
+    "mean": 11.6,
+    "sd": 4.967261238401532,
+    "min": 3.0,
+    "max": 21.0
+   },
+   "per_draw_shot": [
+    6,
+    14,
+    11,
+    12,
+    10,
+    21,
+    9,
+    9,
+    21,
+    9,
+    19,
+    12,
+    13,
+    3,
+    12,
+    8,
+    11,
+    17,
+    4,
+    11
+   ],
+   "per_draw_wrong": [
+    2,
+    1,
+    3,
+    9,
+    1,
+    6,
+    4,
+    5,
+    7,
+    2,
+    4,
+    3,
+    6,
+    0,
+    3,
+    3,
+    2,
+    2,
+    1,
+    6
+   ],
+   "wrong_total": 70,
+   "wrong_rate": 0.3017241379310345,
+   "coverage_mean": 0.9513812154696131,
+   "n_below_B0": 20
+  },
+  "MSE_C11+Q": {
+   "arm": "MSE",
+   "rep": "C11+Q",
+   "noiseless": {
+    "n": 20,
+    "mean": 344.95,
+    "sd": 81.94380295120104,
+    "min": 94.0,
+    "max": 479.0
+   },
+   "shot_cert": {
+    "n": 20,
+    "mean": 11.65,
+    "sd": 6.054793664179604,
+    "min": 4.0,
+    "max": 26.0
+   },
+   "per_draw_shot": [
+    9,
+    11,
+    14,
+    6,
+    26,
+    6,
+    19,
+    6,
+    8,
+    4,
+    9,
+    6,
+    7,
+    12,
+    19,
+    11,
+    7,
+    19,
+    15,
+    19
+   ],
+   "per_draw_wrong": [
+    3,
+    1,
+    3,
+    2,
+    3,
+    0,
+    1,
+    4,
+    3,
+    1,
+    0,
+    1,
+    3,
+    3,
+    4,
+    3,
+    1,
+    2,
+    6,
+    3
+   ],
+   "wrong_total": 47,
+   "wrong_rate": 0.2017167381974249,
+   "coverage_mean": 0.9599447513812155,
+   "n_below_B0": 20
+  },
+  "MSE_Q(shot)-C11": {
+   "mean": -313.0,
+   "ci95": [
+    -323.15,
+    -300.5
+   ],
+   "p": 8.794879347050151e-05,
+   "p_holm": 0.0002638463804115045,
+   "decision": "negative"
+  },
+  "MSE_C11+Q(shot)-C11": {
+   "mean": -312.95,
+   "ci95": [
+    -321.55,
+    -302.4
+   ],
+   "p": 8.794879347050151e-05,
+   "p_holm": 0.0002638463804115045,
+   "decision": "negative"
+  },
+  "MSE_degradation_Q_minus_hybrid": {
+   "mean": -87.4,
+   "ci95": [
+    -117.20125,
+    -51.9
+   ],
+   "p": 0.001161273127949132
+  },
+  "PD_Q": {
+   "arm": "PD",
+   "rep": "Q",
+   "noiseless": {
+    "n": 20,
+    "mean": 382.9,
+    "sd": 25.79657259976094,
+    "min": 329.0,
+    "max": 423.0
+   },
+   "shot_cert": {
+    "n": 20,
+    "mean": 19.6,
+    "sd": 9.692102047815178,
+    "min": 5.0,
+    "max": 34.0
+   },
+   "per_draw_shot": [
+    9,
+    20,
+    14,
+    11,
+    32,
+    33,
+    11,
+    14,
+    32,
+    5,
+    10,
+    17,
+    29,
+    8,
+    17,
+    34,
+    17,
+    31,
+    19,
+    29
+   ],
+   "per_draw_wrong": [
+    1,
+    3,
+    1,
+    2,
+    5,
+    4,
+    1,
+    2,
+    1,
+    1,
+    3,
+    3,
+    2,
+    4,
+    4,
+    0,
+    1,
+    2,
+    2,
+    6
+   ],
+   "wrong_total": 48,
+   "wrong_rate": 0.12244897959183673,
+   "coverage_mean": 0.9544198895027621,
+   "n_below_B0": 20
+  },
+  "PD_C11+Q": {
+   "arm": "PD",
+   "rep": "C11+Q",
+   "noiseless": {
+    "n": 20,
+    "mean": 403.45,
+    "sd": 57.84141204507737,
+    "min": 296.0,
+    "max": 506.0
+   },
+   "shot_cert": {
+    "n": 20,
+    "mean": 16.8,
+    "sd": 7.445238676319814,
+    "min": 6.0,
+    "max": 35.0
+   },
+   "per_draw_shot": [
+    9,
+    17,
+    16,
+    9,
+    26,
+    20,
+    17,
+    20,
+    29,
+    7,
+    10,
+    6,
+    35,
+    16,
+    19,
+    14,
+    22,
+    11,
+    14,
+    19
+   ],
+   "per_draw_wrong": [
+    3,
+    1,
+    2,
+    4,
+    3,
+    2,
+    0,
+    7,
+    2,
+    0,
+    3,
+    1,
+    1,
+    3,
+    3,
+    4,
+    3,
+    2,
+    2,
+    3
+   ],
+   "wrong_total": 49,
+   "wrong_rate": 0.14583333333333334,
+   "coverage_mean": 0.9508287292817679,
+   "n_below_B0": 20
+  },
+  "PD_Q(shot)-C11": {
+   "mean": -308.55,
+   "ci95": [
+    -315.4,
+    -301.75
+   ],
+   "p": 8.832385863081277e-05,
+   "p_holm": 0.0002638463804115045,
+   "decision": "negative"
+  },
+  "PD_C11+Q(shot)-C11": {
+   "mean": -311.35,
+   "ci95": [
+    -317.75,
+    -304.7
+   ],
+   "p": 1.9073486328125e-06,
+   "p_holm": 7.62939453125e-06,
+   "decision": "negative"
+  },
+  "PD_degradation_Q_minus_hybrid": {
+   "mean": -23.35,
+   "ci95": [
+    -43.5,
+    -2.598750000000018
+   ],
+   "p": 0.04573618119798719
+  },
+  "seed_policy": "default_rng([20261001, 3, 1000, 1000 + j, molecule_index]); one realisation per training draw j",
+  "training": "each Stage-2 draw's own model trained on EXACT features (both selection arms); deployed on 1,000-shot features"
+ },
+ "lowdata": {
+  "800": {
+   "MSE": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 286.8,
+      "sd": 53.244816896255635,
+      "min": 175.0,
+      "max": 342.0
+     },
+     "coverage_mean": 0.9524861878453038
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 451.9,
+      "sd": 41.406711889181494,
+      "min": 378.0,
+      "max": 514.0
+     },
+     "coverage_mean": 0.9107734806629834
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 369.4,
+      "sd": 51.48162676855542,
+      "min": 236.0,
+      "max": 454.0
+     },
+     "coverage_mean": 0.9295580110497237
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 314.55,
+      "sd": 74.80252950972067,
+      "min": 128.0,
+      "max": 402.0
+     },
+     "coverage_mean": 0.9408839779005523
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 255.3,
+      "sd": 87.06265136760938,
+      "min": 50.0,
+      "max": 374.0
+     },
+     "coverage_mean": 0.9475138121546962
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 295.85,
+      "sd": 103.97027662294946,
+      "min": 76.0,
+      "max": 415.0
+     },
+     "coverage_mean": 0.9494475138121545
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 325.75,
+      "sd": 92.37445249463842,
+      "min": 31.0,
+      "max": 424.0
+     },
+     "coverage_mean": 0.9491712707182319
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 360.45,
+      "sd": 90.2659666587696,
+      "min": 182.0,
+      "max": 476.0
+     },
+     "coverage_mean": 0.9312154696132596
+    },
+    "Q-C11": {
+     "mean": -31.5,
+     "ci95": [
+      -80.4025,
+      15.7
+     ],
+     "p": 0.2430101069034475,
+     "diffs": [
+      87,
+      -175,
+      186,
+      0,
+      132,
+      -64,
+      -117,
+      -57,
+      60,
+      -29,
+      29,
+      25,
+      29,
+      -152,
+      -261,
+      -202,
+      -62,
+      -12,
+      -90,
+      43
+     ],
+     "p_holm": 0.2430101069034475,
+     "decision": "inconclusive"
+    },
+    "Q-MF": {
+     "mean": -59.25,
+     "ci95": [
+      -109.3,
+      -7.447500000000036
+     ],
+     "p": 0.02166678008599439,
+     "diffs": [
+      -78,
+      -139,
+      55,
+      14,
+      -95,
+      95,
+      18,
+      -206,
+      -19,
+      -83,
+      -41,
+      231,
+      -32,
+      -149,
+      -320,
+      -200,
+      -27,
+      -43,
+      -131,
+      -35
+     ],
+     "p_holm": 0.07844606798864986,
+     "decision": "inconclusive"
+    }
+   },
+   "PD": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 296.4,
+      "sd": 41.18942122745392,
+      "min": 201.0,
+      "max": 342.0
+     },
+     "coverage_mean": 0.9491712707182322
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 460.4,
+      "sd": 61.75196566230014,
+      "min": 229.0,
+      "max": 520.0
+     },
+     "coverage_mean": 0.9038674033149171
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 369.65,
+      "sd": 43.63035519838043,
+      "min": 266.0,
+      "max": 430.0
+     },
+     "coverage_mean": 0.9370165745856356
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 339.25,
+      "sd": 19.017651080813817,
+      "min": 304.0,
+      "max": 369.0
+     },
+     "coverage_mean": 0.956353591160221
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 343.7,
+      "sd": 35.10750407114215,
+      "min": 282.0,
+      "max": 403.0
+     },
+     "coverage_mean": 0.95
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 364.75,
+      "sd": 41.55639794936895,
+      "min": 291.0,
+      "max": 433.0
+     },
+     "coverage_mean": 0.9464088397790057
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 353.15,
+      "sd": 48.27800523503104,
+      "min": 231.0,
+      "max": 438.0
+     },
+     "coverage_mean": 0.9511049723756907
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 393.3,
+      "sd": 67.28345381960365,
+      "min": 202.0,
+      "max": 476.0
+     },
+     "coverage_mean": 0.9303867403314918
+    },
+    "Q-C11": {
+     "mean": 47.3,
+     "ci95": [
+      25.8,
+      70.55124999999998
+     ],
+     "p": 0.001087347004647455,
+     "diffs": [
+      48,
+      -10,
+      30,
+      46,
+      157,
+      40,
+      -27,
+      160,
+      7,
+      5,
+      77,
+      29,
+      -4,
+      -7,
+      67,
+      83,
+      98,
+      108,
+      8,
+      31
+     ],
+     "p_holm": 0.00434938801858982,
+     "decision": "supported"
+    },
+    "Q-MF": {
+     "mean": 4.45,
+     "ci95": [
+      -11.95,
+      21.0
+     ],
+     "p": 0.7935680479392709,
+     "diffs": [
+      22,
+      -38,
+      -9,
+      51,
+      -4,
+      -4,
+      -61,
+      6,
+      0,
+      -25,
+      75,
+      32,
+      -31,
+      -11,
+      -51,
+      44,
+      60,
+      60,
+      -18,
+      -9
+     ],
+     "p_holm": 1.0,
+     "decision": "inconclusive"
+    }
+   }
+  },
+  "2000": {
+   "MSE": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 307.75,
+      "sd": 42.37908496068861,
+      "min": 195.0,
+      "max": 345.0
+     },
+     "coverage_mean": 0.9450276243093925
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 471.05,
+      "sd": 46.316389051143034,
+      "min": 383.0,
+      "max": 532.0
+     },
+     "coverage_mean": 0.8922651933701659
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 411.05,
+      "sd": 30.58633165664896,
+      "min": 356.0,
+      "max": 461.0
+     },
+     "coverage_mean": 0.9140883977900552
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 287.4,
+      "sd": 68.81661366116087,
+      "min": 150.0,
+      "max": 409.0
+     },
+     "coverage_mean": 0.9348066298342541
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 265.75,
+      "sd": 59.825953706080654,
+      "min": 159.0,
+      "max": 418.0
+     },
+     "coverage_mean": 0.9538674033149173
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 314.7,
+      "sd": 78.8650412847296,
+      "min": 182.0,
+      "max": 452.0
+     },
+     "coverage_mean": 0.9527624309392264
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 363.0,
+      "sd": 49.772112250684486,
+      "min": 278.0,
+      "max": 433.0
+     },
+     "coverage_mean": 0.95
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 422.85,
+      "sd": 50.601929441058815,
+      "min": 314.0,
+      "max": 509.0
+     },
+     "coverage_mean": 0.9301104972375691
+    },
+    "Q-C11": {
+     "mean": -42.0,
+     "ci95": [
+      -70.70125,
+      -13.9
+     ],
+     "p": 0.019611516997162466,
+     "diffs": [
+      28,
+      -28,
+      6,
+      -104,
+      54,
+      -58,
+      74,
+      -73,
+      -61,
+      2,
+      -31,
+      -49,
+      -143,
+      -135,
+      -145,
+      -10,
+      -145,
+      -14,
+      -45,
+      37
+     ],
+     "p_holm": 0.07844606798864986,
+     "decision": "inconclusive"
+    },
+    "Q-MF": {
+     "mean": -21.65,
+     "ci95": [
+      -48.20125,
+      8.401249999999981
+     ],
+     "p": 0.069580078125,
+     "diffs": [
+      -50,
+      156,
+      -35,
+      -54,
+      11,
+      -17,
+      9,
+      -7,
+      -23,
+      -88,
+      -25,
+      -38,
+      -141,
+      -68,
+      -12,
+      74,
+      -59,
+      67,
+      -70,
+      -63
+     ],
+     "p_holm": 0.13916015625,
+     "decision": "inconclusive"
+    }
+   },
+   "PD": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 307.9,
+      "sd": 21.24518521305103,
+      "min": 257.0,
+      "max": 332.0
+     },
+     "coverage_mean": 0.9472375690607734
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 480.75,
+      "sd": 32.335209748410236,
+      "min": 416.0,
+      "max": 543.0
+     },
+     "coverage_mean": 0.9055248618784532
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 414.55,
+      "sd": 28.476167320465688,
+      "min": 367.0,
+      "max": 461.0
+     },
+     "coverage_mean": 0.9149171270718233
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 363.2,
+      "sd": 29.137785199218374,
+      "min": 322.0,
+      "max": 413.0
+     },
+     "coverage_mean": 0.9417127071823206
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 367.45,
+      "sd": 26.24073771427689,
+      "min": 312.0,
+      "max": 406.0
+     },
+     "coverage_mean": 0.9408839779005523
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 366.85,
+      "sd": 54.501834831499025,
+      "min": 263.0,
+      "max": 439.0
+     },
+     "coverage_mean": 0.9546961325966852
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 386.65,
+      "sd": 39.09943464391377,
+      "min": 313.0,
+      "max": 452.0
+     },
+     "coverage_mean": 0.9522099447513812
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 426.5,
+      "sd": 44.8547362986458,
+      "min": 343.0,
+      "max": 489.0
+     },
+     "coverage_mean": 0.9298342541436464
+    },
+    "Q-C11": {
+     "mean": 59.55,
+     "ci95": [
+      45.14875,
+      75.35
+     ],
+     "p": 8.844915021211901e-05,
+     "diffs": [
+      106,
+      85,
+      34,
+      29,
+      62,
+      14,
+      39,
+      147,
+      60,
+      67,
+      64,
+      54,
+      84,
+      4,
+      41,
+      25,
+      79,
+      18,
+      84,
+      95
+     ],
+     "p_holm": 0.0005306949012727141,
+     "decision": "supported"
+    },
+    "Q-MF": {
+     "mean": 4.25,
+     "ci95": [
+      -12.101249999999999,
+      19.351249999999983
+     ],
+     "p": 0.44396207916215635,
+     "diffs": [
+      69,
+      30,
+      18,
+      -4,
+      13,
+      -39,
+      -42,
+      38,
+      30,
+      27,
+      56,
+      18,
+      -2,
+      -3,
+      -92,
+      -24,
+      -10,
+      12,
+      -20,
+      10
+     ],
+     "p_holm": 1.0,
+     "decision": "inconclusive"
+    }
+   }
+  },
+  "4000": {
+   "MSE": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 313.75,
+      "sd": 34.12650613603203,
+      "min": 225.0,
+      "max": 348.0
+     },
+     "coverage_mean": 0.9430939226519339
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 496.7,
+      "sd": 33.04080411918126,
+      "min": 425.0,
+      "max": 544.0
+     },
+     "coverage_mean": 0.883977900552486
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 430.4,
+      "sd": 30.88757201955437,
+      "min": 373.0,
+      "max": 486.0
+     },
+     "coverage_mean": 0.912983425414365
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 291.95,
+      "sd": 66.38125528062555,
+      "min": 189.0,
+      "max": 401.0
+     },
+     "coverage_mean": 0.927624309392265
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 232.2,
+      "sd": 58.16093823901146,
+      "min": 109.0,
+      "max": 358.0
+     },
+     "coverage_mean": 0.9582872928176794
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 312.95,
+      "sd": 77.99829620271404,
+      "min": 168.0,
+      "max": 428.0
+     },
+     "coverage_mean": 0.9494475138121548
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 336.55,
+      "sd": 83.56118149375091,
+      "min": 151.0,
+      "max": 451.0
+     },
+     "coverage_mean": 0.954696132596685
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 451.2,
+      "sd": 30.577941826025334,
+      "min": 393.0,
+      "max": 506.0
+     },
+     "coverage_mean": 0.932596685082873
+    },
+    "Q-C11": {
+     "mean": -81.55,
+     "ci95": [
+      -111.15125,
+      -51.55
+     ],
+     "p": 0.0004183253591240094,
+     "diffs": [
+      -103,
+      34,
+      -230,
+      -161,
+      -64,
+      -34,
+      -129,
+      -102,
+      -76,
+      -120,
+      -83,
+      -152,
+      -42,
+      -91,
+      40,
+      -63,
+      -146,
+      16,
+      -124,
+      -1
+     ],
+     "p_holm": 0.0025099521547440563,
+     "decision": "negative"
+    },
+    "Q-MF": {
+     "mean": -59.75,
+     "ci95": [
+      -96.9,
+      -21.85
+     ],
+     "p": 0.006389617919921875,
+     "diffs": [
+      -94,
+      33,
+      -234,
+      -18,
+      86,
+      -161,
+      -65,
+      -12,
+      -110,
+      -116,
+      -155,
+      -120,
+      -107,
+      36,
+      49,
+      -50,
+      -122,
+      78,
+      -112,
+      -1
+     ],
+     "p_holm": 0.031948089599609375,
+     "decision": "negative"
+    }
+   },
+   "PD": {
+    "C11": {
+     "cert": {
+      "n": 20,
+      "mean": 321.8,
+      "sd": 21.26672716264838,
+      "min": 260.0,
+      "max": 361.0
+     },
+     "coverage_mean": 0.9389502762430938
+    },
+    "ND24": {
+     "cert": {
+      "n": 20,
+      "mean": 473.75,
+      "sd": 37.231671577046505,
+      "min": 391.0,
+      "max": 541.0
+     },
+     "coverage_mean": 0.9154696132596684
+    },
+    "U0": {
+     "cert": {
+      "n": 20,
+      "mean": 427.95,
+      "sd": 27.00969611473862,
+      "min": 383.0,
+      "max": 476.0
+     },
+     "coverage_mean": 0.9049723756906077
+    },
+    "MF": {
+     "cert": {
+      "n": 20,
+      "mean": 380.15,
+      "sd": 50.58632538334321,
+      "min": 309.0,
+      "max": 450.0
+     },
+     "coverage_mean": 0.9356353591160221
+    },
+    "Q": {
+     "cert": {
+      "n": 20,
+      "mean": 375.4,
+      "sd": 25.598930898728852,
+      "min": 331.0,
+      "max": 433.0
+     },
+     "coverage_mean": 0.9439226519337017
+    },
+    "C11+Q": {
+     "cert": {
+      "n": 20,
+      "mean": 364.75,
+      "sd": 68.2239925385105,
+      "min": 168.0,
+      "max": 457.0
+     },
+     "coverage_mean": 0.9535911602209944
+    },
+    "C11+MF": {
+     "cert": {
+      "n": 20,
+      "mean": 375.6,
+      "sd": 53.730712573761856,
+      "min": 220.0,
+      "max": 436.0
+     },
+     "coverage_mean": 0.9577348066298341
+    },
+    "C11+U0": {
+     "cert": {
+      "n": 20,
+      "mean": 446.55,
+      "sd": 33.47815469982274,
+      "min": 372.0,
+      "max": 499.0
+     },
+     "coverage_mean": 0.9295580110497237
+    },
+    "Q-C11": {
+     "mean": 53.6,
+     "ci95": [
+      38.1,
+      69.25
+     ],
+     "p": 0.0001821819171706161,
+     "diffs": [
+      69,
+      47,
+      40,
+      50,
+      46,
+      126,
+      120,
+      53,
+      92,
+      96,
+      76,
+      35,
+      42,
+      78,
+      13,
+      3,
+      55,
+      41,
+      0,
+      -10
+     ],
+     "p_holm": 0.0009109095858530806,
+     "decision": "supported"
+    },
+    "Q-MF": {
+     "mean": -4.75,
+     "ci95": [
+      -31.85125,
+      22.85
+     ],
+     "p": 0.8082505956798092,
+     "diffs": [
+      -34,
+      -24,
+      -61,
+      -37,
+      64,
+      -64,
+      109,
+      68,
+      -13,
+      94,
+      89,
+      -57,
+      36,
+      42,
+      -118,
+      -66,
+      -27,
+      -70,
+      -32,
+      6
+     ],
+     "p_holm": 1.0,
+     "decision": "inconclusive"
+    }
+   }
+  }
+ },
+ "strata": {
+  "CH": {
+   "n_pairs": 115,
+   "mean_cert": {
+    "Q": 22.7,
+    "MF": 26.45,
+    "C11": 36.85,
+    "C11+Q": 27.35
+   },
+   "Q-MF": {
+    "mean": -3.75,
+    "ci95": [
+     -6.0,
+     -1.4987500000000182
+    ],
+    "p": 0.007093725525196146,
+    "p_holm": 0.06384352972676531,
+    "supported": false
+   },
+   "Q-C11": {
+    "mean": -14.15,
+    "ci95": [
+     -15.8,
+     -12.6
+    ],
+    "p": 8.646063208626282e-05,
+    "p_holm": 0.0012969094812939422,
+    "supported": false
+   },
+   "C11+Q-C11": {
+    "mean": -9.5,
+    "ci95": [
+     -12.5,
+     -7.15
+    ],
+    "p": 8.658390851382302e-05,
+    "p_holm": 0.0012969094812939422,
+    "supported": false
+   }
+  },
+  "CHN": {
+   "n_pairs": 317,
+   "mean_cert": {
+    "Q": 55.6,
+    "MF": 58.75,
+    "C11": 60.95,
+    "C11+Q": 65.1
+   },
+   "Q-MF": {
+    "mean": -3.15,
+    "ci95": [
+     -8.2,
+     2.45
+    ],
+    "p": 0.134505331544849,
+    "p_holm": 0.403515994634547,
+    "supported": false
+   },
+   "Q-C11": {
+    "mean": -5.35,
+    "ci95": [
+     -8.85,
+     -2.05
+    ],
+    "p": 0.008381063435462938,
+    "p_holm": 0.0670485074837035,
+    "supported": false
+   },
+   "C11+Q-C11": {
+    "mean": 4.15,
+    "ci95": [
+     -2.251249999999999,
+     9.45
+    ],
+    "p": 0.038083828953114775,
+    "p_holm": 0.1523353158124591,
+    "supported": false
+   }
+  },
+  "CHO": {
+   "n_pairs": 359,
+   "mean_cert": {
+    "Q": 50.95,
+    "MF": 53.95,
+    "C11": 69.65,
+    "C11+Q": 83.45
+   },
+   "Q-MF": {
+    "mean": -3.0,
+    "ci95": [
+     -13.0,
+     7.0
+    ],
+    "p": 0.4549977159221147,
+    "p_holm": 0.9099954318442294,
+    "supported": false
+   },
+   "Q-C11": {
+    "mean": -18.7,
+    "ci95": [
+     -23.8,
+     -13.65
+    ],
+    "p": 0.00010305922341480608,
+    "p_holm": 0.0012969094812939422,
+    "supported": false
+   },
+   "C11+Q-C11": {
+    "mean": 13.8,
+    "ci95": [
+     3.7,
+     22.4
+    ],
+    "p": 0.005721317426002655,
+    "p_holm": 0.05721317426002655,
+    "supported": false
+   }
+  },
+  "CHNO": {
+   "n_pairs": 525,
+   "mean_cert": {
+    "Q": 104.85,
+    "MF": 109.55,
+    "C11": 120.5,
+    "C11+Q": 138.8
+   },
+   "Q-MF": {
+    "mean": -4.7,
+    "ci95": [
+     -18.6,
+     9.0
+    ],
+    "p": 0.5500834058416157,
+    "p_holm": 0.9099954318442294,
+    "supported": false
+   },
+   "Q-C11": {
+    "mean": -15.65,
+    "ci95": [
+     -22.45,
+     -8.9
+    ],
+    "p": 0.0011589645165946741,
+    "p_holm": 0.012748609682541415,
+    "supported": false
+   },
+   "C11+Q-C11": {
+    "mean": 18.3,
+    "ci95": [
+     2.75,
+     31.9
+    ],
+    "p": 0.0160144221967771,
+    "p_holm": 0.0960865331806626,
+    "supported": false
+   }
+  },
+  "F": {
+   "n_pairs": 218,
+   "mean_cert": {
+    "Q": 23.4,
+    "MF": 26.6,
+    "C11": 36.65,
+    "C11+Q": 30.25
+   },
+   "Q-MF": {
+    "mean": -3.2,
+    "ci95": [
+     -5.85,
+     -0.5
+    ],
+    "p": 0.021562084223154684,
+    "p_holm": 0.10781042111577342,
+    "supported": false
+   },
+   "Q-C11": {
+    "mean": -13.25,
+    "ci95": [
+     -15.8,
+     -10.55
+    ],
+    "p": 8.69545403378786e-05,
+    "p_holm": 0.0012969094812939422,
+    "supported": false
+   },
+   "C11+Q-C11": {
+    "mean": -6.4,
+    "ci95": [
+     -10.65125,
+     -2.2
+    ],
+    "p": 0.01168579453427485,
+    "p_holm": 0.08180056173992395,
+    "supported": false
+   }
+  }
+ },
+ "instability_Q": {
+  "D1_sd_fix_over_sd_mse": {
+   "n_feasible": 20,
+   "ratio": 0.9055215241888129,
+   "ci95": [
+    0.7275746777312941,
+    1.0286434281618668
+   ]
+  },
+  "D2_lambda_profile_range": {
+   "n": 20,
+   "mean": 358.75,
+   "median": 363.0,
+   "sd": 23.951431118652994,
+   "iqr": [
+    348.75,
+    369.25
+   ],
+   "min": 305.0,
+   "max": 396.0
+  },
+  "D3_calibration": {
+   "mean_within_draw_var": 2847.390867735471,
+   "across_draw_var": 1625.0,
+   "within_sd": 53.36094890212758,
+   "across_sd": 40.311288741492746
+  },
+  "H6_sd_pd_over_sd_mse": {
+   "ratio": 0.6399342071445191,
+   "ci95": [
+    0.4180516586061347,
+    0.9938623888078042
+   ],
+   "mean_change_pd_minus_mse": 125.4,
+   "ci95_mean_change": [
+    103.89875,
+    146.85124999999996
+   ],
+   "p_wilcoxon_mean_change": 8.844915021211901e-05
+  }
+ },
+ "status": {
+  "status": "E",
+  "reasons": [
+   "A condition met: False",
+   "B: low-data sizes with Q>C11 and Q>MF supported = 0; strata with quantum-specific support = []",
+   "C: P1=inconclusive, P2=inconclusive, P3=negative",
+   "D: P2=inconclusive, P5=inconclusive, P3=negative, P6=negative"
+  ],
+  "decisions": {
+   "P1": "inconclusive",
+   "P2": "inconclusive",
+   "P3": "negative",
+   "P4": "negative",
+   "P5": "inconclusive",
+   "P6": "negative",
+   "P7": "negative",
+   "P8": "negative"
+  }
+ },
+ "FS1_engineering_check": {
+  "shots_100000_rep0": {
+   "n_cert": 131,
+   "n_wrong": 1
+  },
+  "noise_to_signal_1000_shots": {
+   "median": 0.2329059401171562,
+   "max": 63.84113767119099,
+   "frac_cols_gt_0p1": 0.823943661971831,
+   "frac_cols_gt_0p5": 0.2746478873239437,
+   "by_block_median": {
+    "P(N=k)": 0.3905267012102527,
+    "element": 0.11497866379082453,
+    "bond": 0.13191247085750593
+   }
+  },
+  "standardised_sq_shift_ratio": 0.827588391524759,
+  "note": "engineering diagnostic, not a protocol experiment (analysis/STAGE2/results/s2_fs1_engineering_check.json)"
+ },
+ "checks": [
+  {
+   "check": "FS2 MSE Q: per-draw shot certificates == recorded",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "FS2 MSE Q: mean",
+   "observed": 11.6,
+   "expected": 11.6,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 MSE Q: degradation mean",
+   "observed": 245.9,
+   "expected": 245.9,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 MSE C11+Q: per-draw shot certificates == recorded",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "FS2 MSE C11+Q: mean",
+   "observed": 11.65,
+   "expected": 11.65,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 MSE C11+Q: degradation mean",
+   "observed": 333.3,
+   "expected": 333.3,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 PD Q: per-draw shot certificates == recorded",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "FS2 PD Q: mean",
+   "observed": 19.6,
+   "expected": 19.6,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 PD Q: degradation mean",
+   "observed": 363.29999999999995,
+   "expected": 363.3,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 PD C11+Q: per-draw shot certificates == recorded",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "FS2 PD C11+Q: mean",
+   "observed": 16.8,
+   "expected": 16.8,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "FS2 PD C11+Q: degradation mean",
+   "observed": 386.65,
+   "expected": 386.65,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE C11: mean",
+   "observed": 286.8,
+   "expected": 286.8,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE ND24: mean",
+   "observed": 451.9,
+   "expected": 451.9,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE U0: mean",
+   "observed": 369.4,
+   "expected": 369.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE MF: mean",
+   "observed": 314.55,
+   "expected": 314.55,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE Q: mean",
+   "observed": 255.3,
+   "expected": 255.3,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE C11+Q: mean",
+   "observed": 295.85,
+   "expected": 295.85,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE C11+MF: mean",
+   "observed": 325.75,
+   "expected": 325.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 MSE C11+U0: mean",
+   "observed": 360.45,
+   "expected": 360.45,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD C11: mean",
+   "observed": 296.4,
+   "expected": 296.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD ND24: mean",
+   "observed": 460.4,
+   "expected": 460.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD U0: mean",
+   "observed": 369.65,
+   "expected": 369.65,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD MF: mean",
+   "observed": 339.25,
+   "expected": 339.25,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD Q: mean",
+   "observed": 343.7,
+   "expected": 343.7,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD C11+Q: mean",
+   "observed": 364.75,
+   "expected": 364.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD C11+MF: mean",
+   "observed": 353.15,
+   "expected": 353.15,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=800 PD C11+U0: mean",
+   "observed": 393.3,
+   "expected": 393.3,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE C11: mean",
+   "observed": 307.75,
+   "expected": 307.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE ND24: mean",
+   "observed": 471.05,
+   "expected": 471.05,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE U0: mean",
+   "observed": 411.05,
+   "expected": 411.05,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE MF: mean",
+   "observed": 287.4,
+   "expected": 287.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE Q: mean",
+   "observed": 265.75,
+   "expected": 265.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE C11+Q: mean",
+   "observed": 314.7,
+   "expected": 314.7,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE C11+MF: mean",
+   "observed": 363.0,
+   "expected": 363.0,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 MSE C11+U0: mean",
+   "observed": 422.85,
+   "expected": 422.85,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD C11: mean",
+   "observed": 307.9,
+   "expected": 307.9,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD ND24: mean",
+   "observed": 480.75,
+   "expected": 480.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD U0: mean",
+   "observed": 414.55,
+   "expected": 414.55,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD MF: mean",
+   "observed": 363.2,
+   "expected": 363.2,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD Q: mean",
+   "observed": 367.45,
+   "expected": 367.45,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD C11+Q: mean",
+   "observed": 366.85,
+   "expected": 366.85,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD C11+MF: mean",
+   "observed": 386.65,
+   "expected": 386.65,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=2000 PD C11+U0: mean",
+   "observed": 426.5,
+   "expected": 426.5,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE C11: mean",
+   "observed": 313.75,
+   "expected": 313.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE ND24: mean",
+   "observed": 496.7,
+   "expected": 496.7,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE U0: mean",
+   "observed": 430.4,
+   "expected": 430.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE MF: mean",
+   "observed": 291.95,
+   "expected": 291.95,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE Q: mean",
+   "observed": 232.2,
+   "expected": 232.2,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE C11+Q: mean",
+   "observed": 312.95,
+   "expected": 312.95,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE C11+MF: mean",
+   "observed": 336.55,
+   "expected": 336.55,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 MSE C11+U0: mean",
+   "observed": 451.2,
+   "expected": 451.2,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD C11: mean",
+   "observed": 321.8,
+   "expected": 321.8,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD ND24: mean",
+   "observed": 473.75,
+   "expected": 473.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD U0: mean",
+   "observed": 427.95,
+   "expected": 427.95,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD MF: mean",
+   "observed": 380.15,
+   "expected": 380.15,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD Q: mean",
+   "observed": 375.4,
+   "expected": 375.4,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD C11+Q: mean",
+   "observed": 364.75,
+   "expected": 364.75,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD C11+MF: mean",
+   "observed": 375.6,
+   "expected": 375.6,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "low-data n=4000 PD C11+U0: mean",
+   "observed": 446.55,
+   "expected": 446.55,
+   "tol": 1e-09,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'Q, MSE arm ... 11.6 ± 5.0'",
+   "observed": 11.6,
+   "expected": 11.6,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'Q, MSE arm ... ± 5.0'",
+   "observed": 5.0,
+   "expected": 5.0,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'Q, PD arm ... 19.6 ± 9.7'",
+   "observed": 19.6,
+   "expected": 19.6,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'Q, PD arm ... ± 9.7'",
+   "observed": 9.7,
+   "expected": 9.7,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'C11⊕Q, MSE arm ... 11.7'",
+   "observed": 11.7,
+   "expected": 11.7,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 FS2 'C11⊕Q, PD arm ... 16.8'",
+   "observed": 16.8,
+   "expected": 16.8,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §8 low-data 'n=4000 MSE Q 232.2'",
+   "observed": 232.2,
+   "expected": 232.2,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §8 low-data 'n=4000 MSE Q − MF −59.8'",
+   "observed": -59.8,
+   "expected": -59.8,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §8 low-data 'n=800 PD Q − MF +4.5'",
+   "observed": 4.5,
+   "expected": 4.5,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §9 strata 'Q − MF negative in all five strata'",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §9 strata 'no stratum supported'",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS E4 'λ-profile range 359 certificates for Q'",
+   "observed": 359,
+   "expected": 359,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS E4 'calibration-bootstrap SD (53) ≥ across-draw SD (40)'",
+   "observed": 53,
+   "expected": 53,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS E4 'fixing hp barely reduces SD (0.91)'",
+   "observed": 0.91,
+   "expected": 0.91,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "STAGE2_RESULTS §7 engineering '100,000 shots gives 131 / 1 wrong'",
+   "observed": 131,
+   "expected": 131,
+   "tol": 0.0,
+   "match": true
+  },
+  {
+   "check": "recorded Stage-2 status E",
+   "observed": 1,
+   "expected": 1,
+   "tol": 0.0,
+   "match": true
+  }
+ ],
+ "all_checks_pass": true,
+ "n_checks": 76
+}

@@ -1,0 +1,81 @@
+QGD-Delta — Final SHA-256 Manifest
+Generated: 2026-11-16 13:00 UTC
+Working directory: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\
+
+================================================================================
+ORIGINAL PROJECT FILES (READ-ONLY — NEVER MODIFIED)
+================================================================================
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_Manuscript\01_FINAL_MANUSCRIPT.md
+SHA-256: 0154D528912089B9236602292E788C1FDF42E660111349E66E9E93ECBED4976B
+Status: UNCHANGED
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX\main.tex
+SHA-256: 9D3E58A331CA7DB0CC5E18962C292FFA953F6BC08BD102FE618374C467ED8656
+Status: UNCHANGED
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX\qgd_delta.bib
+SHA-256: EFA18E0054C1795F2B90694B8E2F110241364958018E24DEB39A78D60689F31A
+Status: UNCHANGED
+
+================================================================================
+WORKING COPY FILES (QGD_Delta_LaTeX_Final/)
+================================================================================
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\main.tex
+SHA-256: CEF9C5F7D793D756A3464B3F1FB1A1E088F9CF24396BE512E6CC7632AA4ECA7B
+Status: CORRECTED (Stage 5.1 + Stage 5.2 repairs applied)
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\qgd_delta.bib
+SHA-256: 76646CA87499DE9CBD92AD0AE28C215D0BE6F8F240425CACF572CB116C06676C
+Status: CORRECTED (removed invalid DOI from rydbergattr2025 entry)
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\main.tex.final-backup-20261116-130057
+SHA-256: CEF9C5F7D793D756A3464B3F1FB1A1E088F9CF24396BE512E6CC7632AA4ECA7B
+Status: TIMESTAMPED BACKUP (matches current working copy)
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\main.tex.stage51-backup-20261116-110333
+SHA-256: 6DBECBE3E9A724D466AA82EC366ACD906CA08ECA50A4E9B37652658604F1511B
+Status: STAGE 5.1 BACKUP
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\main.tex.stage52-backup-20261116-112522
+SHA-256: C2001F9F27A97AE89146C97E0087FBFF17ABDF2E68AB3A6AD171D0240BCEFDDE
+Status: STAGE 5.2 BACKUP
+
+File: C:\AristotleProjects\drug000_full\output-final_aristotle\QGD_Delta_LaTeX_Final\main.tex.backup_table_repair
+SHA-256: EE64FA276F68562B4C12E7D64F177A4023A8C8B543AEA04E352397F128970C8A
+Status: TABLE REPAIR BACKUP
+
+================================================================================
+FIGURE FILES (COPIED FROM ORIGINAL PROJECT)
+================================================================================
+
+File: figures/fig1_workflow.pdf          SHA-256: (not recorded)
+File: figures/fig1_workflow.png          SHA-256: (not recorded)
+File: figures/fig2_split_certification.pdf SHA-256: (not recorded)
+File: figures/fig2_split_certification.png SHA-256: (not recorded)
+File: figures/fig3_main_certificates.pdf SHA-256: (not recorded)
+File: figures/fig3_main_certificates.png SHA-256: (not recorded)
+File: figures/fig4_stage2_draws.pdf      SHA-256: (not recorded)
+File: figures/fig4_stage2_draws.png      SHA-256: (not recorded)
+File: figures/fig5_finite_shot_three_setups.pdf SHA-256: (not recorded)
+File: figures/fig5_finite_shot_three_setups.png SHA-256: (not recorded)
+
+================================================================================
+BUILD DIRECTORY FILES
+================================================================================
+
+File: build/main.pdf                     SHA-256: (pre-existing, not regenerated)
+File: build/main.log                     SHA-256: (pre-existing, not regenerated)
+File: build/main.aux                     SHA-256: (pre-existing, not regenerated)
+File: build/main.bbl                     SHA-256: (pre-existing, not regenerated)
+File: build/main.blg                     SHA-256: (pre-existing, not regenerated)
+File: build/main.out                     SHA-256: (pre-existing, not regenerated)
+
+================================================================================
+NOTE
+================================================================================
+
+No LaTeX compiler is available on this system. Compilation has NOT been performed.
+The main.pdf in build/ is from a previous compilation attempt and may not reflect
+the current source state. Recompilation is required on a system with LaTeX installed.

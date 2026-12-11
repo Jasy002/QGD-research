@@ -1,0 +1,43 @@
+arxiv 0 abs:"chemical accuracy" AND abs:"phase estimation" AND abs:decision
+arxiv 0 abs:"quantum utility" AND abs:chemistry AND abs:"classical hardness"
+arxiv 7 abs:utility AND abs:"resource estimation" AND abs:"quantum chemistry"
+arxiv 1 abs:"quantum advantage" AND abs:"active space" AND abs:"dynamic correlation"
+arxiv 1 abs:"phase estimation" AND abs:"energy difference" AND abs:adaptive
+arxiv 0 abs:"phase estimation" AND abs:"spin crossover"
+arxiv 2 abs:"phase estimation" AND abs:"spin gap"
+arxiv 1 abs:"value of information" AND abs:quantum AND abs:chemistry
+arxiv 1 abs:"quantum computer" AND abs:"relative energies" AND abs:"active space" AND abs:convergence
+arxiv 0 abs:"classically hard" AND abs:molecules AND abs:benchmark AND abs:"quantum computers"
+arxiv 1 abs:"quantum advantage" AND abs:"chemical space" AND abs:multireference
+arxiv 2 abs:"error cancellation" AND abs:"phase estimation"
+arxiv 0 abs:"precision" AND abs:"phase estimation" AND abs:"relative energy" AND abs:"chemical accuracy"
+arxiv 0 abs:"quantum resource" AND abs:uncertainty AND abs:"active space"
+arxiv 0 abs:"which molecules" AND abs:"quantum computer"
+arxiv 0 abs:"quantum-classical boundary" AND abs:chemistry
+arxiv 1 abs:"classical-quantum" AND abs:"advantage boundary"
+arxiv 0 abs:"quantum computing" AND abs:"spin-state energetics"
+arxiv 0 abs:"fault-tolerant" AND abs:"transition metal" AND abs:"spin states" AND abs:"phase estimation"
+arxiv 0 abs:"quantum benchmarking" AND abs:chemistry AND abs:utility
+arxiv 0 abs:"application instances" AND abs:"quantum chemistry" AND abs:hardness
+arxiv 6 abs:"tailored coupled cluster" AND abs:quantum AND abs:"active space"
+arxiv 1 abs:"NEVPT2" AND abs:"quantum phase estimation"
+arxiv 1 abs:"conformal" AND abs:"multireference"
+arxiv 0 abs:"decision" AND abs:"quantum chemistry" AND abs:"uncertainty quantification"
+arxiv 0 abs:"sign" AND abs:"energy gap" AND abs:"quantum algorithm" AND abs:certify
+arxiv 0 abs:"hardness" AND abs:"spin state" AND abs:"quantum computer"
+arxiv 3 abs:"quantum computing" AND abs:"drug discovery" AND abs:"resource estimates"
+openalex 11363 decision-relevant precision quantum chemistry quantum computer
+openalex 31 how many chemical problems require quantum computers classical hardness census
+openalex 175 quantum computing utility chemistry classical hardness quantum resource requirements economic utility
+openalex 8762 active space limitation quantum phase estimation relative energies convergence dynamic correlation
+openalex 12648 chemical accuracy not sufficient relative energy decision quantum computing
+openalex 3705 uncertainty aware quantum resource estimation chemistry
+openalex 12 classical quantum advantage boundary spin gap DMRG NEVPT2 phase estimation
+openalex 13750 sample-based quantum diagonalization relative energies active space convergence
+openalex 721 benchmark set strongly correlated molecules classical hardness quantum algorithms instances
+openalex 3466 selective quantum refinement molecules screening quantum phase estimation
+forward catalyst_feasibility_FTQC Feasibility of accelerating homogeneous catalyst discovery with fault-tolerant quantum computers 3 1
+forward P450_classical_quantum Data for "Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and tomorrow's quantum computers" 7 5
+forward evidence_exponential_advantage Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry 248 32
+forward initial_state_prep Initial State Preparation for Quantum Chemistry on Quantum Computers 59 4
+forward SSE17 Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data of 17 transition metal complexes (SSE17) 31 11

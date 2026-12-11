@@ -1,0 +1,11 @@
+# Python environment used for all frozen stages (S1, S2, FINAL, EXTENSION) and the manuscript package.
+# Recorded in the `env` fields of the frozen result JSONs; Python 3.11.14.
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+rdkit==2026.3.6
+tblite==0.7.0      # GFN2-xTB for X1/X3 and the S2 QM9 xTB cross-check
+pyscf==2.14.0      # only for the frozen S2 reproduction / reference-cost file
+matplotlib==3.11.2 # manuscript figures only
+pypdf
+xlrd

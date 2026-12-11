@@ -1,0 +1,14 @@
+source,query,year,title,doi,venue
+openalex,uncertainty quantification molecular energy differences,2002,The Surface Energy Balance System (SEBS) for estimation of turbulent heat fluxes,https://doi.org/10.5194/hess-6-85-2002,Hydrology and earth system sciences
+openalex,uncertainty quantification molecular energy differences,2019,X-ray photoelectron spectroscopy: Towards reliable binding energy referencing,https://doi.org/10.1016/j.pmatsci.2019.100591,Progress in Materials Science
+arxiv,isomer energy ranking benchmark error cancellation,2004,Calibration of centre-of-mass energies at LEP 2 for a precise measurement of the W boson mass,http://arxiv.org/abs/hep-ex/0410026v1,arXiv
+arxiv,isomer energy ranking benchmark error cancellation,1999,Evaluation of the LEP Centre-of-Mass Energy Above the W-Pair Production Threshold,http://arxiv.org/abs/hep-ex/9901002v2,arXiv
+arxiv,isomerization energies benchmark G4(MP2),2025,Accurate extrapolation of MP2 correlation energies for small correlation-consistent core-valence basis sets,http://arxiv.org/abs/2504.03239v1,arXiv
+openalex,graph-level conformal prediction simultaneous coverage,2019,Conformality in atomic layer deposition: Current status overview of analysis and modelling,https://doi.org/10.1063/1.5060967,Applied Physics Reviews
+openalex,group-conditional Mondrian conformal prediction,2025,Reliable machine learning models in genomic medicine using conformal prediction,https://doi.org/10.3389/fbinf.2025.1507448,Frontiers in Bioinformatics
+arxiv,group-conditional Mondrian conformal prediction,2023,Enterprise Disk Drive Scrubbing Based on Mondrian Conformal Predictors,http://arxiv.org/abs/2306.17169v1,arXiv
+openalex,chemical space calibration uncertainty applicability domain,2018,A chemical survey of exoplanets with ARIEL,https://doi.org/10.1007/s10686-018-9598-x,Experimental Astronomy
+openalex,conformal prediction conformer ranking,2018,Efficient iterative virtual screening with Apache Spark and conformal prediction,https://doi.org/10.1186/s13321-018-0265-z,Journal of Cheminformatics
+openalex,calibrated error bars isomer stability ordering,2018,PTR-ToF-MS product ion distributions and humidity-dependence of biogenic volatile organic compounds,https://doi.org/10.1016/j.ijms.2018.05.003,International Journal of Mass Spectrometry
+arxiv,calibrated error bars isomer stability ordering,2026,Calibration energy and mean curvature flow,http://arxiv.org/abs/2606.04586v3,arXiv
+openalex,conformal prediction GFN2-xTB,2025,"AIMNet2: a neural network potential to meet your neutral, charged, organic, and elemental-organic needs",https://doi.org/10.1039/d4sc08572h,Chemical Science

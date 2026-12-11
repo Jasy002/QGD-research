@@ -1,0 +1,37 @@
+{
+ "n_graphs": 181,
+ "n_edges": 1534,
+ "source": "analysis/STAGE1_AUDIT/results",
+ "tests": {
+  "B0": {
+   "diff": 65,
+   "graphs_nonzero": 90,
+   "p_exact_raw": 2.1954587318174498e-06,
+   "p_exact_holm": 4.3909174636348996e-06
+  },
+  "B3": {
+   "diff": -263,
+   "graphs_nonzero": 137,
+   "p_exact_raw": 6.095248153813094e-36,
+   "p_exact_holm": 3.047624076906547e-35
+  },
+  "B4": {
+   "diff": -153,
+   "graphs_nonzero": 118,
+   "p_exact_raw": 6.915359287732492e-21,
+   "p_exact_holm": 2.0746077863197477e-20
+  },
+  "B5MF": {
+   "diff": -6,
+   "graphs_nonzero": 61,
+   "p_exact_raw": 0.6224108401708023,
+   "p_exact_holm": 0.6224108401708023
+  },
+  "B5WL": {
+   "diff": -171,
+   "graphs_nonzero": 118,
+   "p_exact_raw": 3.1496718856028702e-24,
+   "p_exact_holm": 1.2598687542411481e-23
+  }
+ }
+}

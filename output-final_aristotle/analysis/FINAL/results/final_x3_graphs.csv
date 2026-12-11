@@ -1,0 +1,17 @@
+graph,formula,half,n_edges,covered_2B,covered_PE,covered_CL,covered_BF,covered_GM,n_cert_2B,n_cert_PE,n_cert_CL,n_cert_BF,n_cert_GM,n_wrong_2B,n_wrong_PE,n_wrong_CL,n_wrong_BF,n_wrong_GM
+X3A|P1|C12F8,C12F8,PAF,1,True,True,True,True,True,1,1,1,1,1,0,0,0,0,0
+X3A|P1|C14F10,C14F10,PAF,1,True,True,True,True,True,0,0,0,0,0,0,0,0,0,0
+X3A|P1|C16F10,C16F10,PAF,1,True,True,True,True,True,0,1,1,1,1,0,0,0,0,0
+X3A|P1|C16H10,C16H10,PAH,1,True,False,False,False,True,0,1,1,1,1,0,0,0,0,0
+X3A|P1|C17F12,C17F12,PAF,7,True,True,True,True,True,0,1,1,0,0,0,0,0,0,0
+X3A|P1|C17H12,C17H12,PAH,7,True,True,True,True,True,0,0,0,0,0,0,0,0,0,0
+X3A|P1|C18F12,C18F12,PAF,4,True,True,True,True,True,0,1,1,0,0,0,0,0,0,0
+X3A|P1|C18H12,C18H12,PAH,4,True,True,True,True,True,0,1,0,0,0,0,0,0,0,0
+X3A|P1|C19F12,C19F12,PAF,7,True,True,True,True,True,0,3,3,2,2,0,0,0,0,0
+X3A|P1|C19H12,C19H12,PAH,8,True,True,True,True,True,0,1,1,0,0,0,0,0,0,0
+X3A|P1|C20F12,C20F12,PAF,9,True,False,True,True,True,0,2,0,0,0,0,0,0,0,0
+X3A|P1|C20H12,C20H12,PAH,9,True,True,True,True,True,0,2,1,0,0,0,0,0,0,0
+X3A|P1|C21F14,C21F14,PAF,2,True,True,True,True,True,0,0,0,0,0,0,0,0,0,0
+X3A|P1|C21H14,C21H14,PAH,2,True,True,True,True,True,0,0,0,0,0,0,0,0,0,0
+X3A|P1|C22F12,C22F12,PAF,4,True,False,False,False,False,0,3,3,2,2,0,0,0,0,0
+X3A|P1|C22H12,C22H12,PAH,5,True,False,False,False,False,0,4,4,4,4,0,0,0,0,0
