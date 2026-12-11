@@ -61,6 +61,6 @@ Owner column is a placeholder until the authors assign people.
 
 | ID | Task | Depends on | Done when | Status |
 |---|---|---|---|---|
-| Q1-050 | Algorithm-level lower bound or explicit upper-bound-only scope | - | Stated in the paper and `THEOREM_MAP.md` | [ ] |
-| Q1-051 | Position vs LUCB/racing/best-arm literature | - | Related-work section with fair comparisons | [ ] |
-| Q1-052 | Decide on experiments (or formal-only submission) | - | Decision recorded | [ ] |
+| Q1-050 | Algorithm-level lower bound or explicit upper-bound-only scope | - | Stated in the paper and `THEOREM_MAP.md` | [~] 2026-12-12: Option A (upper-bound-only formal note) decided; to be recorded in `THEOREM_MAP.md` when the paper draft exists (`results/Q1-050_DRQR_PAPER_SCOPE.md`) |
+| Q1-051 | Position vs LUCB/racing/best-arm literature | - | Related-work section with fair comparisons | [~] 2026-12-12: positioning table drafted with required honest statements and prohibited wording (`results/Q1-050_DRQR_PAPER_SCOPE.md`) |
+| Q1-052 | Decide on experiments (or formal-only submission) | - | Decision recorded | [x] 2026-12-12: no chemistry experiment; optional synthetic check only if Option C is taken (`results/Q1-050_DRQR_PAPER_SCOPE.md`) |
