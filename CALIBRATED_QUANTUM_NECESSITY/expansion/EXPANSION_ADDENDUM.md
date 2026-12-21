@@ -67,3 +67,13 @@ changed by the platform.
 
 Any deviation (failed state, memory limit, source change) is appended here with date and reason;
 affected decisions are excluded from the confirmatory count with the reason recorded.
+
+- 2026-12-22 (batch 1 completed): all 21 states computed (BH2+, BeH2, MgH2, CH2+, AlH2,
+  SiH2+, BH2-), no convergence failures. The frozen 7/14 split has 7 calibration decisions,
+  below the 19 needed for a finite floor at delta = 0.05 (and below the 9 needed at 0.10), so
+  the confirmatory phi is not claimable and `results/confirmatory_analysis.json` is labelled
+  `underpowered-exploratory`. Descriptive full-sample floors at cov0.95 (leakage-labelled):
+  quantum 8.43, NEVPT2 4.79, CCSD(T) 0.39 kcal/mol; LOO quantum coverage 0.952; eligible set
+  empty. The floor ordering therefore persists in the new cohort, but this is supporting
+  evidence, not confirmation. A second frozen addendum with further molecules is required
+  before the split can become confirmatory.

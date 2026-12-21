@@ -77,14 +77,26 @@ $\best_d = 0$.
 \end{theorem}
 
 \begin{proof}[Argument]
-Strictness is witnessed by explicit one-decision instances: take $\bhat = 1$, $\bS_d = 3$,
-$g_d = 4$, $\hat g_d^{\mathrm{S}} = 5$ with $\best_d = 2$; then $d \in \Ahi$ but $d \notin \Astar$.
-For the lower inclusion take $g_d = 4$, $\hat g_d^{\mathrm{S}} = 3$, $\best_d = 2$, $\bhat = 0.5$,
-$\bS_d = 3$: $2\bhat < |\hat g| - \best$ fails while $d \in \Astar$. At $\best_d = 0$ the
-definitions of $\Astar$, $\Alo$ and $\Ahi$ coincide term by term. The witnesses are checked as
-closed Lean statements (\texttt{advantage\_band\_sharp\_low},
-\texttt{advantage\_band\_sharp\_high}, \texttt{advantage\_band\_tight\_zero\_best}).
+Strictness is witnessed by explicit one-decision instances, both checked in Lean. For the lower
+inclusion take $g_d = 10$, $\hat g_d^{\mathrm{S}} = 9$, $\bhat = 4$, $\bS_d = 6$,
+$\best_d = 1$: then $d \in \Astar$ ($8 < 10 \le 12$) but $d \notin \Alo$ ($8 < 9-1$ fails).
+For the upper inclusion take $g_d = 7$, $\hat g_d^{\mathrm{S}} = 10$, $\bhat = 4$, $\bS_d = 6$,
+$\best_d = 3$: then $d \in \Ahi$ ($8 < 13$ and $10-3 \le 12$) but $d \notin \Astar$ ($8 < 7$ fails).
+At $\best_d = 0$ with an exact estimate ($\hat g_d^{\mathrm{S}} = g_d$) the three conditions
+coincide: the Lean statement \texttt{advantage\_band\_tight\_zero\_best} gives
+$\Alo \leftrightarrow (\Astar \wedge \Ahi)$, which together with Theorem~\ref{thm:band} yields
+$\Alo = \Astar = \Ahi$. The witnesses are the closed Lean statements
+\texttt{advantage\_band\_sharp\_low}, \texttt{advantage\_band\_sharp\_high} and
+\texttt{advantage\_band\_tight\_zero\_best}.
 \end{proof}
+
+\begin{remark}[Per-decision floors]
+\label{rem:perdecision}
+The Lean statements use a single floor $\bhat$ for the population. Every argument is pointwise in
+the decision $d$, so the results hold verbatim with per-decision floors $\bhat_d$ and bounds
+$\bS_d$ by instantiating the theorem at each decision --- which is exactly how the
+leave-one-out census of Chapter~\ref{ch:methodology} uses them.
+\end{remark}
 
 \begin{theorem}[Monotonicity]
 \label{thm:mono}
