@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" style="font-family:monospace">
+<text x="410" y="30" text-anchor="middle" font-size="15">Track-A decision margins |g| vs 2x floors (cov0.95 full-sample)</text>
+<line x1="120" y1="52" x2="120" y2="480" stroke="#ddd"/>
+<text x="120" y="498" text-anchor="middle" font-size="11">0</text>
+<line x1="190" y1="52" x2="190" y2="480" stroke="#ddd"/>
+<text x="190" y="498" text-anchor="middle" font-size="11">5</text>
+<line x1="259" y1="52" x2="259" y2="480" stroke="#ddd"/>
+<text x="259" y="498" text-anchor="middle" font-size="11">10</text>
+<line x1="329" y1="52" x2="329" y2="480" stroke="#ddd"/>
+<text x="329" y="498" text-anchor="middle" font-size="11">15</text>
+<line x1="398" y1="52" x2="398" y2="480" stroke="#ddd"/>
+<text x="398" y="498" text-anchor="middle" font-size="11">20</text>
+<line x1="468" y1="52" x2="468" y2="480" stroke="#ddd"/>
+<text x="468" y="498" text-anchor="middle" font-size="11">25</text>
+<line x1="537" y1="52" x2="537" y2="480" stroke="#ddd"/>
+<text x="537" y="498" text-anchor="middle" font-size="11">30</text>
+<line x1="607" y1="52" x2="607" y2="480" stroke="#ddd"/>
+<text x="607" y="498" text-anchor="middle" font-size="11">35</text>
+<line x1="677" y1="52" x2="677" y2="480" stroke="#ddd"/>
+<text x="677" y="498" text-anchor="middle" font-size="11">40</text>
+<line x1="746" y1="52" x2="746" y2="480" stroke="#ddd"/>
+<text x="746" y="498" text-anchor="middle" font-size="11">45</text>
+<text x="410" y="518" text-anchor="middle" font-size="12">margin |g| (kcal/mol); vertical lines: 2·bSOTA=4.31 (left), 2·bhat=13.29 (right)</text>
+<text x="242" y="42" text-anchor="middle" font-size="12" fill="#cc6677">A* would need m &gt; 13.29 AND m ≤ 4.31: empty (P7)</text>
+<text x="112" y="64" text-anchor="end" font-size="11">D15</text>
+<circle cx="125.6" cy="60" r="5" fill="#4477aa"/>
+<text x="134.6" y="64" font-size="11">0.40</text>
+<text x="112" y="85" text-anchor="end" font-size="11">D20</text>
+<circle cx="125.8" cy="81" r="5" fill="#4477aa"/>
+<text x="134.8" y="85" font-size="11">0.42</text>
+<text x="112" y="106" text-anchor="end" font-size="11">D17</text>
+<circle cx="129.3" cy="102" r="5" fill="#4477aa"/>
+<text x="138.3" y="106" font-size="11">0.67</text>
+<text x="112" y="127" text-anchor="end" font-size="11">D11</text>
+<circle cx="131.2" cy="123" r="5" fill="#4477aa"/>
+<text x="140.2" y="127" font-size="11">0.81</text>
+<text x="112" y="148" text-anchor="end" font-size="11">D06</text>
+<circle cx="131.6" cy="144" r="5" fill="#4477aa"/>
+<text x="140.6" y="148" font-size="11">0.83</text>
+<text x="112" y="169" text-anchor="end" font-size="11">D16</text>
+<circle cx="135.8" cy="165" r="5" fill="#4477aa"/>
+<text x="144.8" y="169" font-size="11">1.13</text>
+<text x="112" y="190" text-anchor="end" font-size="11">D14</text>
+<circle cx="203.8" cy="186" r="5" fill="#4477aa"/>
+<text x="212.8" y="190" font-size="11">6.02</text>
+<text x="112" y="211" text-anchor="end" font-size="11">D05</text>
+<circle cx="214.9" cy="207" r="5" fill="#4477aa"/>
+<text x="223.9" y="211" font-size="11">6.82</text>
+<text x="112" y="232" text-anchor="end" font-size="11">D07</text>
+<circle cx="246.1" cy="228" r="5" fill="#4477aa"/>
+<text x="255.1" y="232" font-size="11">9.07</text>
+<text x="112" y="253" text-anchor="end" font-size="11">D01</text>
+<circle cx="283.7" cy="249" r="5" fill="#4477aa"/>
+<text x="292.7" y="253" font-size="11">11.77</text>
+<text x="112" y="274" text-anchor="end" font-size="11">D19</text>
+<circle cx="288.1" cy="270" r="5" fill="#4477aa"/>
+<text x="297.1" y="274" font-size="11">12.08</text>
+<text x="112" y="295" text-anchor="end" font-size="11">D04</text>
+<circle cx="331.2" cy="291" r="5" fill="#4477aa"/>
+<text x="340.2" y="295" font-size="11">15.18</text>
+<text x="112" y="316" text-anchor="end" font-size="11">D18</text>
+<circle cx="350.0" cy="312" r="5" fill="#4477aa"/>
+<text x="359.0" y="316" font-size="11">16.53</text>
+<text x="112" y="337" text-anchor="end" font-size="11">D13</text>
+<circle cx="363.7" cy="333" r="5" fill="#4477aa"/>
+<text x="372.7" y="337" font-size="11">17.52</text>
+<text x="112" y="358" text-anchor="end" font-size="11">D12</text>
+<circle cx="374.9" cy="354" r="5" fill="#4477aa"/>
+<text x="383.9" y="358" font-size="11">18.32</text>
+<text x="112" y="379" text-anchor="end" font-size="11">D02</text>
+<circle cx="378.8" cy="375" r="5" fill="#4477aa"/>
+<text x="387.8" y="379" font-size="11">18.60</text>
+<text x="112" y="400" text-anchor="end" font-size="11">D09</text>
+<circle cx="536.9" cy="396" r="5" fill="#4477aa"/>
+<text x="545.9" y="400" font-size="11">29.97</text>
+<text x="112" y="421" text-anchor="end" font-size="11">D03</text>
+<circle cx="552.5" cy="417" r="5" fill="#4477aa"/>
+<text x="561.5" y="421" font-size="11">31.09</text>
+<text x="112" y="442" text-anchor="end" font-size="11">D10</text>
+<circle cx="709.6" cy="438" r="5" fill="#4477aa"/>
+<text x="718.6" y="442" font-size="11">42.37</text>
+<text x="112" y="463" text-anchor="end" font-size="11">D08</text>
+<circle cx="715.8" cy="459" r="5" fill="#4477aa"/>
+<text x="724.8" y="463" font-size="11">42.82</text>
+<line x1="180.0" y1="50" x2="180.0" y2="480" stroke="#228833" stroke-width="2"/>
+<line x1="304.9" y1="50" x2="304.9" y2="480" stroke="#cc6677" stroke-width="2"/>
+</svg>

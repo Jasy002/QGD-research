@@ -1,9 +1,9 @@
 name: CQN Lean (AdvantageEligibility)
 
 # Gate G1 evidence for CALIBRATED_QUANTUM_NECESSITY (see PROTOCOL.md there).
-# The project lives in output-final_aristotle/ (lakefile.toml, lean-toolchain
-# pinning leanprover/lean4:v4.28.0 + mathlib v4.28.0), so CI runs inside the
-# matching official Lean container image.
+# The Lean project lives in output-final_aristotle/ (lakefile.toml +
+# lean-toolchain pinning leanprover/lean4:v4.28.0, mathlib v4.28.0).
+# CI installs elan on a standard Ubuntu runner (no local Lean machine needed).
 
 on:
   push:
@@ -28,11 +28,12 @@ jobs:
     name: Build AdvantageEligibility + axiom audit
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    container: leanprover/lean:v4.28.0
     steps:
       - uses: actions/checkout@v4
-      - name: Mark workspace safe for git
-        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Install elan (pinned toolchain v4.28.0)
+        run: |
+          curl https://elan.lean-lang.org -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.28.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Fetch Mathlib cache
         working-directory: output-final_aristotle
         run: lake exe cache get
@@ -60,11 +61,12 @@ jobs:
     name: Build full RequestProject corpus
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    container: leanprover/lean:v4.28.0
     steps:
       - uses: actions/checkout@v4
-      - name: Mark workspace safe for git
-        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Install elan (pinned toolchain v4.28.0)
+        run: |
+          curl https://elan.lean-lang.org -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.28.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Cache .lake
         uses: actions/cache@v4
         with:
