@@ -7,8 +7,9 @@ Scopus, Web of Science and patent databases were **not** searched (not
 reachable); Poiani/Kalyanakrishnan/Gabillon proceedings full texts not read
 (META tier). Earlier pilot-audit locators:
 `output-final_aristotle/analysis/PILOT_QPE_FLOOR/PRIOR_ART_AUDIT.md`.
-Gate G0 passes fully only after the remaining full-text reads (marked TODO)
-and a Scholar/Scopus/WoS check — scheduled as remaining work, not claimed done.
+Gate G0 passes fully only after a Scholar/Scopus/WoS/patent check and the
+three proceedings full texts noted above — scheduled as remaining work,
+not claimed done.
 
 ## Proposal §15 references — verification status
 
