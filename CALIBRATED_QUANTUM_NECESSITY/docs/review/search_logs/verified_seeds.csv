@@ -1,0 +1,39 @@
+seed,found,route,similarity,arxiv_id,doi,title,year,venue,cited_by_openalex,openalex_id
+lee2023,True,arXiv id_list 2208.02199,,2208.02199,,Is there evidence for exponential quantum advantage in quantum chemistry?,2022,,,
+chan2024,True,arXiv id_list 2407.11235,,2407.11235,,"Quantum chemistry, classical heuristics, and quantum advantage",2024,,,
+goings2022,True,arXiv id_list 2202.01244,,2202.01244,,Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and tomorrow's quantum computers,2022,,,
+bellonzi2024,True,arXiv id_list 2406.06335,,2406.06335,,Feasibility of accelerating homogeneous catalyst discovery with fault-tolerant quantum computers,2024,,,
+lin2026_sqd,True,arXiv id_list 2609.16558,,2609.16558,,Tailored coupled cluster method with sample-based quantum diagonalization: Application to titanium-based metallocene catalytic reactions for 1-hexene production,2026,,,
+castaldo2026,True,arXiv id_list 2603.19081,,2603.19081,,Utility-scale quantum computational chemistry,2026,,,
+ollitrault2020,True,OpenAlex title search,1.0,,https://doi.org/10.1021/acs.jctc.5c01512,Improving the Runtime of Quantum Phase Estimation for Chemistry through Basis Set Optimization,2025,Journal of Chemical Theory and Computation,10,https://openalex.org/W4416538630
+reiher2021_uq,True,arXiv id_list 2109.03732,,2109.03732,,Molecule-specific Uncertainty Quantification in Quantum Chemical Studies,2021,,,
+simm2016,True,arXiv id_list 1603.08557,,1603.08557,,Systematic Error Estimation for Chemical Reaction Energies,2016,,,
+rado_sse17,True,Crossref DOI 10.1039/D4SC05471G,,,10.1039/D4SC05471G,Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data of 17 transition metal complexes (SSE17),2024,Chemical Science,,
+legeza2026,True,arXiv id_list 2603.28648,,2603.28648,,Hunting for quantum advantage in electronic structure calculations is a highly non-trivial task,2026,,,
+hosseini2026,True,arXiv id_list 2603.08883,,2603.08883,,Parallel iQCC Enables 200 Qubit Scale Quantum Chemistry on Accelerated Computing Platforms Surpassing Classical Benchmarks in Ruthenium Catalysts,2026,,,
+oh2026,True,arXiv id_list 2604.26813,,2604.26813,,Classical simulation of free-fermionic dynamics and quantum chemistry with magic input,2026,,,
+bowles2024,True,arXiv id_list 2403.07059,,2403.07059,,Better than classical? The subtle art of benchmarking quantum machine learning models,2024,,,
+danaci2026,True,OpenAlex title search,1.0,,https://doi.org/10.48550/arxiv.2605.21346,Evidence of Quantum Machine Learning Advantage with Tens of Noisy Qubits,2026,arXiv,3,https://openalex.org/W7162020353
+matsuura2026,True,OpenAlex title search,0.873,,https://doi.org/10.48550/arxiv.2609.03220,Discretization-Aware Fine-Tuning for Quantum Machine Learning with Chemical Foundation Models,2026,arXiv,0,https://openalex.org/W7208718580
+hafid2025,True,OpenAlex title search,1.0,,https://doi.org/10.48550/arxiv.2504.12893,Hardness of classically sampling quantum chemistry circuits,2025,arXiv,8,https://openalex.org/W4417090790
+angelopoulos2021,True,arXiv id_list 2107.07511,,2107.07511,,A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification,2021,,,
+lei2018,True,OpenAlex title search,1.0,,https://doi.org/10.1080/01621459.2017.1307116,Distribution-Free Predictive Inference for Regression,2018,Journal of the American Statistical Association,2660,https://openalex.org/W2964060211
+bates2021_crc,True,OpenAlex title search,1.0,,https://doi.org/10.48550/arxiv.2208.02814,Conformal Risk Control,2024,International Conference on Learning Representations,517,https://openalex.org/W4290055968
+jin2023_selection,True,OpenAlex title search,1.0,,https://doi.org/10.48550/arxiv.2210.01408,Selection by Prediction with Conformal p-values,2022,arXiv,158,https://openalex.org/W4302306162
+gibbs2021,True,OpenAlex title search,1.0,,https://doi.org/10.48550/arxiv.1904.06019,Conformal Prediction Under Covariate Shift,2019,neural information processing systems,1498,https://openalex.org/W2936788460
+kaufmann2016,True,OpenAlex title search,1.0,,,On the complexity of best-arm identification in multi-armed bandit models,2016,Journal of Machine Learning Research,583,https://openalex.org/W3003196782
+kalyanakrishnan2012,True,OpenAlex title search,1.0,,,PAC Subset Selection in Stochastic Multi-armed Bandits,2012,,160,https://openalex.org/W2168810201
+evendar2006,False,OpenAlex title search,0.408,,https://doi.org/10.48550/arxiv.1801.09597,Deep Reinforcement Learning using Capsules in Advanced Game Environments,2018,arXiv,25,https://openalex.org/W2787131394
+gabillon2012,True,OpenAlex title search,1.0,,,Best Arm Identification: A Unified Approach to Fixed Budget and Fixed Confidence,2012,neural information processing systems,345,https://openalex.org/W2103405567
+poiani2022,True,OpenAlex title search,1.0,,https://doi.org/10.52202/068431-1298,Multi-Fidelity Best-Arm Identification,2022,neural information processing systems,18,https://openalex.org/W7133245578
+poiani2024,True,OpenAlex title search,0.835,,https://doi.org/10.52202/079017-3874,Optimal Multi-Fidelity Best-Arm Identification,2024,neural information processing systems,11,https://openalex.org/W4415795564
+tang2018,True,OpenAlex title search,1.0,,https://doi.org/10.1145/3313276.3316310,A quantum-inspired classical algorithm for recommendation systems,2019,ACM Symposium on Theory of Computing (STOC),775,https://openalex.org/W2880299821
+cao2019,True,OpenAlex title search,1.0,,https://doi.org/10.1021/acs.chemrev.8b00803,Quantum Chemistry in the Age of Quantum Computing,2019,Chemical Reviews,2570,https://openalex.org/W2906538035
+vonburg2021,True,OpenAlex title search,1.0,,https://doi.org/10.1103/physrevresearch.3.033055,Quantum computing enhanced computational catalysis,2021,Physical Review Research,430,https://openalex.org/W3045800111
+howquantum2020,True,arXiv id_list 2009.12472,,2009.12472,,How will quantum computers provide an industrially relevant computational advantage in quantum chemistry?,2020,,,
+low2019_qubitization,True,OpenAlex title search,1.0,,https://doi.org/10.22331/q-2019-07-12-163,Hamiltonian Simulation by Qubitization,2019,Quantum,1877,https://openalex.org/W2535738892
+iqpe_wang2023,True,arXiv id_list 2304.09827,,2304.09827,,Efficient ground-state energy estimation and certification on early fault-tolerant quantum computers,2023,,,
+robust_rpe,True,arXiv id_list 2007.08697,,2007.08697,,Evaluating energy differences on a quantum computer with robust phase estimation,2020,,,
+cerezo2022,True,OpenAlex title search,1.0,,https://doi.org/10.1038/s43588-022-00311-3,Challenges and opportunities in quantum machine learning,2022,Nature Computational Science,1299,https://openalex.org/W4296126438
+sqd_openalex_top,True,OpenAlex title search,1.0,,https://doi.org/10.1088/2058-9565/adb781,Quantum-centric computation of molecular excited states with extended sample-based quantum diagonalization,2025,Quantum Science and Technology,116,https://openalex.org/W4407685928
+gundlach2025,True,OpenAlex title search,1.0,,https://doi.org/10.1109/qce65121.2025.00249,Quantum Advantage in Computational Chemistry?,2025,IEEE International Conference on Quantum Computing and Engineering (QCE),9,https://openalex.org/W4416875003

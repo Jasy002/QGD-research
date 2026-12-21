@@ -1,9 +1,11 @@
 # Gate G0 — positioning dossier (proposal §4, §15; Milestone M1)
 
-**Status: PROVISIONAL.** Searches run 2026-10-01/02 (pilot + bottleneck audits,
-logged in-repo) plus title clearance 2026-12-08. Google Scholar, Scopus, Web
-of Science and patent databases were **not** searched (not reachable); full
-texts below are as recorded in
+**Status: PROVISIONAL (upgraded 2026-12-21).** A rigorous targeted review
+was completed (`LITERATURE_REVIEW.md` in this folder: 14 logged queries, 38
+verified seeds, 30 full texts targeted-read). Remaining gaps: Google Scholar,
+Scopus, Web of Science and patent databases were **not** searched (not
+reachable); Poiani/Kalyanakrishnan/Gabillon proceedings full texts not read
+(META tier). Earlier pilot-audit locators:
 `output-final_aristotle/analysis/PILOT_QPE_FLOOR/PRIOR_ART_AUDIT.md`.
 Gate G0 passes fully only after the remaining full-text reads (marked TODO)
 and a Scholar/Scopus/WoS check — scheduled as remaining work, not claimed done.
@@ -13,13 +15,13 @@ and a Scholar/Scopus/WoS check — scheduled as remaining work, not claimed done
 | Ref | Work | Full text read? | Overlap with this thesis (X+Y+Z of pilot audit) | Precedent for SOTA-relative calibrated eligibility? |
 |---|---|---|---|---|
 | 1 | Lee et al., Nat Commun 14, 1952 (2023) | Abstract/intro + state-preparation sections (pilot P13) | Reviews evidence; finds none for exponential advantage. No decision-level eligible set, no calibrated floor census | No |
-| 2 | Chan, arXiv:2407.11233/2407.11235 (2024) | TODO full text (abstract-level in proposal §4) | Classification of advantage avenues; no finite-sample floor, no SOTA estimand | No (to confirm at full-text read) |
+| 2 | Chan, arXiv:2407.11233/2407.11235 (2024) | **FULL targeted-read 2026-12-21** (`LITERATURE_REVIEW.md` Theme A) | Classification of advantage avenues; no finite-sample floor, no SOTA estimand | No (to confirm at full-text read) |
 | 3 | arXiv:2202.01244 (P450 Cpd I) | **Full text** (pilot P2, incl. appendices) | Clearest published "gap ≤ floor ⇒ precision cannot help" instance (0.02 kcal/mol doublet–quartet). Single system, no census, no band identification | No |
-| 4 | Legeza et al. 2603.28648; Hosseini Jenab 2603.08883; Oh 2604.26813 (2026) | TODO full text (identified in bottleneck search, ~3,000 records, 17 full texts across finalists) | Classical DMRG/iQCC/dequantization boundary movers — the SOTA side of the census, not the estimand | No (to confirm) |
+| 4 | Legeza et al. 2603.28648; Hosseini Jenab 2603.08883; Oh 2604.26813 (2026) | **FULL targeted-read 2026-12-21** (all three; Themes A/C of `LITERATURE_REVIEW.md`; Hosseini = vendor preprint, discounted) | Classical DMRG/iQCC/dequantization boundary movers — the SOTA side of the census, not the estimand | No (to confirm) |
 | 5 | Bowles et al., arXiv:2403.07059 (2024) | Abstract-level (project QGD audits) | QML benchmarking pitfalls; no certification endpoint with calibrated floor | No |
-| 6 | Danaci et al., arXiv:2605.21346 (2026) | TODO full text | QML advantage on *quantum data* (different task) | No |
-| 7 | Matsuura & Johri, arXiv:2609.03220 (2026) | TODO full text | Beats *matched* baseline at 10 qubits; thesis comparator is unrestricted SOTA | No |
-| 8 | Hafid et al., arXiv:2504.12893 (2025) | TODO full text | Sampling hardness, not decision certification | No |
+| 6 | Danaci et al., arXiv:2605.21346 (2026) | **FULL targeted-read 2026-12-21** | QML advantage on *quantum data* (different task) | No |
+| 7 | Matsuura & Johri, arXiv:2609.03220 (2026) | **FULL targeted-read 2026-12-21** | Beats *matched* baseline at 10 qubits; thesis comparator is unrestricted SOTA | No |
+| 8 | Hafid et al., arXiv:2504.12893 (2025) | **FULL targeted-read 2026-12-21** | Sampling hardness, not decision certification | No |
 | 9 | Project documents (REPORT/STAGE2/STAGE3, BREAKTHROUGH blueprint, PILOT_QPE_FLOOR, bottleneck, novelty audit, THEOREM_MAP) | In-repo, read | Supply: decision-layer theory (DRQR), pilot floors census inputs, negative QGD attribution | n/a (own work) |
 
 ## Searches already run (evidence in repo)
@@ -56,8 +58,10 @@ method", "quantum advantage achieved", "outperforms SOTA", "validated on hardwar
 
 ## Remaining for full G0 (remaining-work chapter)
 
-1. Full-text reads marked TODO above (Chan; 2026 DMRG/iQCC trio; Danaci;
-   Matsuura & Johri; Hafid).
+1. DONE 2026-12-21: Chan, Legeza/Hosseini/Oh, Danaci, Matsuura & Johri, Hafid
+   (FULL targeted reads in `LITERATURE_REVIEW.md`). Still open: Poiani et al.
+   2022/2024, Kalyanakrishnan et al. 2012, Gabillon et al. 2012 proceedings
+   full texts (META/ABSTRACT tier in the review).
 2. Forward citations from ≥5 seed papers; Scholar/Scopus/WoS/patent search via
    institute library access.
 3. Proppe et al. 2016 verification attempt via library.

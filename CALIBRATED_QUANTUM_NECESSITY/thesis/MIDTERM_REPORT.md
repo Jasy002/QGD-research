@@ -106,9 +106,13 @@ confidence intervals. That gap is this thesis.
 
 ## 2. Literature survey and positioning (proposal §4; Gate G0)
 
-Full dossier: `../docs/G0_POSITIONING_DOSSIER.md` (status: **PROVISIONAL** —
-Google Scholar/Scopus/WoS/patents not searched; several §15 full texts remain
-to be read, listed there as remaining work).
+Full dossier: `../docs/G0_POSITIONING_DOSSIER.md`; rigorous review:
+`../docs/LITERATURE_REVIEW.md` (14 logged queries, 517 arXiv hits screened
+top-10, 38 seeds bibliographically verified 37/38, **30 full texts
+targeted-read** with per-source evidence tiers and locators). G0 status
+remains **PROVISIONAL** only for Scholar/Scopus/WoS/patents (not searched)
+and three bandit-proceedings full texts (META tier, used for existence
+only — no quantitative claim in this report depends on a META source).
 
 | Prior work | Establishes | Does not establish (supplied here) |
 |---|---|---|
