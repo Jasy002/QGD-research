@@ -18,6 +18,7 @@ thesis on branch `thesis/cqn-midterm`. Stage 1 = Aim 1 (Lean formal theory)
 | `census/data/` | Frozen datasets (Track A primary n=20; SSE17/Track C secondary) + SHA-256 manifest |
 | `census/scripts/` | `build_dataset.py` → `census.py` → `make_figures.py` (stdlib Python, seeded) |
 | `census/results/`, `census/figures/` | Census JSON/CSV/tables; SVG figures |
+| `journal/` | Q1 submission package (manuscript, bib, TIFFs, cover letter, checklists, expansion protocol, red team) |
 | `../output-final_aristotle/RequestProject/AdvantageEligibility.lean` | Aim 1 formalization (band/sharpness/monotonicity/P7) |
 | `../.github/workflows/cqn-lean.yml` | CI: elan install, Mathlib cache, target build + axiom audit, full-corpus build |
 

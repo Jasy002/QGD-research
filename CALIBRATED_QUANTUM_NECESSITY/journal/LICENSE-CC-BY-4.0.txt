@@ -1,0 +1,11 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — NOTICE
+
+Manuscript text and figures in this folder are intended for release under
+CC BY 4.0 upon author confirmation at submission:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt under the terms of that licence with
+appropriate credit. Third-party data retain their own licences
+(e.g. SSE17 under CC BY 3.0, Radoń et al., Chem. Sci. 2024) — see
+SUPPLEMENTARY.md. This notice is a summary, not the legal code; the
+licence takes effect only when the authors confirm it (QMI_CHECKLIST.md).

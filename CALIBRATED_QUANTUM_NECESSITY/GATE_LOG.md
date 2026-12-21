@@ -11,3 +11,5 @@
 
 Protocol freeze: `PROTOCOL.md` committed before `census/results/` (git history
 on this branch is the timestamp evidence).
+
+**Q1 journal sprint (2026-12-21):** journal package drafted (`journal/`: manuscript 224w abstract, 37-entry bib, 300-dpi TIFFs, cover letter, QMI checklist, expansion protocol frozen for n>=59 confirmatory census, red-team review). Remaining blockers are author/admin (declarations, Zenodo DOI, format conversion) + Scholar/Scopus G0 completion + desktop-compute census expansion. No new confirmatory claims made.
