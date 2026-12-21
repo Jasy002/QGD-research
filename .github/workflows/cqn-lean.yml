@@ -1,0 +1,79 @@
+name: CQN Lean (AdvantageEligibility)
+
+# Gate G1 evidence for CALIBRATED_QUANTUM_NECESSITY (see PROTOCOL.md there).
+# The project lives in output-final_aristotle/ (lakefile.toml, lean-toolchain
+# pinning leanprover/lean4:v4.28.0 + mathlib v4.28.0), so CI runs inside the
+# matching official Lean container image.
+
+on:
+  push:
+    branches: [thesis/cqn-midterm, main]
+    paths:
+      - "output-final_aristotle/RequestProject/**"
+      - "output-final_aristotle/lakefile.toml"
+      - "output-final_aristotle/lake-manifest.json"
+      - "output-final_aristotle/lean-toolchain"
+      - ".github/workflows/cqn-lean.yml"
+  pull_request:
+    paths:
+      - "output-final_aristotle/RequestProject/**"
+      - "output-final_aristotle/lakefile.toml"
+      - "output-final_aristotle/lake-manifest.json"
+      - "output-final_aristotle/lean-toolchain"
+      - ".github/workflows/cqn-lean.yml"
+  workflow_dispatch:
+
+jobs:
+  cqn-target:
+    name: Build AdvantageEligibility + axiom audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    container: leanprover/lean:v4.28.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mark workspace safe for git
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Fetch Mathlib cache
+        working-directory: output-final_aristotle
+        run: lake exe cache get
+      - name: Build the CQN module (Gate G1 target)
+        working-directory: output-final_aristotle
+        run: lake build RequestProject.AdvantageEligibility
+      - name: Axiom audit (#print axioms must list only standard axioms)
+        working-directory: output-final_aristotle
+        run: |
+          cat > /tmp/AxiomCheck.lean <<'EOF'
+          module
+          public import RequestProject.AdvantageEligibility
+          open DRQR
+          #print axioms advantage_eligibility_band
+          #print axioms advantage_eligibility_band_set
+          #print axioms advantage_eligibility_mono_set
+          #print axioms advantage_empty_of_floor_order
+          #print axioms advantage_band_sharp_low
+          #print axioms advantage_band_sharp_high
+          EOF
+          lake env lean /tmp/AxiomCheck.lean | tee axiom-audit.txt
+          ! grep -E "sorry|Lean.ofReduceBool" axiom-audit.txt
+
+  full-build:
+    name: Build full RequestProject corpus
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    container: leanprover/lean:v4.28.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mark workspace safe for git
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Cache .lake
+        uses: actions/cache@v4
+        with:
+          path: output-final_aristotle/.lake
+          key: lean-v4.28.0-${{ hashFiles('output-final_aristotle/lake-manifest.json') }}
+          restore-keys: lean-v4.28.0-
+      - name: Fetch Mathlib cache
+        working-directory: output-final_aristotle
+        run: lake exe cache get
+      - name: lake build (default target RequestProject)
+        working-directory: output-final_aristotle
+        run: lake build
