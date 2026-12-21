@@ -1,0 +1,332 @@
+# Midterm Thesis Progress Report
+
+## Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular Energy Ordering
+
+**Author:** `[TBD — see ../INPUTS.md]` · **Guide:** `[TBD]` · **Department/Institute:** `[TBD]`
+**Stage:** MTech midterm (Stage 1 of the refined research proposal)
+**Companion artefacts:** `../PROTOCOL.md` (frozen protocol) ·
+`../docs/G0_POSITIONING_DOSSIER.md` · `../census/` (dataset, scripts, results) ·
+`../../output-final_aristotle/RequestProject/AdvantageEligibility.lean` ·
+`../GATE_LOG.md`
+
+> Front-matter fields above are placeholders from `../INPUTS.md`; they are the
+> only author-supplied items outstanding. No scientific value in this report
+> depends on them.
+
+---
+
+## Abstract
+
+Molecular screening decisions depend on the *sign* of an energy gap, not on
+chemical accuracy of the energies themselves. A cheap method settles a decision
+only when its error bound is smaller than the decision margin; otherwise an
+expensive reference calculation must be invoked. This thesis replaces the
+baseline-relative question "does a quantum method beat a weak classical
+baseline?" with the state-of-the-art (SOTA)-relative question: **is there any
+molecular energy-ordering decision that a quantum estimator can certify at a
+calibrated error level while the best available classical method cannot?**
+
+Stage 1 (this midterm) (i) formalizes the *advantage-eligible set*
+`A* = {d : 2·b̂ < |g_d| ≤ 2·b_d^SOTA}` in Lean 4, proving the identification
+band `A*_lo ⊆ A* ⊆ A*_hi` with sharpness counterexamples, monotonicity in both
+error floors, and the floor-ordering necessity `b̂ < b_d^SOTA`; and
+(ii) runs a calibrated census of the eligible fraction `phi` on the pilot
+Track-A population (20 molecular decisions with exact FCI/cc-pVDZ reference
+gaps, classical CASCI(k_Q) quantum-model answers, and computed classical
+comparators), under a protocol frozen before the census computation.
+
+**Result.** The quantum (CASCI(k_Q)) floor is far above the classical floors
+(full-sample cov0.95: quantum 6.65 kcal/mol vs NEVPT2 2.16, CCSD(T) 2.75).
+Under the primary analysis (leave-one-out conformal floors, coverage 0.95,
+NEVPT2 comparator) and every pre-registered sensitivity (coverage 0.90,
+CCSD(T) comparator, 200 nested resplits, family leave-one-out),
+**A*_lo = A* = A*_hi = ∅ (0/20), phi_lo = phi_hi = 0 with two-sided 95%
+Clopper–Pearson upper bound 0.168** (one-sided upper bound 0.139). By the
+formal floor-ordering theorem, SOTA-relative quantum advantage is excluded
+in this population by the floor ordering alone. Leave-one-out quantum-floor
+coverage is 0.95 (95% CP interval [0.75, 1.00]), but family transfer is
+asymmetric (hydride→diatomic 1.00, diatomic→hydride 0.64 at cov0.90), so the
+floor is *empirically* calibrated per population, not distribution-free.
+Stage 1 therefore concludes with a SOTA-relative boundary result, exactly
+the outcome the proposal identifies as publishable when Gate S0 fires.
+Aim 3 (hardware superiority demonstration) is not attempted: no quantum
+hardware resource is available (Gate S1).
+
+**Keywords:** quantum computational chemistry; decision-level certification;
+split conformal prediction; active-space error floor; matched controls;
+Lean 4 formalization; best-arm identification.
+
+---
+
+## 1. Introduction and problem statement
+
+### 1.1 Decisions, not energies
+
+In computational chemistry screening — isomer ordering, spin-state ordering,
+top-k candidate selection — the downstream action depends on the sign or
+rank of an energy gap `g_d = E_i − E_k`, not on the energies themselves to
+chemical accuracy. A calculation is needed only when the cheaper method's
+uncertainty could change that sign. Two error sources must be kept separate
+(proposal §6, pilot Part IX):
+
+- **Statistical/precision error** (e.g. finite-shot phase estimation), which
+  more shots reduce; and
+- **Systematic/model error** (e.g. active-space truncation: exact solution of
+  a CASCI(k) Hamiltonian still differs from the full FCI answer), which more
+  shots *never* reduce.
+
+### 1.2 Research questions (proposal §0)
+
+- **RQ1 (screen, always feasible).** Using published/computed SOTA classical
+  results and a calibrated quantum active-space error floor, what fraction of
+  decisions are *advantage-eligible* — certifiable by quantum but not by SOTA
+  classical at the same error guarantee — with confidence intervals?
+- **RQ2 (formal).** Can the advantage-eligible set be characterized exactly,
+  with monotonicity in both error floors and sharpness counterexamples?
+- **RQ3 (gated).** Only if RQ1 is positive *and* external quantum resources
+  exist: does quantum refinement beat SOTA classical at equal error (lower
+  cost) or equal cost (lower error) under full cost accounting?
+
+Both RQ1 outcomes are publishable (proposal §0): a positive eligible fraction
+motivates RQ3; an empty fraction is a stronger boundary statement than any
+weak-baseline comparison.
+
+### 1.3 Why a new estimand is needed
+
+Prior project work established (i) a QGD-Δ matched-control study with *no*
+quantum-specific gain over its mean-field control (352 vs 358 certified
+pairs, p = 0.62; classical learners 505–615), (ii) a Lean-verified
+decision-layer theory (DRQR) with a bias-floor impossibility, and (iii) a
+QPE-floor pilot finding 0/20 quantum-only decisions with the quantum floor
+≈3× the classical floors. None of these compares against *best-available*
+classical methods at the decision level with a calibrated floor and
+confidence intervals. That gap is this thesis.
+
+---
+
+## 2. Literature survey and positioning (proposal §4; Gate G0)
+
+Full dossier: `../docs/G0_POSITIONING_DOSSIER.md` (status: **PROVISIONAL** —
+Google Scholar/Scopus/WoS/patents not searched; several §15 full texts remain
+to be read, listed there as remaining work).
+
+| Prior work | Establishes | Does not establish (supplied here) |
+|---|---|---|
+| Lee et al. 2023 (Nat Commun) | No evidence found for exponential quantum advantage in ground-state energies | Decision-level, SOTA-relative eligible set with calibrated floor + CIs |
+| Chan 2024 | Classification of advantage avenues | Finite-sample floor calibration; SOTA-relative estimand |
+| Goings et al. 2022 (P450 Cpd I) | Single-system boundary: 0.02 kcal/mol gap unresolvable; "precision cannot beat model error" | Multi-decision census; formal identification band |
+| Legeza/Hosseini/Oh 2026; Bowles 2024 | Moving classical boundary (DMRG/iQCC); QML benchmarking pitfalls | One error guarantee applied to both quantum floor and SOTA bound |
+| Danaci 2026; Matsuura & Johri 2026 | QML advantage requires quantum data / matched-baseline wins | Unrestricted-SOTA comparator (here, not a matched baseline) |
+
+**Honest novelty statement.** New formal object and formulation (the
+interval-identified advantage-eligible set vs SOTA) plus a calibrated census;
+algorithmic novelty low; no new statistical theorem claimed. Prohibited
+wording: "first", "novel method", "quantum advantage achieved", "outperforms
+SOTA", "validated on hardware" (proposal §4).
+
+---
+
+## 3. Formal model (proposal §6)
+
+- **Decisions** `D = {d}`; signed reference gap `g_d`, margin `m_d = |g_d|`.
+  Correctness = `sign(estimate) = sign(g_d)`, relative to the stated
+  reference (here frozen-core FCI/cc-pVDZ for Track A).
+- **Quantum floor** `b̂`: split-conformal bound on active-space model error
+  `e_d = |g_d^AS − g_d|` (ideal QPE returns the exact active-space answer —
+  favourable to the quantum side, since those orbitals are themselves a
+  large classical computation).
+- **SOTA bound** `b_d^SOTA`: best-available classical method's error bound
+  for the same decision (primary comparator NEVPT2(k_C); sensitivity CCSD(T)).
+- **Advantage-eligible set** `A* = {d : 2·b̂ < m_d ≤ 2·b_d^SOTA}`.
+- **Identification band** (only `ĝ_d`, a classical estimate of the signed
+  gap with bound `b_d^est`, is observable):
+  `A*_lo = {d : 2b̂ < |ĝ_d| − b^est_d, |ĝ_d| + b^est_d ≤ 2·b_d^SOTA}`,
+  `A*_hi = {d : 2b̂ < |ĝ_d| + b^est_d, |ĝ_d| − b^est_d ≤ 2·b_d^SOTA}`.
+- **Assumptions A1–A7** (proposal §6.2) are labelled, not proved:
+  reference-relativity, exchangeability of calibration/deployment decisions,
+  validity/comparability of SOTA bounds, sub-Gaussian shot model, anytime
+  stopping risk budget, no cross-decision cancellation assumed.
+
+---
+
+## 4. Aim 1 — Formal theory in Lean 4 (proposal §8.1 WP1; Gate G1)
+
+New file `output-final_aristotle/RequestProject/AdvantageEligibility.lean`
+(namespace `DRQR`), reusing by statement the existing corpus
+(`QDecisionBand.sign_determined_iff/stop_rule_sound`,
+`FidelityLadder.level_cannot_resolve`, Stage-5 anytime soundness):
+
+| Statement | Lean declaration |
+|---|---|
+| Band inclusions `A*_lo ⊆ A* ⊆ A*_hi` (H1/P2) | `advantage_eligibility_band`, `advantage_eligibility_band_set` |
+| Sharpness: both inclusions strict in general; tight at `b^est = 0` | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
+| Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` |
+| Floor-ordering necessity: eligibility ⇒ `b̂ < b^SOTA`; if `b^SOTA ≤ b̂` ∀d then `A* = ∅` (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` |
+
+Build evidence is produced by GitHub Actions CI
+(`.github/workflows/cqn-lean.yml`: target-module build + `#print axioms`
+audit allowing only `propext/Classical.choice/Quot.sound`, plus a
+full-corpus build job) — see `../GATE_LOG.md` for the recorded verdict.
+`THEOREM_MAP.md` carries the CQN section. Exchangeability/calibration
+validity is *assumed* by these theorems and tested empirically in Aim 2.
+
+---
+
+## 5. Aim 2 — Calibrated census: methodology (proposal §7.2, §8.2–8.3)
+
+Frozen in `../PROTOCOL.md` before census computation (deviation logged
+there: leave-one-out floors instead of a single split, because n = 20 at
+δ = 0.05 would give an infinite split floor).
+
+- **Primary population:** Track A — 20 small-molecule decisions (spin-state,
+  barrier, competing-state) with exact frozen-core FCI/cc-pVDZ gaps,
+  CASCI(k_Q) quantum answers (k_Q = 2·k_C orbitals), and computed classical
+  gaps (HF/MP2/CCSD(T)/NEVPT2(k_C)), all reused frozen from the pilot
+  (`census/data/census_trackA.csv`, SHA-256 manifest in `census/data/`).
+  Basis-set error is excluded by construction (same-basis FCI truth) — a
+  stated limitation.
+- **Secondary (no φ):** SSE17 (17 transition-metal spin-state decisions,
+  published reference + 11 method deviations) and Track C (3 published case
+  studies). They have no quantum-active-space errors, hence cannot enter φ;
+  reported only for classical-floor context (`census/data/census_*_secondary.csv`).
+- **Primary analysis:** LOO conformal floors (coverage 0.95) for quantum and
+  NEVPT2; per-decision flags; φ_lo/φ_hi with two-sided 95%
+  Clopper–Pearson intervals (bootstrap supplementary); nested resplits and
+  family leave-one-out as labelled exploratory analyses. Stdlib-only,
+  seeded (20261221) scripts: `census/scripts/build_dataset.py`,
+  `census.py`, `make_figures.py`.
+
+---
+
+## 6. Preliminary work and census results
+
+### 6.1 Preliminary evidence (proposal §5 assets)
+
+- **QGD-Δ matched-control study:** pipeline gain over its baseline (+65
+  certified pairs, Holm p = 4.4×10⁻⁶) with *no* quantum-specific attribution
+  (mean-field 358 vs 352, p = 0.62; classical learners exceed both). Motivates
+  comparing against strong classical methods, not weak baselines.
+- **DRQR decision theory:** decision-relevance = ambiguity, bias-floor
+  impossibility, anytime soundness, per-candidate cost bounds — all
+  Lean-checked in the existing corpus (Chapter 4 reuses these statements).
+- **QPE-floor pilot (Track A/B/C):** adaptive QPE settles 14/20, classical
+  ladder settles 16/20, **quantum-only = 0/20 in the main analysis and in
+  49/54 sensitivity variants**; enlarging the active space does not lower the
+  typical model error (median |err| 1.84 → 2.05 → 2.83 for k_C/k_M/k_Q),
+  while a classical NEVPT2 correction on the smaller space achieves median
+  0.88 kcal/mol. Kill criteria KC2/KC3/KC6 fired in the pilot.
+
+### 6.2 Census results (Stage-1 primary, Track A)
+
+Full-sample conformal floors (kcal/mol; pilot cross-check values reproduced
+exactly by `census.py` assertions):
+
+| Method | cov 0.90 floor | cov 0.95 floor |
+|---|---|---|
+| CASCI(k_Q) (quantum model) | 5.31 | 6.65 |
+| NEVPT2(k_C) (SOTA comparator) | 1.79 | 2.16 |
+| CCSD(T) (sensitivity) | 1.45 | 2.75 |
+
+![Floors](../census/figures/fig_floors.svg)
+
+| Analysis | A*_lo | A* | A*_hi | φ_lo (95% CP) |
+|---|---|---|---|---|
+| **Primary** LOO cov0.95, NEVPT2 (n=20) | **0** | **0** | **0** | 0.000 [0, 0.168] |
+| Sensitivity cov0.90, NEVPT2 | 0 | 0 | 0 | 0.000 [0, 0.168] |
+| Sensitivity cov0.95, CCSD(T) (n=19) | 0 | 0 | 0 | 0.000 [0, 0.176] |
+| 200 nested resplits (cov0.90) | 0 in all reps | 0 | 0 in all reps | mean eval coverage 0.933 |
+| Family leave-one-out (×4) | 0 | 0 | 0 | — |
+
+![Margins vs floors](../census/figures/fig_margins_decisions.svg)
+
+- **Coverage (H2).** LOO quantum-floor coverage 0.95 at cov0.95
+  (CP95 [0.75, 1.00] — the proposal's "lower bound ≥ 0.95" criterion is
+  unattainable at n = 20 even at 20/20, logged in the protocol).
+  Family transfer at cov0.90 is asymmetric: hydride→diatomic 1.00
+  (floor 6.65), diatomic→hydride **0.64** (floor 4.94). The floor is
+  therefore population-specific; no distribution-free claim is made (Gate G2:
+  partial — see §7).
+- **Eligibility (H5/S0).** `phi_lo = phi_hi = 0`. One-sided 95% upper bound
+  0.139 at n = 20 (proposal's <5% stop threshold needs n ≥ 59 — recorded as
+  a sample-size limitation, not hidden). Mechanistically, P7 already
+  forces emptiness whenever the (uniform) `bS ≤ bhat`, which holds here by
+  a factor ≈3; the census confirms no per-decision loophole (even the
+  possibly-eligible band A*_hi is empty in every analysis).
+- **Band validity (empirical check of H1 assumptions).**
+  `A*_lo ⊆ A* ⊆ A*_hi` verified per decision in all analyses.
+
+### 6.3 Interpretation
+
+In this population, every decision the classical ladder cannot settle is
+also one the quantum floor cannot settle, because the binding constraint is
+missing dynamic correlation outside the active space, not shot precision.
+Adding a classical dynamic-correlation correction (NEVPT2 on quantum
+RDMs) would move the floor to the classical correction — at which point the
+quantum device no longer sets the decision boundary (pilot Part IX). The
+Stage-1 contribution is the formal SOTA-relative boundary (Ch. 4) plus this
+calibrated census: a reusable template that separates "beats a baseline"
+from "could matter against the best classical method," with exact
+interval estimates either way.
+
+---
+
+## 7. Gates, risks, and discussion (proposal §9, §12)
+
+| Gate | Criterion | Midterm verdict (evidence in `../GATE_LOG.md`) |
+|---|---|---|
+| G0 prior art | No direct precedent; full-text review | **PROVISIONAL** — dossier done; Scholar/Scopus/WoS/patents + 5 full-text reads outstanding |
+| G1 formal | T1–T7 build, no `sorry`, axiom audit | See GATE_LOG (CI run recorded there) |
+| G2 calibration | Coverage ≥ nominal under resplits | **PARTIAL** — LOO coverage 0.95; diatomic→hydride transfer 0.64; Mondrian bands underpowered at n=20 |
+| S0 eligibility | Lower 95% bound on φ_lo > 0 | **FIRES (negative)** — φ_lo = 0, upper bounds reported; Stage 2 (Aim 3) stopped |
+| S1 resources | QPU/HPC access for Aim 3 | **FAIL by design** — no resource assumed (§11); resource-requirement note instead |
+| S2 superiority | H4 ratio < 1 excluding 1 | Not attempted (S0/S1) |
+
+**Risks carried forward** (proposal §12): SOTA bounds comparability
+(mitigated by derivation logging + sensitivity); hand-picked Track-A set
+(exchangeability unproven — family diagnostics reported); small n (bounds,
+not point claims); P2/P3 formalization risk (retired by the Lean build);
+compute ceiling respected (≤14 orbitals, frozen pilot states reused,
+stdlib census).
+
+---
+
+## 8. Remaining work and schedule (proposal §10, adapted)
+
+| Milestone | Status at midterm | Remaining |
+|---|---|---|
+| M1 Positioning dossier (G0) | Provisional dossier written | 5 full-text reads; Scholar/Scopus/WoS/patent search via institute library |
+| M2 Protocol frozen | **Done** (`PROTOCOL.md`, commit-timestamped) | — |
+| M3 Lean formalization (G1) | Written; CI verdict in GATE_LOG | Fix any CI failures; full-corpus build green |
+| M4 Frozen dataset | **Done** v1 (Track A primary; SSE17/Track C secondary) | Expand toward ≤60 decisions *only* where quantum active-space answers are computable/published; log derivations |
+| M5 Census (G2, S0) | **Done on Track A** (primary + sensitivities) | Re-run unchanged protocol on any expanded population; Mondrian analysis if n allows |
+| M6 Eligibility outcome / resource note | Boundary result established; S1 note in §7 | One-page Aim-3 resource-requirement note as standalone artefact |
+| M7 Manuscript + package | This midterm report (draft) | Final-period: journal-format manuscript from this report, self-contained reproduction package, institute template applied |
+
+**Facilities (§11):** Stage 1 needs only a modest machine (≤8 cores, ≤16 GB);
+all computation here reused frozen pilot outputs. No QPU/HPC is assumed or
+requested in Stage 1.
+
+**Data management (§13):** protocol timestamped before census computation;
+frozen CSVs with SHA-256 manifest; seeded stdlib scripts regenerate every
+table/figure; historical pilot values labelled; no pooling across setups;
+deviations logged in `PROTOCOL.md` §9. AI-assisted support disclosed here;
+all scientific claims trace to stored evidence files cited per chapter.
+
+---
+
+## References (proposal §15; verification status in G0 dossier)
+
+1. Lee S. et al. *Nat Commun* 14, 1952 (2023). · 2. Chan G. K.-L. arXiv:2407.11235 (2024).
+3. Goings et al. arXiv:2202.01244 (PNAS 2022). · 4. Legeza et al. arXiv:2603.28648; Hosseini Jenab et al. arXiv:2603.08883; Oh et al. arXiv:2604.26813 (2026).
+5. Bowles J. et al. arXiv:2403.07059 (2024). · 6. Danaci O. et al. arXiv:2605.21346 (2026).
+7. Matsuura S. & Johri S. arXiv:2609.03220 (2026). · 8. Hafid A. et al. arXiv:2504.12893 (2025).
+9. Project documents: `REPORT.md`; `STAGE2.md`; `STAGE3.md`;
+`analysis/BREAKTHROUGH/BREAKTHROUGH_RESEARCH_BLUEPRINT.md`;
+`analysis/PILOT_QPE_FLOOR/PILOT_REPORT.md`;
+`analysis/FINAL_BOTTLENECK_DISCOVERY/FINAL_DECISION.md`; `THEOREM_MAP.md`;
+`../PROTOCOL.md`; `../census/results/census_results.json`.
+
+*Quantum disclaimer (carried from project canon): the quantum features/answers
+in Stage 1 are computed exactly on a classical computer (emulated ideal QPE
+on active-space Hamiltonians); no quantum hardware experiment was performed
+and no claim of quantum computational advantage is made.*
