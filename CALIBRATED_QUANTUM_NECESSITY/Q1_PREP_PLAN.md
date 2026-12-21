@@ -58,7 +58,7 @@ Task IDs use the `CQ1-` prefix to avoid collision with the QGD-Delta plan's `Q1-
 | CQ1-A3 | Confirm licence split: MIT for code, CC-BY-4.0 for paper | Licence named in manuscript + `CITATION.cff` | Files already in `journal/` |
 | CQ1-A4 | Record the title decision (CQN working title vs registered thesis title) | One title everywhere | Title was never registered per INPUTS |
 | CQ1-A5 | Mint Zenodo DOI for the frozen branch tip; update `CITATION.cff`, data-availability statement | DOI resolves | Mint only after content freeze |
-| CQ1-A6 | Create QMI submission account metadata; re-check live guidelines | Checklist re-dated | Guidelines drift |
+| CQ1-A6 | Create QMI submission account metadata; re-check live guidelines | Checklist re-dated | Live guidelines checked 2026-12-21 (checklist updated: EPS/600-dpi figures, full DOI links, AI-use in Methods); account metadata is author-side |
 
 ### Phase B - Scientific hardening (main acceptance lever)
 
