@@ -1,0 +1,109 @@
+% ---------------------------------------------------------------------------
+%  M.Tech dissertation - Vidyasagar University format
+%  Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular
+%  Energy Ordering
+%
+%  Build:  pdflatex main ; bibtex main ; pdflatex main ; pdflatex main
+%  (or: latexmk -pdf main.tex)
+% ---------------------------------------------------------------------------
+\documentclass[12pt,a4paper]{report}
+
+% ---- page geometry: binding margin left, 1 in elsewhere (VU/Indian MTech style)
+\usepackage[left=1.25in,right=1in,top=1in,bottom=1in,footskip=0.5in]{geometry}
+
+% ---- fonts: Times New Roman equivalent, 12 pt
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+
+% ---- spacing: 1.5 line spacing in the body
+\usepackage{setspace}
+\onehalfspacing
+
+% ---- mathematics and theorem environments
+\usepackage{amsmath,amssymb,amsthm}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---- tables, figures, lists
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{enumitem}
+
+% ---- headers and page styles
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\leftmark}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}}
+
+% ---- bibliography: author-year, alphabetical (QMI/Springer style)
+\usepackage[round]{natbib}
+\bibliographystyle{plainnat}
+
+% ---- hyperlinks (invisible in print)
+\usepackage[hidelinks]{hyperref}
+
+% ---- chapter heading style
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\large\bfseries\centering}
+  {CHAPTER \thechapter}{12pt}{\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-20pt}{28pt}
+
+% ---- shorthand
+\newcommand{\Astar}{A^{*}}
+\newcommand{\Alo}{A^{*}_{\mathrm{lo}}}
+\newcommand{\Ahi}{A^{*}_{\mathrm{hi}}}
+\newcommand{\bhat}{\hat{b}}
+\newcommand{\bS}{b^{S}}
+\newcommand{\best}{b^{\mathrm{est}}}
+\newcommand{\phihat}{\hat{\varphi}}
+
+\begin{document}
+
+% ============================ FRONT MATTER ================================
+\pagenumbering{roman}
+\input{frontmatter}
+
+\tableofcontents
+\clearpage
+\input{abbreviations}
+
+% ============================== MAIN BODY =================================
+\clearpage
+\pagenumbering{arabic}
+
+\include{ch1_introduction}
+\include{ch2_literature}
+\include{ch3_theory}
+\include{ch4_lean}
+\include{ch5_methodology}
+\include{ch6_results}
+\include{ch7_discussion}
+\include{ch8_limitations}
+\include{ch9_conclusion}
+
+% ============================== REFERENCES ================================
+\clearpage
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{references}
+
+% ============================== APPENDIX ==================================
+\appendix
+\include{appendix}
+
+\end{document}

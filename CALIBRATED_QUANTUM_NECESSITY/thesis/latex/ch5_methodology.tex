@@ -1,0 +1,113 @@
+\chapter{Census Methodology}
+\label{ch:methodology}
+
+\section{Population and data}
+
+The primary population (Track A) consists of $n=20$ small-molecule decisions --- spin-state,
+competing-state and transition-state/minimum orderings --- drawn from four families: eight
+XH$_2$ hydrides (including one vertical ordering), three XH diatomics, five homonuclear A$_2$
+diatomics and four heteronuclear AB diatomics. For every decision, three kinds of numbers are
+available, all computed with PySCF in cc-pVDZ with a frozen core at CASSCF(full-valence)
+geometries:
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Truth}: the frozen-core FCI signed gap in the full basis. This is exact within the
+model (same basis), so basis-set error is excluded by construction.
+\item \textbf{Quantum model}: the exact CASCI signed gap in $k_Q$ orbitals, $k_Q = 2 k_C$, i.e.\
+what ideal QPE would return for an active-space Hamiltonian. This favours the quantum side, since
+the CASSCF($k_Q$) orbitals are themselves a large classical computation.
+\item \textbf{Classical comparators}: NEVPT2($k_C$) as the primary SOTA comparator, and CCSD(T) as
+a sensitivity (19 decisions; one state is not single-reference).
+\end{itemize}
+
+Two secondary populations are reported for context only: SSE17, 17 transition-metal spin-state
+decisions with published per-method signed errors \citep{rado_sse17}, and three published case
+studies. Neither has quantum active-space errors, so neither can enter $\varphi$; pooling across
+populations with different references is never done.
+
+\section{Floor construction}
+
+Floors are leave-one-out split-conformal quantiles at coverage $1-\delta$, $\delta = 0.05$ for the
+primary analysis. For decision $d$, the quantum floor $\bhat_d$ is the
+$\lceil (n+1)(1-\delta)\rceil$-th smallest of the other $n-1$ absolute quantum model errors, and
+the SOTA bound $\bS_d$ is the same quantile of the comparator errors; the classical estimation
+bound is $\best_d := \bS_d$. Leave-one-out was chosen because at $n=20$ a single split at
+$\delta=0.05$ gives an infinite floor (the required order statistic exceeds the calibration size).
+This is a protocol deviation from the proposal's split design, logged at freeze time before any
+census outcome was computed. Coverage is also reported at $0.90$, the coverage used in the pilot.
+
+\section{Estimands and intervals}
+
+The flags $\Astar$, $\Alo$ and $\Ahi$ are those of Definition~\ref{def:eligible}, and the estimands
+are the fractions $\varphi_{\mathrm{lo}} = |\Alo|/n$, $\varphi = |\Astar|/n$ and
+$\varphi_{\mathrm{hi}} = |\Ahi|/n$. Two-sided 95\% Clopper--Pearson intervals are primary, with a
+decision bootstrap (20{,}000 resamples, seed 20261221) as a supplementary check. The exact sign-flip
+test degenerates when every flag is zero and is reported as $p=1$ by convention; the
+Clopper--Pearson upper bound is the operative quantity for the eligibility gate.
+
+\section{Protocol freeze and deviations}
+
+The protocol was committed before the census computation; the git history is the timestamp
+evidence. It is a \emph{re-analysis protocol} for the census estimands, not a pristine
+pre-registration: the pilot outcomes were known to the author at freeze time, and this is
+disclosed in the protocol itself. Every deviation and every exploratory addition is logged:
+
+\begin{enumerate}[label=D\arabic*., leftmargin=2.2em]
+\item At freeze: leave-one-out floors instead of a single split (forced by $n=20$; no census
+outcome had been computed).
+\item After primary results: SSE17 secondary classical-floor recomputation and Mondrian
+(per-superfamily) coverage-0.90 analysis, labelled exploratory.
+\item Technical enhancement batch: quantum-model sensitivity (CASSCF and NEVPT2 quantum floors),
+calibration-floor bootstrap, floor-scaling ($\times\lambda$) sensitivity, and the shot-precision
+budget --- all labelled exploratory. Primary estimands, floors and flags are unchanged by any of
+these.
+\end{enumerate}
+
+\section{Gates}
+
+\begin{table}[htbp]
+\centering
+\caption{Gate verdicts from the frozen protocol (evidence in the project gate log).}
+\label{tab:gates}
+\begin{tabular}{@{}p{2.4cm}p{5.4cm}p{5.4cm}@{}}
+\toprule
+Gate & Criterion & Verdict \\
+\midrule
+G0 prior art & No direct precedent; full-text review & Provisional: dossier and 33 full texts done; Scholar/Scopus/WoS/patents not searched \\
+G1 formal & Lean build, no \texttt{sorry}, axiom audit & Pass (CI runs recorded in Chapter~\ref{ch:lean}) \\
+G2 calibration & Coverage $\ge$ nominal under resplits & Partial: LOO coverage 0.95; family transfer 0.64; Mondrian underpowered at $n=20$ \\
+S0 eligibility & Lower 95\% bound on $\varphi_{\mathrm{lo}} > 0$ & Fires (negative): $\varphi_{\mathrm{lo}} = 0$; upper bounds reported \\
+S1 resources & QPU/HPC access for Aim 3 & Fail by design: no resource assumed \\
+S2 superiority & Quantum beats SOTA at equal error/cost & Not attempted (S0/S1) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproducibility}
+\label{ch:repro}
+
+The census is implemented in stdlib-only Python, seeded with 20261221, and regenerates every
+table and figure from the frozen CSV inputs. The inputs carry a SHA-256 manifest, and the following
+must reproduce byte-identically from a clean checkout:
+
+\begin{verbatim}
+python census/scripts/build_dataset.py
+python census/scripts/census.py
+python census/scripts/make_figures.py
+\end{verbatim}
+
+This was re-verified on 2026-12-21: after an I/O portability fix (explicit UTF-8 encoding and LF
+line endings; a compensated sum for one mean), the three scripts leave the working tree clean on
+both Windows and Linux, and a GitHub Actions workflow (\texttt{.github/workflows/cqn-census.yml})
+now checks the manifest, rebuilds everything and fails on any byte difference, together with
+independent assertions on the headline values. The Lean build is checked by a separate workflow
+(\texttt{.github/workflows/cqn-lean.yml}). Appendix~\ref{app:repro} lists the package contents.
+
+\section{Computational environment}
+
+The pilot energies were computed on an 8-core node with PySCF~2.14 (cc-pVDZ, frozen core). The
+census itself is post-processing of frozen pilot numbers and runs anywhere. The confirmatory
+expansion described in Chapter~\ref{ch:conclusion} was smoke-tested on the 4-core/4~GB Windows
+machine used for this dissertation: the pilot pipeline reproduces a stored state record to
+$7\times10^{-14}$~Ha in 63~s, but states with more than about six active electrons are
+memory-limited there and are deferred to a larger machine rather than silently skipped.

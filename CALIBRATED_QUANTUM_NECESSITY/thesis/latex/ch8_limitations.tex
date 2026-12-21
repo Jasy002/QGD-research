@@ -1,0 +1,50 @@
+\chapter{Limitations}
+\label{ch:limitations}
+
+The following limitations are part of the result, not peripheral remarks. Each one is stated
+wherever the corresponding number is used.
+
+\begin{enumerate}[leftmargin=2em]
+\item \textbf{Population.} Track~A is a curated set of $n=20$ small-molecule decisions, not a
+random sample of molecular decisions. Exchangeability across the population is assumed and
+diagnostically violated across families (transfer coverage 0.64). The $\varphi$ bounds are
+therefore population-scoped, and no claim is made about molecular decisions in general.
+
+\item \textbf{Calibration design.} The primary floors are leave-one-out conformal quantiles, a
+deviation from the proposal's split design forced by $n=20$ (a 10/10 split at $\delta=0.05$ yields
+an infinite floor). LOO quantile floors are not jackknife$+$ prediction intervals. A clean
+calibration/evaluation split requires the expanded census.
+
+\item \textbf{Protocol status.} The protocol was frozen before the census computation, but the
+pilot outcomes were known at freeze time; this is a re-analysis protocol for the census
+estimands, not a pristine pre-registration. Exploratory analyses added after the primary results
+are labelled as such and are never promoted to confirmatory claims.
+
+\item \textbf{Reference scope.} The truth is same-basis frozen-core FCI/cc-pVDZ, so basis-set
+error is excluded from all floors by construction. The SSE17 context suggests the conclusions are
+robust in direction, not in exact values.
+
+\item \textbf{SOTA comparator.} The classical bound is a computed NEVPT2($k_C$) floor (with
+CCSD(T) as sensitivity), not the per-decision best published classical bound (DMRG, CASPT2,
+DLPNO-CCSD(T) literature values). Derivation-rule sensitivity is reported, but full
+literature-bound sourcing remains future work. This is the main threat to the word ``SOTA'' in
+the title, and it is why the claim is phrased as SOTA-relative with a stated comparator.
+
+\item \textbf{Literature scope (G0 provisional).} Google Scholar, Scopus, Web of Science and
+patent databases were not searched in this environment. Novelty statements are scoped to
+arXiv/OpenAlex/Crossref/Europe PMC as of the review date; ``no precedent found'' means in those
+sources.
+
+\item \textbf{No hardware claim.} The quantum answers are exact classical active-space solutions
+(emulated ideal QPE). No device experiment was performed, and no quantum computational advantage
+is claimed. Real devices add noise, which can only make the quantum floor larger in this
+framing.
+
+\item \textbf{``Calibrated'' is empirical.} Coverage is 0.95 at nominal 0.95 marginally, but the
+family-transfer failure and the underpowered Mondrian bands mean the floor is calibrated per
+population, not distribution-free. The title uses ``calibrated'' in that empirical sense.
+
+\item \textbf{Small molecules only.} Frozen-core cc-pVDZ FCI is affordable only for small
+systems, and the active spaces ($k_Q \le 16$) are modest by quantum-advantage standards. The
+negative result is about the floor ordering in this regime, not a theorem about all chemistry.
+\end{enumerate}

@@ -1,0 +1,185 @@
+\chapter{Formal Framework}
+\label{ch:theory}
+
+This chapter defines the advantage-eligible set, its identification band, and the theorems that
+make the boundary result structural rather than numerical. Every theorem stated here is proved in
+Lean~4 (Chapter~\ref{ch:lean}); the proofs below are the mathematical arguments that the
+mechanization checks.
+
+\section{Objects and notation}
+
+\begin{definition}[Decision and gap]
+A \emph{decision} $d$ is an ordering question between two electronic states of a molecule,
+$d: \mathrm{sign}(g_d)$ with signed \emph{reference gap} $g_d = E_1 - E_2$ and \emph{margin}
+$m_d = |g_d|$. The reference is stated once per population (here frozen-core FCI in cc-pVDZ). A
+decision is \emph{correct} when $\mathrm{sign}(\hat g_d) = \mathrm{sign}(g_d)$ for an estimate
+$\hat g_d$.
+\end{definition}
+
+\begin{definition}[Quantum floor]
+The quantum model returns the exact active-space gap $g_d^{\mathrm{AS}}$ (what ideal QPE would
+return for the active-space Hamiltonian). Its \emph{model error} is
+$e_d = |g_d^{\mathrm{AS}} - g_d|$, and the \emph{quantum floor} $\bhat$ is a split-conformal
+quantile of calibration model errors at coverage $1-\delta$, so that
+$\Pr(e_d \le \bhat) \ge 1-\delta$ under exchangeability.
+\end{definition}
+
+\begin{definition}[SOTA bound and estimation bound]
+For the same decision, let $\hat g_d^{\mathrm{S}}$ be the gap estimated by the best available
+classical method, with \emph{SOTA bound} $\bS_d$ such that $|\hat g_d^{\mathrm{S}} - g_d| \le \bS_d$
+on a coverage event, and let $\best_d$ be the classical estimation bound used to form the band
+(in the census $\best_d := \bS_d$, matching the pilot protocol).
+\end{definition}
+
+\begin{definition}[Advantage-eligible set and identification band]
+\label{def:eligible}
+The advantage-eligible set and its lower/upper identifications are
+\begin{align}
+\Astar &= \{\, d : 2\bhat < m_d \le 2\bS_d \,\}, \\
+\Alo &= \{\, d : 2\bhat < |\hat g_d^{\mathrm{S}}| - \best_d \ \wedge\ |\hat g_d^{\mathrm{S}}| + \best_d \le 2\bS_d \,\}, \\
+\Ahi &= \{\, d : 2\bhat < |\hat g_d^{\mathrm{S}}| + \best_d \ \wedge\ |\hat g_d^{\mathrm{S}}| - \best_d \le 2\bS_d \,\}.
+\end{align}
+The estimand is the eligible fraction $\varphi = |\Astar|/n$ over a population of $n$ decisions.
+\end{definition}
+
+\section{Assumptions}
+
+The results are conditional on assumptions that are labelled and not proved. They are
+reference-relativity of the gap (a conclusion holds for the stated reference, not absolute
+energies); exchangeability of calibration and deployment decisions; validity and comparability of
+SOTA bounds (same guarantee on both sides); a sub-Gaussian shot model for the quantum estimator;
+an anytime-stopping risk budget; and no cross-decision cancellation in the aggregation. The
+exchangeability assumption is tested empirically --- and found to fail across molecular families
+(Chapter~\ref{ch:results}) --- which is why the floor is described as empirically calibrated per
+population, not distribution-free.
+
+\section{Identification of the eligible set}
+
+\begin{theorem}[Band inclusions]
+\label{thm:band}
+If $|\hat g_d^{\mathrm{S}} - g_d| \le \best_d$ for every decision, then
+$\Alo \subseteq \Astar \subseteq \Ahi$.
+\end{theorem}
+
+\begin{proof}
+Let $d \in \Alo$. From $2\bhat < |\hat g_d^{\mathrm{S}}| - \best_d$ and the reverse triangle
+inequality $|\hat g_d^{\mathrm{S}}| - \best_d \le |g_d| = m_d$ we get $2\bhat < m_d$. From
+$|\hat g_d^{\mathrm{S}}| + \best_d \le 2\bS_d$ and $m_d \le |\hat g_d^{\mathrm{S}}| + \best_d$ we
+get $m_d \le 2\bS_d$. Hence $d \in \Astar$. Now let $d \in \Astar$. Then
+$2\bhat < m_d \le |\hat g_d^{\mathrm{S}}| + \best_d$, giving the first condition of $\Ahi$, and
+$|\hat g_d^{\mathrm{S}}| - \best_d \le m_d \le 2\bS_d$, giving the second.
+\end{proof}
+
+\begin{theorem}[Sharpness and tightness]
+\label{thm:sharp}
+Both inclusions of Theorem~\ref{thm:band} can be strict, and both collapse to equality when
+$\best_d = 0$.
+\end{theorem}
+
+\begin{proof}[Argument]
+Strictness is witnessed by explicit one-decision instances: take $\bhat = 1$, $\bS_d = 3$,
+$g_d = 4$, $\hat g_d^{\mathrm{S}} = 5$ with $\best_d = 2$; then $d \in \Ahi$ but $d \notin \Astar$.
+For the lower inclusion take $g_d = 4$, $\hat g_d^{\mathrm{S}} = 3$, $\best_d = 2$, $\bhat = 0.5$,
+$\bS_d = 3$: $2\bhat < |\hat g| - \best$ fails while $d \in \Astar$. At $\best_d = 0$ the
+definitions of $\Astar$, $\Alo$ and $\Ahi$ coincide term by term. The witnesses are checked as
+closed Lean statements (\texttt{advantage\_band\_sharp\_low},
+\texttt{advantage\_band\_sharp\_high}, \texttt{advantage\_band\_tight\_zero\_best}).
+\end{proof}
+
+\begin{theorem}[Monotonicity]
+\label{thm:mono}
+$\Astar$ is decreasing in $\bhat$ and increasing in $\bS_d$; consequently the eligible sets of
+finer fidelities (smaller floors) nest, $\Astar(\bhat_{k+1}) \subseteq \Astar(\bhat_k)$ for
+$\bhat_{k+1} \le \bhat_k$.
+\end{theorem}
+
+\begin{proof}
+Both conditions $2\bhat < m_d$ and $m_d \le 2\bS_d$ are pointwise monotone in their floor, and
+intersections of monotone sets are monotone. Nesting follows by iterating over the ladder.
+\end{proof}
+
+\section{Floor-ordering necessity}
+
+\begin{theorem}[Floor ordering]
+\label{thm:floor}
+If $d \in \Astar$ then $\bhat < \bS_d$. Consequently, if $\bS_d \le \bhat$ for all decisions,
+then $\Astar = \emptyset$ regardless of shot count, margins or estimators.
+\end{theorem}
+
+\begin{proof}
+$d \in \Astar$ gives $2\bhat < m_d \le 2\bS_d$, hence $\bhat < \bS_d$. If $\bS_d \le \bhat$
+everywhere, no $d$ can satisfy the first inequality together with the second, so $\Astar$ is
+empty. Emptiness is a property of the two floors alone: it cannot be repaired by more shots, a
+better estimator, or a larger active space, as long as the floor ordering persists.
+\end{proof}
+
+\begin{corollary}[Existential form]
+\label{cor:exists}
+$\Astar \ne \emptyset$ implies there exists $d$ with $\bhat < \bS_d$.
+\end{corollary}
+
+The practical content of Theorem~\ref{thm:floor} is that a SOTA-relative advantage proposal must
+first exhibit a decision class with $\bhat < \bS$ at the same guarantee; only then does counting
+eligible decisions make sense. In the census of Chapter~\ref{ch:results} the ordering fails
+everywhere by a factor of about three, so the eligible set is empty before any counting.
+
+\section{The screening algorithm (SES)}
+
+\begin{description}[style=nextline]
+\item[Algorithm SES (offline form).]
+\leavevmode
+\begin{enumerate}[label=\arabic*., leftmargin=1.4em]
+\item \textsc{Calibrate} the floors $\bhat$ (quantum model errors) and $\{\bS_d\}$ (classical
+errors) by conformal quantiles at coverage $1-\delta$ on calibration decisions.
+\item \textsc{Form} the band $\Alo, \Ahi$ from classical estimates (Definition~\ref{def:eligible}).
+\item \textsc{Check} Theorem~\ref{thm:floor}: if $\bS_d \le \bhat$ for all $d$, report the
+$\varphi$ upper bounds and stop.
+\item \textsc{Certify} (only where step 3 passes) by refining the quantum estimate until
+$|\hat g_d^{\mathrm{Q}}| - 2\varepsilon > \bhat$ with sign agreement; otherwise mark
+\emph{unresolved}.
+\item \textsc{Audit} empirical coverage, resplits, comparator and coverage-level sensitivities;
+log deviations.
+\item \textsc{Gate} to a hardware superiority test only if a lower confidence bound on
+$\varphi$ exceeds zero and resources exist.
+\end{enumerate}
+\end{description}
+
+\begin{theorem}[Stop-rule necessity]
+\label{thm:stop}
+Let $\hat\Delta$ be a gap estimate with half-width $2\varepsilon$ and tolerance $\tau \ge 0$. If
+$|\hat\Delta| + 2\varepsilon \le \bhat + \tau$, then no further precision can certify the sign:
+refinement is useless against the floor. If $|\hat\Delta| - 2\varepsilon > \bhat + \tau$, the
+estimate certifies.
+\end{theorem}
+
+\begin{proof}
+The true gap lies in $[\hat\Delta - 2\varepsilon, \hat\Delta + 2\varepsilon]$; in the first case
+every value in that interval is within $\bhat+\tau$ of zero, so no estimate consistent with the
+data can prove the sign at that guarantee. In the second case the interval excludes zero with the
+required margin.
+\end{proof}
+
+\begin{theorem}[SES--DRQR reduction]
+\label{thm:ses}
+For a pair decision ($k=2$), the SES decision ``ambiguous'' is equivalent to top-1 ambiguity on
+the two-element box: the pair is decoded exactly when the leading candidate's preference value
+exceeds the other's by more than the floor.
+\end{theorem}
+
+\begin{proof}[Argument]
+On two candidates the top-1 identity is a comparison of exactly two values, so ambiguity of the
+pair and ambiguity of the top-1 claim coincide; the Lean statements
+\texttt{ses\_pair\_ambiguous\_iff} and \texttt{ses\_pair\_not\_ambiguous\_iff} establish both
+directions for the box model.
+\end{proof}
+
+\section{Scope of the guarantees}
+
+The formal statements are deliberately one-sided in the algorithmic sense: SES supplies an
+\emph{upper} bound on the cost of certifying a decision under biased multi-fidelity evidence, not
+a lower bound. The bias-floor converse (a fidelity at a biased level cannot resolve a decision
+narrower than its bias) is the lower-bound component that exists, and it is reused from the DRQR
+corpus rather than newly claimed. Relative to the best-arm-identification literature
+(Chapter~\ref{ch:lit}), the allocation is LUCB-like and its novelty is low; what is formalized is
+the decision-relevance layer under \emph{biased} evidence, where every fidelity has a floor and
+an exact level may not exist.

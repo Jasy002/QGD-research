@@ -1,0 +1,113 @@
+\chapter{Introduction}
+\label{ch:intro}
+
+\section{Background}
+
+Quantum computers are often motivated for chemistry by the promise of exponential speedups for
+electronic-structure problems. That promise is usually argued at the level of \emph{energies} and
+asymptotic scaling: a quantum algorithm prepares a ground state and estimates its energy to some
+target accuracy, and the cost is compared with the cost of a classical method. Reviews of the
+evidence for ground-state chemistry have, however, found no demonstration of generic exponential
+quantum advantage in the regimes studied so far, in part because the structure that makes quantum
+state preparation feasible also empowers classical heuristics \citep{lee2023, chan2024}. At the same
+time, resource estimates for fault-tolerant quantum chemistry are conventionally stated at a
+uniform per-energy accuracy target, typically about 1~kcal/mol, and the dynamic correlation outside
+the chosen active space is repeatedly identified as the term that is not budgeted
+\citep{vonburg2021, bellonzi2024, goings2022}.
+
+This dissertation takes a different unit of analysis: the \emph{decision}. In molecular screening
+one rarely needs an energy to chemical accuracy; one needs the \emph{sign} of an energy gap --- which
+isomer is lower, which spin state is the ground state, which candidate enters the top-$k$. A
+decision is settled when the uncertainty of the estimate is smaller than the margin of the gap, and
+not before. Two error sources then have to be kept apart: statistical (shot) error, which more
+quantum samples reduce, and systematic or model error, which no number of shots reduces. The latter
+is the error that an active-space calculation makes even when the active-space problem is solved
+exactly.
+
+\section{The research problem}
+
+The relevant question is therefore not whether a quantum estimator beats a weak baseline at fixed
+energy accuracy, but whether it can settle any decision that the \emph{best available classical
+method} cannot, at a comparable error guarantee. This is a state-of-the-art (SOTA) relative
+question, and it can be made precise. For a decision $d$ with signed reference gap $g_d$, margin
+$m_d = |g_d|$, calibrated quantum error floor $\bhat$ and SOTA classical bound $\bS_d$, define the
+decision to be \emph{advantage-eligible} when
+\begin{equation}
+  2\bhat < m_d \le 2\bS_d ,
+\end{equation}
+i.e.\ when the quantum floor certifies the sign of the gap while the classical bound does not. The
+definition is deliberately conservative: the factor two reflects a two-sided error bound on
+$g_d$, and the set can only be non-empty when the quantum floor is smaller than the classical bound.
+The fraction $\varphi$ of eligible decisions in a population is the natural estimand.
+
+Two facts make this worth studying before more experiments are built. First, the classical frontier
+moves: DMRG and qubit-count-emulation results keep shrinking what counts as classically hard
+\citep{legeza2026, hosseini2026, oh2026}. A baseline-relative advantage claim is therefore dated and
+weak unless it is SOTA-relative. Second, active-space-only answers do not converge decisions by
+themselves: in a metallocene selectivity problem, sample-based quantum diagonalization alone did
+not converge relative energies within feasible active spaces while a tailored classical correction
+did \citep{lin2026_sqd}, and in the P450 spin-state problem NEVPT2 was found insufficient to resolve
+a 0.02~kcal/mol gap \citep{goings2022}. Both results point at missing dynamic correlation outside the
+active space, which is exactly a floor.
+
+\section{Research questions}
+
+Following the underlying research proposal, this dissertation addresses:
+
+\begin{description}[style=nextline]
+\item[RQ1 (screen).] Using computed SOTA classical results and a calibrated quantum active-space
+error floor, what fraction of molecular decisions are advantage-eligible, with confidence
+intervals?
+\item[RQ2 (formal).] Can the advantage-eligible set be characterized exactly, with monotonicity in
+both error floors and sharpness counterexamples?
+\item[RQ3 (gated).] Only if RQ1 is positive \emph{and} quantum hardware resources exist: does
+quantum refinement beat SOTA classical at equal error or equal cost under full cost accounting?
+\end{description}
+
+RQ3 is not attempted here: no quantum hardware resource is assumed, and the quantum-model answers
+in this work are exact classical solutions of active-space Hamiltonians --- that is, emulated ideal
+quantum phase estimation. RQ1 and RQ2 are the subjects of this dissertation.
+
+\section{Contributions}
+
+The contributions, stated at the strength the evidence supports, are:
+
+\begin{enumerate}[label=(\roman*)]
+\item A \emph{formal object}: the advantage-eligible set and its interval-identified band, with
+machine-checked proofs in Lean~4 of the band inclusions, sharpness counterexamples,
+monotonicity in both floors, and a floor-ordering necessity theorem (Chapter~\ref{ch:theory},
+Chapter~\ref{ch:lean}). No new statistical theorem is claimed; the components are elementary, and
+the novelty is the decision-level formulation and its mechanized verification.
+\item A \emph{calibrated census}: an estimate of $\varphi$ on 20 molecular decisions with exact
+FCI/cc-pVDZ reference gaps, exact active-space quantum-model gaps and computed classical
+comparators, under a protocol frozen before the census computation, with all sensitivity
+analyses pre-specified as exploratory where they were added after primary results
+(Chapter~\ref{ch:methodology}, Chapter~\ref{ch:results}).
+\item A \emph{boundary result}: in this population the eligible set is empty --- not by counting,
+but by floor ordering, because the quantum floor exceeds the classical floors about threefold.
+The identification band is empty as well, so no per-decision loophole exists in any analysis.
+\item A \emph{reusable template}: the census scripts, frozen data manifest and the formal
+statement are structured so that any future proposal of a decision class where $\bhat < \bS$
+can be tested against the same screen (Chapter~\ref{ch:conclusion}).
+\end{enumerate}
+
+\section{Scope and honest framing}
+
+This is a Stage-1 study. The census population is small ($n=20$) and curated, the floors are
+leave-one-out conformal quantiles rather than a clean calibration/evaluation split, and the pilot
+outcomes were known when the protocol was frozen --- it is a re-analysis protocol for the census
+estimands, not a pristine pre-registration. The floor is \emph{empirically} calibrated per
+population; family-transfer diagnostics show it is not distribution-free across molecular families.
+The literature check is scoped to the sources that were searched, and no precedence claim is made
+beyond them. These limitations are stated in Chapter~\ref{ch:limitations} and repeated wherever the
+corresponding number is used.
+
+\section{Organisation of the dissertation}
+
+Chapter~\ref{ch:lit} reviews the literature and motivates the research. Chapter~\ref{ch:theory}
+develops the formal framework and the theorems. Chapter~\ref{ch:lean} describes the Lean~4
+formalization and its CI verification. Chapter~\ref{ch:methodology} documents the census protocol,
+data and reproducibility. Chapter~\ref{ch:results} reports the results.
+Chapter~\ref{ch:discussion} interprets them, Chapter~\ref{ch:limitations} states the limitations,
+and Chapter~\ref{ch:conclusion} concludes with future scope. Appendix~\ref{app:theorems} maps every
+theorem to its Lean declaration and Appendix~\ref{app:repro} documents the reproduction package.
