@@ -32,6 +32,28 @@ listed theorem compiles without `sorry` and depends only on `propext`, `Classica
 | Shot requirements, bias floor per interval | `bias_floor`, `level_cannot_resolve`, `resolves_iff_minShots`, `minShots_unbounded_near_floor` | FidelityLadder, AuditFindings | s > 0, κ > 0 |
 | Box evidence limits | `ambiguous_not_canFlip_joint`, `illformed_box_contradictory_certificates`, `width_shrink_not_refinement` | AuditFindings | — |
 
+## CQN (`RequestProject/AdvantageEligibility.lean`, namespace `DRQR`)
+
+Calibrated Quantum Necessity Stage 1 (Aim 1; `../CALIBRATED_QUANTUM_NECESSITY/PROTOCOL.md`).
+Definitions: `AdvantageEligible`, `AdvantageSurely`, `AdvantagePossibly` (predicates on
+`(g, gh, bhat, bS, best)`) and `AdvantageEligibleSet`/`AdvantageSurelySet`/`AdvantagePossiblySet`.
+
+| Paper statement | Lean declaration(s) | Hypotheses |
+|---|---|---|
+| Identification band `A*_lo ⊆ A* ⊆ A*_hi` (H1/P2) | `advantage_eligibility_band`, `advantage_eligibility_band_set` | `\|gh − g\| ≤ best` (per decision) |
+| Band sharpness (both inclusions strict; tight at `best = 0`) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` | concrete real witnesses |
+| Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` | — |
+| Floor-ordering necessity + emptiness (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` | — |
+
+Build evidence: GitHub Actions workflow `.github/workflows/cqn-lean.yml`
+(target module + axiom audit; full-corpus job). Reused by statement (not
+re-proved here): `QDB.sign_determined_iff`, `QDB.stop_rule_sound`
+(`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`).
+
+**Not formalised (assumptions or hand arguments):** calibration/exchangeability
+validity of the floors (A2/A4 — empirical, Gate G2); the reward-table argument
+(Stage 5, unchanged).
+
 **Not formalised (stated in the paper as assumptions or hand arguments):**
 * the reward-table argument itself, i.e. that adaptive sampling has the same law as reading from a
   table of batches drawn in advance. Stage 5 works directly in the reward-table model.
