@@ -46,9 +46,9 @@ jobs:
       - name: Axiom audit (#print axioms must list only standard axioms)
         working-directory: output-final_aristotle
         run: |
+          set -o pipefail
           cat > /tmp/AxiomCheck.lean <<'EOF'
-          module
-          public import RequestProject.AdvantageEligibility
+          import RequestProject.AdvantageEligibility
           open DRQR
           #print axioms advantage_eligibility_band
           #print axioms advantage_eligibility_band_set
@@ -58,7 +58,8 @@ jobs:
           #print axioms advantage_band_sharp_high
           EOF
           lake env lean /tmp/AxiomCheck.lean | tee axiom-audit.txt
-          ! grep -E "sorry|Lean.ofReduceBool" axiom-audit.txt
+          test "$(grep -cE 'depends on axioms|does not depend on any axioms' axiom-audit.txt)" -ge 6
+          ! grep -E "sorryAx|Lean.ofReduceBool|error:" axiom-audit.txt
 
   full-build:
     name: Build full RequestProject corpus
