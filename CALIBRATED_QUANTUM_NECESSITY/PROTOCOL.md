@@ -121,3 +121,13 @@ Master seed 20261221 (bootstrap, resplits). No other randomness.
 - 2026-12-21 (Tier-1/T6 batch, exploratory): pilot QPE-emulation epsilon
   budget integrated (eps_needed at cov0.95 LOO floors vs pilot cov0.90
   eps_required + emulated certification/wrong rates). Primary unchanged.
+- 2026-12-21 (I/O portability, no numerical change): census scripts now write
+  outputs with explicit `encoding="utf-8"` and `newline="\n"` (and census.py
+  reconfigures stdout to UTF-8 for console printing). Before the fix,
+  `Path.write_text` used the platform default (cp1252 on Windows), which
+  crashed on `⊆` in tables.md, and translated line endings to CRLF. All
+  computed values, floors and flags are unchanged; this only makes reruns
+  byte-identical across platforms. The previously observed one-ULP
+  difference in the stored `mean_abs_diff_eps_vs_pilot_cov90` is removed by
+  using `math.fsum` (compensated summation, more accurate); no other value
+  changes (see `Q1_PREP_PLAN.md` §6).

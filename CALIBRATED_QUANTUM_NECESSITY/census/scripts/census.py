@@ -19,7 +19,13 @@ import json
 import math
 import random
 import statistics
+import sys
 from pathlib import Path
+
+# Windows consoles default to cp1252 and cannot print ⊆; force UTF-8 output
+# (I/O only - no effect on any computed value).
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[3]
 CQN = ROOT / "CALIBRATED_QUANTUM_NECESSITY/census"
@@ -335,7 +341,7 @@ def epsilon_budget(rows, per_primary):
         })
     both = [(x["eps_needed_census_cov95"], x["pilot_eps_required"]) for x in per
             if x["pilot_eps_required"] is not None]
-    mad = (sum(abs(a - b) for a, b in both) / len(both)) if both else None
+    mad = (math.fsum(abs(a - b) for a, b in both) / len(both)) if both else None
     return {
         "per_decision": per,
         "n_pilot_floor_limited": sum(1 for x in per if x["pilot_status"] == "floor-limited"),
@@ -386,9 +392,9 @@ def main():
     assert s95["band_inclusions_ok"] and s90["band_inclusions_ok"]
 
     (CQN / "results").mkdir(parents=True, exist_ok=True)
-    (CQN / "results/census_results.json").write_text(json.dumps(results, indent=1) + "\n")
+    (CQN / "results/census_results.json").write_text(json.dumps(results, indent=1) + "\n", encoding="utf-8", newline="\n")
 
-    with (CQN / "results/per_decision_primary.csv").open("w", newline="") as f:
+    with (CQN / "results/per_decision_primary.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["id", "m_kcal", "bhat_loo95", "bS_loo95", "A_lo", "A_star", "A_hi",
                     "quantum_covered", "sota_covered"])
@@ -446,7 +452,7 @@ def main():
         f"max|dev| CCSD(T)={results['sse17_secondary_exploratory']['methods']['CCSD(T)']['floor_cov100']:.2f} kcal/mol; "
         f"margins {results['sse17_secondary_exploratory']['margin_min']:.1f}–{results['sse17_secondary_exploratory']['margin_max']:.1f}; no phi (no quantum errors)",
     ]
-    (CQN / "results/tables.md").write_text("\n".join(lines) + "\n")
+    (CQN / "results/tables.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(lines))
 
 

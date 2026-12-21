@@ -128,7 +128,7 @@ def main():
                        ("census_trackC_secondary.csv", rows_c),
                        ("census_all_decisions.csv", rows_a + rows_b + rows_c)]:
         path = OUT / name
-        with path.open("w", newline="") as f:
+        with path.open("w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields)
             w.writeheader()
             w.writerows(rows)
@@ -138,7 +138,7 @@ def main():
     for path in written:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         lines.append(f"{digest}  {path.name}")
-    (OUT / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n")
+    (OUT / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(f"TrackA={len(rows_a)} SSE17={len(rows_b)} TrackC={len(rows_c)}")
     for ln in lines:
         print(ln)

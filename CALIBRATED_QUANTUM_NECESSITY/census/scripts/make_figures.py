@@ -90,8 +90,8 @@ def main():
         rows.append({"id": r["id"], "m": abs(float(r["truth_gap_kcal"]))})
     out = CQN / "figures"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "fig_floors.svg").write_text(floors_fig(res) + "\n")
-    (out / "fig_margins_decisions.svg").write_text(margins_fig(rows, res) + "\n")
+    (out / "fig_floors.svg").write_text(floors_fig(res) + "\n", encoding="utf-8", newline="\n")
+    (out / "fig_margins_decisions.svg").write_text(margins_fig(rows, res) + "\n", encoding="utf-8", newline="\n")
     print("wrote figures/floors.svg margins")
 
 
