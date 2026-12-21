@@ -82,7 +82,7 @@ Task IDs use the `CQ1-` prefix to avoid collision with the QGD-Delta plan's `Q1-
 
 | ID | Task | Done when | Notes |
 |---|---|---|---|
-| CQ1-D1 | Enrich reference DOIs to journal versions (`build_bib.py` + `verified_seeds.json`); verify 37/37 entries | Every entry has final DOI or justification | Checklist item 8 |
+| CQ1-D1 | Enrich reference DOIs to journal versions (`build_bib.py` + `verified_seeds.json`); verify 37/37 entries | Every entry has final DOI or justification | **DONE 2026-12-21**: 7 journal DOIs added and record-verified via Crossref; 12 entries have no Crossref record (preprints/proceedings) and are justified in `journal/DOI_ENRICHMENT_LOG.md` |
 | CQ1-D2 | Convert `MANUSCRIPT.md` to the QMI LaTeX (or Word) template: equations, name-year citations, alphabetical refs, figure placement | Template builds to PDF | Checklist items 2, 6 |
 | CQ1-D3 | Final title page: authors, affiliations, corresponding e-mail, ORCID | No placeholders | Depends on A1 |
 | CQ1-D4 | Visual PDF check + accessibility: 300-dpi TIFF, colour+pattern, contrast, alt text | Signed-off page-level check | Checklist items 16-17 |

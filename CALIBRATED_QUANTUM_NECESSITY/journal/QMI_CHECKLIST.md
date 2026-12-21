@@ -12,7 +12,7 @@ Verify all items against the live guidelines at submission time.
 | 5 | Decimal headings ≤3 levels | PASS | Sections 1–9 |
 | 6 | Equations via equation editor | PENDING | Convert at typeset |
 | 7 | Title page authors/affiliations/email/ORCID | FAIL | Placeholders — authors (INPUTS.md) |
-| 8 | Name-year citations, alphabetical refs | PARTIAL | Text uses name-year; `references.bib` generated (37 entries), DOI enrichment for journal versions incomplete |
+| 8 | Name-year citations, alphabetical refs | PARTIAL | Text uses name-year; `references.bib` generated (37 entries); journal-version DOIs enriched for 7 entries, 12 have no Crossref record (`DOI_ENRICHMENT_LOG.md`) |
 | 9 | ≥25 references | PASS | 37 verified entries |
 | 10 | Competing interests / funding / contributions | FAIL | Placeholders — authors |
 | 11 | Data availability with DOI | FAIL | Repo public; Zenodo DOI to mint by authors |

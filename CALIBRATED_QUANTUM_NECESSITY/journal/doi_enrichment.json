@@ -1,0 +1,12 @@
+{
+ "note": "Journal-version DOIs verified via Crossref on 2026-12-21 (query log and title-match evidence in DOI_ENRICHMENT_LOG.md). Only entries whose Crossref title matches the seed title (modulo case/punctuation, or a documented prefix) are included. Merged by build_bib.py; the arXiv eprint stays in the entry.",
+ "entries": {
+  "simm2016": {"doi": "10.1021/acs.jctc.6b00318", "journal": "Journal of Chemical Theory and Computation", "year": "2016"},
+  "goings2022": {"doi": "10.1073/pnas.2203533119", "journal": "Proceedings of the National Academy of Sciences", "year": "2022"},
+  "reiher2021_uq": {"doi": "10.1002/ijch.202100101", "journal": "Israel Journal of Chemistry", "year": "2021"},
+  "chan2024": {"doi": "10.1039/d4fd00141a", "journal": "Faraday Discussions", "year": "2024", "match": "Crossref title carries the 'Spiers Memorial Lecture:' prefix of the published version"},
+  "castaldo2026": {"doi": "10.1021/acs.jpclett.6c00888", "journal": "The Journal of Physical Chemistry Letters", "year": "2026"},
+  "iqpe_wang2023": {"doi": "10.1103/physreva.111.012426", "journal": "Physical Review A", "year": "2025", "match": "arXiv version 2023, journal version 2025"},
+  "robust_rpe": {"doi": "10.1103/physrevlett.126.210501", "journal": "Physical Review Letters", "year": "2021", "match": "arXiv version 2020, journal version 2021"}
+ }
+}

@@ -10,6 +10,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SEEDS = HERE.parent / "docs/review/search_logs/verified_seeds.json"
+ENRICH = HERE / "doi_enrichment.json"
 
 
 def esc(s):
@@ -18,18 +19,21 @@ def esc(s):
 
 def main():
     seeds = json.loads(SEEDS.read_text())
+    enrich = json.loads(ENRICH.read_text()).get("entries", {}) if ENRICH.exists() else {}
     out = []
     for r in seeds:
         if not r.get("found"):
             continue
+        e = enrich.get(r["seed"], {})
         authors = " and ".join(esc(a) for a in r.get("authors", []) if a)
-        year = {"lee2023": "2023", "lei2018": "2018", "gibbs2021": "2021", "bates2021_crc": "2023", "jin2023_selection": "2023"}.get(r["seed"], r.get("year") or "n.d.-wall")
+        year = e.get("year") or {"lee2023": "2023", "lei2018": "2018", "gibbs2021": "2021", "bates2021_crc": "2023", "jin2023_selection": "2023"}.get(r["seed"], r.get("year") or "n.d.-wall")
         fields = [f"  author = {{{authors}}}",
                   f"  title = {{{esc(r.get('title', ''))}}}",
                   f"  year = {{{year}}}"]
-        if r.get("venue"):
-            fields.append(f"  journal = {{{esc(r['venue'])}}}")
-        doi = r.get("doi", "")
+        venue = e.get("journal") or r.get("venue")
+        if venue:
+            fields.append(f"  journal = {{{esc(venue)}}}")
+        doi = e.get("doi") or r.get("doi", "")
         if doi:
             fields.append(f"  doi = {{{doi.replace('https://doi.org/', '')}}}")
         if r.get("arxiv_id"):
@@ -37,7 +41,7 @@ def main():
             fields.append("  archivePrefix = {arXiv}")
         out.append(f"@article{{{r['seed']},\n" + ",\n".join(fields) + "\n}")
     path = HERE / "references.bib"
-    path.write_text("\n\n".join(out) + "\n")
+    path.write_text("\n\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {path} entries={len(out)}")
 
 
