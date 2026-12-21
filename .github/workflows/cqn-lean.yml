@@ -40,22 +40,41 @@ jobs:
       - name: Fetch Mathlib cache
         working-directory: output-final_aristotle
         run: lake exe cache get
-      - name: Build the CQN module (Gate G1 target)
+      - name: Build the CQN module + reused declarations (Gate G1 target)
         working-directory: output-final_aristotle
-        run: lake build RequestProject.AdvantageEligibility
+        run: >-
+          lake build
+          RequestProject.AdvantageEligibility
+          RequestProject.QDecisionBand
+          RequestProject.FidelityLadder
+          RequestProject.ExtensionTheory
+          RequestProject.E1Theory
+          RequestProject.Stage5Cost
       - name: Axiom audit (#print axioms must list only standard axioms)
         working-directory: output-final_aristotle
         run: |
           set -o pipefail
           cat > /tmp/AxiomCheck.lean <<'EOF'
           import RequestProject.AdvantageEligibility
+          import RequestProject.QDecisionBand
+          import RequestProject.FidelityLadder
+          import RequestProject.ExtensionTheory
+          import RequestProject.E1Theory
+          import RequestProject.Stage5Cost
           open DRQR
           #print axioms advantage_eligibility_band
           #print axioms advantage_eligibility_band_set
           #print axioms advantage_eligibility_mono_set
+          #print axioms advantage_eligibility_ladder_nesting_le
+          #print axioms advantage_exists_floor_order_of_nonempty
           #print axioms advantage_empty_of_floor_order
           #print axioms advantage_band_sharp_low
           #print axioms advantage_band_sharp_high
+          #print axioms QDB.sign_determined_iff
+          #print axioms DRQR.level_cannot_resolve
+          #print axioms DRQR.Ext.mondrian_marginal
+          #print axioms DRQR.E1.coverage_fails_without_exchangeability
+          #print axioms DRQR.Stage5.drqrs_cost_whp
           EOF
           lake env lean /tmp/AxiomCheck.lean | tee axiom-audit.txt
           test "$(grep -cE 'depends on axioms|does not depend on any axioms' axiom-audit.txt)" -ge 6

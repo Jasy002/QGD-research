@@ -207,6 +207,51 @@ def full_sample_floors(rows):
     return out
 
 
+def sse17_secondary():
+    """Exploratory/secondary: SSE17 classical floors from published deviations.
+
+    Source CSV has signed deviations d = calc - ref per method (kcal/mol).
+    Floors are full-sample conformal quantiles of |d|; no quantum errors
+    exist for SSE17, so no phi is computed (cross-population context only).
+    """
+    src = ROOT / "output-final_aristotle/analysis/PILOT_QPE_FLOOR/results/sse17_published.csv"
+    lines = [ln for ln in src.read_text().splitlines() if not ln.startswith("#")]
+    rows = list(csv.DictReader(lines))
+    methods = [k for k in rows[0] if k not in ("id", "complex", "type", "dE_ref")]
+    margins = [abs(float(r["dE_ref"])) for r in rows]
+    out = {"n": len(rows), "methods": {}}
+    for mname in methods:
+        errs = [abs(float(r[mname])) for r in rows if r[mname] != ""]
+        entry = {"n": len(errs), "mae": statistics.mean(errs)}
+        for cov in (0.90, 1.0):  # cov0.95 is inf at n=17 (k=18>17); 1.0 = max |dev|
+            fl = conformal_floor(errs, cov)
+            entry[f"floor_cov{int(cov*100)}"] = fl
+            entry[f"n_margin_le_2floor_cov{int(cov*100)}"] = sum(
+                mg <= 2 * fl for mg in margins)
+        out["methods"][mname] = entry
+    out["margin_min"] = min(margins)
+    out["margin_max"] = max(margins)
+    return out
+
+
+def mondrian_analysis(rows, coverage=0.90):
+    """Exploratory: per-superfamily (Mondrian) LOO floors cov0.90."""
+    per_all, groups = [], {}
+    for sup in ("hydride", "diatomic"):
+        sub = [r for r in rows if r["superfamily"] == sup]
+        per, summ = analyse(sub, "qerr", "serr", coverage, f"mondrian_{sup}")
+        per_all.extend(per)
+        groups[sup] = summ
+    return {
+        "coverage": coverage,
+        "groups": groups,
+        "n_lo": sum(p["A_lo"] for p in per_all),
+        "n_star": sum(p["A_star"] for p in per_all),
+        "n_hi": sum(p["A_hi"] for p in per_all),
+        "n": len(per_all),
+    }
+
+
 def main():
     rows = load_rows()
     for r in rows:  # sensitivity comparator keyed like primary
@@ -233,6 +278,8 @@ def main():
         "nested_resplits_exploratory": nested_resplits(rows),
         "family_transfer_quantum": transfer(rows),
         "family_leave_one_out": fam_out,
+        "sse17_secondary_exploratory": sse17_secondary(),
+        "mondrian_cov90_exploratory": mondrian_analysis(rows),
     }
     # Pilot cross-checks (floors_table cov90 full-sample values from pilot_numbers.json)
     fs = results["full_sample_floors"]["cov90"]
@@ -277,6 +324,15 @@ def main():
         f"{results['family_transfer_quantum']['dia_to_hyd_cov90']['coverage']:.3f} "
         f"(floor {results['family_transfer_quantum']['dia_to_hyd_cov90']['floor']:.3f})",
         "- Band inclusions A*_lo ⊆ A* ⊆ A*_hi verified per decision: True (primary and cov90).",
+        f"- Mondrian exploratory (per-superfamily LOO cov0.90 floors): "
+        f"A*_lo={results['mondrian_cov90_exploratory']['n_lo']}, "
+        f"A*={results['mondrian_cov90_exploratory']['n_star']}, "
+        f"A*_hi={results['mondrian_cov90_exploratory']['n_hi']} of 20",
+        f"- SSE17 secondary (exploratory, classical only, n=17): cov0.90 floors "
+        f"CCSD(T)={results['sse17_secondary_exploratory']['methods']['CCSD(T)']['floor_cov90']:.2f}, "
+        f"CASPT2={results['sse17_secondary_exploratory']['methods']['CASPT2']['floor_cov90']:.2f}, "
+        f"max|dev| CCSD(T)={results['sse17_secondary_exploratory']['methods']['CCSD(T)']['floor_cov100']:.2f} kcal/mol; "
+        f"margins {results['sse17_secondary_exploratory']['margin_min']:.1f}–{results['sse17_secondary_exploratory']['margin_max']:.1f}; no phi (no quantum errors)",
     ]
     (CQN / "results/tables.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))

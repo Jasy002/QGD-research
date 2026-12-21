@@ -109,3 +109,8 @@ Master seed 20261221 (bootstrap, resplits). No other randomness.
 
 - 2026-12-21 (at freeze): LOO primary floors instead of single split
   (§3 above). No census outcomes had been computed at this point.
+- 2026-12-21 (enhancement, same day): SSE17 secondary classical-floor
+  recomputation and Mondrian (per-superfamily) cov0.90 analysis added as
+  **exploratory/secondary** analyses after primary results were known.
+  Primary estimands, floors, and flags are unchanged; nothing exploratory
+  is promoted to confirmatory.

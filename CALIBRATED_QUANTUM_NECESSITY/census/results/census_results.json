@@ -466,5 +466,159 @@
    ],
    "band_inclusions_ok": true
   }
+ },
+ "sse17_secondary_exploratory": {
+  "n": 17,
+  "methods": {
+   "CCSD(T)": {
+    "n": 17,
+    "mae": 1.4764705882352942,
+    "floor_cov90": 3.5,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 3.5,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "PBE0-CCSD(T)": {
+    "n": 17,
+    "mae": 1.8941176470588235,
+    "floor_cov90": 4.0,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 4.0,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "PBE-CCSD(T)": {
+    "n": 17,
+    "mae": 3.0176470588235293,
+    "floor_cov90": 6.6,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 6.6,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "CASPT2": {
+    "n": 17,
+    "mae": 4.117647058823529,
+    "floor_cov90": 7.3,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 7.3,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "CASPT2/CC": {
+    "n": 17,
+    "mae": 2.7470588235294118,
+    "floor_cov90": 6.2,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 6.2,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "CASPT2+dMRCI": {
+    "n": 17,
+    "mae": 3.023529411764706,
+    "floor_cov90": 10.6,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 10.6,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "MRCI+Q(DSS)": {
+    "n": 17,
+    "mae": 4.11764705882353,
+    "floor_cov90": 8.9,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 8.9,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "MRCI+Q(PC)": {
+    "n": 17,
+    "mae": 4.4941176470588236,
+    "floor_cov90": 9.7,
+    "n_margin_le_2floor_cov90": 9,
+    "floor_cov100": 9.7,
+    "n_margin_le_2floor_cov100": 9
+   },
+   "MRCI+Q(RDC)": {
+    "n": 17,
+    "mae": 8.035294117647059,
+    "floor_cov90": 18.2,
+    "n_margin_le_2floor_cov90": 12,
+    "floor_cov100": 18.2,
+    "n_margin_le_2floor_cov100": 12
+   },
+   "MRCI+Q(DC)": {
+    "n": 17,
+    "mae": 9.611764705882353,
+    "floor_cov90": 21.4,
+    "n_margin_le_2floor_cov90": 14,
+    "floor_cov100": 21.4,
+    "n_margin_le_2floor_cov100": 14
+   },
+   "MP2": {
+    "n": 17,
+    "mae": 5.988235294117647,
+    "floor_cov90": 14.0,
+    "n_margin_le_2floor_cov90": 10,
+    "floor_cov100": 14.0,
+    "n_margin_le_2floor_cov100": 10
+   }
+  },
+  "margin_min": 3.0,
+  "margin_max": 74.5
+ },
+ "mondrian_cov90_exploratory": {
+  "coverage": 0.9,
+  "groups": {
+   "hydride": {
+    "label": "mondrian_hydride",
+    "coverage": 0.9,
+    "n": 11,
+    "n_lo": 0,
+    "n_star": 0,
+    "n_hi": 0,
+    "phi_lo": 0.0,
+    "phi_star": 0.0,
+    "phi_hi": 0.0,
+    "phi_lo_cp95": [
+     0.0,
+     0.28491415291815436
+    ],
+    "phi_hi_cp95": [
+     0.0,
+     0.28491415291815436
+    ],
+    "quantum_loo_coverage": 0.9090909090909091,
+    "quantum_loo_coverage_cp95": [
+     0.5872200830116172,
+     0.9977010277861857
+    ],
+    "band_inclusions_ok": true
+   },
+   "diatomic": {
+    "label": "mondrian_diatomic",
+    "coverage": 0.9,
+    "n": 9,
+    "n_lo": 0,
+    "n_star": 0,
+    "n_hi": 0,
+    "phi_lo": 0.0,
+    "phi_star": 0.0,
+    "phi_hi": 0.0,
+    "phi_lo_cp95": [
+     0.0,
+     0.3362671168799428
+    ],
+    "phi_hi_cp95": [
+     0.0,
+     0.3362671168799428
+    ],
+    "quantum_loo_coverage": 1.0,
+    "quantum_loo_coverage_cp95": [
+     0.6637328831200571,
+     1.0
+    ],
+    "band_inclusions_ok": true
+   }
+  },
+  "n_lo": 0,
+  "n_star": 0,
+  "n_hi": 0,
+  "n": 20
  }
 }

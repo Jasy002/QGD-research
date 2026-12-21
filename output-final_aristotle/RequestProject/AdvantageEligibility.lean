@@ -50,6 +50,11 @@ Main results:
   `advantage_empty_of_floor_order` — if `bS ≤ bhat` for every decision,
   the advantage-eligible set is empty, so SOTA-relative quantum advantage
   is impossible in that population regardless of shot count.
+* Ladder nesting (P3, sequence form): for a pointwise-nondecreasing ladder
+  of classical bounds `bS k`, eligible sets are nested
+  (`advantage_eligibility_ladder_nesting`, `…_nesting_le`), and a nonempty
+  eligible set yields a decision with `bhat < bS d`
+  (`advantage_exists_floor_order_of_nonempty`).
 
 Assumptions A1–A7 of the proposal remain hypotheses of these theorems
 (exchangeability/calibration validity is *assumed* here via the stated
@@ -166,5 +171,33 @@ theorem advantage_empty_of_floor_order {ι : Type*} {g : ι → ℝ}
   intro d hd
   have hord := advantage_requires_floor_order hd
   linarith [h d]
+
+/-- P3 (ladder form, one step): for a pointwise-nondecreasing ladder of
+classical bounds, consecutive eligible sets are nested. -/
+theorem advantage_eligibility_ladder_nesting {ι : Type*} {g : ι → ℝ}
+    {bhat : ℝ} {bS : ℕ → ι → ℝ} (hmono : ∀ k d, bS k d ≤ bS (k + 1) d) (k : ℕ) :
+    AdvantageEligibleSet g bhat (bS k) ⊆ AdvantageEligibleSet g bhat (bS (k + 1)) :=
+  advantage_eligibility_mono_set le_rfl (hmono k)
+
+/-- P3 (ladder form): eligible sets are nested along the whole ladder,
+`j ≤ k → A*_j ⊆ A*_k` (stronger classical rungs can only shrink eligibility). -/
+theorem advantage_eligibility_ladder_nesting_le {ι : Type*} {g : ι → ℝ}
+    {bhat : ℝ} {bS : ℕ → ι → ℝ} (hmono : ∀ k d, bS k d ≤ bS (k + 1) d)
+    {j k : ℕ} (hjk : j ≤ k) :
+    AdvantageEligibleSet g bhat (bS j) ⊆ AdvantageEligibleSet g bhat (bS k) := by
+  obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le hjk
+  induction t with
+  | zero => exact Set.Subset.refl _
+  | succ t ih =>
+      exact Set.Subset.trans ih
+        (advantage_eligibility_mono_set le_rfl (hmono (j + t)))
+
+/-- P7 (existential form): a nonempty eligible set witnesses a decision
+whose classical bound strictly exceeds the quantum floor. -/
+theorem advantage_exists_floor_order_of_nonempty {ι : Type*} {g : ι → ℝ}
+    {bhat : ℝ} {bS : ι → ℝ}
+    (h : (AdvantageEligibleSet g bhat bS).Nonempty) : ∃ d, bhat < bS d := by
+  obtain ⟨d, hd⟩ := h
+  exact ⟨d, advantage_requires_floor_order hd⟩
 
 end DRQR

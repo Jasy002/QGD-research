@@ -10,3 +10,5 @@
 - Nested resplits (200, cov90): mean eval coverage=0.933; frac reps phi_lo>0: 0.000; frac reps phi_hi>0: 0.000
 - Family transfer (quantum, cov90; cov95 floors are infinite at n=9-11): hyd->dia=1.000 (floor 6.646), dia->hyd=0.636 (floor 4.944)
 - Band inclusions A*_lo ⊆ A* ⊆ A*_hi verified per decision: True (primary and cov90).
+- Mondrian exploratory (per-superfamily LOO cov0.90 floors): A*_lo=0, A*=0, A*_hi=0 of 20
+- SSE17 secondary (exploratory, classical only, n=17): cov0.90 floors CCSD(T)=3.50, CASPT2=7.30, max|dev| CCSD(T)=3.50 kcal/mol; margins 3.0–74.5; no phi (no quantum errors)

@@ -44,6 +44,11 @@ Definitions: `AdvantageEligible`, `AdvantageSurely`, `AdvantagePossibly` (predic
 | Band sharpness (both inclusions strict; tight at `best = 0`) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` | concrete real witnesses |
 | Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` | — |
 | Floor-ordering necessity + emptiness (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` | — |
+| Ladder nesting (P3, sequence form) + existential floor order | `advantage_eligibility_ladder_nesting`, `advantage_eligibility_ladder_nesting_le`, `advantage_exists_floor_order_of_nonempty` | pointwise ladder monotonicity |
+| P1 bias floor (reused, not re-proved) | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`) | `0 ≤ b`; shots `s ≥ 0` resp. |
+| P4 conformal/Mondrian coverage (reused) | `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`); graph-max coverage in Stage 1 section above (`S1Theory.lean`) | exchangeability / group validity (A2/A4) |
+| P5 adaptive cost law + no constant factor (reused) | `DRQR.Stage5.drqrs_cost_whp`, `drqrs_cost_whp_single` (`Stage5Cost.lean`); B.7 unbounded ratio (`Stage5.lean`) | homogeneous ladder, good event, no knife-edge |
+| P6 shift impossibility + Bonferroni tightness (reused) | `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` (`ExtensionTheory.lean`) | `k + 1 ≤ N` resp. `m ≤ n` |
 
 Build evidence: GitHub Actions workflow `.github/workflows/cqn-lean.yml`
 (target module + axiom audit; full-corpus job). Reused by statement (not
