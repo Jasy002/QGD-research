@@ -14,4 +14,5 @@
 - Quantum-model sensitivity (LOO cov95 counts lo/star/hi): CASSCF_C=0/0/0 (n=20); CASSCF_M=0/0/0 (n=20); NEVPT2_Q=0/0/0 (n=11)
 - Calibration bootstrap cov95 quantum floor: median 6.65 [p2.5 4.95, p97.5 6.65]; LOO floor range [5.31, 6.65]
 - Floor-scaling (x lambda on bhat) star counts: 0.25:0, 0.5:0, 0.75:0, 1.0:0, 1.5:0, 2.0:0
+- Epsilon budget: census floor-limited (cov95) 7/20 vs pilot 6/20 (cov90); mean |eps diff| = 0.612 kcal/mol
 - SSE17 secondary (exploratory, classical only, n=17): cov0.90 floors CCSD(T)=3.50, CASPT2=7.30, max|dev| CCSD(T)=3.50 kcal/mol; margins 3.0–74.5; no phi (no quantum errors)

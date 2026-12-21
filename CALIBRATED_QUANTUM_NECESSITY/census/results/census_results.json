@@ -744,5 +744,173 @@
    "n_star": 0,
    "n_hi": 0
   }
+ },
+ "epsilon_budget_exploratory": {
+  "per_decision": [
+   {
+    "id": "D01",
+    "eps_needed_census_cov95": 0.47759724345363797,
+    "pilot_status": "certified",
+    "pilot_eps_required": 1.145269917285812,
+    "emulated_p_certified": 0.994,
+    "emulated_p_wrong_vs_fci": 0.003
+   },
+   {
+    "id": "D02",
+    "eps_needed_census_cov95": 6.096556241549745,
+    "pilot_status": "certified",
+    "pilot_eps_required": 6.764228915381919,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.001
+   },
+   {
+    "id": "D03",
+    "eps_needed_census_cov95": 9.733419675714499,
+    "pilot_status": "certified",
+    "pilot_eps_required": 10.401092349546673,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.002
+   },
+   {
+    "id": "D04",
+    "eps_needed_census_cov95": 4.7174649566606455,
+    "pilot_status": "certified",
+    "pilot_eps_required": 5.385137630492819,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.001
+   },
+   {
+    "id": "D05",
+    "eps_needed_census_cov95": 2.741092962062286,
+    "pilot_status": "certified",
+    "pilot_eps_required": 3.577628129033952,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.005
+   },
+   {
+    "id": "D06",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.024,
+    "emulated_p_wrong_vs_fci": 0.015
+   },
+   {
+    "id": "D07",
+    "eps_needed_census_cov95": 1.8981204918537697,
+    "pilot_status": "certified",
+    "pilot_eps_required": 2.565793165685944,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.007
+   },
+   {
+    "id": "D08",
+    "eps_needed_census_cov95": 15.432734334326769,
+    "pilot_status": "certified",
+    "pilot_eps_required": 15.601596827466262,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.0
+   },
+   {
+    "id": "D09",
+    "eps_needed_census_cov95": 14.133747835185599,
+    "pilot_status": "certified",
+    "pilot_eps_required": 14.801420509017772,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.001
+   },
+   {
+    "id": "D10",
+    "eps_needed_census_cov95": 19.651519770166594,
+    "pilot_status": "certified",
+    "pilot_eps_required": 20.31919244399877,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.0
+   },
+   {
+    "id": "D11",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "certified",
+    "pilot_eps_required": 0.21980332964834304,
+    "emulated_p_certified": 0.96,
+    "emulated_p_wrong_vs_fci": 0.007
+   },
+   {
+    "id": "D12",
+    "eps_needed_census_cov95": 6.049759010687051,
+    "pilot_status": "certified",
+    "pilot_eps_required": 6.717431684519225,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.002
+   },
+   {
+    "id": "D13",
+    "eps_needed_census_cov95": 3.174514052593457,
+    "pilot_status": "certified",
+    "pilot_eps_required": 3.842186726425631,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.0
+   },
+   {
+    "id": "D14",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.023,
+    "emulated_p_wrong_vs_fci": 0.012
+   },
+   {
+    "id": "D15",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.017,
+    "emulated_p_wrong_vs_fci": 0.007
+   },
+   {
+    "id": "D16",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.022,
+    "emulated_p_wrong_vs_fci": 0.009
+   },
+   {
+    "id": "D17",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.023,
+    "emulated_p_wrong_vs_fci": 0.014
+   },
+   {
+    "id": "D18",
+    "eps_needed_census_cov95": 4.395134461493641,
+    "pilot_status": "certified",
+    "pilot_eps_required": 5.062807135325816,
+    "emulated_p_certified": 1.0,
+    "emulated_p_wrong_vs_fci": 0.002
+   },
+   {
+    "id": "D19",
+    "eps_needed_census_cov95": 1.6766995547343262,
+    "pilot_status": "certified",
+    "pilot_eps_required": 2.3443722285665003,
+    "emulated_p_certified": 0.999,
+    "emulated_p_wrong_vs_fci": 0.003
+   },
+   {
+    "id": "D20",
+    "eps_needed_census_cov95": 0.0,
+    "pilot_status": "floor-limited",
+    "pilot_eps_required": null,
+    "emulated_p_certified": 0.06,
+    "emulated_p_wrong_vs_fci": 0.006
+   }
+  ],
+  "n_pilot_floor_limited": 6,
+  "n_census_floor_limited_cov95": 7,
+  "mean_abs_diff_eps_vs_pilot_cov90": 0.6121143144223868,
+  "note": "pilot eps_required uses cov0.90 LOO floors; census uses cov0.95 (smaller eps_needed)"
  }
 }

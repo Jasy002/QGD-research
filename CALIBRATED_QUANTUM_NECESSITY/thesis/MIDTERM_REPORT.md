@@ -194,6 +194,7 @@ New file `output-final_aristotle/RequestProject/AdvantageEligibility.lean`
 | Floor-ordering necessity: eligibility ⇒ `b̂ < b^SOTA`; if `b^SOTA ≤ b̂` ∀d then `A* = ∅` (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` |
 | Ladder nesting + existential floor order (P3/P7 corollaries) | `advantage_eligibility_ladder_nesting(_le)`, `advantage_exists_floor_order_of_nonempty` |
 | SES stop-rule necessity (step 4: refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
+| SES↔DRQR reduction (pair = top-1 on Fin 2 box) | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` |
 | **Reused by statement (P1/P4/P5/P6):** bias-floor impossibility; Mondrian/graph coverage; DRQR-S cost bound; shift impossibility + Bonferroni tightness | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`); `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`) + S1 graph coverage; `DRQR.Stage5.drqrs_cost_whp` (`Stage5Cost.lean`); `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` |
 
 Build evidence is produced by GitHub Actions CI
@@ -289,6 +290,13 @@ exactly by `census.py` assertions):
   forces emptiness whenever the (uniform) `bS ≤ bhat`, which holds here by
   a factor ≈3; the census confirms no per-decision loophole (even the
   possibly-eligible band A*_hi is empty in every analysis).
+- **Shot-precision budget (exploratory, pilot emulation integrated).**
+  Census ε_needed per energy (cov0.95 floors) classifies 7/20 decisions
+  floor-limited vs the pilot's 6/20 at cov0.90 — the extra case is D11,
+  whose pilot certification rests on favourable model error (Part IX).
+  Mean |Δε| vs pilot ε_required is 0.61 kcal/mol (coverage-level effect,
+  not a discrepancy); emulated P(certified)/P(wrong vs FCI) per decision
+  are in `census_results.json:epsilon_budget_exploratory`.
 - **Robustness of the floor itself (exploratory).** Bootstrap of the 20
   quantum errors puts the cov0.95 floor at median 6.65 [2.5%, 97.5%] =
   [4.95, 6.65]; LOO floors range [5.31, 6.65] (single-decision influence

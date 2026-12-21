@@ -72,6 +72,7 @@ File `RequestProject/AdvantageEligibility.lean` (namespace DRQR, Lean v4.28.0/Ma
 | Sharpness (both inclusions strict; tight at best = 0) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
 | Monotonicity + ladder nesting | `advantage_eligibility_mono(_set)`, `advantage_eligibility_ladder_nesting(_le)` |
 | SES stop-rule necessity (refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
+| SES↔DRQR reduction (pair = top-1 ambiguity on Fin 2) | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` |
 | Floor-ordering necessity + emptiness + existential form | `advantage_requires_floor_order`, `advantage_empty_of_floor_order`, `advantage_exists_floor_order_of_nonempty` |
 
 Build evidence: GitHub Actions (`.github/workflows/cqn-lean.yml`) — target-module build, `#print axioms` audit for 13 declarations (all depend only on propext, Classical.choice, Quot.sound), and a full-corpus build. Exchangeability/calibration validity remains a hypothesis of the theorems, tested empirically in §5–6.

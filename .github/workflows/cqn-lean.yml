@@ -69,6 +69,8 @@ jobs:
           #print axioms advantage_exists_floor_order_of_nonempty
           #print axioms ses_stop_requires_exceeding_floor
           #print axioms ses_stop_never_fires_at_floor
+          #print axioms ses_pair_ambiguous_iff
+          #print axioms ses_pair_not_ambiguous_iff
           #print axioms advantage_empty_of_floor_order
           #print axioms advantage_band_sharp_low
           #print axioms advantage_band_sharp_high

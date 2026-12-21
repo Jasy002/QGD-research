@@ -1,6 +1,7 @@
 module
 
 public import Mathlib
+public import RequestProject.DecisionRelevance
 
 /-!
 # Calibrated quantum necessity: the advantage-eligible decision set
@@ -209,6 +210,49 @@ theorem ses_stop_requires_exceeding_floor {gq gh bhat w : ℝ}
     (hgh : |gh - gq| ≤ w) (hstop : bhat + w < |gh|) : bhat < |gq| := by
   have h1 := abs_sub_abs_le_abs_sub gh gq
   linarith
+
+/-- Reduction to DRQR (pair decisions are top-1 decisions on two scores):
+for a box on `Fin 2` with `k = 1`, candidate `0` is ambiguous iff the two
+score intervals overlap in the stated sense. With scores `μ = -E` this is
+exactly the SES pair-ordering situation: non-ambiguity is certification of
+the ordering in one direction or the other (boundary ties stay ambiguous,
+matching `boundary_tie_always_ambiguous` in `AuditFindings`). -/
+theorem ses_pair_ambiguous_iff {B : Box 2} :
+    Ambiguous B 1 0 ↔ B.lo 0 < B.hi 1 ∧ B.lo 1 ≤ B.hi 0 := by
+  have hCI : CertainIn B 1 0 ↔ ¬ B.lo 0 < B.hi 1 := by
+    unfold CertainIn
+    have hset : Finset.univ.filter (fun j => j ≠ (0 : Fin 2) ∧ B.lo 0 < B.hi j)
+        = if B.lo 0 < B.hi 1 then {1} else ∅ := by
+      ext j
+      fin_cases j <;> simp_all
+    rw [hset]
+    by_cases h : B.lo 0 < B.hi 1 <;> simp [h]
+  have hCO : CertainOut B 1 0 ↔ B.hi 0 < B.lo 1 := by
+    unfold CertainOut
+    have hset : Finset.univ.filter (fun j => j ≠ (0 : Fin 2) ∧ B.hi 0 < B.lo j)
+        = if B.hi 0 < B.lo 1 then {1} else ∅ := by
+      ext j
+      fin_cases j <;> simp_all
+    rw [hset]
+    by_cases h : B.hi 0 < B.lo 1 <;> simp [h]
+  unfold Ambiguous
+  rw [hCI, hCO]
+  constructor
+  · rintro ⟨h1, h2⟩
+    constructor
+    · simpa using h1
+    · linarith [not_lt.mp h2]
+  · rintro ⟨h1, h2⟩
+    constructor
+    · simpa using h1
+    · linarith
+
+/-- Reduction, certified form: candidate `0` is not ambiguous (the pair
+ordering is settled) iff one score interval lies weakly/strictly above
+the other in the `CertainIn`/`CertainOut` senses above. -/
+theorem ses_pair_not_ambiguous_iff {B : Box 2} :
+    ¬ Ambiguous B 1 0 ↔ B.hi 1 ≤ B.lo 0 ∨ B.hi 0 < B.lo 1 := by
+  rw [ses_pair_ambiguous_iff, not_and_or, not_lt, not_le]
 
 /-- SES step 4, contrapositive: at or below the floor (`|gq| ≤ bhat`) the
 stop rule never fires, for any shot radius `w`. -/

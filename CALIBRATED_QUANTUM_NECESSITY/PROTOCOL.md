@@ -118,3 +118,6 @@ Master seed 20261221 (bootstrap, resplits). No other randomness.
   sensitivity (CASSCF_C/M floors, NEVPT2_Q subset), calibration-floor
   bootstrap, and floor-scaling (x lambda) sensitivity added. Primary
   analysis unchanged; all additions labelled exploratory.
+- 2026-12-21 (Tier-1/T6 batch, exploratory): pilot QPE-emulation epsilon
+  budget integrated (eps_needed at cov0.95 LOO floors vs pilot cov0.90
+  eps_required + emulated certification/wrong rates). Primary unchanged.

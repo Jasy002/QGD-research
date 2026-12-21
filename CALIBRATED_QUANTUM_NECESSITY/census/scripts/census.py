@@ -308,6 +308,43 @@ def floor_scaling_sensitivity(rows, per_primary):
     return out
 
 
+def epsilon_budget(rows, per_primary):
+    """T6 (partial): end-to-end shot-precision budget from pilot emulation.
+
+    Census-side eps_needed per energy = max(0, (|gQ| - bhat_LOO95)/2), the
+    largest per-energy radius at which the stop rule can fire (2*eps < |gQ|-b).
+    Compared with the pilot's eps_required (cov0.90 LOO floors) and its
+    exact-spectrum emulation probabilities (1000 reps/decision).
+    """
+    pilot = json.loads((ROOT / "output-final_aristotle/analysis/PILOT_QPE_FLOOR"
+                        "/results/pilot_numbers.json").read_text())
+    emu = json.loads((ROOT / "output-final_aristotle/analysis/PILOT_QPE_FLOOR"
+                      "/results/qpe_emulation.json").read_text())
+    bhat = {p["id"]: p["bhat_loo"] for p in per_primary}
+    per = []
+    for r in rows:
+        pq = pilot["per_decision"][int(r["id"][1:]) - 1]["q"]
+        eps_req = pq.get("eps_required")
+        per.append({
+            "id": r["id"],
+            "eps_needed_census_cov95": max(0.0, (abs(r["q_gap"]) - bhat[r["id"]]) / 2),
+            "pilot_status": pq.get("status"),
+            "pilot_eps_required": eps_req if eps_req is not None and eps_req == eps_req and abs(eps_req) != float("inf") else None,
+            "emulated_p_certified": emu[r["id"]]["p_certified"],
+            "emulated_p_wrong_vs_fci": emu[r["id"]]["p_wrong_vs_fci"],
+        })
+    both = [(x["eps_needed_census_cov95"], x["pilot_eps_required"]) for x in per
+            if x["pilot_eps_required"] is not None]
+    mad = (sum(abs(a - b) for a, b in both) / len(both)) if both else None
+    return {
+        "per_decision": per,
+        "n_pilot_floor_limited": sum(1 for x in per if x["pilot_status"] == "floor-limited"),
+        "n_census_floor_limited_cov95": sum(1 for x in per if x["eps_needed_census_cov95"] == 0.0),
+        "mean_abs_diff_eps_vs_pilot_cov90": mad,
+        "note": "pilot eps_required uses cov0.90 LOO floors; census uses cov0.95 (smaller eps_needed)",
+    }
+
+
 def main():
     rows = load_rows()
     for r in rows:  # sensitivity comparator keyed like primary
@@ -339,6 +376,7 @@ def main():
         "quantum_model_sensitivity": quantum_model_sensitivity(rows),
         "calibration_sensitivity": calibration_sensitivity(rows),
         "floor_scaling_sensitivity": floor_scaling_sensitivity(rows, per95),
+        "epsilon_budget_exploratory": epsilon_budget(rows, per95),
     }
     # Pilot cross-checks (floors_table cov90 full-sample values from pilot_numbers.json)
     fs = results["full_sample_floors"]["cov90"]
@@ -398,6 +436,10 @@ def main():
         f"{results['calibration_sensitivity']['loo_floor_max']:.2f}]",
         f"- Floor-scaling (x lambda on bhat) star counts: " +
         ", ".join(f"{k}:{v['n_star']}" for k, v in results['floor_scaling_sensitivity'].items()),
+        f"- Epsilon budget: census floor-limited (cov95) "
+        f"{results['epsilon_budget_exploratory']['n_census_floor_limited_cov95']}/20 vs pilot "
+        f"{results['epsilon_budget_exploratory']['n_pilot_floor_limited']}/20 (cov90); "
+        f"mean |eps diff| = {results['epsilon_budget_exploratory']['mean_abs_diff_eps_vs_pilot_cov90']:.3f} kcal/mol",
         f"- SSE17 secondary (exploratory, classical only, n=17): cov0.90 floors "
         f"CCSD(T)={results['sse17_secondary_exploratory']['methods']['CCSD(T)']['floor_cov90']:.2f}, "
         f"CASPT2={results['sse17_secondary_exploratory']['methods']['CASPT2']['floor_cov90']:.2f}, "
