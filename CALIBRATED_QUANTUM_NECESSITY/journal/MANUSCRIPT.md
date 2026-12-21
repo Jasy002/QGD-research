@@ -71,6 +71,7 @@ File `RequestProject/AdvantageEligibility.lean` (namespace DRQR, Lean v4.28.0/Ma
 | Band inclusions (set + predicate) | `advantage_eligibility_band`, `advantage_eligibility_band_set` |
 | Sharpness (both inclusions strict; tight at best = 0) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
 | Monotonicity + ladder nesting | `advantage_eligibility_mono(_set)`, `advantage_eligibility_ladder_nesting(_le)` |
+| SES stop-rule necessity (refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
 | Floor-ordering necessity + emptiness + existential form | `advantage_requires_floor_order`, `advantage_empty_of_floor_order`, `advantage_exists_floor_order_of_nonempty` |
 
 Build evidence: GitHub Actions (`.github/workflows/cqn-lean.yml`) — target-module build, `#print axioms` audit for 13 declarations (all depend only on propext, Classical.choice, Quot.sound), and a full-corpus build. Exchangeability/calibration validity remains a hypothesis of the theorems, tested empirically in §5–6.
@@ -103,6 +104,8 @@ Full-sample conformal floors (kcal/mol; cov0.90 values reproduce the pilot's sto
 | 200 nested resplits (cov0.90) | 0 always | 0 | 0 always |
 | Family leave-one-out (×4) | 0 | 0 | 0 |
 | Mondrian cov0.90 (exploratory) | 0 | 0 | 0 |
+| Quantum-model sensitivity (CASSCF_C/M, NEVPT2_Q floors) | 0 | 0 | 0 |
+| Floor scaling ×λ ∈ {0.25,…,2} on bhat | 0 | 0 | 0 |
 
 φ_lo = φ_hi = 0 with two-sided 95% CP upper bound 0.168 (one-sided 0.139). Eligibility fails by floor ordering alone (2·bhat ≈ 13.3 > 2·bS ≈ 4.3 at cov0.95 full-sample), and the possibly-eligible band is empty as well — no per-decision loophole exists in any analysis.
 
