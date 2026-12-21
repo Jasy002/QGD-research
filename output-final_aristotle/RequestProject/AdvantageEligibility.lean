@@ -224,7 +224,7 @@ theorem ses_pair_ambiguous_iff {B : Box 2} :
     have hset : Finset.univ.filter (fun j => j ≠ (0 : Fin 2) ∧ B.lo 0 < B.hi j)
         = if B.lo 0 < B.hi 1 then {1} else ∅ := by
       ext j
-      by_cases h : B.lo 0 < B.hi 1 <;> fin_cases j <;> simp_all
+      fin_cases j <;> split <;> simp_all
     rw [hset]
     by_cases h : B.lo 0 < B.hi 1 <;> simp [h]
   have hCO : CertainOut B 1 0 ↔ B.hi 0 < B.lo 1 := by
@@ -232,7 +232,7 @@ theorem ses_pair_ambiguous_iff {B : Box 2} :
     have hset : Finset.univ.filter (fun j => j ≠ (0 : Fin 2) ∧ B.hi 0 < B.lo j)
         = if B.hi 0 < B.lo 1 then {1} else ∅ := by
       ext j
-      by_cases h : B.hi 0 < B.lo 1 <;> fin_cases j <;> simp_all
+      fin_cases j <;> split <;> simp_all
     rw [hset]
     by_cases h : B.hi 0 < B.lo 1 <;> simp [h]
   unfold Ambiguous
