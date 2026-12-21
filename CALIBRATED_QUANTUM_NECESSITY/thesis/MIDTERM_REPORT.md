@@ -151,6 +151,32 @@ SOTA", "validated on hardware" (proposal §4).
   validity/comparability of SOTA bounds, sub-Gaussian shot model, anytime
   stopping risk budget, no cross-decision cancellation assumed.
 
+### 3.1 The SES screening algorithm (proposal §6.4, offline form)
+
+```
+Input : decisions D; quantum calibration errors; SOTA bounds {bS_d};
+        estimation bounds {best_d}; delta; resource flag R
+Output: per-decision states; phi_lo, phi_hi with intervals; gate verdicts
+1. CALIBRATE  bhat_d <- ceil((n+1)(1-delta))-th smallest |quantum error|
+              (leave-one-out in the Track-A census; Protocol §3)
+2. FORM BANDS A*_lo, A*_hi from the classical estimates gS_d
+3.CHECK P7   if bhat >= bS_d for all d: A* = empty by theorem; report phi
+              upper bounds and stop (expected Stage-1 path)
+4. CERTIFY    (only if step 3 passes somewhere) refine sure candidates by
+              QPE until |gQ_hat| > bhat + sqrt(kappa*c/N) with sign agreement;
+              else UNRESOLVED  [pilot adaptive-QPE emulation; vacuous here]
+5. AUDIT      empirical coverage, nested resplits, sensitivity to the
+              comparator and coverage level; log deviations
+6. GATE       phi_lo lower bound > 0 and R = true -> prepare Aim 3;
+              otherwise conclude with the Stage-1 boundary result
+```
+
+Steps 1–3 and 5–6 are implemented in `census/scripts/census.py`; step 4 is
+the pilot's adaptive-QPE emulation (separate scripts) and is vacuous in the
+census because step 3 already empties the set. DRQR-S (Stage-5 Lean) is the
+related allocation algorithm under biased multi-fidelity evidence, not the
+SES screen itself.
+
 ---
 
 ## 4. Aim 1 — Formal theory in Lean 4 (proposal §8.1 WP1; Gate G1)
@@ -166,6 +192,8 @@ New file `output-final_aristotle/RequestProject/AdvantageEligibility.lean`
 | Sharpness: both inclusions strict in general; tight at `b^est = 0` | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
 | Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` |
 | Floor-ordering necessity: eligibility ⇒ `b̂ < b^SOTA`; if `b^SOTA ≤ b̂` ∀d then `A* = ∅` (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` |
+| Ladder nesting + existential floor order (P3/P7 corollaries) | `advantage_eligibility_ladder_nesting(_le)`, `advantage_exists_floor_order_of_nonempty` |
+| **Reused by statement (P1/P4/P5/P6):** bias-floor impossibility; Mondrian/graph coverage; DRQR-S cost bound; shift impossibility + Bonferroni tightness | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`); `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`) + S1 graph coverage; `DRQR.Stage5.drqrs_cost_whp` (`Stage5Cost.lean`); `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` |
 
 Build evidence is produced by GitHub Actions CI
 (`.github/workflows/cqn-lean.yml`: target-module build + `#print axioms`
@@ -240,6 +268,8 @@ exactly by `census.py` assertions):
 | Sensitivity cov0.95, CCSD(T) (n=19) | 0 | 0 | 0 | 0.000 [0, 0.176] |
 | 200 nested resplits (cov0.90) | 0 in all reps | 0 | 0 in all reps | mean eval coverage 0.933 |
 | Family leave-one-out (×4) | 0 | 0 | 0 | — |
+| Mondrian exploratory (per-superfamily LOO cov0.90 floors) | 0 | 0 | 0 | hydride/hydride coverage 0.909, diatomic 1.000 |
+| SSE17 secondary (classical only, n=17) | — | — | — | no φ (no quantum errors); cov0.90 floors CCSD(T) 3.50, CASPT2 7.30 kcal/mol; margins 3.0–74.5 |
 
 ![Margins vs floors](../census/figures/fig_margins_decisions.svg)
 

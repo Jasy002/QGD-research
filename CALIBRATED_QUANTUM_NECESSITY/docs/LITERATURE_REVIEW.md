@@ -65,7 +65,7 @@ transparency, not a registered health systematic review). Protocol in §1.
    conformal p-values/FDR machinery. The census's family-transfer failure
    (0.64) is exactly the predicted failure mode.
 8. **Bandit theory sets the honest bar for DRQR positioning** (Kaufmann et
-   al. 2016, FULL; Poiani et al. 2024, ABSTRACT: tight instance-dependent
+   al. 2016, FULL; Poiani et al. 2024, FULL: tight instance-dependent
    lower bound for multi-fidelity BAI). Thesis scope (upper-bound-only,
    LUCB-like allocation under bias floors) is positioned accordingly —
    novelty claimed only for the bias-floor/decision-relevance formalization.
@@ -134,9 +134,10 @@ Identified: prior layers (595 + ~3,000 + pilot sets) + this run (517 arXiv hits;
   → Curated core seeds: 38 (this review §9)
   → Bibliographic verification (arXiv ID / DOI / title route): 37 FOUND, 1 NOT-FOUND (Even-Dar et al. 2006 in OpenAlex)
   → Full texts extracted & targeted-read: 30 (arXiv PDFs via pdftotext)
+  → Enhancement 2026-12-21: +3 proceedings/arXiv PDFs (Poiani 2024, Kalyanakrishnan, Gabillon) = 33 FULL
   → Pilot-audit FULL-PILOT reused: SSE17 (Radoń et al. 2024, incl. ESI Table S17)
-  → ABSTRACT/META only: Poiani et al. 2022/2024, Gabillon et al. 2012, Kalyanakrishnan et al. 2012
-Included in synthesis with tier labels: 35 sources (§9)
+  → ABSTRACT/META only (pre-enhancement): Poiani et al. 2022/2024, Gabillon et al. 2012, Kalyanakrishnan et al. 2012 — rows 24/26/28 since upgraded to FULL targeted (see below)
+Included in synthesis with tier labels: 35 sources (§9) (2026-12-21 enhancement: rows 24/26/28 upgraded META/ABSTRACT → FULL targeted; Poiani 2022 remains META)
 ```
 
 ### 1.5 Limitations of the search itself
@@ -410,9 +411,11 @@ multi-fidelity box evidence; no algorithm-level lower bound is claimed in
 Stage 1 (proposal Q1-050 scope decision, retained).
 
 **Poiani et al. 2022 (META)** — *Multi-Fidelity Best-Arm Identification*
-(proceedings record verified). **Poiani et al. 2024 (ABSTRACT)** —
-*Optimal Multi-Fidelity Best-Arm Identification*: tight instance-dependent
-lower bound on MF-BAI cost complexity (OpenAlex abstract). *Positioning
+(proceedings record verified; no arXiv version found). **Poiani et al. 2024
+(FULL targeted read, enhancement 2026-12-21)** — *Optimal Multi-Fidelity
+Best-Arm Identification* (arXiv:2406.03033): tight instance-dependent
+lower bound on MF-BAI cost complexity with a matching upper bound in the
+high-confidence regime, no instance knowledge assumed (§6 conclusions). *Positioning
 consequence:* in unbiased/known-fidelity MF-BAI, optimality theory now
 exists; DRQR's distinct assumptions are (i) *every* fidelity biased
 (bias floor `b_ℓ`, possibly no exact level), (ii) exact three-state
@@ -421,10 +424,12 @@ verification. Algorithmic novelty is low by design (LUCB-like synchronized
 allocation); the thesis claims the formalization + decision layer, not a
 new BAI algorithm family.
 
-**Kalyanakrishnan et al. 2012 (META)** — PAC subset selection (title/
-record verified; full text not read). **Gabillon et al. 2012 (META)** —
-unified fixed-budget/confidence BAI (record verified; repository abstract
-page only). **Even-Dar et al. 2006 (NOT-FOUND in OpenAlex title search)** —
+**Kalyanakrishnan et al. 2012 (FULL targeted read 2026-12-21 enhancement,
+Michigan PDF: abstract + §5 conclusion)** — LUCB for PAC subset selection
+(Explore-m), instance-dependent expected sample complexity vs worst-case
+Halving. **Gabillon et al. 2012 (FULL targeted read 2026-12-21 enhancement,
+HAL hal-00772615: abstract/intro)** — UGapE unified fixed-budget/confidence
+algorithm, common complexity notion both settings. **Even-Dar et al. 2006 (NOT-FOUND in OpenAlex title search)** —
 cited in the bandit literature generally; recorded here as unverified in
 the searched APIs rather than silently dropped.
 
@@ -483,11 +488,11 @@ Tier abbreviations as in the header. "Locator" = where the used claim sits.
 | 21 | jin2023_selection (2210.01408) | FULL | §§1–2, §4.2 | selection/FDR machinery |
 | 22 | gibbs2021 (1904.06019) | FULL | §§1–3 | covariate-shift weighted conformal |
 | 23 | kaufmann2016 (JMLR 16, 2016) | FULL | abstract, §7 conclusion, Thm. 4 context | BAI complexity bar |
-| 24 | kalyanakrishnan2012 | META | OpenAlex record (title) | existence only |
+| 24 | kalyanakrishnan2012 | FULL (targeted, 2026-12-21) | abstract, §5 conclusion (Michigan PDF) | LUCB/PAC subset (Explore-m) positioning |
 | 25 | evendar2006 | NOT-FOUND | OpenAlex title search (sim 0.41 best) | recorded gap |
-| 26 | gabillon2012 | META | HAL/OpenAlex record | existence only |
+| 26 | gabillon2012 | FULL (targeted, 2026-12-21) | abstract, introduction (HAL hal-00772615) | UGapE unified BAI positioning |
 | 27 | poiani2022 | META | proceedings record (DOI 10.52202/068431-1298) | MF-BAI existence |
-| 28 | poiani2024 | ABSTRACT | OpenAlex abstract (tight MF-BAI lower bound) | positioning vs DRQR scope |
+| 28 | poiani2024 | FULL (targeted, 2026-12-21) | arXiv:2406.03033 abstract, §6 conclusions | tight MF-BAI lower bound vs DRQR scope |
 | 29 | tang2018 (STOC 2019) | FULL | abstract, §§1–4 | dequantization/access-matching |
 | 30 | cao2019 (Chem. Rev. 2019) | FULL (targeted) | §§1–4 headings/abstract | resource canon context |
 | 31 | vonburg2021 (PRResearch 2021) | FULL (targeted) | abstract, conclusions | DF-QPE costs, dynamic-corr challenge |
@@ -506,9 +511,10 @@ Reading log (pages/chars/headings/keyword counts per FULL source):
 
 1. **G0 upgraded from "abstracts only" to tiered full-text evidence** for
    30 sources (incl. all prior TODO full-text reads: Chan, Legeza/Hosseini/Oh
-   trio, Danaci, Matsuura, Hafid — now FULL-targeted). Remaining G0 gaps:
-   Scholar/Scopus/WoS/patents; Poiani/Kalyanakrishnan/Gabillon proceedings
-   full texts; Proppe et al. 2016.
+   trio, Danaci, Matsuura, Hafid — now FULL-targeted; enhancement 2026-12-21
+   adds Poiani-2024/Kalyanakrishnan/Gabillon FULL targeted reads, 33 FULL
+   sources total). Remaining G0 gaps: Scholar/Scopus/WoS/patents;
+   Poiani-2022 proceedings full text; Proppe et al. 2016.
 2. **Positioning hardened:** DRQR scope statement now explicitly contrasts
    Poiani et al.'s tight MF-BAI lower bound (unbiased fidelities) with the
    thesis's biased-floor upper-bound-only scope.

@@ -186,6 +186,7 @@ theorem advantage_eligibility_ladder_nesting_le {ι : Type*} {g : ι → ℝ}
     {j k : ℕ} (hjk : j ≤ k) :
     AdvantageEligibleSet g bhat (bS j) ⊆ AdvantageEligibleSet g bhat (bS k) := by
   obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le hjk
+  clear hjk
   induction t with
   | zero => exact Set.Subset.refl _
   | succ t ih =>

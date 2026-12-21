@@ -4,11 +4,12 @@
 was completed (`LITERATURE_REVIEW.md` in this folder: 14 logged queries, 38
 verified seeds, 30 full texts targeted-read). Remaining gaps: Google Scholar,
 Scopus, Web of Science and patent databases were **not** searched (not
-reachable); Poiani/Kalyanakrishnan/Gabillon proceedings full texts not read
-(META tier). Earlier pilot-audit locators:
+reachable); Poiani et al. 2022 proceedings full text not read (META tier);
+Kalyanakrishnan/Gabillon/Poiani-2024 upgraded to FULL targeted reads
+2026-12-21 (publisher/arXiv PDFs, locators in LITERATURE_REVIEW.md §9). Earlier pilot-audit locators:
 `output-final_aristotle/analysis/PILOT_QPE_FLOOR/PRIOR_ART_AUDIT.md`.
 Gate G0 passes fully only after a Scholar/Scopus/WoS/patent check and the
-three proceedings full texts noted above — scheduled as remaining work,
+Poiani 2022 proceedings full text (optional) — scheduled as remaining work,
 not claimed done.
 
 ## Proposal §15 references — verification status
@@ -61,8 +62,8 @@ method", "quantum advantage achieved", "outperforms SOTA", "validated on hardwar
 
 1. DONE 2026-12-21: Chan, Legeza/Hosseini/Oh, Danaci, Matsuura & Johri, Hafid
    (FULL targeted reads in `LITERATURE_REVIEW.md`). Still open: Poiani et al.
-   2022/2024, Kalyanakrishnan et al. 2012, Gabillon et al. 2012 proceedings
-   full texts (META/ABSTRACT tier in the review).
+   2022 proceedings full text (META tier in the review).
+   Kalyanakrishnan/Gabillon/Poiani-2024: DONE 2026-12-21 (FULL targeted).
 2. Forward citations from ≥5 seed papers; Scholar/Scopus/WoS/patent search via
    institute library access.
 3. Proppe et al. 2016 verification attempt via library.
