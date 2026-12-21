@@ -620,5 +620,129 @@
   "n_star": 0,
   "n_hi": 0,
   "n": 20
+ },
+ "quantum_model_sensitivity": {
+  "CASSCF_C": {
+   "label": "quantum_CASSCF_C",
+   "coverage": 0.95,
+   "n": 20,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0,
+   "phi_lo": 0.0,
+   "phi_star": 0.0,
+   "phi_hi": 0.0,
+   "phi_lo_cp95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "phi_hi_cp95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "quantum_loo_coverage": 0.95,
+   "quantum_loo_coverage_cp95": [
+    0.7512672372279723,
+    0.9987349105020502
+   ],
+   "band_inclusions_ok": true
+  },
+  "CASSCF_M": {
+   "label": "quantum_CASSCF_M",
+   "coverage": 0.95,
+   "n": 20,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0,
+   "phi_lo": 0.0,
+   "phi_star": 0.0,
+   "phi_hi": 0.0,
+   "phi_lo_cp95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "phi_hi_cp95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "quantum_loo_coverage": 0.95,
+   "quantum_loo_coverage_cp95": [
+    0.7512672372279723,
+    0.9987349105020502
+   ],
+   "band_inclusions_ok": true
+  },
+  "NEVPT2_Q": {
+   "label": "quantum_NEVPT2_Q",
+   "coverage": 0.95,
+   "n": 11,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0,
+   "phi_lo": 0.0,
+   "phi_star": 0.0,
+   "phi_hi": 0.0,
+   "phi_lo_cp95": [
+    0.0,
+    0.28491415291815436
+   ],
+   "phi_hi_cp95": [
+    0.0,
+    0.28491415291815436
+   ],
+   "quantum_loo_coverage": 1.0,
+   "quantum_loo_coverage_cp95": [
+    0.7150858470818455,
+    1.0
+   ],
+   "band_inclusions_ok": true
+  }
+ },
+ "calibration_sensitivity": {
+  "full_floor_cov95": 6.6462286045548495,
+  "bootstrap_median": 6.6462286045548495,
+  "bootstrap_p025": 4.945669003820594,
+  "bootstrap_p975": 6.6462286045548495,
+  "loo_floor_min": 5.310883256890501,
+  "loo_floor_max": 6.6462286045548495,
+  "loo_argmax_decision": "D01"
+ },
+ "floor_scaling_sensitivity": {
+  "0.25": {
+   "lambda": 0.25,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 3
+  },
+  "0.5": {
+   "lambda": 0.5,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 1
+  },
+  "0.75": {
+   "lambda": 0.75,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0
+  },
+  "1.0": {
+   "lambda": 1.0,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0
+  },
+  "1.5": {
+   "lambda": 1.5,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0
+  },
+  "2.0": {
+   "lambda": 2.0,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0
+  }
  }
 }

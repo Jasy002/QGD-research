@@ -193,6 +193,7 @@ New file `output-final_aristotle/RequestProject/AdvantageEligibility.lean`
 | Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` |
 | Floor-ordering necessity: eligibility ⇒ `b̂ < b^SOTA`; if `b^SOTA ≤ b̂` ∀d then `A* = ∅` (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` |
 | Ladder nesting + existential floor order (P3/P7 corollaries) | `advantage_eligibility_ladder_nesting(_le)`, `advantage_exists_floor_order_of_nonempty` |
+| SES stop-rule necessity (step 4: refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
 | **Reused by statement (P1/P4/P5/P6):** bias-floor impossibility; Mondrian/graph coverage; DRQR-S cost bound; shift impossibility + Bonferroni tightness | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`); `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`) + S1 graph coverage; `DRQR.Stage5.drqrs_cost_whp` (`Stage5Cost.lean`); `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` |
 
 Build evidence is produced by GitHub Actions CI
@@ -270,6 +271,8 @@ exactly by `census.py` assertions):
 | Family leave-one-out (×4) | 0 | 0 | 0 | — |
 | Mondrian exploratory (per-superfamily LOO cov0.90 floors) | 0 | 0 | 0 | hydride/hydride coverage 0.909, diatomic 1.000 |
 | SSE17 secondary (classical only, n=17) | — | — | — | no φ (no quantum errors); cov0.90 floors CCSD(T) 3.50, CASPT2 7.30 kcal/mol; margins 3.0–74.5 |
+| Quantum-model sensitivity (CASSCF_C / CASSCF_M / NEVPT2_Q quantum floors) | 0 | 0 | 0 | n=20/20/11; even NEVPT2-corrected quantum model empty |
+| Floor scaling (bhat × λ, λ ∈ {0.25…2}) | 0 | 0 | 0 | even λ=0.25 (floor 1.66) empty: no margins in (1.13, 6.02) gap band |
 
 ![Margins vs floors](../census/figures/fig_margins_decisions.svg)
 
@@ -286,6 +289,13 @@ exactly by `census.py` assertions):
   forces emptiness whenever the (uniform) `bS ≤ bhat`, which holds here by
   a factor ≈3; the census confirms no per-decision loophole (even the
   possibly-eligible band A*_hi is empty in every analysis).
+- **Robustness of the floor itself (exploratory).** Bootstrap of the 20
+  quantum errors puts the cov0.95 floor at median 6.65 [2.5%, 97.5%] =
+  [4.95, 6.65]; LOO floors range [5.31, 6.65] (single-decision influence
+  bounded). Scaling the primary floor down to ×0.25 still yields an empty
+  eligible set, because Track-A margins have a gap between 1.13 and
+  6.02 kcal/mol — the boundary conclusion is not a knife-edge artifact
+  of the floor estimate.
 - **Band validity (empirical check of H1 assumptions).**
   `A*_lo ⊆ A* ⊆ A*_hi` verified per decision in all analyses.
 

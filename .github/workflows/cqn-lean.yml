@@ -67,6 +67,8 @@ jobs:
           #print axioms advantage_eligibility_mono_set
           #print axioms advantage_eligibility_ladder_nesting_le
           #print axioms advantage_exists_floor_order_of_nonempty
+          #print axioms ses_stop_requires_exceeding_floor
+          #print axioms ses_stop_never_fires_at_floor
           #print axioms advantage_empty_of_floor_order
           #print axioms advantage_band_sharp_low
           #print axioms advantage_band_sharp_high

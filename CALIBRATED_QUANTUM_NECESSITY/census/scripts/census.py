@@ -192,6 +192,9 @@ def load_rows():
             "qerr": f("quantum_abs_error_kcal"),
             "serr": f("sota_nevpt2_abs_error_kcal"),
             "cerr": f("sota_ccsdt_abs_error_kcal"),
+            "qerr_c": f("quantum_casscf_c_abs_error_kcal"),
+            "qerr_m": f("quantum_casscf_m_abs_error_kcal"),
+            "qerr_nevq": f("quantum_nevpt2_q_abs_error_kcal"),
         })
     return rows
 
@@ -252,6 +255,59 @@ def mondrian_analysis(rows, coverage=0.90):
     }
 
 
+def quantum_model_sensitivity(rows):
+    """T1: flags with alternative quantum-model floors (LOO cov0.95).
+
+    CASSCF_C / CASSCF_M on all 20; NEVPT2_Q on the n=11 subset where the
+    pilot computed it (k_Q <= 12). Comparator stays NEVPT2_C.
+    """
+    out = {}
+    for label, key, subset in [
+        ("CASSCF_C", "qerr_c", rows),
+        ("CASSCF_M", "qerr_m", rows),
+        ("NEVPT2_Q", "qerr_nevq", [r for r in rows if r["qerr_nevq"] is not None]),
+    ]:
+        _, s = analyse(subset, key, "serr", 0.95, f"quantum_{label}")
+        out[label] = s
+    return out
+
+
+def calibration_sensitivity(rows, reps=2000, seed=SEED):
+    """T2: bootstrap distribution of the cov0.95 full-sample quantum floor,
+    and LOO-floor range (influence of single decisions, e.g. D08 max)."""
+    rng = random.Random(seed)
+    errs = [r["qerr"] for r in rows]
+    boots = []
+    for _ in range(reps):
+        sample = [errs[rng.randrange(len(errs))] for _ in errs]
+        boots.append(conformal_floor(sample, 0.95))
+    boots.sort()
+    loo = loo_floors(rows, "qerr", 0.95)
+    return {
+        "full_floor_cov95": conformal_floor(errs, 0.95),
+        "bootstrap_median": boots[len(boots)//2],
+        "bootstrap_p025": boots[int(0.025*len(boots))],
+        "bootstrap_p975": boots[int(0.975*len(boots))],
+        "loo_floor_min": min(loo.values()), "loo_floor_max": max(loo.values()),
+        "loo_argmax_decision": max(loo, key=loo.get),
+    }
+
+
+def floor_scaling_sensitivity(rows, per_primary):
+    """T3: flags when primary LOO bhat is scaled by lambda (shift proxy)."""
+    bq = {p["id"]: p["bhat_loo"] for p in per_primary}
+    bs = {p["id"]: p["bS_loo"] for p in per_primary}
+    gs = {r["id"]: r["sota_gap"] for r in rows}
+    out = {}
+    for lam in (0.25, 0.5, 0.75, 1.0, 1.5, 2.0):
+        fl = [flags(r["m"], r["sota_gap"], lam*bq[r["id"]], bs[r["id"]]) for r in rows]
+        out[str(lam)] = {"lambda": lam,
+                         "n_lo": sum(f[0] for f in fl),
+                         "n_star": sum(f[1] for f in fl),
+                         "n_hi": sum(f[2] for f in fl)}
+    return out
+
+
 def main():
     rows = load_rows()
     for r in rows:  # sensitivity comparator keyed like primary
@@ -280,6 +336,9 @@ def main():
         "family_leave_one_out": fam_out,
         "sse17_secondary_exploratory": sse17_secondary(),
         "mondrian_cov90_exploratory": mondrian_analysis(rows),
+        "quantum_model_sensitivity": quantum_model_sensitivity(rows),
+        "calibration_sensitivity": calibration_sensitivity(rows),
+        "floor_scaling_sensitivity": floor_scaling_sensitivity(rows, per95),
     }
     # Pilot cross-checks (floors_table cov90 full-sample values from pilot_numbers.json)
     fs = results["full_sample_floors"]["cov90"]
@@ -328,6 +387,17 @@ def main():
         f"A*_lo={results['mondrian_cov90_exploratory']['n_lo']}, "
         f"A*={results['mondrian_cov90_exploratory']['n_star']}, "
         f"A*_hi={results['mondrian_cov90_exploratory']['n_hi']} of 20",
+        f"- Quantum-model sensitivity (LOO cov95 counts lo/star/hi): " +
+        "; ".join(f"{k}={v['n_lo']}/{v['n_star']}/{v['n_hi']} (n={v['n']})"
+                  for k, v in results['quantum_model_sensitivity'].items()),
+        f"- Calibration bootstrap cov95 quantum floor: median "
+        f"{results['calibration_sensitivity']['bootstrap_median']:.2f} "
+        f"[p2.5 {results['calibration_sensitivity']['bootstrap_p025']:.2f}, "
+        f"p97.5 {results['calibration_sensitivity']['bootstrap_p975']:.2f}]; "
+        f"LOO floor range [{results['calibration_sensitivity']['loo_floor_min']:.2f}, "
+        f"{results['calibration_sensitivity']['loo_floor_max']:.2f}]",
+        f"- Floor-scaling (x lambda on bhat) star counts: " +
+        ", ".join(f"{k}:{v['n_star']}" for k, v in results['floor_scaling_sensitivity'].items()),
         f"- SSE17 secondary (exploratory, classical only, n=17): cov0.90 floors "
         f"CCSD(T)={results['sse17_secondary_exploratory']['methods']['CCSD(T)']['floor_cov90']:.2f}, "
         f"CASPT2={results['sse17_secondary_exploratory']['methods']['CASPT2']['floor_cov90']:.2f}, "

@@ -65,6 +65,12 @@ def main():
             "sota_nevpt2_abs_error_kcal": fmt(abs(gs - truth) if gs is not None else None),
             "sota_ccsdt_abs_error_kcal": fmt(
                 abs(d["CCSD(T)"] - truth) if d.get("CCSD(T)") is not None else None),
+            "quantum_casscf_c_gap_kcal": fmt(d.get("CASSCF_C")),
+            "quantum_casscf_m_gap_kcal": fmt(d.get("CASSCF_M")),
+            "quantum_nevpt2_q_gap_kcal": fmt(d.get("NEVPT2_Q")),
+            "quantum_casscf_c_abs_error_kcal": fmt(abs(d["CASSCF_C"] - truth) if d.get("CASSCF_C") is not None else None),
+            "quantum_casscf_m_abs_error_kcal": fmt(abs(d["CASSCF_M"] - truth) if d.get("CASSCF_M") is not None else None),
+            "quantum_nevpt2_q_abs_error_kcal": fmt(abs(d["NEVPT2_Q"] - truth) if d.get("NEVPT2_Q") is not None else None),
             "primary_population": "1",
             "quantum_error_available": "1",
         })
@@ -89,6 +95,9 @@ def main():
             "quantum_abs_error_kcal": "",
             "sota_nevpt2_abs_error_kcal": "",
             "sota_ccsdt_abs_error_kcal": fmt(abs(float(dev))) if dev else "",
+            "quantum_casscf_c_gap_kcal": "", "quantum_casscf_m_gap_kcal": "",
+            "quantum_nevpt2_q_gap_kcal": "", "quantum_casscf_c_abs_error_kcal": "",
+            "quantum_casscf_m_abs_error_kcal": "", "quantum_nevpt2_q_abs_error_kcal": "",
             "primary_population": "0", "quantum_error_available": "0",
         })
 
@@ -106,6 +115,9 @@ def main():
             "quantum_abs_error_kcal": "",
             "sota_nevpt2_abs_error_kcal": "",
             "sota_ccsdt_abs_error_kcal": "",
+            "quantum_casscf_c_gap_kcal": "", "quantum_casscf_m_gap_kcal": "",
+            "quantum_nevpt2_q_gap_kcal": "", "quantum_casscf_c_abs_error_kcal": "",
+            "quantum_casscf_m_abs_error_kcal": "", "quantum_nevpt2_q_abs_error_kcal": "",
             "primary_population": "0", "quantum_error_available": "0",
         })
 

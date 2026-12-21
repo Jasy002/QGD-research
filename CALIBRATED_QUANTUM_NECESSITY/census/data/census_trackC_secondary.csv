@@ -1,4 +1,4 @@
-id,source,category,family,superfamily,description,truth_gap_kcal,quantum_casci_kq_gap_kcal,sota_nevpt2_gap_kcal,sota_ccsdt_gap_kcal,quantum_abs_error_kcal,sota_nevpt2_abs_error_kcal,sota_ccsdt_abs_error_kcal,primary_population,quantum_error_available
-C1,TrackC_published,case_study,case_study,case_study,cytochrome P450 Compound I (model): lowest spin state: doublet vs quartet,0.02,,,,,,,0,0
-C2,TrackC_published,case_study,case_study,case_study,cytochrome P450 Compound I (model): sextet above quartet/doublet,42.7,,,,,,,0,0
-C3,TrackC_published,case_study,case_study,case_study,Ti metallocene catalyst: T3(+C2H4) vs T4 relative energy,,,,,,,,0,0
+id,source,category,family,superfamily,description,truth_gap_kcal,quantum_casci_kq_gap_kcal,sota_nevpt2_gap_kcal,sota_ccsdt_gap_kcal,quantum_abs_error_kcal,sota_nevpt2_abs_error_kcal,sota_ccsdt_abs_error_kcal,quantum_casscf_c_gap_kcal,quantum_casscf_m_gap_kcal,quantum_nevpt2_q_gap_kcal,quantum_casscf_c_abs_error_kcal,quantum_casscf_m_abs_error_kcal,quantum_nevpt2_q_abs_error_kcal,primary_population,quantum_error_available
+C1,TrackC_published,case_study,case_study,case_study,cytochrome P450 Compound I (model): lowest spin state: doublet vs quartet,0.02,,,,,,,,,,,,,0,0
+C2,TrackC_published,case_study,case_study,case_study,cytochrome P450 Compound I (model): sextet above quartet/doublet,42.7,,,,,,,,,,,,,0,0
+C3,TrackC_published,case_study,case_study,case_study,Ti metallocene catalyst: T3(+C2H4) vs T4 relative energy,,,,,,,,,,,,,,0,0

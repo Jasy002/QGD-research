@@ -201,4 +201,21 @@ theorem advantage_exists_floor_order_of_nonempty {ι : Type*} {g : ι → ℝ}
   obtain ⟨d, hd⟩ := h
   exact ⟨d, advantage_requires_floor_order hd⟩
 
+/-- SES step 4 (certify by refinement): if the shot estimate `gh` is within
+`w` of the quantum-model value `gq`, the stop rule `bhat + w < |gh|` can
+fire only when the model value itself exceeds the floor. Shot refinement
+shrinks `w` but never this necessary condition. -/
+theorem ses_stop_requires_exceeding_floor {gq gh bhat w : ℝ}
+    (hgh : |gh - gq| ≤ w) (hstop : bhat + w < |gh|) : bhat < |gq| := by
+  have h1 := abs_sub_abs_le_abs_sub gh gq
+  linarith
+
+/-- SES step 4, contrapositive: at or below the floor (`|gq| ≤ bhat`) the
+stop rule never fires, for any shot radius `w`. -/
+theorem ses_stop_never_fires_at_floor {gq gh bhat w : ℝ}
+    (hfloor : |gq| ≤ bhat) (hgh : |gh - gq| ≤ w) : ¬ bhat + w < |gh| := by
+  intro hstop
+  have h1 := ses_stop_requires_exceeding_floor hgh hstop
+  linarith
+
 end DRQR

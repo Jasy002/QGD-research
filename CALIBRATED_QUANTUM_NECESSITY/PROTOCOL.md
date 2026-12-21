@@ -114,3 +114,7 @@ Master seed 20261221 (bootstrap, resplits). No other randomness.
   **exploratory/secondary** analyses after primary results were known.
   Primary estimands, floors, and flags are unchanged; nothing exploratory
   is promoted to confirmatory.
+- 2026-12-21 (technical enhancement batch, exploratory): quantum-model
+  sensitivity (CASSCF_C/M floors, NEVPT2_Q subset), calibration-floor
+  bootstrap, and floor-scaling (x lambda) sensitivity added. Primary
+  analysis unchanged; all additions labelled exploratory.
