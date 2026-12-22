@@ -2,9 +2,9 @@
 \label{ch:theory}
 
 This chapter defines the advantage-eligible set, its identification band, and the theorems that
-make the boundary result structural rather than numerical. Every theorem stated here is proved in
-Lean~4 (Chapter~\ref{ch:lean}); the proofs below are the mathematical arguments that the
-mechanization checks.
+make the boundary result structural rather than numerical. The proofs below are complete
+mathematical arguments; Chapter~\ref{ch:lean} records an independent mechanized check of them,
+which is verification only and not part of the logical chain.
 
 \section{Objects and notation}
 
@@ -77,22 +77,19 @@ $\best_d = 0$.
 \end{theorem}
 
 \begin{proof}[Argument]
-Strictness is witnessed by explicit one-decision instances, both checked in Lean. For the lower
+Strictness is witnessed by explicit one-decision instances. For the lower
 inclusion take $g_d = 10$, $\hat g_d^{\mathrm{S}} = 9$, $\bhat = 4$, $\bS_d = 6$,
 $\best_d = 1$: then $d \in \Astar$ ($8 < 10 \le 12$) but $d \notin \Alo$ ($8 < 9-1$ fails).
 For the upper inclusion take $g_d = 7$, $\hat g_d^{\mathrm{S}} = 10$, $\bhat = 4$, $\bS_d = 6$,
 $\best_d = 3$: then $d \in \Ahi$ ($8 < 13$ and $10-3 \le 12$) but $d \notin \Astar$ ($8 < 7$ fails).
-At $\best_d = 0$ with an exact estimate ($\hat g_d^{\mathrm{S}} = g_d$) the three conditions
-coincide: the Lean statement \texttt{advantage\_band\_tight\_zero\_best} gives
-$\Alo \leftrightarrow (\Astar \wedge \Ahi)$, which together with Theorem~\ref{thm:band} yields
-$\Alo = \Astar = \Ahi$. The witnesses are the closed Lean statements
-\texttt{advantage\_band\_sharp\_low}, \texttt{advantage\_band\_sharp\_high} and
-\texttt{advantage\_band\_tight\_zero\_best}.
+At $\best_d = 0$ with an exact estimate ($\hat g_d^{\mathrm{S}} = g_d$) the three defining
+conditions are identical inequalities, so $\Alo = \Astar = \Ahi$ directly (and consistently
+with Theorem~\ref{thm:band}).
 \end{proof}
 
 \begin{remark}[Per-decision floors]
 \label{rem:perdecision}
-The Lean statements use a single floor $\bhat$ for the population. Every argument is pointwise in
+The theorems above use a single floor $\bhat$ for population statements. Every argument is pointwise in
 the decision $d$, so the results hold verbatim with per-decision floors $\bhat_d$ and bounds
 $\bS_d$ by instantiating the theorem at each decision --- which is exactly how the
 leave-one-out census of Chapter~\ref{ch:methodology} uses them.
@@ -173,16 +170,19 @@ required margin.
 
 \begin{theorem}[SES--DRQR reduction]
 \label{thm:ses}
-For a pair decision ($k=2$), the SES decision ``ambiguous'' is equivalent to top-1 ambiguity on
-the two-element box: the pair is decoded exactly when the leading candidate's preference value
-exceeds the other's by more than the floor.
+For two candidates with score intervals $[\mathrm{lo}_i, \mathrm{hi}_i]$ (scores
+$\mu_i = -E_i$), candidate $0$ is ambiguous (neither certifiably top-1 nor certifiably not
+top-1) if and only if $\mathrm{lo}_0 < \mathrm{hi}_1$ and
+$\mathrm{lo}_1 \le \mathrm{hi}_0$. The pair ordering is settled if and only if
+$\mathrm{hi}_1 \le \mathrm{lo}_0$ or $\mathrm{hi}_0 < \mathrm{lo}_1$; boundary ties remain
+ambiguous.
 \end{theorem}
 
-\begin{proof}[Argument]
-On two candidates the top-1 identity is a comparison of exactly two values, so ambiguity of the
-pair and ambiguity of the top-1 claim coincide; the Lean statements
-\texttt{ses\_pair\_ambiguous\_iff} and \texttt{ses\_pair\_not\_ambiguous\_iff} establish both
-directions for the box model.
+\begin{proof}
+With only one other candidate, certifiably-top-1 fails iff some compatible score vector puts
+candidate $1$ strictly above candidate $0$, i.e. iff $\mathrm{lo}_0 < \mathrm{hi}_1$;
+certifiably-not-top-1 holds iff $\mathrm{hi}_0 < \mathrm{lo}_1$. Ambiguity is the conjunction
+of the two failures. Negating gives the settled form, with the stated tie asymmetry.
 \end{proof}
 
 \section{Scope of the guarantees}

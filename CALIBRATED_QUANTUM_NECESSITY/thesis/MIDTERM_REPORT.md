@@ -27,7 +27,7 @@ molecular energy-ordering decision that a quantum estimator can certify at a
 calibrated error level while the best available classical method cannot?**
 
 Stage 1 (this midterm) (i) formalizes the *advantage-eligible set*
-`A* = {d : 2·b̂ < |g_d| ≤ 2·b_d^SOTA}` in Lean 4, proving the identification
+`A* = {d : 2·b̂ < |g_d| ≤ 2·b_d^SOTA}`, proving the identification
 band `A*_lo ⊆ A* ⊆ A*_hi` with sharpness counterexamples, monotonicity in both
 error floors, and the floor-ordering necessity `b̂ < b_d^SOTA`; and
 (ii) runs a calibrated census of the eligible fraction `phi` on the pilot
@@ -54,7 +54,7 @@ hardware resource is available (Gate S1).
 
 **Keywords:** quantum computational chemistry; decision-level certification;
 split conformal prediction; active-space error floor; matched controls;
-Lean 4 formalization; best-arm identification.
+formal decision theory; best-arm identification.
 
 ---
 
@@ -95,7 +95,7 @@ weak-baseline comparison.
 
 Prior project work established (i) a QGD-Δ matched-control study with *no*
 quantum-specific gain over its mean-field control (352 vs 358 certified
-pairs, p = 0.62; classical learners 505–615), (ii) a Lean-verified
+pairs, p = 0.62; classical learners 505–615), (ii) a machine-checked (supplementary verification)
 decision-layer theory (DRQR) with a bias-floor impossibility, and (iii) a
 QPE-floor pilot finding 0/20 quantum-only decisions with the quantum floor
 ≈3× the classical floors. None of these compares against *best-available*
@@ -173,36 +173,89 @@ Output: per-decision states; phi_lo, phi_hi with intervals; gate verdicts
 
 Steps 1–3 and 5–6 are implemented in `census/scripts/census.py`; step 4 is
 the pilot's adaptive-QPE emulation (separate scripts) and is vacuous in the
-census because step 3 already empties the set. DRQR-S (Stage-5 Lean) is the
+census because step 3 already empties the set. DRQR-S (prior decision theory) is the
 related allocation algorithm under biased multi-fidelity evidence, not the
 SES screen itself.
 
 ---
 
-## 4. Aim 1 — Formal theory in Lean 4 (proposal §8.1 WP1; Gate G1)
+## 4. Aim 1 — Formal theory (proposal \u00a78.1 WP1; Gate G1)
 
-New file `output-final_aristotle/RequestProject/AdvantageEligibility.lean`
-(namespace `DRQR`), reusing by statement the existing corpus
-(`QDecisionBand.sign_determined_iff/stop_rule_sound`,
-`FidelityLadder.level_cannot_resolve`, Stage-5 anytime soundness):
+All results are per-decision: floors may depend on d (bhat_d, bS_d, best_d), and every
+argument is pointwise, so the population (set) forms follow by quantification over d.
+Proofs are given in full conventional mathematical form below. Independent mechanized
+verification of these statements (Lean 4 development, CI build and axiom audit) is
+recorded in the supplementary code and `../GATE_LOG.md` (Gate G1 PASS); it is a check on
+the proofs, not a substitute for them.
 
-| Statement | Lean declaration |
-|---|---|
-| Band inclusions `A*_lo ⊆ A* ⊆ A*_hi` (H1/P2) | `advantage_eligibility_band`, `advantage_eligibility_band_set` |
-| Sharpness: both inclusions strict in general; tight at `b^est = 0` | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
-| Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` |
-| Floor-ordering necessity: eligibility ⇒ `b̂ < b^SOTA`; if `b^SOTA ≤ b̂` ∀d then `A* = ∅` (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` |
-| Ladder nesting + existential floor order (P3/P7 corollaries) | `advantage_eligibility_ladder_nesting(_le)`, `advantage_exists_floor_order_of_nonempty` |
-| SES stop-rule necessity (step 4: refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
-| SES↔DRQR reduction (pair = top-1 on Fin 2 box) | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` |
-| **Reused by statement (P1/P4/P5/P6):** bias-floor impossibility; Mondrian/graph coverage; DRQR-S cost bound; shift impossibility + Bonferroni tightness | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`); `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`) + S1 graph coverage; `DRQR.Stage5.drqrs_cost_whp` (`Stage5Cost.lean`); `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` |
+**Theorem 1 (Band inclusions).** *If |gh_d \u2212 g_d| \u2264 best_d for every decision, then
+A*_lo \u2286 A* \u2286 A*_hi, where A* = {d : 2bhat_d < m_d \u2264 2bS_d} and A*_lo, A*_hi are as in \u00a73.*
+*Proof.* By the reverse triangle inequality,
+||gh_d| \u2212 |g_d|| \u2264 |gh_d \u2212 g_d| \u2264 best_d, so |gh_d| \u2212 best_d \u2264 m_d \u2264 |gh_d| + best_d.
+If d \u2208 A*_lo then 2bhat_d < |gh_d| \u2212 best_d \u2264 m_d and m_d \u2264 |gh_d| + best_d \u2264 2bS_d, so
+d \u2208 A*. If d \u2208 A* then 2bhat_d < m_d \u2264 |gh_d| + best_d and
+|gh_d| \u2212 best_d \u2264 m_d \u2264 2bS_d, so d \u2208 A*_hi. \u220e
 
-Build evidence is produced by GitHub Actions CI
-(`.github/workflows/cqn-lean.yml`: target-module build + `#print axioms`
-audit allowing only `propext/Classical.choice/Quot.sound`, plus a
-full-corpus build job) — see `../GATE_LOG.md` for the recorded verdict.
-`THEOREM_MAP.md` carries the CQN section. Exchangeability/calibration
-validity is *assumed* by these theorems and tested empirically in Aim 2.
+**Proposition 2 (Sharpness and tightness).** *Both inclusions in Theorem 1 can be strict,
+and all three sets coincide when best_d = 0 and gh_d = g_d.*
+*Proof.* Lower strictness: g = 10, gh = 9, best = 1, bhat = 4, bS = 6 gives
+8 < 10 \u2264 12 (eligible) but 8 < 9 \u2212 1 fails (not surely eligible), while the possibly
+conditions hold. Upper strictness: g = 7, gh = 10, best = 3, bhat = 4, bS = 6 gives
+possibly eligible (8 < 13, 10 \u2212 3 \u2264 12) but not eligible (8 < 7 fails), with
+|gh \u2212 g| \u2264 best in both cases. At best = 0, gh = g the three defining conditions are
+identical, so A*_lo = A* = A*_hi. Hence no inclusion can be strengthened without extra
+assumptions. \u220e
+
+**Theorem 3 (Monotonicity and ladder nesting).** *A* is decreasing in bhat and increasing
+in bS_d. Consequently, for a ladder of classical bounds bS^(k) with
+bS^(k)_d \u2264 bS^(k+1)_d for all d, A*(bS^(k)) \u2286 A*(bS^(k+1)) for all k, and by induction
+A*(bS^(j)) \u2286 A*(bS^(k)) whenever j \u2264 k.*
+*Proof.* Both defining inequalities are monotone in their respective bound; set inclusion is
+pointwise. Ladder nesting is one-step monotonicity iterated along the chain. \u220e
+
+**Theorem 4 (Floor ordering).** *If d \u2208 A* then bhat_d < bS_d. Hence if bS_d \u2264 bhat_d for
+every d, then A* = \u2205, regardless of shot count or estimator quality.*
+*Proof.* d \u2208 A* gives 2bhat_d < m_d \u2264 2bS_d, whence bhat_d < bS_d; the emptiness
+statement is the contrapositive over the population. \u220e
+
+**Corollary 5.** *A* \u2260 \u2205 implies exists d with bhat_d < bS_d.* *Proof.* Contrapositive of
+Theorem 4. \u220e
+
+**Theorem 6 (SES stop-rule necessity).** *Let gq be the quantum-model value, gh an estimate
+with |gh \u2212 gq| \u2264 w (shot radius w \u2265 0 in the bound). If the stop rule
+bhat + w < |gh| fires, then bhat < |gq|. Contrapositively, if |gq| \u2264 bhat the stop rule
+never fires, for any w: shot refinement shrinks w but cannot beat the floor.*
+*Proof.* |gh| \u2212 |gq| \u2264 |gh \u2212 gq| \u2264 w (reverse triangle), so
+bhat + w < |gh| \u2264 |gq| + w, giving bhat < |gq|. \u220e
+
+**Proposition 7 (Pair decisions are top-1 decisions).** *For two candidates with score
+intervals [lo_i, hi_i] (scores \u03bc_i = \u2212E_i), candidate 0 is decision-relevant
+(ambiguous: neither certifiably top-1 nor certifiably not top-1) iff
+lo_0 < hi_1 and lo_1 \u2264 hi_0. Hence the pair ordering is settled iff
+hi_1 \u2264 lo_0 (0 certainly first) or hi_0 < lo_1 (0 certainly second); boundary ties
+remain ambiguous.*
+*Proof.* With only one other candidate, "certifiably top-1" fails iff some compatible
+score vector puts candidate 1 strictly above 0, i.e. iff lo_0 < hi_1; "certifiably not
+top-1" holds iff hi_0 < lo_1. Ambiguity is the conjunction of the two failures, giving
+the stated inequalities; negating gives the settled form. \u220e
+
+**Cited classical results (used by statement, with hypotheses).**
+(i) *Bias-floor converse:* if |gq| \u2264 bhat then admissible truths of both signs exist
+within the floor, so no procedure can certify the sign for all admissible truths at
+that level (endpoint witnesses gq \u00b1 bhat). (ii) *Split-conformal coverage:* under
+exchangeability, the ceil((n+1)(1\u2212\u03b4))-th smallest calibration score gives marginal
+coverage \u2265 1\u2212\u03b4; group-conditional (Mondrian) validity requires per-group calibration.
+(iii) *DRQR-S cost bound:* under a homogeneous fidelity ladder and the good coverage
+event, each candidate costs at most B_0 + 4\u00b7levelCost with three-state anytime
+soundness (prior DRQR theory, Ch. 3 references). (iv) *Shift impossibility:* without
+exchangeability (or a bounded density ratio), distribution-free coverage can collapse
+to zero, and the Bonferroni bound is tight. Exchangeability/calibration validity is
+assumed by (ii) and tested empirically in Aim 2.
+
+*Verification note.* These statements and proofs were independently mechanized
+(supplementary Lean development; CI build and axiom audit in `../GATE_LOG.md`, Gate G1
+PASS). The mechanization checks the arguments above; the mathematical content of this
+chapter is self-contained without it.
 
 ---
 
@@ -242,7 +295,7 @@ there: leave-one-out floors instead of a single split, because n = 20 at
   comparing against strong classical methods, not weak baselines.
 - **DRQR decision theory:** decision-relevance = ambiguity, bias-floor
   impossibility, anytime soundness, per-candidate cost bounds — all
-  Lean-checked in the existing corpus (Chapter 4 reuses these statements).
+  machine-checked in the existing corpus (supplementary verification; Chapter 4 reuses these statements).
 - **QPE-floor pilot (Track A/B/C):** adaptive QPE settles 14/20, classical
   ladder settles 16/20, **quantum-only = 0/20 in the main analysis and in
   49/54 sensitivity variants**; enlarging the active space does not lower the
@@ -336,7 +389,7 @@ interval estimates either way.
 **Risks carried forward** (proposal §12): SOTA bounds comparability
 (mitigated by derivation logging + sensitivity); hand-picked Track-A set
 (exchangeability unproven — family diagnostics reported); small n (bounds,
-not point claims); P2/P3 formalization risk (retired by the Lean build);
+not point claims); P2/P3 proof risk (retired by the mechanized verification);
 compute ceiling respected (≤14 orbitals, frozen pilot states reused,
 stdlib census).
 
@@ -348,7 +401,7 @@ stdlib census).
 |---|---|---|
 | M1 Positioning dossier (G0) | Provisional dossier written | 5 full-text reads; Scholar/Scopus/WoS/patent search via institute library |
 | M2 Protocol frozen | **Done** (`PROTOCOL.md`, commit-timestamped) | — |
-| M3 Lean formalization (G1) | Written; CI verdict in GATE_LOG | Fix any CI failures; full-corpus build green |
+| M3 Formal theory + verification (G1) | Proofs written; mechanized check green (GATE_LOG) | Keep verification green |
 | M4 Frozen dataset | **Done** v1 (Track A primary; SSE17/Track C secondary) | Expand toward ≤60 decisions *only* where quantum active-space answers are computable/published; log derivations |
 | M5 Census (G2, S0) | **Done on Track A** (primary + sensitivities) | Re-run unchanged protocol on any expanded population; Mondrian analysis if n allows |
 | M6 Eligibility outcome / resource note | Boundary result established; S1 note in §7 | One-page Aim-3 resource-requirement note as standalone artefact |

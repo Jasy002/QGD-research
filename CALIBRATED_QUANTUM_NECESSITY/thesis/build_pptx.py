@@ -75,7 +75,7 @@ s = prs.slides.add_slide(BLANK); _n[0] += 1
 box(s, 0, 0, 13.333, 7.5, NAVY)
 text(s, 0.8, 1.6, 11.7, 2.2, "Calibrated Quantum Necessity", size=44, bold=True, color=RGBColor(0xFF, 0xFF, 0xFF))
 text(s, 0.8, 3.2, 11.7, 1.0, "A Decision-Level Frontier for Molecular Energy Ordering", size=26, color=RGBColor(0xFF, 0xFF, 0xFF))
-text(s, 0.8, 5.2, 11.7, 1.4, "MTech Midterm Thesis  •  [Author / Guide — TBD in ../INPUTS.md]\nStage 1: formal theory (Lean 4) + SOTA-relative calibrated census",
+text(s, 0.8, 5.2, 11.7, 1.4, "MTech Midterm Thesis  •  [Author / Guide — TBD in ../INPUTS.md]\nStage 1: formal theory (full proofs; mechanized verification supplementary) + SOTA-relative calibrated census",
      size=17, color=RGBColor(0xDD, 0xE6, 0xF0))
 s.notes_slide.placeholders[1].text = "Title slide. Fill author/guide from INPUTS.md before presenting."
 
@@ -110,17 +110,17 @@ slide("Literature gap (today's rigorous review)", [
 
 slide("Formal model: the advantage-eligible set", [
     "A* = { d : 2·b̂ < |g_d| ≤ 2·b^SOTA_d }   (quantum certifies, SOTA cannot)",
-    "Only estimates observable → band A*_lo ⊆ A* ⊆ A*_hi (Lean-proved, sharp)",
+    "Only estimates observable → band A*_lo ⊆ A* ⊆ A*_hi (proved, sharp)",
     "P7: eligibility requires b̂ < b^SOTA — else A* empty regardless of shots",
     "SES algorithm: calibrate → form bands → check P7 → certify → audit → gate",
 ], "Report Ch.3 + SES box. Point at the two inequalities.")
 
 # 7 Aim 1
-s = slide("Aim 1 — Lean 4 formalization (Gate G1: PASS)", [
+s = slide("Aim 1 — Formal theory: main theorems proved (Gate G1: PASS)", [
     "Band inclusions + sharpness counterexamples + tightness at perfect estimate",
     "Monotonicity in both floors + ladder nesting corollaries",
     "Floor-ordering necessity + emptiness corollary (P7)",
-    "CI-verified: full corpus builds; axioms = propext/Classical.choice/Quot.sound only",
+    "Independent mechanized verification (supplementary): full build + axiom audit",
 ], "AdvantageEligibility.lean (9 theorems) + reused P1/P4/P5/P6 declarations.")
 _n[0] -= 0  # slide() already counted
 
@@ -201,7 +201,7 @@ slide("Gates dashboard", [
 
 slide("Contribution", [
     "First SOTA-relative, calibrated, decision-level census of quantum advantage eligibility",
-    "Exact formal characterization (band + sharpness + floor-ordering) in Lean",
+    "Exact formal characterization (band + sharpness + floor-ordering), fully proved",
     "Reusable template: protocol → floors → band → census, fully reproducible",
     "Negative result with exact bounds — prevents weak-baseline advantage claims",
 ], "Report Ch.6.3. Novelty = estimand + combination, not algorithm.")
@@ -210,7 +210,7 @@ slide("Remaining work (final semester)", [
     "G0 finish: Scholar/Scopus/WoS search via institute library; Poiani-2022 text",
     "Census v2 only where quantum answers are computable (target n ≥ 59 for 5% bound)",
     "M6 one-page Aim-3 resource note; M7 final thesis + journal manuscript",
-    "Keep Lean CI green on every push",
+    "Keep mechanized verification green on every push",
 ], "Report §8 table M1–M7 with current status.")
 
 slide("Limitations — stated plainly", [
@@ -221,7 +221,7 @@ slide("Limitations — stated plainly", [
 ], "Pre-empt examiners; each limitation has a mitigation in report Ch.5/7.")
 
 s = slide("Thank you — questions welcome", [
-    "Artefacts: PROTOCOL.md · census/ (data+scripts+results) · Lean CI run 50794354529",
+    "Artefacts: PROTOCOL.md · census/ (data+scripts+results) · mechanized verification (CI)",
     "Branch: thesis/cqn-midterm (Jasy002/QGD-research)",
     "Backup slides: per-decision table, sensitivity grid, viva Q&A (thesis/VIVA_QA.md)",
 ], "Point to backup (B1–B6 in SLIDES_OUTLINE.md) for deep questions.")

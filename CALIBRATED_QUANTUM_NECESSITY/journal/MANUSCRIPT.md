@@ -4,9 +4,9 @@ Jasmine Sultana · [co-authors TBD] · Department of Computer Science, Vidyasaga
 
 ## Abstract
 
-Whether a quantum estimator can settle a molecular ordering that the best classical methods cannot is usually argued at the level of energies and asymptotic scaling. We recast the question at the level of decisions. For a signed energy gap with margin |g|, calibrated quantum floor bhat, and state-of-the-art classical bound bS, a decision is advantage-eligible exactly when 2bhat < |g| <= 2bS. We formalize this set in Lean 4, prove an identification band from classical estimates with sharpness counterexamples, monotonicity in both floors, and a floor-ordering theorem: eligibility requires bhat < bS, failing which the eligible set is empty regardless of shot count. We then estimate the eligible fraction on a calibrated census of 20 molecular decisions with exact FCI reference gaps, exact active-space (CASCI) quantum-model gaps, and computed classical comparators under a frozen protocol. The quantum floor (6.65 kcal/mol at 95% coverage) exceeds classical floors (2.16–2.75 kcal/mol) by about threefold; the eligible set and its identification band are empty under the primary analysis and all sensitivities (phi = 0, 95% upper bound 0.168). Leave-one-out floor coverage is 0.95 but fails to transfer across molecular families (0.64), delimiting calibration claims. In this population, decisions classical methods cannot settle are also those the quantum floor cannot settle. The formalization and census template are reusable whenever a decision class with bhat < bS is proposed.
+Whether a quantum estimator can settle a molecular ordering that the best classical methods cannot is usually argued at the level of energies and asymptotic scaling. We recast the question at the level of decisions. For a signed energy gap with margin |g|, calibrated quantum floor bhat, and state-of-the-art classical bound bS, a decision is advantage-eligible exactly when 2bhat < |g| <= 2bS. We formalize this set, prove an identification band from classical estimates with sharpness counterexamples, monotonicity in both floors, and a floor-ordering theorem: eligibility requires bhat < bS, failing which the eligible set is empty regardless of shot count. We then estimate the eligible fraction on a calibrated census of 20 molecular decisions with exact FCI reference gaps, exact active-space (CASCI) quantum-model gaps, and computed classical comparators under a frozen protocol. The quantum floor (6.65 kcal/mol at 95% coverage) exceeds classical floors (2.16–2.75 kcal/mol) by about threefold; the eligible set and its identification band are empty under the primary analysis and all sensitivities (phi = 0, 95% upper bound 0.168). Leave-one-out floor coverage is 0.95 but fails to transfer across molecular families (0.64), delimiting calibration claims. In this population, decisions classical methods cannot settle are also those the quantum floor cannot settle. The formalization and census template are reusable whenever a decision class with bhat < bS is proposed.
 
-**Keywords:** quantum computational chemistry; decision-level certification; conformal prediction; active-space error floor; best-arm identification; Lean formalization
+**Keywords:** quantum computational chemistry; decision-level certification; conformal prediction; active-space error floor; best-arm identification; formal decision theory
 
 ## 1 Introduction
 
@@ -14,7 +14,7 @@ Molecular screening decisions — isomer ordering, spin-state ordering, top-k se
 
 This paper asks a state-of-the-art (SOTA)-relative question: *is there any molecular energy-ordering decision a quantum estimator can certify at a calibrated error level while the best available classical method cannot?* Three sub-questions follow. (RQ1, screen) What fraction of decisions are advantage-eligible, with confidence intervals? (RQ2, formal) Can the eligible set be characterized exactly, with monotonicity and sharpness? (RQ3, gated) Only if RQ1 is positive and quantum hardware resources exist, does quantum refinement beat SOTA at equal error or equal cost? Stage 1 of the underlying proposal addresses RQ1–RQ2; RQ3 is gated off here (no hardware resource is assumed).
 
-Contributions: (i) a formal advantage-eligible set with an interval-identified band, proved in Lean 4 including sharpness counterexamples, monotonicity, and a floor-ordering necessity theorem (§3–4); (ii) a frozen-protocol calibrated census estimating the eligible fraction on 20 decisions with exact reference gaps (§5–6); (iii) a SOTA-relative boundary result: the eligible set is empty in this population because the quantum floor exceeds classical floors by about threefold, so eligibility fails by the floor-ordering theorem before any counting.
+Contributions: (i) a formal advantage-eligible set with an interval-identified band, proved, including sharpness counterexamples, monotonicity, and a floor-ordering necessity theorem (§3–4); (ii) a frozen-protocol calibrated census estimating the eligible fraction on 20 decisions with exact reference gaps (§5–6); (iii) a SOTA-relative boundary result: the eligible set is empty in this population because the quantum floor exceeds classical floors by about threefold, so eligibility fails by the floor-ordering theorem before any counting.
 
 ## 2 Related work
 
@@ -36,7 +36,7 @@ Split conformal prediction (Angelopoulos and Bates, 2022; Lei et al., 2018) give
 
 ### 2.5 Best-arm identification and multi-fidelity allocation
 
-Fixed-confidence best-arm identification has distribution-dependent lower bounds (Kaufmann et al., 2016), gap-based algorithms for subset selection (Kalyanakrishnan et al., 2012, LUCB; Gabillon et al., 2012, UGapE), and — for multi-fidelity bandits with unbiased fidelities — a tight instance-dependent lower bound with a matching algorithm (Poiani et al., 2024). Our scope is deliberately narrower: an upper-bound-only decision layer under *biased* multi-fidelity evidence (every fidelity has a bias floor), with an exact decision-relevance characterization and Lean verification. Algorithmic novelty is low (LUCB-like synchronized allocation); the claimed novelty is the SOTA-relative estimand, its identification band, and the calibrated census.
+Fixed-confidence best-arm identification has distribution-dependent lower bounds (Kaufmann et al., 2016), gap-based algorithms for subset selection (Kalyanakrishnan et al., 2012, LUCB; Gabillon et al., 2012, UGapE), and — for multi-fidelity bandits with unbiased fidelities — a tight instance-dependent lower bound with a matching algorithm (Poiani et al., 2024). Our scope is deliberately narrower: an upper-bound-only decision layer under *biased* multi-fidelity evidence (every fidelity has a bias floor), with an exact decision-relevance characterization (mechanized verification supplementary). Algorithmic novelty is low (LUCB-like synchronized allocation); the claimed novelty is the SOTA-relative estimand, its identification band, and the calibrated census.
 
 ## 3 Formal model
 
@@ -62,20 +62,59 @@ Theorems (§4): A*_lo ⊆ A* ⊆ A*_hi under |ĝ_d − g_d| ≤ best_d; both inc
 5. AUDIT coverage, nested resplits, and sensitivities; log deviations.
 6. GATE: proceed to a hardware superiority test only if the φ_lo lower bound exceeds 0 and resources exist.
 
-## 4 Lean formalization
+## 4 Formal results
 
-File `RequestProject/AdvantageEligibility.lean` (namespace DRQR, Lean v4.28.0/Mathlib v4.28.0 in this project layout), reusing by statement `QDecisionBand.sign_determined_iff`, `FidelityLadder.level_cannot_resolve` (P1 bias floor), `ExtensionTheory.mondrian_marginal` and Stage-1 graph coverage (P4), `Stage5Cost.drqrs_cost_whp` (P5 cost law), and `E1Theory.coverage_fails_without_exchangeability` with `ExtensionTheory.bonferroni_tight` (P6). New declarations:
+All results are per-decision (floors may depend on d); population forms follow by
+quantification. Proofs are fully mathematical; independent mechanized verification
+is recorded in the supplementary code.
 
-| Claim | Declaration |
-|---|---|
-| Band inclusions (set + predicate) | `advantage_eligibility_band`, `advantage_eligibility_band_set` |
-| Sharpness (both inclusions strict; tight at best = 0) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` |
-| Monotonicity + ladder nesting | `advantage_eligibility_mono(_set)`, `advantage_eligibility_ladder_nesting(_le)` |
-| SES stop-rule necessity (refinement cannot beat the floor) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` |
-| SES↔DRQR reduction (pair = top-1 ambiguity on Fin 2) | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` |
-| Floor-ordering necessity + emptiness + existential form | `advantage_requires_floor_order`, `advantage_empty_of_floor_order`, `advantage_exists_floor_order_of_nonempty` |
+**Theorem 1 (Band inclusions).** *If |gh_d \u2212 g_d| \u2264 best_d for every d, then
+A*_lo \u2286 A* \u2286 A*_hi.*
+*Proof.* The reverse triangle inequality gives
+||gh_d| \u2212 |g_d|| \u2264 |gh_d \u2212 g_d| \u2264 best_d, i.e.
+|gh_d| \u2212 best_d \u2264 m_d \u2264 |gh_d| + best_d. Substituting in the definitions of
+A*_lo, A*, A*_hi (\u00a73.2) yields both inclusions. \u220e
 
-Build evidence: GitHub Actions (`.github/workflows/cqn-lean.yml`) — target-module build, `#print axioms` audit for 13 declarations (all depend only on propext, Classical.choice, Quot.sound), and a full-corpus build. Exchangeability/calibration validity remains a hypothesis of the theorems, tested empirically in §5–6.
+**Proposition 2 (Sharpness).** *Both inclusions can be strict; all three sets coincide
+when best_d = 0 and gh_d = g_d.*
+*Proof.* Lower: (g, gh, best, bhat, bS) = (10, 9, 1, 4, 6) is eligible
+(8 < 10 \u2264 12) but not surely eligible (8 < 9 \u2212 1 fails). Upper:
+(7, 10, 3, 4, 6) is possibly eligible (8 < 13, 10 \u2212 3 \u2264 12) but not eligible
+(8 < 7 fails). Both satisfy |gh \u2212 g| \u2264 best. At best = 0 with gh = g the three
+conditions are identical. \u220e
+
+**Theorem 3 (Monotonicity, ladder nesting, floor ordering).** *(a) A* is decreasing in
+bhat and increasing in bS_d; eligible sets nest along any pointwise-nondecreasing
+ladder of classical bounds. (b) If d \u2208 A* then bhat_d < bS_d; hence if
+bS_d \u2264 bhat_d for all d then A* = \u2205.*
+*Proof.* (a) Both defining inequalities are pointwise monotone in their bound; nesting
+is iteration. (b) 2bhat_d < m_d \u2264 2bS_d gives bhat_d < bS_d; emptiness is the
+contrapositive. \u220e
+
+**Theorem 4 (Stop-rule necessity).** *Let gq be the quantum-model value and gh an
+estimate with |gh \u2212 gq| \u2264 w. If bhat + w < |gh| (the SES stop rule fires) then
+bhat < |gq|; if |gq| \u2264 bhat the stop rule never fires for any w.*
+*Proof.* |gh| \u2212 |gq| \u2264 |gh \u2212 gq| \u2264 w, so bhat + w < |gh| \u2264 |gq| + w. \u220e
+
+**Proposition 5 (Pair = top-1 reduction).** *For two candidates with score intervals
+[lo_i, hi_i] (scores \u03bc_i = \u2212E_i), candidate 0 is ambiguous —
+neither certifiably top-1 nor certifiably not top-1 — iff
+lo_0 < hi_1 and lo_1 \u2264 hi_0. The pair ordering is settled iff
+hi_1 \u2264 lo_0 or hi_0 < lo_1; boundary ties remain ambiguous.*
+*Proof.* With one other candidate, certifiably-top-1 fails iff lo_0 < hi_1 and
+certifiably-not-top-1 holds iff hi_0 < lo_1; ambiguity is the conjunction of the
+failures of both certificates. \u220e
+
+**Cited classical results (by statement).** Bias-floor converse (endpoint witnesses:
+if |gq| \u2264 bhat, both signs are admissible within the floor); split-conformal marginal
+coverage under exchangeability and its Mondrian refinement (Angelopoulos and Bates,
+2022; Lei et al., 2018; Gibbs et al., 2021); the DRQR-S cost bound under homogeneous
+ladders (prior decision-relevance theory); and impossibility of distribution-free
+coverage without exchangeability. Exchangeability remains a hypothesis throughout
+and is tested empirically in \u00a75\u20136.
+
+*Verification.* These statements were independently mechanized and CI-checked
+(supplementary code; standard axioms only). The proofs above are self-contained.
 
 ## 5 Census methodology
 
@@ -133,7 +172,7 @@ What would change the answer? A decision class with bhat < bS at the same guaran
 
 ## 9 Conclusion
 
-We formalized advantage eligibility for molecular decisions, proved its identification band and floor-ordering necessity in Lean 4, and estimated its prevalence on a calibrated census under a frozen protocol. The eligible set is empty in the tested population — by theorem, because the quantum floor exceeds SOTA classical floors — with exact upper bounds and full sensitivity analyses. The contribution is the formal object, the census template, and the boundary result: a reusable, falsifiable screen that any future quantum-advantage proposal for molecular decisions must pass against best classical methods, not weak baselines.
+We formalized advantage eligibility for molecular decisions, proved its identification band and floor-ordering necessity, and estimated its prevalence on a calibrated census under a frozen protocol. The eligible set is empty in the tested population — by theorem, because the quantum floor exceeds SOTA classical floors — with exact upper bounds and full sensitivity analyses. The contribution is the formal object, the census template, and the boundary result: a reusable, falsifiable screen that any future quantum-advantage proposal for molecular decisions must pass against best classical methods, not weak baselines.
 
 ## Declarations
 

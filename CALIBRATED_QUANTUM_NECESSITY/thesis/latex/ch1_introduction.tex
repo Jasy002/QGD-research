@@ -74,10 +74,11 @@ The contributions, stated at the strength the evidence supports, are:
 
 \begin{enumerate}[label=(\roman*)]
 \item A \emph{formal object}: the advantage-eligible set and its interval-identified band, with
-machine-checked proofs in Lean~4 of the band inclusions, sharpness counterexamples,
-monotonicity in both floors, and a floor-ordering necessity theorem (Chapter~\ref{ch:theory},
-Chapter~\ref{ch:lean}). No new statistical theorem is claimed; the components are elementary, and
-the novelty is the decision-level formulation and its mechanized verification.
+complete mathematical proofs (Chapter~\ref{ch:theory}; independently machine-checked as
+supplementary verification, Chapter~\ref{ch:lean}) of the band inclusions, sharpness
+counterexamples, monotonicity in both floors, and a floor-ordering necessity theorem. No new
+statistical theorem is claimed; the components are elementary, and the novelty is the
+decision-level formulation.
 \item A \emph{calibrated census}: an estimate of $\varphi$ on 20 molecular decisions with exact
 FCI/cc-pVDZ reference gaps, exact active-space quantum-model gaps and computed classical
 comparators, under a protocol frozen before the census computation, with all sensitivity
@@ -105,8 +106,8 @@ corresponding number is used.
 \section{Organisation of the dissertation}
 
 Chapter~\ref{ch:lit} reviews the literature and motivates the research. Chapter~\ref{ch:theory}
-develops the formal framework and the theorems. Chapter~\ref{ch:lean} describes the Lean~4
-formalization and its CI verification. Chapter~\ref{ch:methodology} documents the census protocol,
+develops the formal framework and the theorems, with full proofs.
+Chapter~\ref{ch:lean} records the independent mechanized verification of those proofs. Chapter~\ref{ch:methodology} documents the census protocol,
 data and reproducibility. Chapter~\ref{ch:results} reports the results.
 Chapter~\ref{ch:discussion} interprets them, Chapter~\ref{ch:limitations} states the limitations,
 and Chapter~\ref{ch:conclusion} concludes with future scope. Appendix~\ref{app:theorems} maps every

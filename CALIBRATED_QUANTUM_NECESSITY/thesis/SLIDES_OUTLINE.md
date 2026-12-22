@@ -7,7 +7,7 @@
 5. **Why SOTA-relative?** — weak-baseline wins ≠ advantage; QGD-Δ lesson (352 vs MF 358, classical 505–615) in one line
 6. **Literature gap table** — Lee/Chan/Goings/2026 classical frontier vs what thesis supplies (Ch. 2)
 7. **Formal model** — g, b̂, b^SOTA, A* = {2b̂ < |g| ≤ 2b^SOTA}; band A*_lo ⊆ A* ⊆ A*_hi (Ch. 3)
-8. **Aim 1 Lean results** — band + sharpness, monotonicity, P7 floor-ordering; CI build/axioms (Ch. 4)
+8. **Aim 1 formal theory** — band + sharpness, monotonicity, P7 floor-ordering (theorems/proofs, Ch. 4; mechanized check supplementary)
 9. **Aim 2 census design** — Track A 20 decisions (FCI truth), quarantined protocol, LOO conformal floors, δ=0.05 (Ch. 5)
 10. **Floors figure** — quantum 6.65 vs NEVPT2 2.16 / CCSD(T) 2.75 kcal/mol (cov0.95)
 11. **Margins figure** — per-decision margins vs 2×floors; A* interval empty (P7 visual)
@@ -16,7 +16,7 @@
 14. **Preliminary pilot synthesis** — 0/20 quantum-only in 49/54 variants; bigger active space ≠ smaller error; NEVPT2 correction beats exact diagonalization
 15. **Gates dashboard** — G0 provisional · G1 CI · G2 partial · S0 fires (negative) · S1 no resources ⇒ Aim 3 stopped
 16. **Contribution** — formal SOTA-relative boundary + calibrated census template; negative result is the result
-17. **Remaining work** — G0 full texts + Scholar search · Lean full build · census expansion rules · final manuscript (M1–M7 table)
+17. **Remaining work** — G0 full texts + Scholar search · mechanized verification green · census expansion rules · final manuscript (M1–M7 table)
 18. **Limitations & thanks** — curated population, same-basis truth (basis error excluded), small n; questions
 
 ## Backup slides

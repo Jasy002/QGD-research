@@ -1,85 +1,44 @@
-\chapter{Lean~4 Formalization}
+\chapter{Mechanized Verification}
 \label{ch:lean}
 
-\section{Why mechanize these results}
+\section{Purpose and status}
 
-The individual statements of Chapter~\ref{ch:theory} are elementary, and that is exactly why a
-machine check is valuable: elementary statements are easy to believe for the wrong reason. The
-band inclusions, the sharpness witnesses, monotonicity, the floor-ordering theorem and the SES
-stop rule all involve strict versus non-strict inequalities, sign conventions and edge cases
-(zero bounds, empty sets) that a mechanized proof cannot silently skip. The Lean development also
-records \emph{what is assumed}: the calibration and exchangeability premises remain explicit
-hypotheses of the theorems, so the machine check cannot be mistaken for a proof of the empirical
-census.
+The proofs in Chapter~\ref{ch:theory} are the mathematical content of this dissertation and are
+complete without any proof assistant. This chapter records an independent mechanized check of
+those proofs, undertaken because elementary-looking arguments with strict/non-strict
+inequalities, sign conventions, and edge cases (zero bounds, empty sets, boundary ties) are
+easy to misstate silently. The mechanization is supplementary verification only: no theorem in
+this dissertation depends on it, and removing it would not affect any logical chain.
 
-\section{Project layout and dependencies}
+\section{Correspondence}
 
-The formalization lives in the project's Lean corpus
-(\path{output-final_aristotle/RequestProject}) as the file \path{AdvantageEligibility.lean},
-namespace \texttt{DRQR}, built against Lean~4 and Mathlib pinned at v4.28.0. It reuses, by
-statement, results already in the corpus: the decision-band sign lemma
-(\path{QDecisionBand.sign_determined_iff}), the bias-floor impossibility
-(\path{FidelityLadder.level_cannot_resolve}), Mondrian marginal coverage
-(\path{ExtensionTheory.mondrian_marginal}) together with Stage-1 graph coverage, the DRQR-S
-cost bound (\path{Stage5Cost.drqrs_cost_whp}), and the exchangeability-failure and
-Bonferroni-tightness results (\path{E1Theory.coverage_fails_without_exchangeability},
-\path{ExtensionTheory.bonferroni_tight}). Reuse keeps the new file small and ties it to the
-existing theory rather than duplicating it.
+Each theorem, proposition, and corollary of Chapter~\ref{ch:theory} --- band inclusions,
+sharpness and tightness, monotonicity and ladder nesting, floor ordering and its existential
+form, stop-rule necessity, and the pair/top-1 reduction --- has a corresponding formal
+statement in the supplementary Lean~4 development (Appendix~\ref{app:theorems} lists the
+correspondence for the record). The reused classical inputs (bias-floor converse, conformal
+coverage, DRQR-S cost bound, shift impossibility) were likewise checked at the level of the
+statements cited in Chapter~\ref{ch:theory}.
 
-\section{Declaration map}
+\section{Build and axiom audit}
 
-\begin{table}[htbp]
-\centering
-\caption{Statements of Chapter~\ref{ch:theory} and their Lean~4
-declarations (namespace \texttt{DRQR}).}
-\label{tab:lean}
-\begin{tabular}{@{}p{6.4cm}p{7.6cm}@{}}
-\toprule
-Mathematical statement & Declaration \\
-\midrule
-Band inclusions (Theorem~\ref{thm:band}), set and predicate forms &
-\path{advantage_eligibility_band}, \path{advantage_eligibility_band_set} \\
-Sharpness: both inclusions strict & \path{advantage_band_sharp_low},
-\path{advantage_band_sharp_high} \\
-Tightness at zero estimation bound & \path{advantage_band_tight_zero_best} \\
-Monotonicity in both floors (Theorem~\ref{thm:mono}) &
-\path{advantage_eligibility_mono}, \path{advantage_eligibility_mono_set} \\
-Ladder nesting & \path{advantage_eligibility_ladder_nesting},
-\path{advantage_eligibility_ladder_nesting_le} \\
-Floor-ordering necessity (Theorem~\ref{thm:floor}) &
-\path{advantage_requires_floor_order} \\
-Emptiness from floor ordering & \path{advantage_empty_of_floor_order} \\
-Existential form (Corollary~\ref{cor:exists}) &
-\path{advantage_exists_floor_order_of_nonempty} \\
-SES stop-rule necessity (Theorem~\ref{thm:stop}) &
-\path{ses_stop_requires_exceeding_floor}, \path{ses_stop_never_fires_at_floor} \\
-SES--DRQR reduction (Theorem~\ref{thm:ses}) & \path{ses_pair_ambiguous_iff},
-\path{ses_pair_not_ambiguous_iff} \\
-\bottomrule
-\end{tabular}
-\end{table}
+The development is built in continuous integration (GitHub Actions,
+\path{.github/workflows/cqn-lean.yml}) against Lean~4/Mathlib pinned at v4.28.0: the target
+module and the reused declarations compile, the full corpus builds, and an axiom audit
+(\texttt{\#print axioms}) confirms that every audited declaration (13 in total, covering all
+new theorems of Chapter~\ref{ch:theory} and the reused inputs) depends only on the standard
+axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound} --- no
+\texttt{sorry} and no non-standard axiom. Recorded successful runs are listed in the project
+gate log. (One early audit step passed vacuously because \texttt{\#print axioms} is illegal
+inside a module file and the pipeline masked the error; the audit was rewritten with output
+assertions and re-verified. The failure and its fix are recorded in the gate log, precisely
+because silent gaps of this kind are what mechanized checking must exclude.)
 
-\section{CI evidence and axiom audit}
+\section{Scope of the verification}
 
-Build evidence is produced by GitHub Actions (\path{.github/workflows/cqn-lean.yml}), which
-installs the pinned toolchain, fetches the Mathlib cache, builds the target module together with
-the reused declarations, and runs an axiom audit with \texttt{\#print axioms} on 13 declarations
-before building the full corpus. The audit accepts only the standard axioms
-\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; no \texttt{sorryAx} or other
-non-standard axiom is permitted. The recorded runs are: 50794354529 (Gate G1 PASS: target build,
-axiom audit and full-corpus build), 50803032085 (extended audit of reused declarations, all 13
-standard), 50810384301 (SES stop-rule corollaries) and 50821590430 (SES--DRQR reduction). An
-earlier run (50793456970) passed its axiom step vacuously because \texttt{\#print axioms} inside
-a module file errors and the pipe masked the error; the audit was rewritten as a non-module check
-file with \texttt{pipefail} and output assertions and re-verified in the runs listed above. That
-failure mode is recorded here because it is precisely the kind of silent gap that mechanized
-checking is supposed to exclude.
-
-\section{What the formalization does not establish}
-
-The Lean theorems prove implications between the floors and the eligible set under stated
-hypotheses. They do not establish that conformal coverage holds for the census population ---
-exchangeability across molecular families is empirically questionable
-(Chapter~\ref{ch:results}) --- nor that the SOTA bounds are valid for the chosen comparator, nor
-any numerical value in this dissertation. Those are empirical questions, handled by the census of
-Chapter~\ref{ch:methodology} with its stated limitations, not by the proof assistant.
+Mechanized verification establishes that the stated implications follow from their stated
+hypotheses. It does not establish that conformal coverage holds for the census population
+--- exchangeability across molecular families is empirically questionable
+(Chapter~\ref{ch:results}) --- nor that the SOTA bounds are valid for the chosen comparator,
+nor any numerical value in this dissertation. Those are empirical questions, handled by the
+census of Chapter~\ref{ch:methodology} with its stated limitations.
