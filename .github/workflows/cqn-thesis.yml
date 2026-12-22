@@ -1,0 +1,37 @@
+name: CQN VU thesis build
+
+# Compiles CALIBRATED_QUANTUM_NECESSITY/thesis/latex/main.tex with a full
+# TeX Live image (xu-cheng/latex-action, latexmk: pdflatex + bibtex passes).
+# Download the PDF artifact from the run and commit it as
+# thesis/CQN_MTech_Thesis_VU.pdf + thesis/latex/main.pdf.
+
+on:
+  push:
+    branches: [thesis/cqn-midterm, main]
+    paths:
+      - "CALIBRATED_QUANTUM_NECESSITY/thesis/latex/**"
+      - ".github/workflows/cqn-thesis.yml"
+  pull_request:
+    paths:
+      - "CALIBRATED_QUANTUM_NECESSITY/thesis/latex/**"
+      - ".github/workflows/cqn-thesis.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Compile VU thesis (latexmk)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile thesis
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: CALIBRATED_QUANTUM_NECESSITY/thesis/latex
+          root_file: main.tex
+      - name: Upload thesis PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: cqn-thesis-pdf
+          path: CALIBRATED_QUANTUM_NECESSITY/thesis/latex/main.pdf
+          if-no-files-found: error
