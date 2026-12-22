@@ -3,7 +3,7 @@
 Dear Editors of *Quantum Machine Intelligence*,
 
 We submit **"Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular
-Energy Ordering"** by [AUTHOR NAMES] for consideration as a Research Article.
+Energy Ordering"** by Jasmine Sultana [et al. — author list TBD] for consideration as a Research Article.
 
 **What the paper does.** Quantum-advantage claims in chemistry are usually argued
 per energy against chosen baselines. We recast the question per *decision*: a
@@ -39,5 +39,5 @@ another journal. (Prior pilot/QGD-Δ work is cited as preliminary work;
 no text or results are duplicated.)
 
 Sincerely,
-[CORRESPONDING AUTHOR], on behalf of all authors
-[AFFILIATION] · [EMAIL] · [ORCID]
+Jasmine Sultana [corresponding author TBD], on behalf of all authors
+Department of Computer Science, Vidyasagar University · [EMAIL TBD] · [ORCID TBD]

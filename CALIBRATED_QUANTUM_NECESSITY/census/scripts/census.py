@@ -20,6 +20,7 @@ import math
 import random
 import statistics
 import sys
+from itertools import combinations
 from pathlib import Path
 
 # Windows consoles default to cp1252 and cannot print ⊆; force UTF-8 output
@@ -288,6 +289,13 @@ def calibration_sensitivity(rows, reps=2000, seed=SEED):
         sample = [errs[rng.randrange(len(errs))] for _ in errs]
         boots.append(conformal_floor(sample, 0.95))
     boots.sort()
+    # CQ1-B5 jackknife: leave-2-out cov0.90 floor distribution (190 pairs;
+    # cov0.95 would be inf for n=18 remaining, hence cov0.90 here).
+    loo2 = []
+    for i, j in combinations(range(len(errs)), 2):
+        rest = [e for k, e in enumerate(errs) if k not in (i, j)]
+        loo2.append(conformal_floor(rest, 0.90))
+    loo2.sort()
     loo = loo_floors(rows, "qerr", 0.95)
     return {
         "full_floor_cov95": conformal_floor(errs, 0.95),
@@ -296,6 +304,9 @@ def calibration_sensitivity(rows, reps=2000, seed=SEED):
         "bootstrap_p975": boots[int(0.975*len(boots))],
         "loo_floor_min": min(loo.values()), "loo_floor_max": max(loo.values()),
         "loo_argmax_decision": max(loo, key=loo.get),
+        "leave2out_cov90_floor_min": loo2[0],
+        "leave2out_cov90_floor_median": loo2[len(loo2)//2],
+        "leave2out_cov90_floor_max": loo2[-1],
     }
 
 

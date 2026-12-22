@@ -1,6 +1,6 @@
 # Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular Energy Ordering
 
-[AUTHOR NAMES] · [AFFILIATIONS] · Corresponding author: [email] · ORCID: [TBD]
+Jasmine Sultana · [co-authors TBD] · Department of Computer Science, Vidyasagar University · Corresponding author: [email TBD] · ORCID: [TBD]
 
 ## Abstract
 

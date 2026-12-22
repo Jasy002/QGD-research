@@ -16,7 +16,7 @@ from the check are marked "(live)". Verify again at submission time.
 | 8 | Name-year citations, alphabetical refs | PARTIAL | Text uses name-year; `references.bib` generated (37 entries); journal-version DOIs enriched for 7 entries, 12 have no Crossref record (`DOI_ENRICHMENT_LOG.md`). Live: DOIs must be printed as full `https://doi.org/...` links in the reference list |
 | 9 | ≥25 references | PASS | 37 verified entries |
 | 10 | Competing interests / funding / contributions | FAIL | Placeholders — authors |
-| 11 | Data availability with DOI | FAIL | Repo public; Zenodo DOI to mint by authors |
+| 11 | Data availability with DOI | FAIL | Deposit zip prepared (`CQN_DEPOSIT.zip`, 154 files); DOI to mint by authors |
 | 12 | Code availability + licence | PARTIAL | Public branch + CI; licence files added, author confirm |
 | 13 | AI-use statement | DRAFT | Live: LLM use must be documented in the Methods section (a declaration alone is not enough) - add a Methods sentence + confirm declaration wording |
 | 14 | Tables numbered/cited/captioned | PASS | Tables 1–2 (floors, census) in text |

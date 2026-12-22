@@ -705,7 +705,10 @@
   "bootstrap_p975": 6.6462286045548495,
   "loo_floor_min": 5.310883256890501,
   "loo_floor_max": 6.6462286045548495,
-  "loo_argmax_decision": "D01"
+  "loo_argmax_decision": "D01",
+  "leave2out_cov90_floor_min": 4.973158270611517,
+  "leave2out_cov90_floor_median": 6.6462286045548495,
+  "leave2out_cov90_floor_max": 6.6462286045548495
  },
  "floor_scaling_sensitivity": {
   "0.25": {

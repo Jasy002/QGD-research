@@ -2,10 +2,10 @@
 
 | Item | Value |
 |---|---|
-| Author name(s) / order | `[TBD by author]` |
+| Author name(s) / order | Jasmine Sultana (from thesis frontmatter, `thesis/latex/frontmatter.tex`); co-authors `[TBD by author]` |
 | Roll number | `[TBD by author]` |
 | Guide / supervisor | `[TBD by author]` |
-| Department, institute | `[TBD by author]` |
+| Department, institute | Department of Computer Science, Vidyasagar University, Midnapore (thesis frontmatter) |
 | Institute thesis/report template | `[TBD by author — attach or link; front matter uses placeholders until then]` |
 | Midterm date, duration, slide limit | `[TBD by author]` |
 | Registered thesis title (if any) | `[TBD by author — working title used in draft: "Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular Energy Ordering"]` |

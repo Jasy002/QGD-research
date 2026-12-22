@@ -1,0 +1,296 @@
+{
+ "n_decisions": 21,
+ "ids": [
+  "D21",
+  "D22",
+  "D23",
+  "D24",
+  "D25",
+  "D26",
+  "D27",
+  "D28",
+  "D29",
+  "D30",
+  "D31",
+  "D32",
+  "D33",
+  "D34",
+  "D35",
+  "D36",
+  "D37",
+  "D38",
+  "D39",
+  "D40",
+  "D41"
+ ],
+ "cov95": {
+  "floors_full_sample": {
+   "CASSCF_Q": {
+    "n": 21,
+    "full_floor": 8.427113969151378
+   },
+   "NEVPT2_C": {
+    "n": 21,
+    "full_floor": 4.791675719841237
+   },
+   "CCSD(T)": {
+    "n": 21,
+    "full_floor": 0.38972805139079014
+   },
+   "CASSCF_C": {
+    "n": 21,
+    "full_floor": 16.850717065516335
+   },
+   "CASSCF_M": {
+    "n": 21,
+    "full_floor": 15.401973129244752
+   }
+  },
+  "n_lo": 0,
+  "n_star": 0,
+  "n_hi": 0,
+  "n": 21,
+  "quantum_loo_coverage": 0.9523809523809523,
+  "per_decision": [
+   {
+    "id": "D21",
+    "m": 94.03756291373791,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D22",
+    "m": 50.73399253547418,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D23",
+    "m": 144.77155544921212,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D24",
+    "m": 79.39792366743568,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D25",
+    "m": 57.41189832831354,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D26",
+    "m": 136.80982199574922,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D27",
+    "m": 49.862154669835824,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D28",
+    "m": 46.32641768309596,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D29",
+    "m": 96.18857235293179,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.177106347936245,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D30",
+    "m": 84.45633318938526,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D31",
+    "m": 45.36166779890115,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D32",
+    "m": 129.81800098828643,
+    "bhat_loo": 7.111640289265175,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": false
+   },
+   {
+    "id": "D33",
+    "m": 74.76488810301427,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D34",
+    "m": 39.35861393401626,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D35",
+    "m": 114.12350203703053,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D36",
+    "m": 81.68138005683085,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D37",
+    "m": 67.16641914402949,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D38",
+    "m": 148.84779920086035,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D39",
+    "m": 3.295863361664902,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D40",
+    "m": 10.658455220761782,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   },
+   {
+    "id": "D41",
+    "m": 7.362591859096881,
+    "bhat_loo": 8.427113969151378,
+    "bS_loo": 4.791675719841237,
+    "A_lo": false,
+    "A_star": false,
+    "A_hi": false,
+    "quantum_covered": true
+   }
+  ]
+ },
+ "cov90": {
+  "floors_full_sample": {
+   "CASSCF_Q": {
+    "n": 21,
+    "full_floor": 7.111640289265175
+   },
+   "NEVPT2_C": {
+    "n": 21,
+    "full_floor": 4.177106347936245
+   },
+   "CCSD(T)": {
+    "n": 21,
+    "full_floor": 0.2924639623884815
+   },
+   "CASSCF_C": {
+    "n": 21,
+    "full_floor": 10.864960629822448
+   },
+   "CASSCF_M": {
+    "n": 21,
+    "full_floor": 12.276396093966696
+   }
+  },
+  "n_lo": 0,
+  "n_star": 0,
+  "n_hi": 1,
+  "n": 21,
+  "quantum_loo_coverage": 0.9047619047619048
+ }
+}

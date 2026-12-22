@@ -24,7 +24,8 @@ import states_expansion as ST
 HERE = Path(__file__).resolve().parent
 RES = HERE.parent / "results"
 H2K = 627.509474
-SPLIT = RES / "split_frozen.json"
+_SPLIT_V2 = RES / "split_frozen_v2.json"
+SPLIT = _SPLIT_V2 if _SPLIT_V2.exists() else RES / "split_frozen.json"
 
 
 def _load(path, name):
@@ -42,6 +43,14 @@ def load_states():
     for f in sorted((RES / "states").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         out[d["name"]] = d
+    # Batch-2 BH2 reuses pilot doublet states (same pipeline; see
+    # EXPANSION_ADDENDUM2.md). Copy/symlink BH2_D_*.json into RES/states on
+    # the compute machine, or they are loaded from the pilot results dir.
+    pilot_states = HERE.parents[2] / "output-final_aristotle/analysis/PILOT_QPE_FLOOR/results/states"
+    for name in ("BH2_D_bent", "BH2_D_lin"):
+        fp = pilot_states / f"{name}.json"
+        if name not in out and fp.exists():
+            out[name] = json.loads(fp.read_text(encoding="utf-8"))
     return out
 
 
