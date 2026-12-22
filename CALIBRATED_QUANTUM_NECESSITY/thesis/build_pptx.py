@@ -75,7 +75,7 @@ s = prs.slides.add_slide(BLANK); _n[0] += 1
 box(s, 0, 0, 13.333, 7.5, NAVY)
 text(s, 0.8, 1.6, 11.7, 2.2, "Calibrated Quantum Necessity", size=44, bold=True, color=RGBColor(0xFF, 0xFF, 0xFF))
 text(s, 0.8, 3.2, 11.7, 1.0, "A Decision-Level Frontier for Molecular Energy Ordering", size=26, color=RGBColor(0xFF, 0xFF, 0xFF))
-text(s, 0.8, 5.2, 11.7, 1.4, "MTech Midterm Thesis  •  [Author / Guide — TBD in ../INPUTS.md]\nStage 1: formal theory (full proofs; mechanized verification supplementary) + SOTA-relative calibrated census",
+text(s, 0.8, 5.2, 11.7, 1.4, "Jasmine Sultana  •  Dept. of Computer Science, Vidyasagar University  •  [Guide TBD]\nStage 1: formal theory (full proofs; mechanized verification supplementary) + SOTA-relative calibrated census",
      size=17, color=RGBColor(0xDD, 0xE6, 0xF0))
 s.notes_slide.placeholders[1].text = "Title slide. Fill author/guide from INPUTS.md before presenting."
 

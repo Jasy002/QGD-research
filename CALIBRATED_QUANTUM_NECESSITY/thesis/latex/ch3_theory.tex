@@ -42,6 +42,16 @@ The advantage-eligible set and its lower/upper identifications are
 The estimand is the eligible fraction $\varphi = |\Astar|/n$ over a population of $n$ decisions.
 \end{definition}
 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_band_schematic.png}
+\caption{Eligibility geometry at the census floors (cov0.95, full-sample):
+quantum certification requires margin $>2\bhat=13.30$ kcal/mol, classical
+certification requires margin $>2\bS=4.32$ kcal/mol. The eligible interval
+$(2\bhat, 2\bS]$ is empty because $2\bhat > 2\bS$ (Theorem~\ref{thm:floor}).}
+\label{fig:band}
+\end{figure}
+
 \section{Assumptions}
 
 The results are conditional on assumptions that are labelled and not proved. They are
@@ -152,6 +162,17 @@ log deviations.
 $\varphi$ exceeds zero and resources exist.
 \end{enumerate}
 \end{description}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/fig_ses_flow.png}
+\caption{The SES screening algorithm (offline form). Step 3 is the
+floor-ordering check of Theorem~\ref{thm:floor}; step 4 is governed by
+Theorem~\ref{thm:stop}. In the census the algorithm stops at step 3 for
+every decision class tested, with step 5 audits reported in
+Chapter~\ref{ch:results}.}
+\label{fig:ses}
+\end{figure}
 
 \begin{theorem}[Stop-rule necessity]
 \label{thm:stop}

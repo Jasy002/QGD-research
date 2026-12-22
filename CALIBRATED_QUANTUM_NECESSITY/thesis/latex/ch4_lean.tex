@@ -1,6 +1,21 @@
 \chapter{Mechanized Verification}
 \label{ch:lean}
 
+\section{From human proof to mechanized verification}
+
+Before proof assistants, results of this kind were established by human-readable proofs
+checked by referees and readers; correctness rested on social verification. Computer-assisted
+proof introduced a persistent controversy (Appel and Haken's four-colour theorem, 1976, was
+the early landmark: a machine-checked case analysis too large for unaided human checking).
+Interactive theorem proving matured through the Boyer--Moore prover (1970s), Coq (development
+from the mid-1980s), Isabelle (late 1980s), and Lean (announced 2013 by Leonardo de~Moura,
+with the Mathlib library thereafter). Contemporary practice at research-oriented institutes
+reflects this history: the mathematics is presented and proved traditionally, in theorem--proof
+form a human can audit, and mechanization is reported as independent verification --- typically
+in a short chapter or appendix recording the correspondence, the build, and the axiom audit.
+That is the structure adopted here: Chapter~\ref{ch:theory} contains the proofs;
+this chapter records only the check.
+
 \section{Purpose and status}
 
 The proofs in Chapter~\ref{ch:theory} are the mathematical content of this dissertation and are

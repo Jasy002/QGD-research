@@ -2,7 +2,7 @@
 
 ## Calibrated Quantum Necessity: A Decision-Level Frontier for Molecular Energy Ordering
 
-**Author:** `[TBD — see ../INPUTS.md]` · **Guide:** `[TBD]` · **Department/Institute:** `[TBD]`
+**Author:** Jasmine Sultana (Roll VU/PG/100/25/40/05-IIIS-0010) · **Guide:** `[TBD]` · **Department/Institute:** Department of Computer Science, Vidyasagar University
 **Stage:** MTech midterm (Stage 1 of the refined research proposal)
 **Companion artefacts:** `../PROTOCOL.md` (frozen protocol) ·
 `../docs/G0_POSITIONING_DOSSIER.md` · `../census/` (dataset, scripts, results) ·
