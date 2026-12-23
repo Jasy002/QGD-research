@@ -64,6 +64,25 @@ $95\times$ at $n=12$ in sample count. The contribution is the screen that
 distinguishes these regimes with one inequality, plus measurements in regimes
 1 and 3 and a literature screen of regime 2.
 
+\section{Why quantum, and when classical suffices}
+
+The choice of quantum processing is justified decision by decision, by a test with
+four conditions (Chapter~\ref{ch:theory}, extended screen): (i) the floor ordering
+$\bhat < \bS$ at the same guarantee; (ii) classical exact treatment infeasible, or the
+input state itself quantum; (iii) quantum cost (preparation copies $\times$ circuit cost,
+with error correction) below classical cost at that guarantee; and (iv) comparison against
+the \emph{best} classical method, not a baseline. In the active-space regime condition
+(i) fails by a factor of about three (measured), so classical processing is the correct
+choice there and this dissertation says so. In the full-Hamiltonian regime conditions
+(i)--(ii) can hold (Section~\ref{sec:hunt}) while (iii) fails today; in the quantum-data
+regime condition (ii) holds by construction and the measured separation
+(Section~\ref{sec:qdata}) is the cost statement. The accuracy claim is correspondingly
+scoped: classical approximations produce numbers for strongly correlated decisions, but
+with margins uncertifiable at their truncation floors; quantum full-Hamiltonian answers
+carry controllable error budgets that can certify those same margins --- at
+fault-tolerant cost. That conditional, checkable claim, rather than a generic promise of
+speedup, is what ``quantum advantage'' means in this dissertation.
+
 \section{Relation to prior work}
 
 Relative to the closest lines: \citet{lee2023} argue at the energy level; \citet{goings2022}
