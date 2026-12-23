@@ -272,7 +272,7 @@ theorem subspace_rayleigh_ge {E : Type*} [NormedAddCommGroup E]
     (hH : ∀ y : E, μ * inner (𝕜 := ℝ) y y ≤ inner (𝕜 := ℝ) y (H y)) {x : E} (hx : x ≠ 0) :
     μ ≤ inner (𝕜 := ℝ) x (H x) / inner (𝕜 := ℝ) x x := by
   have hpos : (0 : ℝ) < inner (𝕜 := ℝ) x x :=
-    lt_of_le_of_ne inner_self_nonneg (Ne.symm (inner_self_eq_zero.not.mpr hx))
+    lt_of_le_of_ne real_inner_self_nonneg (Ne.symm (inner_self_eq_zero.not.mpr hx))
   exact (le_div_iff₀ hpos).mpr (by simpa using hH x)
 
 end DRQR
