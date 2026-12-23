@@ -1,0 +1,179 @@
+{
+ "rows": [
+  {
+   "n_qubits": 4,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 8.881784197001252e-16,
+   "N_DFE": 2.357501216465607e-12,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "N_pauli_shadow_uniform": 7714.089599999994,
+   "ratio_shadow_over_DFE": 3272146604261373.5
+  },
+  {
+   "n_qubits": 4,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 10036.611199999994,
+   "ratio_shadow_over_DFE": 3.781249999999998
+  },
+  {
+   "n_qubits": 4,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 8045.878399999995,
+   "ratio_shadow_over_DFE": 3.0312499999999982
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 8.881784197001252e-16,
+   "N_DFE": 2.357501216465607e-12,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "N_pauli_shadow_uniform": 20093.95919999999,
+   "ratio_shadow_over_DFE": 8523414138519548.0
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 22665.32239999999,
+   "ratio_shadow_over_DFE": 8.539062499999996
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 17688.4904,
+   "ratio_shadow_over_DFE": 6.6640625
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 8.881784197001252e-16,
+   "N_DFE": 2.357501216465607e-12,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "N_pauli_shadow_uniform": 71464.80355139998,
+   "ratio_shadow_over_DFE": 3.0313792863505212e+16
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 74096.2611067656,
+   "ratio_shadow_over_DFE": 27.91544692993163
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 48553.01782340076,
+   "ratio_shadow_over_DFE": 18.29214014434814
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 8.881784197001252e-16,
+   "N_DFE": 2.357501216465607e-12,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "N_pauli_shadow_uniform": 109767.56044320925,
+   "ratio_shadow_over_DFE": 4.656097722306758e+16
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 112417.98453096765,
+   "ratio_shadow_over_DFE": 42.35299101829524
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 76371.03987243757,
+   "ratio_shadow_over_DFE": 28.77246002292632
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 8.881784197001252e-16,
+   "N_DFE": 2.357501216465607e-12,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "N_pauli_shadow_uniform": 248735.4675720149,
+   "ratio_shadow_over_DFE": 1.0550809723225592e+17
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 251388.09639460267,
+   "ratio_shadow_over_DFE": 94.70938153827174
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "sum_abs_c_GHZ_projector": 1.0,
+   "Var_DFE_single_shot": 1.0,
+   "N_DFE": 2654.3104,
+   "N_swap_coherent": 2654.3104,
+   "N_pauli_shadow_uniform": 234584.39624387023,
+   "ratio_shadow_over_DFE": 88.37865995019658
+  }
+ ],
+ "scaling_fits": {
+  "GHZ-": {
+   "log2_var_slope_per_qubit": 0.5801729331672785,
+   "var_growth_factor_per_qubit": 1.495028444169656
+  },
+  "W": {
+   "log2_var_slope_per_qubit": 0.5920820678571898,
+   "var_growth_factor_per_qubit": 1.5074206569000614
+  }
+ }
+}

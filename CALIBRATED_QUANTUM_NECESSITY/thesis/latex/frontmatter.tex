@@ -1,0 +1,130 @@
+% ===========================================================================
+%  Front matter - Vidyasagar University format
+%  Author-supplied fields marked [TBD] are the ones listed in INPUTS.md.
+% ===========================================================================
+
+% ------------------------------- TITLE PAGE --------------------------------
+\begin{titlepage}
+\centering
+{\large\bfseries VIDYASAGAR UNIVERSITY}\\[2mm]
+{\small Rangamati, Midnapore, Dist. Paschim Medinipur, West Bengal -- 721102, India}\\[10mm]
+{\large Department of Computer Science}\\[14mm]
+{\large A dissertation submitted in partial fulfilment of the requirements for the award of the degree of}\\[5mm]
+{\Large\bfseries MASTER OF TECHNOLOGY}\\[3mm]
+{\large in}\\[3mm]
+{\Large\bfseries COMPUTER SCIENCE WITH ARTIFICIAL INTELLIGENCE}\\[14mm]
+{\LARGE\bfseries Calibrated Quantum Necessity:}\\[3mm]
+{\LARGE\bfseries A Decision-Level Frontier for Molecular Energy Ordering}\\[16mm]
+{\large Submitted by}\\[2mm]
+{\Large\bfseries Jasmine Sultana}\\[2mm]
+{\large Roll No.: VU/PG/100/25/40/05-IIIS-0010}\\[10mm]
+{\large Under the supervision of}\\[2mm]
+{\Large\bfseries \rule{7cm}{0.4pt}}\\[2mm]
+{\large Department of Computer Science, Vidyasagar University}\\[14mm]
+{\large December 2026}
+\vfill
+\end{titlepage}
+
+% ------------------------------- DECLARATION -------------------------------
+\chapter*{Declaration}
+\addcontentsline{toc}{chapter}{Declaration}
+\thispagestyle{plain}
+
+I hereby declare that the dissertation entitled \emph{``Calibrated Quantum Necessity: A Decision-Level
+Frontier for Molecular Energy Ordering''}, submitted to Vidyasagar University in partial fulfilment of the
+requirements for the degree of Master of Technology in Computer Science with Artificial Intelligence, is my
+own original work. It was carried out under the supervision of the person named on the title page, and it
+has not been submitted, either in part or in full, to any other university or institution for any degree or
+diploma. Scientific work of others on which this dissertation relies is acknowledged at the point of use and
+listed in the bibliography. The computational evidence quoted in this dissertation is stored in the companion
+repository and is reproducible from it, as documented in Chapter~\ref{ch:repro} and Appendix~\ref{app:repro}.
+
+\vspace{25mm}
+\noindent
+\begin{tabular}{@{}p{0.5\textwidth}p{0.4\textwidth}@{}}
+Place: Midnapore & \\[12mm]
+Date: \rule{4cm}{0.4pt} & \rule{5cm}{0.4pt}\\
+ & \centering (Signature of the candidate)\\
+\end{tabular}
+
+% ------------------------------- CERTIFICATE -------------------------------
+\chapter*{Certificate}
+\addcontentsline{toc}{chapter}{Certificate}
+\thispagestyle{plain}
+
+This is to certify that the dissertation entitled \emph{``Calibrated Quantum Necessity: A Decision-Level
+Frontier for Molecular Energy Ordering''}, submitted by \textbf{Jasmine Sultana} (Roll No. VU/PG/100/25/40/05-IIIS-0010) to the Department of Computer Science, Vidyasagar University, Midnapore, for the award
+of the degree of Master of Technology in Computer Science with Artificial Intelligence, is a record of
+bonafide work carried out by the candidate under my supervision and guidance. The dissertation has attained
+the standard required by the University and is recommended for examination.
+
+\vspace{20mm}
+\noindent
+\begin{tabular}{@{}p{0.45\textwidth}p{0.45\textwidth}@{}}
+\rule{5cm}{0.4pt} & \rule{5cm}{0.4pt}\\
+(Supervisor) & (Head of the Department)\\
+Department of Computer Science & Department of Computer Science\\
+Vidyasagar University & Vidyasagar University\\
+\end{tabular}
+
+\vspace{15mm}
+\noindent
+Examiners:
+\vspace{10mm}
+
+\noindent
+\begin{tabular}{@{}p{0.45\textwidth}p{0.45\textwidth}@{}}
+\rule{5cm}{0.4pt} & \rule{5cm}{0.4pt}\\
+ & \\
+\end{tabular}
+
+% ------------------------------ ACKNOWLEDGEMENT ----------------------------
+\chapter*{Acknowledgement}
+\addcontentsline{toc}{chapter}{Acknowledgement}
+\thispagestyle{plain}
+
+I would like to express my sincere gratitude to my supervisor at the Department of Computer Science,
+Vidyasagar University, for the guidance, criticism and freedom that made this work possible, and to the
+faculty and staff of the department for a research environment in which careful negative results are
+valued. I thank the maintainers of the open scientific software on which the computations rely --- Python,
+NumPy, SciPy, scikit-learn, RDKit, PySCF and the Lean 4 / Mathlib ecosystem --- and the public data
+providers whose molecular data this study re-uses. Finally, I thank my family and friends for their
+patience and support throughout the programme.
+
+\vspace{20mm}
+\noindent
+\begin{flushright}
+Jasmine Sultana\\
+Department of Computer Science\\
+Vidyasagar University
+\end{flushright}
+
+% --------------------------------- ABSTRACT --------------------------------
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+\thispagestyle{plain}
+
+Whether a quantum estimator can settle a molecular ordering that the best classical methods
+cannot is usually argued at the level of energies and asymptotic scaling. This dissertation recasts
+the question at the level of decisions. For a signed energy gap with margin $|g|$, a calibrated
+quantum floor $\bhat$, and a state-of-the-art classical bound $\bS$, a decision is
+\emph{advantage-eligible} exactly when $2\bhat < |g| \le 2\bS$. The eligible set is formalized mathematically, where an identification band from classical estimates is proved together with sharpness
+counterexamples, monotonicity in both floors, and a floor-ordering theorem: eligibility requires
+$\bhat < \bS$, and failing this the eligible set is empty regardless of shot count. The eligible
+fraction is then estimated on a calibrated census of 20 molecular decisions with exact
+FCI reference gaps, exact active-space (CASCI) quantum-model gaps, and computed classical
+comparators under a protocol frozen before computation. The quantum floor
+(6.65~kcal/mol at 95\% coverage) exceeds the classical floors (2.16--2.75~kcal/mol) roughly
+threefold, so the eligible set and its identification band are empty under the primary analysis and
+every sensitivity (0 of 20, two-sided 95\% upper bound 0.168). Leave-one-out floor coverage is 0.95
+but does not transfer across molecular families (0.64), which delimits what ``calibrated'' can mean
+here. In this population, the decisions that classical methods cannot settle are also the ones the
+quantum floor cannot settle. In the quantum-native data regime, by contrast, a measured separation exists: coherent fidelity estimation needs a qubit-number-independent number of copies (2,654 at $\pm0.05$, 99\%), while single-copy Pauli-shadow estimation grows from 10,037 copies at $n=4$ to 251,388 at $n=12$ (Chapter~\ref{ch:results}). No quantum hardware was used and no quantum advantage is claimed for classical molecular data; the
+quantum-model answers are exact classical solutions of active-space Hamiltonians, i.e.\ emulated
+ideal quantum phase estimation. The contribution is the formal object, the reusable census
+template, and a boundary result stated relative to best classical methods rather than weak
+baselines.
+
+\vspace{5mm}
+\noindent\textbf{Keywords:} quantum computational chemistry; decision-level certification;
+conformal prediction; active-space error floor; best-arm identification; formal decision theory

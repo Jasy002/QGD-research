@@ -1,0 +1,96 @@
+{
+ "seed": 20261221,
+ "states": [
+  {
+   "state": "BH_X1Sp",
+   "ndets": 2025,
+   "E_ground_Ha": -25.209410328149467,
+   "E_excited_Ha": -24.887436735976706,
+   "E_excited_gap_kcal": 202.0414794662194,
+   "overlap_ground_excited": 2.865772258875306e-31,
+   "chernoff_information": 2.537758584539825,
+   "chernoff_lambda": 0.91,
+   "N_classical_1pct_Chernoff": 1.8146604700868947,
+   "N_coherent_swap_1pct": 7,
+   "ratio_classical_over_coherent": 0.2592372100124135,
+   "bhattacharyya_coeff_detdistributions": 0.21089017522045003
+  },
+  {
+   "state": "AlH_X1Sp",
+   "ndets": 2025,
+   "E_ground_Ha": -242.52244412486732,
+   "E_excited_Ha": -242.19173554332093,
+   "E_excited_gap_kcal": 207.52276805346082,
+   "overlap_ground_excited": 3.535931124853995e-33,
+   "chernoff_information": 1.5350047383474816,
+   "chernoff_lambda": 0.6,
+   "N_classical_1pct_Chernoff": 3.0001016094229227,
+   "N_coherent_swap_1pct": 7,
+   "ratio_classical_over_coherent": 0.42858594420327467,
+   "bhattacharyya_coeff_detdistributions": 0.23267104355723367
+  }
+ ],
+ "spin_discrimination": [
+  {
+   "state": "BH_X1Sp",
+   "singlet_E_Ha": -25.20941032814947,
+   "triplet_m0_E_Ha": -25.12491540372367,
+   "triplet_index": 1,
+   "singlet_triplet_gap_kcal": 53.02136558210419,
+   "overlap_singlet_triplet": 1.9669870686787232e-32,
+   "chernoff_information": 29.73214352898636,
+   "chernoff_lambda": 0.5,
+   "N_classical_1pct_Chernoff": 0.15488860335610968,
+   "N_coherent_swap_1pct": 7,
+   "ratio_classical_over_coherent": 0.022126943336587098,
+   "bhattacharyya_coeff": 1.2231905866602866e-13,
+   "hardest_partner": {
+    "BC": 0.37623939868387457,
+    "index": 11,
+    "E_Ha": -24.84646812404607,
+    "S2": 4.390722278085072e-23
+   },
+   "S2_first8": [
+    0.0,
+    2.0,
+    2.0,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "state": "AlH_X1Sp",
+   "singlet_E_Ha": -242.52244412486743,
+   "triplet_m0_E_Ha": -242.41868657786483,
+   "triplet_index": 1,
+   "singlet_triplet_gap_kcal": 65.10884374313262,
+   "overlap_singlet_triplet": 1.11099387050557e-32,
+   "chernoff_information": 28.109312209891637,
+   "chernoff_lambda": 0.5,
+   "N_classical_1pct_Chernoff": 0.16383076724187998,
+   "N_coherent_swap_1pct": 7,
+   "ratio_classical_over_coherent": 0.023404395320268567,
+   "bhattacharyya_coeff": 6.198417385299277e-13,
+   "hardest_partner": {
+    "BC": 0.31855391271606576,
+    "index": 14,
+    "E_Ha": -242.1469809894437,
+    "S2": 3.0473738738553034e-22
+   },
+   "S2_first8": [
+    0.0,
+    2.0,
+    2.0,
+    0.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0
+   ]
+  }
+ ],
+ "note": "Coherent: all-accept swap rule, p_acc=(1+F)/2, F=1 vs 0 -> N=7 for 1% error. Classical: determinant-basis i.i.d. sampling, Chernoff asymptotic N=log(100)/C. Ideal state preparation assumed for both (exact CASCI vectors)."
+}

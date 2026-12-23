@@ -1,0 +1,115 @@
+{
+ "frozen": "2026-12-21",
+ "source": "CALIBRATED_QUANTUM_NECESSITY/expansion/EXPANSION_ADDENDUM.md \u00a73",
+ "rule": "sorted by id within cohort; index % 3 == 0 -> calibration, else evaluation",
+ "note": "finite split-conformal floor at delta=0.05 needs >= 19 calibration decisions; analysis is 'underpowered-exploratory' until then",
+ "decisions": [
+  {
+   "id": "D21",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D22",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D23",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D24",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D25",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D26",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D27",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D28",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D29",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D30",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D31",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D32",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D33",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D34",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D35",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D36",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D37",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D38",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D39",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D40",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D41",
+   "family": "XH2",
+   "assignment": "evaluation"
+  }
+ ],
+ "n_calibration": 7,
+ "n_evaluation": 14
+}

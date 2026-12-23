@@ -1,0 +1,9 @@
+*.aux
+*.log
+*.toc
+*.bbl
+*.blg
+*.out
+*.lof
+*.lot
+*.synctex.gz

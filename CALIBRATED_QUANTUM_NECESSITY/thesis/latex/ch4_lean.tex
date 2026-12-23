@@ -1,0 +1,59 @@
+\chapter{Mechanized Verification}
+\label{ch:lean}
+
+\section{From human proof to mechanized verification}
+
+Before proof assistants, results of this kind were established by human-readable proofs
+checked by referees and readers; correctness rested on social verification. Computer-assisted
+proof introduced a persistent controversy (Appel and Haken's four-colour theorem, 1976, was
+the early landmark: a machine-checked case analysis too large for unaided human checking).
+Interactive theorem proving matured through the Boyer--Moore prover (1970s), Coq (development
+from the mid-1980s), Isabelle (late 1980s), and Lean (announced 2013 by Leonardo de~Moura,
+with the Mathlib library thereafter). Contemporary practice at research-oriented institutes
+reflects this history: the mathematics is presented and proved traditionally, in theorem--proof
+form a human can audit, and mechanization is reported as independent verification --- typically
+in a short chapter or appendix recording the correspondence, the build, and the axiom audit.
+That is the structure adopted here: Chapter~\ref{ch:theory} contains the proofs;
+this chapter records only the check.
+
+\section{Purpose and status}
+
+The proofs in Chapter~\ref{ch:theory} are the mathematical content of this dissertation and are
+complete without any proof assistant. This chapter records an independent mechanized check of
+those proofs, undertaken because elementary-looking arguments with strict/non-strict
+inequalities, sign conventions, and edge cases (zero bounds, empty sets, boundary ties) are
+easy to misstate silently. The mechanization is supplementary verification only: no theorem in
+this dissertation depends on it, and removing it would not affect any logical chain.
+
+\section{Correspondence}
+
+Each theorem, proposition, and corollary of Chapter~\ref{ch:theory} --- band inclusions,
+sharpness and tightness, monotonicity and ladder nesting, floor ordering and its existential
+form, stop-rule necessity, and the pair/top-1 reduction --- has a corresponding formal
+statement in the supplementary Lean~4 development (Appendix~\ref{app:theorems} lists the
+correspondence for the record). The reused classical inputs (bias-floor converse, conformal
+coverage, DRQR-S cost bound, shift impossibility) were likewise checked at the level of the
+statements cited in Chapter~\ref{ch:theory}.
+
+\section{Build and axiom audit}
+
+The development is built in continuous integration (GitHub Actions,
+\path{.github/workflows/cqn-lean.yml}) against Lean~4/Mathlib pinned at v4.28.0: the target
+module and the reused declarations compile, the full corpus builds, and an axiom audit
+(\texttt{\#print axioms}) confirms that every audited declaration (13 in total, covering all
+new theorems of Chapter~\ref{ch:theory} and the reused inputs) depends only on the standard
+axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound} --- no
+\texttt{sorry} and no non-standard axiom. Recorded successful runs are listed in the project
+gate log. (One early audit step passed vacuously because \texttt{\#print axioms} is illegal
+inside a module file and the pipeline masked the error; the audit was rewritten with output
+assertions and re-verified. The failure and its fix are recorded in the gate log, precisely
+because silent gaps of this kind are what mechanized checking must exclude.)
+
+\section{Scope of the verification}
+
+Mechanized verification establishes that the stated implications follow from their stated
+hypotheses. It does not establish that conformal coverage holds for the census population
+--- exchangeability across molecular families is empirically questionable
+(Chapter~\ref{ch:results}) --- nor that the SOTA bounds are valid for the chosen comparator,
+nor any numerical value in this dissertation. Those are empirical questions, handled by the
+census of Chapter~\ref{ch:methodology} with its stated limitations.

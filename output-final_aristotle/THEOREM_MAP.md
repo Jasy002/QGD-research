@@ -32,6 +32,36 @@ listed theorem compiles without `sorry` and depends only on `propext`, `Classica
 | Shot requirements, bias floor per interval | `bias_floor`, `level_cannot_resolve`, `resolves_iff_minShots`, `minShots_unbounded_near_floor` | FidelityLadder, AuditFindings | s > 0, κ > 0 |
 | Box evidence limits | `ambiguous_not_canFlip_joint`, `illformed_box_contradictory_certificates`, `width_shrink_not_refinement` | AuditFindings | — |
 
+## CQN (`RequestProject/AdvantageEligibility.lean`, namespace `DRQR`)
+
+Calibrated Quantum Necessity Stage 1 (Aim 1; `../CALIBRATED_QUANTUM_NECESSITY/PROTOCOL.md`).
+Definitions: `AdvantageEligible`, `AdvantageSurely`, `AdvantagePossibly` (predicates on
+`(g, gh, bhat, bS, best)`) and `AdvantageEligibleSet`/`AdvantageSurelySet`/`AdvantagePossiblySet`.
+
+| Paper statement | Lean declaration(s) | Hypotheses |
+|---|---|---|
+| Identification band `A*_lo ⊆ A* ⊆ A*_hi` (H1/P2) | `advantage_eligibility_band`, `advantage_eligibility_band_set` | `\|gh − g\| ≤ best` (per decision) |
+| Band sharpness (both inclusions strict; tight at `best = 0`) | `advantage_band_sharp_low`, `advantage_band_sharp_high`, `advantage_band_tight_zero_best` | concrete real witnesses |
+| Monotonicity in both floors (H3/P3) | `advantage_eligibility_mono`, `advantage_eligibility_mono_set` | — |
+| Floor-ordering necessity + emptiness (P7) | `advantage_requires_floor_order`, `advantage_empty_of_floor_order` | — |
+| Ladder nesting (P3, sequence form) + existential floor order | `advantage_eligibility_ladder_nesting`, `advantage_eligibility_ladder_nesting_le`, `advantage_exists_floor_order_of_nonempty` | pointwise ladder monotonicity |
+| SES stop-rule necessity (step 4 of proposal §6.4) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` | `\|gh − gq\| ≤ w` (shot radius) |
+| SES↔DRQR reduction: pair decision = top-1 ambiguity on `Fin 2` box | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` | box `B : Box 2`, `k = 1`, candidate `0` |
+| Variational bound for subspace (sampled) energies | `subspace_rayleigh_ge` | `μ` lower-bounds all Rayleigh quotients; `x ≠ 0` |
+| P1 bias floor (reused, not re-proved) | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`) | `0 ≤ b`; shots `s ≥ 0` resp. |
+| P4 conformal/Mondrian coverage (reused) | `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`); graph-max coverage in Stage 1 section above (`S1Theory.lean`) | exchangeability / group validity (A2/A4) |
+| P5 adaptive cost law + no constant factor (reused) | `DRQR.Stage5.drqrs_cost_whp`, `drqrs_cost_whp_single` (`Stage5Cost.lean`); B.7 unbounded ratio (`Stage5.lean`) | homogeneous ladder, good event, no knife-edge |
+| P6 shift impossibility + Bonferroni tightness (reused) | `DRQR.E1.coverage_fails_without_exchangeability` (`E1Theory.lean`), `DRQR.Ext.bonferroni_tight` (`ExtensionTheory.lean`) | `k + 1 ≤ N` resp. `m ≤ n` |
+
+Build evidence: GitHub Actions workflow `.github/workflows/cqn-lean.yml`
+(target module + axiom audit; full-corpus job). Reused by statement (not
+re-proved here): `QDB.sign_determined_iff`, `QDB.stop_rule_sound`
+(`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`).
+
+**Not formalised (assumptions or hand arguments):** calibration/exchangeability
+validity of the floors (A2/A4 — empirical, Gate G2); the reward-table argument
+(Stage 5, unchanged).
+
 **Not formalised (stated in the paper as assumptions or hand arguments):**
 * the reward-table argument itself, i.e. that adaptive sampling has the same law as reading from a
   table of batches drawn in advance. Stage 5 works directly in the reward-table model.

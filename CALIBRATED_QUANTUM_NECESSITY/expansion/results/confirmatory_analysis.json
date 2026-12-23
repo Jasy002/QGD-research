@@ -1,0 +1,168 @@
+{
+ "frozen_split": "2026-12-21",
+ "coverage": 0.95,
+ "qmethod": "CASSCF_Q",
+ "cmethod": "NEVPT2_C",
+ "n_calibration": 7,
+ "n_evaluation": 14,
+ "n_scored": 14,
+ "floors": {
+  "quantum": "inf",
+  "sota": "inf"
+ },
+ "finite_floor": false,
+ "complete": true,
+ "label": "underpowered-exploratory",
+ "pooled": {
+  "n": 14,
+  "n_lo": 0,
+  "n_star": 0,
+  "n_hi": 0,
+  "phi_lo_cp95": [
+   0.0,
+   0.2316357616501165
+  ],
+  "phi_star_cp95": [
+   0.0,
+   0.2316357616501165
+  ],
+  "phi_hi_cp95": [
+   0.0,
+   0.2316357616501165
+  ]
+ },
+ "per_family": {
+  "XH2": {
+   "n": 14,
+   "n_lo": 0,
+   "n_star": 0,
+   "n_hi": 0,
+   "phi_lo_cp95": [
+    0.0,
+    0.2316357616501165
+   ],
+   "phi_star_cp95": [
+    0.0,
+    0.2316357616501165
+   ],
+   "phi_hi_cp95": [
+    0.0,
+    0.2316357616501165
+   ]
+  }
+ },
+ "per_decision": [
+  {
+   "id": "D22",
+   "family": "XH2",
+   "m": 50.73399253547418,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D23",
+   "family": "XH2",
+   "m": 144.77155544921212,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D25",
+   "family": "XH2",
+   "m": 57.41189832831354,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D26",
+   "family": "XH2",
+   "m": 136.80982199574922,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D28",
+   "family": "XH2",
+   "m": 46.32641768309596,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D29",
+   "family": "XH2",
+   "m": 96.18857235293179,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D31",
+   "family": "XH2",
+   "m": 45.36166779890115,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D32",
+   "family": "XH2",
+   "m": 129.81800098828643,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D34",
+   "family": "XH2",
+   "m": 39.35861393401626,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D35",
+   "family": "XH2",
+   "m": 114.12350203703053,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D37",
+   "family": "XH2",
+   "m": 67.16641914402949,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D38",
+   "family": "XH2",
+   "m": 148.84779920086035,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D40",
+   "family": "XH2",
+   "m": 10.658455220761782,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  },
+  {
+   "id": "D41",
+   "family": "XH2",
+   "m": 7.362591859096881,
+   "A_lo": false,
+   "A_star": false,
+   "A_hi": false
+  }
+ ]
+}

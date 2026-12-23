@@ -1,0 +1,77 @@
+\chapter{Conclusion and Future Scope}
+\label{ch:conclusion}
+
+\section{Summary}
+
+This dissertation asked whether the advantage question for molecular quantum chemistry is better
+posed at the level of decisions than at the level of energies, and what happens when it is. The
+answer developed here has three parts. Formally, the advantage-eligible set
+$\Astar = \{d : 2\bhat < m_d \le 2\bS_d\}$ is interval-identified from classical estimates, and a
+floor-ordering theorem makes emptiness a property of the two floors alone; these statements,
+together with sharpness witnesses, monotonicity and the SES stop rule, are machine-checked in
+Lean~4 with a standard-axiom audit. Empirically, a census of 20 molecular decisions with exact
+FCI references, exact active-space quantum answers and computed classical comparators finds the
+eligible set empty under the primary analysis and every sensitivity, with a two-sided 95\% upper
+bound of 0.168 on the eligible fraction. The two parts agree for the right reason: the quantum
+floor (6.65~kcal/mol) exceeds the classical floors (2.16--2.75~kcal/mol), so the emptiness is
+structural, not incidental. The honest boundary of the result is the small curated population,
+the empirical (not distribution-free) calibration, the computed rather than literature-sourced
+SOTA bounds, and the provisional literature scope.
+
+\section{Contributions at their evidence strength}
+
+\begin{enumerate}[label=(\roman*), leftmargin=2em]
+\item \textbf{Supported.} The formal characterization of $\Astar$ and its identification band,
+with the floor-ordering necessity, is proved and machine-checked.
+\item \textbf{Supported for Track A.} The eligible fraction is zero, with exact upper bounds, and
+the floor ordering holds by about a factor of three; the band is empty in all analyses.
+\item \textbf{Supported with qualification.} The floor has nominal marginal coverage but fails to
+transfer across families, which limits the word ``calibrated'' to the empirical, per-population
+sense.
+\item \textbf{Not claimed.} Any quantum advantage, any hardware result, any distribution-free
+guarantee, or any conclusion beyond the stated population and comparator.
+\end{enumerate}
+
+\section{Future scope}
+
+\begin{enumerate}[leftmargin=2em]
+\item \textbf{Confirmatory expansion.} A frozen expansion protocol (independent calibration/
+evaluation split, target of at least 59 evaluation decisions) is committed in the companion
+repository. At $n=59$ with zero events the one-sided 95\% upper bound is below 5\%, the threshold
+of the proposal's eligibility gate. Expansion states are computed with the same pilot pipeline;
+the first batch's candidate list and split were frozen before computation, and states beyond the
+local machine's memory limit are deferred to a larger machine.
+\item \textbf{Stronger SOTA bounds.} Replace the computed NEVPT2 comparator with per-decision
+published best classical bounds (DMRG, CASPT2, DLPNO-CCSD(T)) with logged derivation rules, which
+directly addresses the main threat to the SOTA claim.
+\item \textbf{Stage 2: searching for a viable decision class.} Any candidate class must exhibit
+$\bhat < \bS$ at the same guarantee. The formalization makes this a checkable pre-condition, and
+the natural next step is to search active-space regimes (large $k_Q$, strong correlation) and
+margins where it might hold --- or to prove that none exists in a stated population.
+\item \textbf{Theory line (DRQR).} The decision-relevance theory has an upper-bound-only scope in
+this work; an algorithm-level lower bound under biased multi-fidelity evidence is the open
+theoretical problem, positioned against the multi-fidelity best-arm identification literature.
+\item \textbf{Hardware gating.} Aim~3 (superiority at equal error or cost) remains gated on quantum
+resources and on a positive eligible fraction; neither holds here, and the stop rule is respected
+rather than circumvented.
+\end{enumerate}
+
+The overall lesson is negative but useful: in the tested regime, the decisions that classical
+methods cannot settle are exactly those the quantum floor cannot settle either, and a proposal
+that claims otherwise must first demonstrate the floor ordering. That demonstration is now a
+well-posed, falsifiable, machine-checkable requirement.
+
+The forward programme follows the regime map of Chapter~\ref{ch:discussion}:
+complete the confirmatory expansion (batch~2 desktop compute under the frozen
+addendum, then batch~3 to evaluation $\ge 59$); extend the hunt screen to
+supplement-level margins for the Bellonzi/von~Burg problem sets; calibrate
+hybrid (sampling-plus-correction) floors at equal active space on TM
+selectivity decisions; and develop the quantum-data separation from probe
+scale ($n\le12$) toward hardware-relevant sizes with global-measurement
+baselines. Each step is gated by the same screen: a claimed advantage must
+exhibit $\hat b < \bS$ at equal guarantee before counting eligible decisions.
+
+The immediate next probe is amplitude-estimation precision scaling (coherent
+$1/\varepsilon$ queries versus $1/\varepsilon^2$ sampling) on molecular fidelity
+tasks, extending the quantum-data measurement of Chapter~\ref{ch:results} from
+copy counts at fixed precision to precision scaling at fixed size.

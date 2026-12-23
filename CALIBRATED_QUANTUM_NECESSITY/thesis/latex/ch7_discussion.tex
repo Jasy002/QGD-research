@@ -1,0 +1,95 @@
+\chapter{Discussion}
+\label{ch:discussion}
+
+\section{What the boundary result says}
+
+The census converts the pilot's energy-level no-go into a decision-level, SOTA-relative
+statement with exact bounds. Its content is not ``the quantum method is worse'' --- no such
+comparison at equal cost was attempted --- but: \emph{in this population, every decision that the
+classical ladder cannot settle is also one that the quantum active-space floor cannot settle}.
+The eligible set is empty because the quantum floor exceeds the classical bounds by about a
+factor of three, which is a property of the two floors alone (Theorem~\ref{thm:floor}). More
+shots, a better estimator or a larger $k_Q$ cannot repair it while the floor ordering persists,
+and the sensitivities show that the ordering is not a knife-edge of the floor estimate.
+
+\section{Mechanism: missing dynamic correlation}
+
+The floors are not an artefact of a bad quantum algorithm. The quantum model is an \emph{exact}
+solution of its active-space Hamiltonian --- the most favourable idealization possible --- and
+its error is the truncation error of that active space. In the pilot, enlarging the active space
+did not reduce typical model error (median absolute error 1.84, 2.05 and 2.83~kcal/mol for
+$k_C$, $k_M$ and $k_Q$), while a classical NEVPT2 correction on the smaller space achieved
+0.88~kcal/mol. The binding constraint is dynamic correlation outside the active space. Once a
+classical correction is added to a quantum answer, the floor is set by that correction, and the
+quantum device no longer sets the decision boundary --- the same pattern as in the metallocene
+study where SQD alone was non-converged and SQD with a tailored coupled-cluster correction was
+not \citep{lin2026_sqd}, and in the P450 study where NEVPT2 could not resolve a 0.02~kcal/mol
+decision \citep{goings2022}.
+
+\section{Why this framing was necessary}
+
+Three developments in the literature make a baseline-relative or energy-level claim
+insufficient. First, the evidence for generic exponential advantage at the energy level is
+absent, and classical heuristics keep improving \citep{lee2023, chan2024, legeza2026, oh2026}.
+Second, resource studies price a uniform per-energy accuracy while the term that actually binds
+--- dynamic correlation outside the active space --- is repeatedly left outside the budget
+\citep{vonburg2021, bellonzi2024, howquantum2020}. Third, benchmarking methodology shows that
+conclusions are design-sensitive and that matched controls are mandatory
+\citep{bowles2024, tang2018}. A decision-level, SOTA-relative screen addresses all three at once:
+it is the unit that matters downstream, it compares against best classical methods rather than
+weak baselines, and it is falsifiable by a pre-specified rule.
+
+\section{What would change the answer}
+
+A decision class with $\bhat < \bS$ at the same guarantee. Concretely that requires active spaces
+beyond the classical reach (past current DMRG/iQCC frontiers), margins above $2\bhat$ while
+classical bounds remain large, and a treatment of dynamic correlation that does not itself
+become the classical floor. No such class is characterized in the literature that was searched;
+identifying one, or proving that none exists in a stated population, is the natural Stage-2
+problem. The formalization makes the search well posed: any candidate class must first exhibit
+the floor ordering, and that is a checkable condition.
+
+\section{Three regimes: where advantage does and does not exist}
+
+The results assemble into a single regime map. (1) \emph{Classical molecular data,
+active-space quantum answers:} eligible set empty --- proved by floor ordering
+(Theorem~\ref{thm:floor}) and measured on two cohorts (Track~A and the XH$_2$
+expansion), with sampling experimentally excluded as the bottleneck
+(Section~\ref{sec:sqdprobe}). (2) \emph{Classical molecular data, full-Hamiltonian
+quantum answers:} eligibility passes the inequality only for TM adiabatic spin
+gaps under statistical-only floors (Section~\ref{sec:hunt}) and fails today's cost
+gate; it is a conditional, fault-tolerant-era region. (3) \emph{Quantum-native
+data:} a separation is measured directly (Section~\ref{sec:qdata}), growing to
+$95\times$ at $n=12$ in sample count. The contribution is the screen that
+distinguishes these regimes with one inequality, plus measurements in regimes
+1 and 3 and a literature screen of regime 2.
+
+\section{Why quantum, and when classical suffices}
+
+The choice of quantum processing is justified decision by decision, by a test with
+four conditions (Chapter~\ref{ch:theory}, extended screen): (i) the floor ordering
+$\bhat < \bS$ at the same guarantee; (ii) classical exact treatment infeasible, or the
+input state itself quantum; (iii) quantum cost (preparation copies $\times$ circuit cost,
+with error correction) below classical cost at that guarantee; and (iv) comparison against
+the \emph{best} classical method, not a baseline. In the active-space regime condition
+(i) fails by a factor of about three (measured), so classical processing is the correct
+choice there and this dissertation says so. In the full-Hamiltonian regime conditions
+(i)--(ii) can hold (Section~\ref{sec:hunt}) while (iii) fails today; in the quantum-data
+regime condition (ii) holds by construction and the measured separation
+(Section~\ref{sec:qdata}) is the cost statement. The accuracy claim is correspondingly
+scoped: classical approximations produce numbers for strongly correlated decisions, but
+with margins uncertifiable at their truncation floors; quantum full-Hamiltonian answers
+carry controllable error budgets that can certify those same margins --- at
+fault-tolerant cost. That conditional, checkable claim, rather than a generic promise of
+speedup, is what ``quantum advantage'' means in this dissertation.
+
+\section{Relation to prior work}
+
+Relative to the closest lines: \citet{lee2023} argue at the energy level; \citet{goings2022}
+analyse one system without floor calibration; \citet{bellonzi2024} compare resources per energy;
+\citet{lin2026_sqd} study one decision with sampling-based rather than QPE evidence; the
+multi-fidelity best-arm literature \citep{kaufmann2016, poiani2024} assumes unbiased fidelities
+without a chemistry model. This dissertation contributes the combination --- decision-level rule,
+calibrated floor, SOTA comparator, census with intervals, and a Lean-checked boundary theorem ---
+on a small curated population. Algorithmic novelty is explicitly low: the allocation layer is
+LUCB-like, and no new statistical theorem is claimed.

@@ -1,0 +1,18 @@
+# Zenodo-ready citation metadata (mint DOI at deposit; then add `doi:` here)
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Calibrated Quantum Necessity — Stage 1 census and Lean formalization"
+abstract: "SOTA-relative advantage-eligible set formalization and calibrated census (Track A n=20): A*_lo = A* = A*_hi = empty; floors, protocol, Lean proofs."
+authors:
+  - family-names: "TBD"
+    given-names: "Authors to confirm (see ../INPUTS.md)"
+version: 0.1.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/Jasy002/QGD-research/tree/thesis/cqn-midterm"
+keywords:
+  - quantum computational chemistry
+  - conformal prediction
+  - best-arm identification
+  - Lean 4
+  - decision-level certification

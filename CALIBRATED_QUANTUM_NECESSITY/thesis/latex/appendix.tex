@@ -1,0 +1,124 @@
+\chapter{Theorem--Declaration Map}
+\label{app:theorems}
+
+Table~\ref{tab:alllean} lists every Lean declaration referenced in this dissertation, including
+the reused corpus results. All new declarations live in
+\path{RequestProject/AdvantageEligibility.lean} (namespace \texttt{DRQR}); the CI axiom audit
+covers 13 of them and the reused declarations, and accepts only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+\begin{table}[htbp]
+\centering
+\caption{Lemma/Theorem 3.x of this dissertation (and reuse) mapped to Lean declarations.}
+\label{tab:alllean}
+\begin{tabular}{@{}p{5.8cm}p{8.2cm}@{}}
+\toprule
+Statement & Lean declaration \\
+\midrule
+Band inclusions (Theorem~\ref{thm:band}) &
+\path{advantage_eligibility_band}, \path{advantage_eligibility_band_set} \\
+Sharpness (Theorem~\ref{thm:sharp}) & \path{advantage_band_sharp_low},
+\path{advantage_band_sharp_high} \\
+Tightness at zero bound & \path{advantage_band_tight_zero_best} \\
+Monotonicity (Theorem~\ref{thm:mono}) & \path{advantage_eligibility_mono},
+\path{advantage_eligibility_mono_set} \\
+Ladder nesting & \path{advantage_eligibility_ladder_nesting},
+\path{advantage_eligibility_ladder_nesting_le} \\
+Floor ordering (Theorem~\ref{thm:floor}) & \path{advantage_requires_floor_order} \\
+Emptiness & \path{advantage_empty_of_floor_order} \\
+Existential (Corollary~\ref{cor:exists}) & \path{advantage_exists_floor_order_of_nonempty} \\
+SES stop rule (Theorem~\ref{thm:stop}) & \path{ses_stop_requires_exceeding_floor},
+\path{ses_stop_never_fires_at_floor} \\
+SES--DRQR reduction (Theorem~\ref{thm:ses}) & \path{ses_pair_ambiguous_iff},
+\path{ses_pair_not_ambiguous_iff} \\
+\midrule
+\emph{Reused corpus (P1/P4/P5/P6)} & \\
+Decision-band sign lemma & \path{QDB.sign_determined_iff} \\
+Bias-floor impossibility & \path{DRQR.level_cannot_resolve} \\
+Mondrian marginal coverage & \path{DRQR.Ext.mondrian_marginal} \\
+DRQR-S cost bound & \path{DRQR.Stage5.drqrs_cost_whp} \\
+Exchangeability failure & \path{DRQR.E1.coverage_fails_without_exchangeability} \\
+Bonferroni tightness & \path{DRQR.Ext.bonferroni_tight} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\chapter{Reproduction Package}
+\label{app:repro}
+
+All numerical claims in this dissertation are regenerated from the companion repository
+(\path{https://github.com/Jasy002/QGD-research}, branch \path{thesis/cqn-midterm}) under
+\path{CALIBRATED_QUANTUM_NECESSITY/}. Nothing in the tables or figures is hand-entered.
+
+\begin{table}[htbp]
+\centering
+\caption{Reproduction package contents.}
+\label{tab:repro}
+\begin{tabular}{@{}p{5.2cm}p{8.6cm}@{}}
+\toprule
+Path & Content \\
+\midrule
+\path{census/scripts/build_dataset.py} & frozen CSVs and SHA-256 manifest from pilot numbers \\
+\path{census/scripts/census.py} & floors, flags, $\varphi$ intervals, all sensitivities \\
+\path{census/scripts/make_figures.py} & the two SVG figures \\
+\path{census/data/} & Track-A primary set, SSE17/Track-C secondary sets, manifest \\
+\path{census/results/} & census JSON, per-decision CSV, headline tables \\
+\path{journal/} & Q1 submission package (manuscript, bib, TIFFs, checklists) \\
+\path{expansion/} & frozen expansion addendum, split, and batch scripts \\
+\path{../output-final_aristotle/RequestProject/} & Lean~4 formalization corpus \\
+\path{.github/workflows/cqn-census.yml} & CI: manifest check, rebuild, byte comparison \\
+\path{.github/workflows/cqn-lean.yml} & CI: Lean build and axiom audit \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textbf{Commands.}
+\begin{verbatim}
+python census/scripts/build_dataset.py
+python census/scripts/census.py
+python census/scripts/make_figures.py
+\end{verbatim}
+
+\noindent\textbf{Recorded environment.} Python 3.11.9; NumPy 2.4.6, SciPy 1.17.1, pandas 3.0.6,
+scikit-learn 1.9.1, RDKit 2026.03.6, PySCF 2.14 for the pilot energies (cc-pVDZ, frozen core);
+Lean 4 v4.28.0 with Mathlib v4.28.0. The census itself is stdlib-only.
+
+\noindent\textbf{Verification status (2026-12-21).} On a clean checkout the three census scripts
+reproduce every committed output byte-identically (checked on Windows and enforced on Linux by
+\texttt{cqn-census.yml}), the frozen input manifest verifies, and the Lean target module plus the
+full corpus build in CI with only standard axioms.
+
+\noindent\textbf{Data availability.} Track-A/SSE17/Track-C inputs are in the repository; SSE17 is
+published under CC~BY~3.0 by its authors \citep{rado_sse17}. An archival DOI for the submission
+version is to be minted by the authors (Zenodo record prepared in \path{journal/CITATION.cff}).
+
+\chapter{Hunt Candidate Screen}
+\label{app:hunt}
+
+Extended-screen verdicts for the eleven literature candidates of
+Section~\ref{sec:hunt} (statistical-only floor 1.26, plus-basis floors 2.5/3.5;
+cost gate assessed separately in the text). Margin and $\bS$ in kcal/mol.
+
+\begin{longtable}{@{}p{0.7cm}p{5.2cm}p{1.5cm}p{1.3cm}p{2.0cm}p{2.0cm}p{2.0cm}@{}}
+\toprule
+ID & Problem & Margin & $\bS$ & Stat-only & +Basis 2.5 & +Basis 3.5 \\
+\midrule
+\endfirsthead
+\toprule
+ID & Problem & Margin & $\bS$ & Stat-only & +Basis 2.5 & +Basis 3.5 \\
+\midrule
+\endhead
+C1 & Cpd I doublet-quartet spin ordering & 0.02 & 0.3 & fail & fail & fail \\
+C2 & Cpd I sextet-quartet & 42.7 & 0.1 & fail & fail & fail \\
+C3 & SSE17 A1 Fe(acac2trien) spin gap & 3.0 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C4 & SSE17 A7 Co(ipimpy)2 spin gap & 3.0 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C5 & SSE17 A8 Ni(acac)(Cp*) spin gap & 3.2 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C6 & SSE17 A9 MnCp2 spin gap & 4.2 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C7 & SSE17 A2 Fe(HB(pz)3)2 spin gap & 6.9 & 3.5 & PASS-INEQUALITY & PASS-INEQUALITY & fail \\
+C8 & Ti-metallocene T3-T4 selectivity & 16.7 & 1.0 & fail & fail & fail \\
+C9 & N2-fixation catalytic cycle Hamiltonians &  & 0.63 & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+C10 & Ru catalytic cycle intermediates &  & 0.63 & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+C11 & Fe4S4 CAS(54,36) frontier instance &  &  & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+\bottomrule
+\end{longtable}
+

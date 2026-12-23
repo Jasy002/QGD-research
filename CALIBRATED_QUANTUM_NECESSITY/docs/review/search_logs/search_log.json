@@ -1,0 +1,1077 @@
+{
+ "run_date": "2026-12-21 (session clock)",
+ "queries": [
+  {
+   "id": "Q01",
+   "description": "quantum advantage ground-state chemistry evidence",
+   "arxiv_query": "all:\"quantum advantage\" AND all:\"ground state\" AND all:chemistry",
+   "openalex_query": "quantum advantage ground state quantum chemistry evidence",
+   "arxiv_total": 39,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2208.02199v3",
+     "title": "Is there evidence for exponential quantum advantage in quantum chemistry?",
+     "published": "2022-08-03"
+    },
+    {
+     "arxiv_id": "2605.15277v1",
+     "title": "Beyond Unitary Quantum Simulation: Open-System Approaches to Quantum Chemistry toward Quantum Advantage",
+     "published": "2026-05-14"
+    },
+    {
+     "arxiv_id": "2512.13657v2",
+     "title": "Towards Quantum Advantage in Chemistry",
+     "published": "2025-12-15"
+    },
+    {
+     "arxiv_id": "2212.09492v2",
+     "title": "When to Reject a Ground State Preparation Algorithm",
+     "published": "2022-12-19"
+    },
+    {
+     "arxiv_id": "2603.28648v1",
+     "title": "Hunting for quantum advantage in electronic structure calculations is a highly non-trivial task",
+     "published": "2026-03-30"
+    },
+    {
+     "arxiv_id": "2209.06811v3",
+     "title": "Quantum algorithm for ground state energy estimation using circuit depth with exponentially improved dependence on precision",
+     "published": "2022-09-14"
+    },
+    {
+     "arxiv_id": "2607.08220v2",
+     "title": "Quantum linear solvers for quantum chemistry: prospects of exponential quantum advantage",
+     "published": "2026-07-09"
+    },
+    {
+     "arxiv_id": "2106.06463v1",
+     "title": "Quantum Chemistry Calculations using Energy Derivatives on Quantum Computers",
+     "published": "2021-06-10"
+    },
+    {
+     "arxiv_id": "2603.03496v2",
+     "title": "Observation of Improved Accuracy over Classical Sparse Ground-State Solvers using a Quantum Computer",
+     "published": "2026-03-03"
+    },
+    {
+     "arxiv_id": "2010.13578v2",
+     "title": "Benchmarking the Variational Quantum Eigensolver through Simulation of the Ground State Energy of Prebiotic Molecules on High-Performance Computers",
+     "published": "2020-10-26"
+    }
+   ],
+   "openalex_total": 78471,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4362698547",
+     "title": "Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry",
+     "year": 2023,
+     "cited_by": 522,
+     "doi": "https://doi.org/10.1038/s41467-023-37587-6"
+    },
+    {
+     "id": "https://openalex.org/W2999629616",
+     "title": "Quantum Algorithms for Quantum Chemistry and Quantum Materials Science",
+     "year": 2020,
+     "cited_by": 1386,
+     "doi": "https://doi.org/10.1021/acs.chemrev.9b00829"
+    },
+    {
+     "id": "https://openalex.org/W2906538035",
+     "title": "Quantum Chemistry in the Age of Quantum Computing",
+     "year": 2019,
+     "cited_by": 2570,
+     "doi": "https://doi.org/10.1021/acs.chemrev.8b00803"
+    },
+    {
+     "id": "https://openalex.org/W2889126882",
+     "title": "Quantum computational chemistry",
+     "year": 2020,
+     "cited_by": 2399,
+     "doi": "https://doi.org/10.1103/revmodphys.92.015003"
+    },
+    {
+     "id": "https://openalex.org/W2794503138",
+     "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+     "year": 2018,
+     "cited_by": 703,
+     "doi": "https://doi.org/10.1103/physrevx.8.031022"
+    }
+   ]
+  },
+  {
+   "id": "Q02",
+   "description": "QPE cost active space dynamic correlation",
+   "arxiv_query": "all:\"quantum phase estimation\" AND all:\"active space\" AND all:\"dynamic correlation\"",
+   "openalex_query": "quantum phase estimation active space dynamic correlation cost",
+   "arxiv_total": 3,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2509.05733v1",
+     "title": "Improving the runtime of quantum phase estimation for chemistry through basis set optimization",
+     "published": "2025-09-06"
+    },
+    {
+     "arxiv_id": "1909.06404v1",
+     "title": "Quantum simulations of excited states with active-space downfolded Hamiltonians",
+     "published": "2019-09-13"
+    },
+    {
+     "arxiv_id": "2603.02715v2",
+     "title": "Correction scheme for molecular total energies from quantum phase estimation under limited qubit resources",
+     "published": "2026-03-03"
+    }
+   ],
+   "openalex_total": 37663,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4416538630",
+     "title": "Improving the Runtime of Quantum Phase Estimation for Chemistry through Basis Set Optimization",
+     "year": 2025,
+     "cited_by": 10,
+     "doi": "https://doi.org/10.1021/acs.jctc.5c01512"
+    },
+    {
+     "id": "https://openalex.org/W4392296969",
+     "title": "Demonstrating Bayesian quantum phase estimation with quantum error detection",
+     "year": 2024,
+     "cited_by": 68,
+     "doi": "https://doi.org/10.1103/physrevresearch.6.013221"
+    },
+    {
+     "id": "https://openalex.org/W3127557285",
+     "title": "Exploiting Dynamic Quantum Circuits in a Quantum Algorithm with Superconducting Qubits",
+     "year": 2021,
+     "cited_by": 292,
+     "doi": "https://doi.org/10.1103/physrevlett.127.100501"
+    },
+    {
+     "id": "https://openalex.org/W3157682349",
+     "title": "Variational quantum eigensolver for dynamic correlation functions",
+     "year": 2021,
+     "cited_by": 46,
+     "doi": "https://doi.org/10.1103/physreva.104.032405"
+    },
+    {
+     "id": "https://openalex.org/W4385971914",
+     "title": "Quantum Computation of Dynamical Quantum Phase Transitions and Entanglement Tomography in a Lattice Gauge Theory",
+     "year": 2023,
+     "cited_by": 102,
+     "doi": "https://doi.org/10.1103/prxquantum.4.030323"
+    }
+   ]
+  },
+  {
+   "id": "Q03",
+   "description": "DMRG benchmark spin-state energetics accuracy",
+   "arxiv_query": "all:DMRG AND all:\"spin-state\" AND all:benchmark",
+   "openalex_query": "DMRG spin state energetics benchmark transition metal",
+   "arxiv_total": 2,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2611.19049v1",
+     "title": "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware",
+     "published": "2026-11-14"
+    },
+    {
+     "arxiv_id": "1408.5039v1",
+     "title": "A spin-adapted Density Matrix Renormalization Group algorithm for quantum chemistry",
+     "published": "2014-08-21"
+    }
+   ],
+   "openalex_total": 776,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W2795857061",
+     "title": "Toward Highly Accurate Spin State Energetics in First-Row Transition Metal Complexes: A Combined CASPT2/CC Approach",
+     "year": 2018,
+     "cited_by": 157,
+     "doi": "https://doi.org/10.1021/acs.jctc.8b00057"
+    },
+    {
+     "id": "https://openalex.org/W4280529400",
+     "title": "Reconciling Local Coupled Cluster with Multireference Approaches for Transition Metal Spin-State Energetics",
+     "year": 2022,
+     "cited_by": 68,
+     "doi": "https://doi.org/10.1021/acs.jctc.2c00265"
+    },
+    {
+     "id": "https://openalex.org/W4403810254",
+     "title": "Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data of 17 transition metal complexes (SSE17)",
+     "year": 2024,
+     "cited_by": 54,
+     "doi": "https://doi.org/10.1039/d4sc05471g"
+    },
+    {
+     "id": "https://openalex.org/W2562838412",
+     "title": "Spin State Energetics in First-Row Transition Metal Complexes: Contribution of (3s3p) Correlation and Its Description by Second-Order Perturbation Theory",
+     "year": 2017,
+     "cited_by": 171,
+     "doi": "https://doi.org/10.1021/acs.jctc.6b01005"
+    },
+    {
+     "id": "https://openalex.org/W7235297450",
+     "title": "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.48550/arxiv.2611.19049"
+    }
+   ]
+  },
+  {
+   "id": "Q04",
+   "description": "conformal prediction molecular property uncertainty calibration",
+   "arxiv_query": "all:\"conformal prediction\" AND all:chemistry",
+   "openalex_query": "conformal prediction molecular property uncertainty calibration",
+   "arxiv_total": 11,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2007.03114v3",
+     "title": "Efficient Conformal Prediction via Cascaded Inference with Expanded Admission",
+     "published": "2020-07-06"
+    },
+    {
+     "arxiv_id": "2102.08898v2",
+     "title": "Few-shot Conformal Prediction with Auxiliary Tasks",
+     "published": "2021-02-17"
+    },
+    {
+     "arxiv_id": "2202.07650v1",
+     "title": "Conformal Prediction Sets with Limited False Positives",
+     "published": "2022-02-15"
+    },
+    {
+     "arxiv_id": "2605.05770v1",
+     "title": "Confidence is the key: how conformal prediction enhances the generative design of permeable peptides",
+     "published": "2026-05-07"
+    },
+    {
+     "arxiv_id": "2607.06605v1",
+     "title": "A Quiet Failure in Calibrated Virtual Screening: Marginal Conformal Prediction Under-Covers the Minority Class, and a Class-Conditional Fix Recovers It",
+     "published": "2026-07-07"
+    },
+    {
+     "arxiv_id": "2610.41696v1",
+     "title": "From fleet trajectories to single-cell promises: hierarchically weighted conformal prediction for battery SOH monitoring",
+     "published": "2026-10-30"
+    },
+    {
+     "arxiv_id": "2202.12549v1",
+     "title": "Raman Spectrum Matching with Contrastive Representation Learning",
+     "published": "2022-02-25"
+    },
+    {
+     "arxiv_id": "2505.19970v1",
+     "title": "CP-Router: An Uncertainty-Aware Router Between LLM and LRM",
+     "published": "2025-05-26"
+    },
+    {
+     "arxiv_id": "2401.09451v2",
+     "title": "Diffusion-Driven Generative Framework for Molecular Conformation Prediction",
+     "published": "2023-12-22"
+    },
+    {
+     "arxiv_id": "2611.07125v1",
+     "title": "Data-Driven Modeling of Molten Chloride Corrosion Using Static Test Data",
+     "published": "2026-11-04"
+    }
+   ],
+   "openalex_total": 11601,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W7221726912",
+     "title": "Molecular Property Prediction with Well-Calibrated Uncertainties via Graph Neural Networks and Conformal Quantile Regression",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.26434/chemrxiv.15010324/v1"
+    },
+    {
+     "id": "https://openalex.org/W4404576493",
+     "title": "Conformalized Graph Learning for Molecular ADMET Property Prediction and Reliable Uncertainty Quantification",
+     "year": 2024,
+     "cited_by": 41,
+     "doi": "https://doi.org/10.1021/acs.jcim.4c01139"
+    },
+    {
+     "id": "https://openalex.org/W7204847087",
+     "title": "Scaffold-shift uncertainty calibration in molecular activity prediction: A multi-target benchmark of coverage, efficiency, and risk-aware selection",
+     "year": 2026,
+     "cited_by": 2,
+     "doi": "https://doi.org/10.1016/j.compbiolchem.2026.109371"
+    },
+    {
+     "id": "https://openalex.org/W4319074048",
+     "title": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
+     "year": 2023,
+     "cited_by": 116,
+     "doi": "https://doi.org/10.1186/s13321-023-00682-3"
+    },
+    {
+     "id": "https://openalex.org/W4310633502",
+     "title": "Robust and scalable uncertainty estimation with conformal prediction for machine-learned interatomic potentials",
+     "year": 2022,
+     "cited_by": 82,
+     "doi": "https://doi.org/10.1088/2632-2153/aca7b1"
+    }
+   ]
+  },
+  {
+   "id": "Q05",
+   "description": "conformal prediction exchangeability failure distribution shift",
+   "arxiv_query": "all:\"conformal prediction\" AND all:exchangeability",
+   "openalex_query": "conformal prediction exchangeability distribution shift failure",
+   "arxiv_total": 245,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2411.11824v5",
+     "title": "Theoretical Foundations of Conformal Prediction",
+     "published": "2024-11-18"
+    },
+    {
+     "arxiv_id": "2005.06095v3",
+     "title": "Exchangeability, Conformal Prediction, and Rank Tests",
+     "published": "2020-05-13"
+    },
+    {
+     "arxiv_id": "2202.13415v5",
+     "title": "Conformal prediction beyond exchangeability",
+     "published": "2022-02-27"
+    },
+    {
+     "arxiv_id": "2010.09107v15",
+     "title": "Conformal prediction for time series",
+     "published": "2020-10-18"
+    },
+    {
+     "arxiv_id": "2501.11689v3",
+     "title": "Randomness, exchangeability, and conformal prediction",
+     "published": "2025-01-20"
+    },
+    {
+     "arxiv_id": "2507.02151v1",
+     "title": "Non-exchangeable Conformal Prediction for Temporal Graph Neural Networks",
+     "published": "2025-07-02"
+    },
+    {
+     "arxiv_id": "2203.15885v2",
+     "title": "Split Conformal Prediction and Non-Exchangeable Data",
+     "published": "2022-03-29"
+    },
+    {
+     "arxiv_id": "2605.04957v1",
+     "title": "Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series",
+     "published": "2026-05-06"
+    },
+    {
+     "arxiv_id": "1908.08558v3",
+     "title": "Conformal prediction with localization",
+     "published": "2019-08-22"
+    },
+    {
+     "arxiv_id": "1904.06019v3",
+     "title": "Conformal Prediction Under Covariate Shift",
+     "published": "2019-04-12"
+    }
+   ],
+   "openalex_total": 56848,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4361012985",
+     "title": "Conformal Prediction: A Gentle Introduction",
+     "year": 2023,
+     "cited_by": 4676,
+     "doi": "https://doi.org/10.1561/2200000101"
+    },
+    {
+     "id": "https://openalex.org/W4416736209",
+     "title": "Statistical Foundations of Conformal Prediction",
+     "year": 2025,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.2139/ssrn.5779383"
+    },
+    {
+     "id": "https://openalex.org/W7196942775",
+     "title": "Non-exchangeable Conformal Prediction with Optimal Transport: Tackling Distribution Shift with Unlabeled Data",
+     "year": 2025,
+     "cited_by": 13,
+     "doi": "https://doi.org/10.52202/085713-5278"
+    },
+    {
+     "id": "https://openalex.org/W2171585602",
+     "title": "A tutorial on conformal prediction",
+     "year": 2007,
+     "cited_by": 1747,
+     "doi": "https://doi.org/10.48550/arxiv.0706.3188"
+    },
+    {
+     "id": "https://openalex.org/W7118396004",
+     "title": "Diagnosing Conformal Prediction Failures Under Distribution Shift: A COVID-19 Case Study",
+     "year": 2026,
+     "cited_by": 3,
+     "doi": "https://doi.org/10.48550/arxiv.2601.00908"
+    }
+   ]
+  },
+  {
+   "id": "Q06",
+   "description": "QML benchmarking classical baseline pitfalls matched control",
+   "arxiv_query": "all:\"machine learning\" AND all:benchmarking AND all:\"quantum\" AND all:pitfalls",
+   "openalex_query": "quantum machine learning benchmarking pitfalls classical baseline",
+   "arxiv_total": 1,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2612.26402v1",
+     "title": "Quantum HiPPO State-Space Memory via Schr\u00f6dingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
+     "published": "2026-12-16"
+    }
+   ],
+   "openalex_total": 1957,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4392781618",
+     "title": "Better than classical? The subtle art of benchmarking quantum machine learning models",
+     "year": 2024,
+     "cited_by": 427,
+     "doi": null
+    },
+    {
+     "id": "https://openalex.org/W7155171423",
+     "title": "Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation",
+     "year": 2026,
+     "cited_by": 16,
+     "doi": "https://doi.org/10.48550/arxiv.2604.18837"
+    },
+    {
+     "id": "https://openalex.org/W2990071093",
+     "title": "Benchmarking Quantum Computers and the Impact of Quantum Noise",
+     "year": 2021,
+     "cited_by": 232,
+     "doi": "https://doi.org/10.1145/3464420"
+    },
+    {
+     "id": "https://openalex.org/W7168290235",
+     "title": "The Virtuous Cycle of Quantum-Classical Machine Learning",
+     "year": 2026,
+     "cited_by": 1,
+     "doi": "https://doi.org/10.48550/arxiv.2607.10563"
+    },
+    {
+     "id": "https://openalex.org/W7203956749",
+     "title": "Can Quantum Machine Learning Outperform Classical Methods? An Automated Benchmarking Framework for Smart Grid Security",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "Q07",
+   "description": "dequantization classical simulation quantum machine learning kernels",
+   "arxiv_query": "all:dequantization AND all:\"quantum machine learning\"",
+   "openalex_query": "dequantization classical algorithm quantum machine learning kernel",
+   "arxiv_total": 20,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2309.11647v4",
+     "title": "Potential and limitations of random Fourier features for dequantizing quantum machine learning",
+     "published": "2023-09-20"
+    },
+    {
+     "arxiv_id": "2304.04932v2",
+     "title": "Robust Dequantization of the Quantum Singular value Transformation and Quantum Machine Learning Algorithms",
+     "published": "2023-04-11"
+    },
+    {
+     "arxiv_id": "2307.06937v2",
+     "title": "Dequantizing quantum machine learning models using tensor networks",
+     "published": "2023-07-13"
+    },
+    {
+     "arxiv_id": "1910.06151v4",
+     "title": "Sampling-based sublinear low-rank matrix arithmetic framework for dequantizing quantum machine learning",
+     "published": "2019-10-14"
+    },
+    {
+     "arxiv_id": "2505.15902v3",
+     "title": "On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features",
+     "published": "2025-05-21"
+    },
+    {
+     "arxiv_id": "2503.23931v1",
+     "title": "Kernel-based dequantization of variational QML without Random Fourier Features",
+     "published": "2025-03-31"
+    },
+    {
+     "arxiv_id": "2406.07072v3",
+     "title": "On the relation between trainability and dequantization of variational quantum learning models",
+     "published": "2024-06-11"
+    },
+    {
+     "arxiv_id": "2609.10729v1",
+     "title": "A Quantum-Inspired Dequantization Method for Diagonally Weighted Matrix Functions: Application to Learning with Optimized Random Features",
+     "published": "2026-09-09"
+    },
+    {
+     "arxiv_id": "2112.00811v2",
+     "title": "Revisiting dequantization and quantum advantage in learning tasks",
+     "published": "2021-12-01"
+    },
+    {
+     "arxiv_id": "2608.08433v1",
+     "title": "The Input Problem: A Permanent Bottleneck for Quantum Machine Learning",
+     "published": "2026-08-09"
+    }
+   ],
+   "openalex_total": 466,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4399121204",
+     "title": "Dequantizing quantum machine learning models using tensor networks",
+     "year": 2024,
+     "cited_by": 56,
+     "doi": "https://doi.org/10.1103/physrevresearch.6.023218"
+    },
+    {
+     "id": "https://openalex.org/W4414580824",
+     "title": "On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features",
+     "year": 2025,
+     "cited_by": 31,
+     "doi": "https://doi.org/10.48550/arxiv.2505.15902"
+    },
+    {
+     "id": "https://openalex.org/W4407771003",
+     "title": "Potential and limitations of random Fourier features for dequantizing quantum machine learning",
+     "year": 2025,
+     "cited_by": 86,
+     "doi": "https://doi.org/10.22331/q-2025-02-20-1640"
+    },
+    {
+     "id": "https://openalex.org/W7213444325",
+     "title": "Quantum Algorithms for Trading: A Survey of Speedups, Thresholds, and Dequantization",
+     "year": 2026,
+     "cited_by": 1,
+     "doi": "https://doi.org/10.3390/info17090908"
+    },
+    {
+     "id": "https://openalex.org/W4417051765",
+     "title": "Kernel-based dequantization of variational QML without Random Fourier Features",
+     "year": 2025,
+     "cited_by": 9,
+     "doi": "https://doi.org/10.48550/arxiv.2503.23931"
+    }
+   ]
+  },
+  {
+   "id": "Q08",
+   "description": "best arm identification fixed confidence top-k LUCB",
+   "arxiv_query": "all:\"best arm identification\" AND all:\"fixed confidence\"",
+   "openalex_query": "best arm identification fixed confidence top-k LUCB",
+   "arxiv_total": 86,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2406.06408v2",
+     "title": "Differentially Private Best-Arm Identification",
+     "published": "2024-06-10"
+    },
+    {
+     "arxiv_id": "2402.10429v2",
+     "title": "Fixed Confidence Best Arm Identification in the Bayesian Setting",
+     "published": "2024-02-16"
+    },
+    {
+     "arxiv_id": "2305.16041v2",
+     "title": "An $\\varepsilon$-Best-Arm Identification Algorithm for Fixed-Confidence and Beyond",
+     "published": "2023-05-25"
+    },
+    {
+     "arxiv_id": "2310.13393v2",
+     "title": "Optimal Best Arm Identification with Fixed Confidence in Restless Bandits",
+     "published": "2023-10-20"
+    },
+    {
+     "arxiv_id": "2501.13607v1",
+     "title": "Optimal Multi-Objective Best Arm Identification with Fixed Confidence",
+     "published": "2025-01-23"
+    },
+    {
+     "arxiv_id": "2309.02202v1",
+     "title": "On the Complexity of Differentially Private Best-Arm Identification with Fixed Confidence",
+     "published": "2023-09-05"
+    },
+    {
+     "arxiv_id": "1910.10945v3",
+     "title": "Fixed-Confidence Guarantees for Bayesian Best-Arm Identification",
+     "published": "2019-10-24"
+    },
+    {
+     "arxiv_id": "2505.15643v2",
+     "title": "Optimal Best-Arm Identification under Fixed Confidence with Multiple Optima",
+     "published": "2025-05-21"
+    },
+    {
+     "arxiv_id": "2106.06848v5",
+     "title": "Guaranteed Fixed-Confidence Best Arm Identification in Multi-Armed Bandits: Simple Sequential Elimination Algorithms",
+     "published": "2021-06-12"
+    },
+    {
+     "arxiv_id": "1602.04589v2",
+     "title": "Optimal Best Arm Identification with Fixed Confidence",
+     "published": "2016-02-15"
+    }
+   ],
+   "openalex_total": 151,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W2981926756",
+     "title": "Fixed-Confidence Guarantees for Bayesian Best-Arm Identification",
+     "year": 2019,
+     "cited_by": 67,
+     "doi": "https://doi.org/10.48550/arxiv.1910.10945"
+    },
+    {
+     "id": "https://openalex.org/W2963334428",
+     "title": "Non-stochastic Best Arm Identification and Hyperparameter Optimization",
+     "year": 2016,
+     "cited_by": 981,
+     "doi": "https://doi.org/10.48550/arxiv.1502.07943"
+    },
+    {
+     "id": "https://openalex.org/W7133198814",
+     "title": "An $\\varepsilon$-Best-Arm Identification Algorithm for Fixed-Confidence and Beyond",
+     "year": 2023,
+     "cited_by": 31,
+     "doi": "https://doi.org/10.52202/075280-0727"
+    },
+    {
+     "id": "https://openalex.org/W2752260310",
+     "title": "A KL-LUCB Bandit Algorithm for Large-Scale Crowdsourcing",
+     "year": 2017,
+     "cited_by": 20,
+     "doi": "https://doi.org/10.48550/arxiv.1709.03570"
+    },
+    {
+     "id": "https://openalex.org/W4312881858",
+     "title": "Almost Optimal Variance-Constrained Best Arm Identification",
+     "year": 2022,
+     "cited_by": 24,
+     "doi": "https://doi.org/10.1109/tit.2022.3222231"
+    }
+   ]
+  },
+  {
+   "id": "Q09",
+   "description": "multi-fidelity best arm identification algorithms",
+   "arxiv_query": "all:\"multi-fidelity\" AND all:\"best arm identification\"",
+   "openalex_query": "multi-fidelity best arm identification",
+   "arxiv_total": 4,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2406.03033v2",
+     "title": "Optimal Multi-Fidelity Best-Arm Identification",
+     "published": "2024-06-05"
+    },
+    {
+     "arxiv_id": "2306.07761v1",
+     "title": "Multi-Fidelity Multi-Armed Bandits Revisited",
+     "published": "2023-06-13"
+    },
+    {
+     "arxiv_id": "2308.00978v2",
+     "title": "Certified Multi-Fidelity Zeroth-Order Optimization",
+     "published": "2023-08-02"
+    },
+    {
+     "arxiv_id": "2606.04866v1",
+     "title": "Provably Reduced Sample Cost in Prior-Guided Hyperparameter Optimization",
+     "published": "2026-06-03"
+    }
+   ],
+   "openalex_total": 29971,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W7133245578",
+     "title": "Multi-Fidelity Best-Arm Identification",
+     "year": 2022,
+     "cited_by": 18,
+     "doi": "https://doi.org/10.52202/068431-1298"
+    },
+    {
+     "id": "https://openalex.org/W4415795564",
+     "title": "Optimal Multi-Fidelity Best-Arm Identification",
+     "year": 2024,
+     "cited_by": 11,
+     "doi": "https://doi.org/10.52202/079017-3874"
+    },
+    {
+     "id": "https://openalex.org/W7133203627",
+     "title": "Multi-Fidelity Multi-Armed Bandits Revisited",
+     "year": 2023,
+     "cited_by": 8,
+     "doi": "https://doi.org/10.52202/075280-1371"
+    },
+    {
+     "id": "https://openalex.org/W7134920769",
+     "title": "Best Arm Identification with LLM Judges and Limited Human Audits",
+     "year": 2026,
+     "cited_by": 3,
+     "doi": "https://doi.org/10.2139/ssrn.6147806"
+    },
+    {
+     "id": "https://openalex.org/W4403675530",
+     "title": "Efficient Best Arm Identification in Stochastic Bandits: Beyond \u03b2\u2212Optimality",
+     "year": 2024,
+     "cited_by": 13,
+     "doi": "https://doi.org/10.1109/tit.2024.3485543"
+    }
+   ]
+  },
+  {
+   "id": "Q10",
+   "description": "sample-based quantum diagonalization SQD chemistry accuracy",
+   "arxiv_query": "all:\"sample-based quantum diagonalization\"",
+   "openalex_query": "sample-based quantum diagonalization chemistry",
+   "arxiv_total": 93,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2610.38701v1",
+     "title": "Sample-Based Quantum Diagonalization for Variable Molecular Geometries",
+     "published": "2026-10-28"
+    },
+    {
+     "arxiv_id": "2502.10189v1",
+     "title": "Implicit solvent sample-based quantum diagonalization",
+     "published": "2025-02-14"
+    },
+    {
+     "arxiv_id": "2611.05975v1",
+     "title": "Sample-based Quantum Diagonalization via Density Matrix Renormalization Group",
+     "published": "2026-11-04"
+    },
+    {
+     "arxiv_id": "2612.12997v1",
+     "title": "Self-Consistent Sample-Based Quantum Diagonalization for Orbital-Optimized Electronic Structure",
+     "published": "2026-12-08"
+    },
+    {
+     "arxiv_id": "2607.18196v1",
+     "title": "Hardware Robustness of Sample-Based Quantum Diagonalization",
+     "published": "2026-07-20"
+    },
+    {
+     "arxiv_id": "2610.13907v2",
+     "title": "A scalable sample-based quantum diagonalization solver for general Pauli-sum Hamiltonians",
+     "published": "2026-10-09"
+    },
+    {
+     "arxiv_id": "2605.02565v2",
+     "title": "Sample-Based Quantum Diagonalization with Amplitude Amplification",
+     "published": "2026-05-04"
+    },
+    {
+     "arxiv_id": "2603.09346v2",
+     "title": "Cluster-Adaptive Sample-Based Quantum Diagonalization for Strongly Correlated Systems",
+     "published": "2026-03-10"
+    },
+    {
+     "arxiv_id": "2611.16080v1",
+     "title": "TGen-SQD: Physics-Informed Transferable Configuration Generator for Sample-Based Quantum Diagonalization",
+     "published": "2026-11-11"
+    },
+    {
+     "arxiv_id": "2503.10923v2",
+     "title": "Scaling active spaces in simulations of surface reactions through sample-based quantum diagonalization",
+     "published": "2025-03-13"
+    }
+   ],
+   "openalex_total": 53762,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W4417105779",
+     "title": "Quantum chemistry with provable convergence via randomized sample-based Krylov quantum diagonalization",
+     "year": 2025,
+     "cited_by": 86,
+     "doi": "https://doi.org/10.48550/arxiv.2508.02578"
+    },
+    {
+     "id": "https://openalex.org/W7167885794",
+     "title": "Localized sample-based quantum diagonalization for strongly correlated chemistry",
+     "year": 2026,
+     "cited_by": 10,
+     "doi": "https://doi.org/10.1073/pnas.2603914123"
+    },
+    {
+     "id": "https://openalex.org/W4406549412",
+     "title": "Quantum-Centric Algorithm for Sample-Based Krylov Diagonalization",
+     "year": 2025,
+     "cited_by": 185,
+     "doi": "https://doi.org/10.48550/arxiv.2501.09702"
+    },
+    {
+     "id": "https://openalex.org/W4407685928",
+     "title": "Quantum-centric computation of molecular excited states with extended sample-based quantum diagonalization",
+     "year": 2025,
+     "cited_by": 116,
+     "doi": "https://doi.org/10.1088/2058-9565/adb781"
+    },
+    {
+     "id": "https://openalex.org/W7224962945",
+     "title": "Sample-Based Quantum Diagonalization for Variable Molecular Geometries",
+     "year": 2026,
+     "cited_by": 4,
+     "doi": "https://doi.org/10.48550/arxiv.2610.38701"
+    }
+   ]
+  },
+  {
+   "id": "Q11",
+   "description": "CASPT2 NEVPT2 spin crossover benchmark error kcal",
+   "arxiv_query": "all:CASPT2 AND all:\"spin\" AND all:benchmark AND all:error",
+   "openalex_query": "CASPT2 NEVPT2 spin crossover benchmark error",
+   "arxiv_total": 0,
+   "arxiv_top10": [],
+   "openalex_total": 96,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W3215360477",
+     "title": "Assessing the Performances of CASPT2 and NEVPT2 for Vertical Excitation Energies",
+     "year": 2022,
+     "cited_by": 106,
+     "doi": "https://doi.org/10.1021/acs.jctc.1c01197"
+    },
+    {
+     "id": "https://openalex.org/W2913961631",
+     "title": "Benchmarking quantum chemistry methods for spin-state energetics of iron complexes against quantitative experimental data",
+     "year": 2019,
+     "cited_by": 158,
+     "doi": "https://doi.org/10.1039/c9cp00105k"
+    },
+    {
+     "id": "https://openalex.org/W2795857061",
+     "title": "Toward Highly Accurate Spin State Energetics in First-Row Transition Metal Complexes: A Combined CASPT2/CC Approach",
+     "year": 2018,
+     "cited_by": 157,
+     "doi": "https://doi.org/10.1021/acs.jctc.8b00057"
+    },
+    {
+     "id": "https://openalex.org/W3112286406",
+     "title": "Spin-state energetics of metallocenes: How do best wave function and density functional theory results compare with the experimental data?",
+     "year": 2021,
+     "cited_by": 44,
+     "doi": "https://doi.org/10.1039/d0cp04727a"
+    },
+    {
+     "id": "https://openalex.org/W4407445020",
+     "title": "Benchmarking Molecular and Periodic Extended Tight Binding Methods for Spin-State Energies in Spin-Crossover Systems",
+     "year": 2025,
+     "cited_by": 3,
+     "doi": "https://doi.org/10.1021/acs.jpcc.4c08002"
+    }
+   ]
+  },
+  {
+   "id": "Q12",
+   "description": "decision-aware quantum measurement allocation shot",
+   "arxiv_query": "all:\"quantum\" AND all:\"shot allocation\" AND all:decision",
+   "openalex_query": "quantum shot allocation decision aware",
+   "arxiv_total": 2,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2607.02888v2",
+     "title": "Accuracy, Decision Risk, and Sampling Cost in Quantum Error Mitigation",
+     "published": "2026-07-03"
+    },
+    {
+     "arxiv_id": "2605.26544v1",
+     "title": "Adaptive Shot Allocation for Recursive QAOA via Reinforcement Learning",
+     "published": "2026-05-26"
+    }
+   ],
+   "openalex_total": 5656,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W7220737726",
+     "title": "Adaptive-Shot Hybrid Quantum Anomaly Detection for Tactile Internet Security: Reliability-Aware Measurement Allocation Under Resource Constraints",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.48550/arxiv.2610.05835"
+    },
+    {
+     "id": "https://openalex.org/W7242087555",
+     "title": "Joint Workflow Scheduling and Resource Allocation for Terahertz-Interconnected Hybrid Quantum-Classical Data Centers",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.48550/arxiv.2612.01241"
+    },
+    {
+     "id": "https://openalex.org/W4415870803",
+     "title": "Distributing Quantum Computations, Shot-Wise",
+     "year": 2025,
+     "cited_by": 18,
+     "doi": "https://doi.org/10.3390/fi17110507"
+    },
+    {
+     "id": "https://openalex.org/W7247811467",
+     "title": "Optimizing Quantum Measurement Shots",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.48550/arxiv.2612.08644"
+    },
+    {
+     "id": "https://openalex.org/W4403870748",
+     "title": "Artificial-intelligence-driven shot reduction in quantum measurement",
+     "year": 2024,
+     "cited_by": 27,
+     "doi": "https://doi.org/10.1063/5.0219663"
+    }
+   ]
+  },
+  {
+   "id": "Q13",
+   "description": "chemical accuracy target quantum phase estimation critique",
+   "arxiv_query": "all:\"chemical accuracy\" AND all:\"phase estimation\" AND all:chemistry",
+   "openalex_query": "chemical accuracy one kcal mol quantum phase estimation critique",
+   "arxiv_total": 10,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "1811.08017v2",
+     "title": "A random compiler for fast Hamiltonian simulation",
+     "published": "2018-11-19"
+    },
+    {
+     "arxiv_id": "2506.17207v1",
+     "title": "High-precision Quantum Phase Estimation on a Trapped-ion Quantum Computer",
+     "published": "2025-06-20"
+    },
+    {
+     "arxiv_id": "2509.05733v1",
+     "title": "Improving the runtime of quantum phase estimation for chemistry through basis set optimization",
+     "published": "2025-09-06"
+    },
+    {
+     "arxiv_id": "2512.19778v3",
+     "title": "Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis",
+     "published": "2025-12-22"
+    },
+    {
+     "arxiv_id": "1512.06860v2",
+     "title": "Scalable Quantum Simulation of Molecular Energies",
+     "published": "2015-12-21"
+    },
+    {
+     "arxiv_id": "2611.33509v1",
+     "title": "Reducing T gates in product formulas with agent loops",
+     "published": "2026-11-24"
+    },
+    {
+     "arxiv_id": "1304.3061v1",
+     "title": "A variational eigenvalue solver on a quantum processor",
+     "published": "2013-04-10"
+    },
+    {
+     "arxiv_id": "2305.04783v2",
+     "title": "Folded Spectrum VQE : A quantum computing method for the calculation of molecular excited states",
+     "published": "2023-05-08"
+    },
+    {
+     "arxiv_id": "2611.00751v1",
+     "title": "Quantum algorithm for weakly correlated molecular electronic ground states with sub-quintic scaling in the system size",
+     "published": "2026-10-31"
+    },
+    {
+     "arxiv_id": "2605.30967v1",
+     "title": "Evaluating higher-order product formulae for molecular ground-state energy estimation",
+     "published": "2026-05-29"
+    }
+   ],
+   "openalex_total": 135,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W3022973977",
+     "title": "Dimerization of Acetic Acid in the Gas Phase\u2014NMR Experiments and Quantum-Chemical Calculations",
+     "year": 2020,
+     "cited_by": 35,
+     "doi": "https://doi.org/10.3390/molecules25092150"
+    },
+    {
+     "id": "https://openalex.org/W2789853344",
+     "title": "Advances in modeling hydrocarbon cracking kinetic predictions by quantum chemical theory: A review",
+     "year": 2018,
+     "cited_by": 18,
+     "doi": "https://doi.org/10.1002/er.4049"
+    },
+    {
+     "id": "https://openalex.org/W2385009580",
+     "title": "Structure of Rare-Earth Aluminosilicate Glasses Probed by Solid-State NMR Spectroscopy and Quantum Chemical Calculations",
+     "year": 2016,
+     "cited_by": 1,
+     "doi": null
+    },
+    {
+     "id": "https://openalex.org/W2135548221",
+     "title": "Quantum catalysis? A comment on tunnelling contributions for catalysed and uncatalysed reactions",
+     "year": 2010,
+     "cited_by": 19,
+     "doi": "https://doi.org/10.1002/poc.1658"
+    },
+    {
+     "id": "https://openalex.org/W7170058186",
+     "title": "Position: The Inevitable Transition to Machine Learning in Quantum Chemistry",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.48550/arxiv.2607.18281"
+    }
+   ]
+  },
+  {
+   "id": "Q14",
+   "description": "advantage eligible OR decision level quantum necessity frontier",
+   "arxiv_query": "all:\"quantum necessity\" OR all:\"advantage-eligible\"",
+   "openalex_query": "quantum necessity decision level frontier advantage eligible",
+   "arxiv_total": 1,
+   "arxiv_top10": [
+    {
+     "arxiv_id": "2505.08474v1",
+     "title": "Distributed Quantum Neural Networks on Distributed Photonic Quantum Computing",
+     "published": "2025-05-13"
+    }
+   ],
+   "openalex_total": 1825,
+   "openalex_top5": [
+    {
+     "id": "https://openalex.org/W7240140374",
+     "title": "A hybrid quantum-classical architecture for combinatorial decision optimization in networked systems",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": null
+    },
+    {
+     "id": "https://openalex.org/W7110917504",
+     "title": "Quantum Decision Transformers (QDT): Synergistic Entanglement and Interference for Offline Reinforcement Learning",
+     "year": 2025,
+     "cited_by": 2,
+     "doi": "https://doi.org/10.2139/ssrn.5893542"
+    },
+    {
+     "id": "https://openalex.org/W4407538398",
+     "title": "Quantum Computing and the Law: Navigating the Legal Implications of a Quantum Leap",
+     "year": 2025,
+     "cited_by": 21,
+     "doi": "https://doi.org/10.1017/err.2025.8"
+    },
+    {
+     "id": "https://openalex.org/W4391404824",
+     "title": "Forging the Future: Strategic Approaches to Quantum AI Integration for Industry Transformation",
+     "year": 2024,
+     "cited_by": 163,
+     "doi": "https://doi.org/10.3390/ai5010015"
+    },
+    {
+     "id": "https://openalex.org/W7251812318",
+     "title": "A Systematic Review on Quantum and Post-Quantum Cryptography",
+     "year": 2026,
+     "cited_by": 0,
+     "doi": "https://doi.org/10.35377/saucis...2002958"
+    }
+   ]
+  }
+ ]
+}

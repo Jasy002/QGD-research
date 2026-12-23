@@ -1,0 +1,169 @@
+﻿\chapter{Literature Review and Motivation}
+\label{ch:lit}
+
+This chapter summarises the literature that motivates the research and delimits its claims. It
+condenses a targeted systematic-style review carried out for this project: 14 logged queries over
+the arXiv and OpenAlex APIs (517 arXiv hits screened at the top-10 relevance level), a curated
+core of 38 bibliographic seeds of which 37 were verified, and 33 full texts read in targeted form
+(abstract, introduction, headings, conclusions and keyword contexts). Evidence tiers are used
+strictly: a source read only as metadata is never used for a quantitative claim, and ``no
+precedent found'' always means \emph{in the searched sources} (arXiv, OpenAlex, Crossref and,
+from the earlier pilot audit, Europe PMC). Google Scholar, Scopus, Web of Science and patent
+databases were not searched in this environment; this limitation is carried into
+Chapter~\ref{ch:limitations}.
+
+\section{Quantum advantage evidence at the energy level}
+
+The strongest synthesis in the field asks directly whether the evidence supports exponential
+quantum advantage for ground-state chemistry. \citet{lee2023} review the arguments and numerical
+evidence and find none that is generic: the structure that makes quantum state preparation
+feasible --- mean-field-like and local structure --- also empowers classical heuristics such as
+coupled cluster, whose practical scaling is favourable in the regimes studied. \citet{chan2024}
+classify the possible avenues of advantage (strong correlation, dynamics, quantum data) and
+conjecture how classical heuristic cost scales; the conjecture is explicitly the author's framing,
+so it is cited here as positioning rather than as evidence.
+
+Both analyses are \emph{energy-level}: they ask how accurately energies can be computed, not which
+\emph{decisions} (signs of gaps) require quantum resources. That distinction is the starting point
+of this dissertation. A negative energy-level result does not imply a negative decision-level
+result, and a positive one would not certify decisions either, because a decision depends on the
+error relative to its margin.
+
+\section{Resource estimates and dynamic correlation}
+
+The resource-estimation canon prices quantum chemistry at a uniform per-energy accuracy, typically
+about 1~kcal/mol. \citet{vonburg2021} use double factorization within qubitized phase estimation and
+report large runtime improvements together with single-point energies costing weeks at realistic
+clock assumptions, naming active-space growth for dynamic correlation as the outstanding challenge.
+\citet{bellonzi2024} compare quantum and classical resources per problem --- utility, classical
+hardness and quantum cost --- and still frame accuracy per energy. \citet{howquantum2020} conclude
+explicitly that dynamic correlation must be treated separately and that early devices suit systems
+not dominated by it, and \citet{cao2019} survey the wider algorithmic landscape.
+
+Three more recent works sharpen the point. \citet{goings2022} analyse the cytochrome P450 Cpd~I
+spin-state decision and find a doublet--quartet gap of 0.02~kcal/mol that NEVPT2 cannot resolve, with
+environment modelling able to flip the qualitative answer. \citet{lin2026_sqd} study a
+Ti-metallocene selectivity decision that needs sub-kcal/mol relative energies, find that
+sample-based quantum diagonalization alone does not converge within feasible active spaces, and
+obtain convergence only after adding a tailored classical coupled-cluster correction.
+\citet{ollitrault2020} reduce Hamiltonian norms by basis optimisation, which lowers the per-energy
+cost but leaves the object optimised --- cost at fixed accuracy for one energy --- unchanged.
+
+The common structural limitation is that truncation error from the active space (and the basis) is
+either excluded from the budget, folded into a norm, or flagged qualitatively. None of these works
+propagates it into a calibrated, per-decision bound compared against a classical bound at the same
+guarantee. That missing quantity is precisely the floor $\bhat$ of this dissertation.
+
+\section{The classical frontier keeps moving}
+
+Any advantage statement is relative to a date. \citet{legeza2026} report a DMRG benchmark for the
+Fe$_4$S$_4$ cluster in a CAS(54,36) space with orbital optimisation to hundreds of orbitals on
+accelerated hardware; \citet{hosseini2026} claim 100--124 qubit iQCC chemistry on GPUs (a
+single-group, non-replicated vendor preprint, treated here as a claim, not a fact); and
+\citet{oh2026} prove a classically tractable regime for free-fermion dynamics with non-Gaussian
+(``magic'') inputs. Together they show that qubit-count arguments are not decision evidence and
+that the SOTA bound $\bS$ must be dated and sourced. The SSE17 spin-state benchmark
+\citep{rado_sse17} makes the classical side concrete for 17 transition-metal complexes with
+experiment-derived references and published per-method signed errors. On the uncertainty side,
+\citet{reiher2021_uq} argue that benchmark mean errors do not transfer automatically and that
+molecule-specific error information is required, and \citet{simm2016} construct Bayesian,
+system-focused error estimates with confidence intervals. Both support treating a single global
+``classical error'' number as invalid as a SOTA bound.
+
+\section{Benchmarking discipline and regime separation}
+
+The quantum machine-learning literature independently reached the matched-control lesson:
+\citet{bowles2024} find, across 12 models and 160 datasets, that out-of-the-box classical models
+outperform quantum classifiers and that removing entanglement often does not hurt.
+\citet{cerezo2022} identify trainability, generalization and data encoding as the binding
+constraints. Two neighbouring regimes must not be conflated with this work: quantum-\emph{data}
+advantage, where coherent processing beats measure-first strategies for quantum-state inputs
+\citep{danaci2026}, and worst-case sampling hardness of circuit families \citep{hafid2025}. Neither
+concerns classical molecular inputs with classically computable references. \citet{matsuura2026}
+document encoding bottlenecks that matter only in the few-qubit regime, and \citet{tang2018}
+supply the methodological template: match input-access and budget assumptions on both sides before
+claiming a speedup.
+
+\section{Statistical foundations: conformal prediction and selection}
+
+The census floors are split-conformal quantiles. \citet{angelopoulos2021} give the procedure and
+its finite-sample marginal coverage guarantee under exchangeability, together with the
+small-calibration-set widening that is exactly the $n=20$ phenomenon observed here.
+\citet{lei2018} develop conformal regression including jackknife variants --- the leave-one-out
+\emph{quantile floors} used here are LOO conformal quantiles, not jackknife$+$ prediction intervals.
+\citet{gibbs2021} show that covariate shift requires likelihood-ratio weighting, which molecular
+families do not supply, so family-transfer failure is not repairable for free.
+\citet{bates2021_crc} control expected monotone risk over a deployment distribution --- a related
+but different estimand from identifying \emph{which} decisions are eligible --- and
+\citet{jin2023_selection} provide the conformal selection machinery that would be needed if
+candidates were screened by predicted values, which this census avoids by pre-registering the
+comparator.
+
+\section{Allocation theory and the honest position of the decision layer}
+
+Fixed-confidence best-arm identification has distribution-dependent lower bounds
+\citep{kaufmann2016}, LUCB-style algorithms for subset selection
+\citep{kalyanakrishnan2012}, unified fixed-budget/fixed-confidence schemes \citep{gabillon2012},
+and --- for multi-fidelity evidence with unbiased fidelities --- tight instance-dependent bounds
+with matching algorithms \citep{poiani2022, poiani2024}. Against this theory the present work's
+allocation layer is deliberately modest: it is upper-bound-only, LUCB-like synchronization under
+\emph{biased} evidence where every fidelity has a bias floor and possibly no exact level exists.
+No algorithm-level lower bound is claimed. The claimed novelty is the SOTA-relative estimand, its
+exact decision-relevance characterization, and the machine-checked formalization (supplementary) --- not a new
+bandit algorithm.
+
+\section{Learning from quantum data: where separation is proved}
+
+When the input to a learning task is itself a quantum state, coherent processing can be
+exponentially more sample-efficient than any single-copy measurement strategy. Classical
+shadows (Huang, Kueng and Preskill, 2020) predict many linear properties of a state from
+randomized single-copy measurements, with sample complexity governed by shadow norms that
+grow exponentially in the weight of global observables. Huang et al. (2022) demonstrated
+that entangling (coherent) measurements can exponentially enhance learning about quantum
+systems relative to local measurements, and Danaci et al. (2026) report the separation
+persisting at 30--40 noisy qubits for a quantum-data task, with data acquisition rather than
+classical computation as the bottleneck. These results concern quantum-native data; they do
+not transfer to classical molecular inputs, where the analogous classical learner receives
+measurement records of a classically simulable state at comparable cost. The distinction is
+the organising principle of the regime map in Chapter~\ref{ch:discussion}: the present
+dissertation measures the classical-data side directly (Chapters~\ref{ch:methodology}
+and~\ref{ch:results}) and probes the quantum-data side at small scale (Section~\ref{sec:qdata}).
+
+\section{Synthesis: why this research was necessary}
+
+Table~\ref{tab:matrix} classifies the closest works against five elements: a calibrated quantum
+floor (F), a decision-level rule (D), a SOTA classical comparator (S), a population census with
+confidence intervals (C), and a formal theorem of the boundary (T).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Positioning matrix. \textbf{$\bullet$} present, \textbf{$\circ$} absent,
+\textbf{$\oplus$} partial/qualitative. Tiers as in the review: claims are taken only from
+full-text reads.}
+\label{tab:matrix}
+\begin{tabular}{@{}lccccc p{2.9cm}@{}}
+\toprule
+Work & F & D & S & C & T & Closest gap \\
+\midrule
+\citet{lee2023} & $\circ$ & $\circ$ & $\oplus$ & $\circ$ & $\circ$ & energy-level, no decisions/floors \\
+\citet{chan2024} & $\circ$ & $\oplus$ & $\oplus$ & $\circ$ & $\circ$ & taxonomy/conjecture, no census \\
+\citet{goings2022} & $\oplus$ & $\oplus$ & $\bullet$ & $\circ$ & $\circ$ & single system, no calibration \\
+\citet{bellonzi2024} & $\circ$ & $\circ$ & $\bullet$ & $\oplus$ & $\circ$ & fixed per-energy accuracy \\
+\citet{lin2026_sqd} & $\oplus$ & $\bullet$ & $\oplus$ & $\circ$ & $\circ$ & single decision, SQD $\neq$ QPE \\
+\citet{castaldo2026} & $\oplus$ & $\circ$ & $\oplus$ & $\circ$ & $\circ$ & perspective, no test \\
+\citet{bowles2024} & $\circ$ & $\oplus$ & $\bullet$ & $\oplus$ & $\circ$ & ML tasks, no chemistry floor \\
+BAI line \citep{kaufmann2016, poiani2022, poiani2024} & $\circ$ & $\bullet$ & $\circ$ & $\circ$ & $\bullet$ & no bias floor, no chemistry \\
+\midrule
+\textbf{This dissertation} & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & small curated population; G0 provisional \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No inspected work combines all five elements for molecular ground-state decisions. In particular,
+the advantage question had been posed either at the energy level with a per-energy accuracy
+target, or at the algorithm level for unbiased multi-fidelity evidence, but not as a SOTA-relative
+decision problem with a calibrated floor and a population estimate. That gap is the research
+necessity argued in this dissertation: without such a screen, a quantum-chemistry advantage claim
+cannot distinguish ``beats a weak baseline'' from ``could matter against the best classical
+method'', and the moving classical frontier makes the distinction essential.

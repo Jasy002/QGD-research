@@ -1,0 +1,295 @@
+{
+ "frozen": "2026-12-21",
+ "source": "CALIBRATED_QUANTUM_NECESSITY/expansion/EXPANSION_ADDENDUM2.md",
+ "rule": "sorted by id within expansion cohort (batches 1+2); index % 3 == 0 -> calibration",
+ "note": "57 expansion decisions -> 19 calibration / 38 evaluation. Finite floor at delta=0.05 (needs >=19 cal). Phi <5% one-sided threshold needs >=59 evaluation (batch 3); until then label stays underpowered-exploratory per addendum.",
+ "decisions": [
+  {
+   "id": "D21",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D22",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D23",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D24",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D25",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D26",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D27",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D28",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D29",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D30",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D31",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D32",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D33",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D34",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D35",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D36",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D37",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D38",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D39",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D40",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D41",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D42",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D43",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D44",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D45",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D46",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D47",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D48",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D49",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D50",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D51",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D52",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D53",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D54",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D55",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D56",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D57",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D58",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D59",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D60",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D61",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D62",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D63",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D64",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D65",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D66",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D67",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D68",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D69",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D70",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D71",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D72",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D73",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D74",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D75",
+   "family": "XH2",
+   "assignment": "calibration"
+  },
+  {
+   "id": "D76",
+   "family": "XH2",
+   "assignment": "evaluation"
+  },
+  {
+   "id": "D77",
+   "family": "XH2",
+   "assignment": "evaluation"
+  }
+ ],
+ "n_calibration": 19,
+ "n_evaluation": 38
+}

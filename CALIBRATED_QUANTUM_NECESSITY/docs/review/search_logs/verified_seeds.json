@@ -1,0 +1,751 @@
+[
+ {
+  "seed": "lee2023",
+  "kind": "arxiv",
+  "query": "2208.02199",
+  "found": true,
+  "route": "arXiv id_list 2208.02199",
+  "arxiv_id": "2208.02199",
+  "title": "Is there evidence for exponential quantum advantage in quantum chemistry?",
+  "authors": [
+   "Seunghoon Lee",
+   "Joonho Lee",
+   "Huanchen Zhai",
+   "Yu Tong",
+   "Alexander M. Dalzell",
+   "Ashutosh Kumar",
+   "Phillip Helms",
+   "Johnnie Gray",
+   "Zhi-Hao Cui",
+   "Wenyuan Liu",
+   "Michael Kastoryano",
+   "Ryan Babbush",
+   "John Preskill",
+   "David R. Reichman",
+   "Earl T. Campbell",
+   "Edward F. Valeev",
+   "Lin Lin",
+   "Garnet Kin-Lic Chan"
+  ],
+  "year": "2022",
+  "summary": "The idea to use quantum mechanical devices to simulate other quantum systems is commonly ascribed to Feynman. Since the original suggestion, concrete proposals have appeared for simulating molecular and materials chemistry through quantum computation, as a potential ``killer application''. Indications of potential exponential quantum advantage in artificial tasks have increased interest in this ap"
+ },
+ {
+  "seed": "chan2024",
+  "kind": "arxiv",
+  "query": "2407.11235",
+  "found": true,
+  "route": "arXiv id_list 2407.11235",
+  "arxiv_id": "2407.11235",
+  "title": "Quantum chemistry, classical heuristics, and quantum advantage",
+  "authors": [
+   "Garnet Kin-Lic Chan"
+  ],
+  "year": "2024",
+  "summary": "We describe the problems of quantum chemistry, the intuition behind classical heuristic methods used to solve them, a conjectured form of the classical complexity of quantum chemistry problems, and the subsequent opportunities for quantum advantage. This article is written for both quantum chemists and quantum information theorists. In particular, we attempt to summarize the domain of quantum chem"
+ },
+ {
+  "seed": "goings2022",
+  "kind": "arxiv",
+  "query": "2202.01244",
+  "found": true,
+  "route": "arXiv id_list 2202.01244",
+  "arxiv_id": "2202.01244",
+  "title": "Reliably assessing the electronic structure of cytochrome P450 on today's classical computers and tomorrow's quantum computers",
+  "authors": [
+   "Joshua J. Goings",
+   "Alec White",
+   "Joonho Lee",
+   "Christofer S. Tautermann",
+   "Matthias Degroote",
+   "Craig Gidney",
+   "Toru Shiozaki",
+   "Ryan Babbush",
+   "Nicholas C. Rubin"
+  ],
+  "year": "2022",
+  "summary": "An accurate assessment of how quantum computers can be used for chemical simulation, especially their potential computational advantages, provides important context on how to deploy these future devices. In order to perform this assessment reliably, quantum resource estimates must be coupled with classical simulations attempting to answer relevant chemical questions and to define the classical sim"
+ },
+ {
+  "seed": "bellonzi2024",
+  "kind": "arxiv",
+  "query": "2406.06335",
+  "found": true,
+  "route": "arXiv id_list 2406.06335",
+  "arxiv_id": "2406.06335",
+  "title": "Feasibility of accelerating homogeneous catalyst discovery with fault-tolerant quantum computers",
+  "authors": [
+   "Nicole Bellonzi",
+   "Alexander Kunitsa",
+   "Joshua T. Cantin",
+   "Jorge A. Campos-Gonzalez-Angulo",
+   "Maxwell D. Radin",
+   "Yanbing Zhou",
+   "Peter D. Johnson",
+   "Luis A. Mart\u00ednez-Mart\u00ednez",
+   "Mohammad Reza Jangrouei",
+   "Aritra Sankar Brahmachari",
+   "Linjun Wang",
+   "Smik Patel",
+   "Monika Kodrycka",
+   "Ignacio Loaiza",
+   "Robert A. Lang",
+   "Al\u00e1n Aspuru-Guzik",
+   "Artur F. Izmaylov",
+   "Jhonathan Romero Fontalvo",
+   "Yudong Cao"
+  ],
+  "year": "2024",
+  "summary": "The industrial manufacturing of chemicals consumes a significant amount of energy and raw materials. In principle, the development of new catalysts could greatly improve the efficiency of chemical production. However, the discovery of viable catalysts can be exceedingly challenging because it is difficult to know the efficacy of a candidate without experimentally synthesizing and characterizing it"
+ },
+ {
+  "seed": "lin2026_sqd",
+  "kind": "arxiv",
+  "query": "2609.16558",
+  "found": true,
+  "route": "arXiv id_list 2609.16558",
+  "arxiv_id": "2609.16558",
+  "title": "Tailored coupled cluster method with sample-based quantum diagonalization: Application to titanium-based metallocene catalytic reactions for 1-hexene production",
+  "authors": [
+   "Tzu-Wei Lin",
+   "Hirotoshi Hirai",
+   "Kuan-Chieh Huang",
+   "Zih-Chao Hong",
+   "Hui-Zhong Zhuang",
+   "Tsung-Hui Li"
+  ],
+  "year": "2026",
+  "summary": "Sample-based quantum diagonalization (SQD) is a hybrid quantum-classical method for electronic-structure calculations. We applied SQD to a titanium-based metallocene catalyst system for 1-hexene production, where free-energy differences must be predicted within 1 kcal/mol to accurately determine product selectivity. However, currently accessible active spaces on quantum computers are limited in si"
+ },
+ {
+  "seed": "castaldo2026",
+  "kind": "arxiv",
+  "query": "2603.19081",
+  "found": true,
+  "route": "arXiv id_list 2603.19081",
+  "arxiv_id": "2603.19081",
+  "title": "Utility-scale quantum computational chemistry",
+  "authors": [
+   "Davide Castaldo",
+   "Markus Reiher"
+  ],
+  "year": "2026",
+  "summary": "Chemistry and materials science are widely regarded as potential killer application fields for quantum hardware. While the dream of unlocking unprecedented simulation capabilities remains compelling, quantum algorithm development must adapt to the evolving constraints of the emerging quantum hardware in order to accomplish any advantage for the computational chemistry practice. At the same time, t"
+ },
+ {
+  "seed": "ollitrault2020",
+  "kind": "title",
+  "query": "Improving the Runtime of Quantum Phase Estimation for Chemistry Through Basis Set Optimization",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4416538630",
+  "title": "Improving the Runtime of Quantum Phase Estimation for Chemistry through Basis Set Optimization",
+  "year": 2025,
+  "doi": "https://doi.org/10.1021/acs.jctc.5c01512",
+  "cited_by_openalex": 10,
+  "authors": [
+   "Pauline J. Ollitrault",
+   "J\u00e9r\u00f4me F. Gonthier",
+   "Dario Rocca",
+   "Gian-Luca R. Anselmetti",
+   "Matthias Degroote",
+   "Nikolaj Moll",
+   "Raffaele Santagati",
+   "Michael Streif"
+  ],
+  "venue": "Journal of Chemical Theory and Computation"
+ },
+ {
+  "seed": "reiher2021_uq",
+  "kind": "arxiv",
+  "query": "2109.03732",
+  "found": true,
+  "route": "arXiv id_list 2109.03732",
+  "arxiv_id": "2109.03732",
+  "title": "Molecule-specific Uncertainty Quantification in Quantum Chemical Studies",
+  "authors": [
+   "Markus Reiher"
+  ],
+  "year": "2021",
+  "summary": "Solving the electronic Schr\u00f6dinger equation for changing nuclear coordinates provides access to the Born-Oppenheimer potential energy surface. This surface is the key starting point for almost all theoretical studies of chemical processes in electronic ground and excited states (including molecular structure prediction, reaction mechanism elucidation, molecular property calculations, quantum and m"
+ },
+ {
+  "seed": "simm2016",
+  "kind": "arxiv",
+  "query": "1603.08557",
+  "found": true,
+  "route": "arXiv id_list 1603.08557",
+  "arxiv_id": "1603.08557",
+  "title": "Systematic Error Estimation for Chemical Reaction Energies",
+  "authors": [
+   "Gregor N. Simm",
+   "Markus Reiher"
+  ],
+  "year": "2016",
+  "summary": "For the theoretical understanding of the reactivity of complex chemical systems accurate relative energies between intermediates and transition states are required. Despite its popularity, density functional theory (DFT) often fails to provide sufficiently accurate data, especially for molecules containing transition metals. Due to the huge number of intermediates that need to be studied for all b"
+ },
+ {
+  "seed": "rado_sse17",
+  "kind": "doi",
+  "query": "10.1039/D4SC05471G",
+  "found": true,
+  "route": "Crossref DOI 10.1039/D4SC05471G",
+  "doi": "10.1039/D4SC05471G",
+  "title": "Performance of quantum chemistry methods for a benchmark set of spin-state energetics derived from experimental data of 17 transition metal complexes (SSE17)",
+  "authors": [
+   "Mariusz Rado\u0144",
+   "Gabriela Drabik",
+   "Maciej Hodorowicz",
+   "Janusz Szklarzewicz"
+  ],
+  "year": "2024",
+  "venue": "Chemical Science",
+  "cited_by_crossref": 41
+ },
+ {
+  "seed": "legeza2026",
+  "kind": "arxiv",
+  "query": "2603.28648",
+  "found": true,
+  "route": "arXiv id_list 2603.28648",
+  "arxiv_id": "2603.28648",
+  "title": "Hunting for quantum advantage in electronic structure calculations is a highly non-trivial task",
+  "authors": [
+   "\u00d6rs Legeza",
+   "Andor Menczer",
+   "Mikl\u00f3s Antal Werner",
+   "Sotiris S. Xantheas",
+   "Frank Neese",
+   "Martin Ganahl",
+   "Cole Brower",
+   "Samuel Rodriguez Bernabeu",
+   "Jeff Hammond",
+   "John Gunnels"
+  ],
+  "year": "2026",
+  "summary": "In light of major developments over the past decades in both quantum computing and simulations on classical hardware, it is a serious challenge to identify a real-world problem where quantum advantage is expected to appear. In quantum chemistry, electronic structure calculations of strongly correlated, i.e. multi-reference problems, are often argued to fall into such category because of their intr"
+ },
+ {
+  "seed": "hosseini2026",
+  "kind": "arxiv",
+  "query": "2603.08883",
+  "found": true,
+  "route": "arXiv id_list 2603.08883",
+  "arxiv_id": "2603.08883",
+  "title": "Parallel iQCC Enables 200 Qubit Scale Quantum Chemistry on Accelerated Computing Platforms Surpassing Classical Benchmarks in Ruthenium Catalysts",
+  "authors": [
+   "Seyyed Mehdi Hosseini Jenab",
+   "Brandon Henderson",
+   "Scott N. Genin"
+  ],
+  "year": "2026",
+  "summary": "We introduce a parallel, GPU-accelerated implementation of the iterative qubit coupled cluster (iQCC) method that overcomes the exponential growth of the transformed Hamiltonian -- the principal bottleneck for classical emulation of quantum chemistry circuits. By distributing Hamiltonian terms across compute nodes via bit-wise partitioning and offloading Pauli contractions to GPUs, we achieve spee"
+ },
+ {
+  "seed": "oh2026",
+  "kind": "arxiv",
+  "query": "2604.26813",
+  "found": true,
+  "route": "arXiv id_list 2604.26813",
+  "arxiv_id": "2604.26813",
+  "title": "Classical simulation of free-fermionic dynamics and quantum chemistry with magic input",
+  "authors": [
+   "Changhun Oh",
+   "Micha\u0142 Oszmaniec",
+   "Oliver Reardon-Smith",
+   "Zolt\u00e1n Zimbor\u00e1s"
+  ],
+  "year": "2026",
+  "summary": "Establishing the precise computational boundary between classically tractable fermionic systems and those capable of genuine quantum advantage is a central challenge in quantum simulation. While injecting non-Gaussian ``magic\" inputs into free-fermion circuits is widely expected to generate intractable complexity, we identify a physically motivated intermediate regime. We prove that for block-prod"
+ },
+ {
+  "seed": "bowles2024",
+  "kind": "arxiv",
+  "query": "2403.07059",
+  "found": true,
+  "route": "arXiv id_list 2403.07059",
+  "arxiv_id": "2403.07059",
+  "title": "Better than classical? The subtle art of benchmarking quantum machine learning models",
+  "authors": [
+   "Joseph Bowles",
+   "Shahnawaz Ahmed",
+   "Maria Schuld"
+  ],
+  "year": "2024",
+  "summary": "Benchmarking models via classical simulations is one of the main ways to judge ideas in quantum machine learning before noise-free hardware is available. However, the huge impact of the experimental design on the results, the small scales within reach today, as well as narratives influenced by the commercialisation of quantum technologies make it difficult to gain robust insights. To facilitate be"
+ },
+ {
+  "seed": "danaci2026",
+  "kind": "title",
+  "query": "Evidence of Quantum Machine Learning Advantage with Tens of Noisy Qubits",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W7162020353",
+  "title": "Evidence of Quantum Machine Learning Advantage with Tens of Noisy Qubits",
+  "year": 2026,
+  "doi": "https://doi.org/10.48550/arxiv.2605.21346",
+  "cited_by_openalex": 3,
+  "authors": [
+   "Onur Danaci",
+   "Yash J. Patel",
+   "Riccardo Molteni",
+   "Evert van Nieuwenburg",
+   "Vedran Dunjko",
+   "Jan A. Krzywda"
+  ],
+  "venue": "arXiv"
+ },
+ {
+  "seed": "matsuura2026",
+  "kind": "title",
+  "query": "Discretization-Aware Fine-Tuning for QML with Chemical Foundation Models",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 0.873,
+  "openalex_id": "https://openalex.org/W7208718580",
+  "title": "Discretization-Aware Fine-Tuning for Quantum Machine Learning with Chemical Foundation Models",
+  "year": 2026,
+  "doi": "https://doi.org/10.48550/arxiv.2609.03220",
+  "cited_by_openalex": 0,
+  "authors": [
+   "Shunji Matsuura",
+   "Sonika Johri"
+  ],
+  "venue": "arXiv"
+ },
+ {
+  "seed": "hafid2025",
+  "kind": "title",
+  "query": "Hardness of classically sampling quantum chemistry circuits",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4417090790",
+  "title": "Hardness of classically sampling quantum chemistry circuits",
+  "year": 2025,
+  "doi": "https://doi.org/10.48550/arxiv.2504.12893",
+  "cited_by_openalex": 8,
+  "authors": [
+   "Ayoub Hafid",
+   "Hokuto Iwakiri",
+   "Kento Tsubouchi",
+   "Nobuyuki Yoshioka",
+   "Masaya Kohda"
+  ],
+  "venue": "arXiv"
+ },
+ {
+  "seed": "angelopoulos2021",
+  "kind": "arxiv",
+  "query": "2107.07511",
+  "found": true,
+  "route": "arXiv id_list 2107.07511",
+  "arxiv_id": "2107.07511",
+  "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+  "authors": [
+   "Anastasios N. Angelopoulos",
+   "Stephen Bates"
+  ],
+  "year": "2021",
+  "summary": "Black-box machine learning models are now routinely used in high-risk settings, like medical diagnostics, which demand uncertainty quantification to avoid consequential model failures. Conformal prediction is a user-friendly paradigm for creating statistically rigorous uncertainty sets/intervals for the predictions of such models. Critically, the sets are valid in a distribution-free sense: they p"
+ },
+ {
+  "seed": "lei2018",
+  "kind": "title",
+  "query": "Distribution-Free Predictive Inference for Regression",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2964060211",
+  "title": "Distribution-Free Predictive Inference for Regression",
+  "year": 2018,
+  "doi": "https://doi.org/10.1080/01621459.2017.1307116",
+  "cited_by_openalex": 2660,
+  "authors": [
+   "Jing Lei",
+   "Max G\u2019Sell",
+   "Alessandro Rinaldo",
+   "Ryan J. Tibshirani",
+   "Larry Wasserman"
+  ],
+  "venue": "Journal of the American Statistical Association"
+ },
+ {
+  "seed": "bates2021_crc",
+  "kind": "title",
+  "query": "Conformal Risk Control",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4290055968",
+  "title": "Conformal Risk Control",
+  "year": 2024,
+  "doi": "https://doi.org/10.48550/arxiv.2208.02814",
+  "cited_by_openalex": 517,
+  "authors": [
+   "Anastasios Nikolas Angelopoulos",
+   "Stephen Bates",
+   "Adam Fisch",
+   "Lihua Lei",
+   "Tal Schuster"
+  ],
+  "venue": "International Conference on Learning Representations"
+ },
+ {
+  "seed": "jin2023_selection",
+  "kind": "title",
+  "query": "Selection by Prediction with Conformal p-values",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4302306162",
+  "title": "Selection by Prediction with Conformal p-values",
+  "year": 2022,
+  "doi": "https://doi.org/10.48550/arxiv.2210.01408",
+  "cited_by_openalex": 158,
+  "authors": [
+   "Ying Jin",
+   "Emmanuel J. Cand\u00e8s"
+  ],
+  "venue": "arXiv"
+ },
+ {
+  "seed": "gibbs2021",
+  "kind": "title",
+  "query": "Conformal Prediction under Covariate Shift",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2936788460",
+  "title": "Conformal Prediction Under Covariate Shift",
+  "year": 2019,
+  "doi": "https://doi.org/10.48550/arxiv.1904.06019",
+  "cited_by_openalex": 1498,
+  "authors": [
+   "Ryan J. Tibshirani",
+   "Rina Foygel Barber",
+   "Emmanuel J. Cand\u00e8s",
+   "Aaditya Kumar Ramdas"
+  ],
+  "venue": "neural information processing systems"
+ },
+ {
+  "seed": "kaufmann2016",
+  "kind": "title",
+  "query": "On the Complexity of Best Arm Identification in Multi-Armed Bandit Models",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W3003196782",
+  "title": "On the complexity of best-arm identification in multi-armed bandit models",
+  "year": 2016,
+  "doi": null,
+  "cited_by_openalex": 583,
+  "authors": [
+   "KaufmannEmilie",
+   "Capp\u00e9Olivier",
+   "GarivierAur\u00e9lien"
+  ],
+  "venue": "Journal of Machine Learning Research"
+ },
+ {
+  "seed": "kalyanakrishnan2012",
+  "kind": "title",
+  "query": "PAC Subset Selection in Stochastic Multi-Armed Bandits",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2168810201",
+  "title": "PAC Subset Selection in Stochastic Multi-armed Bandits",
+  "year": 2012,
+  "doi": null,
+  "cited_by_openalex": 160,
+  "authors": [
+   "Shivaram Kalyanakrishnan",
+   "Ambuj Tewari",
+   "Peter L. Auer",
+   "Peter Stone"
+  ],
+  "venue": null
+ },
+ {
+  "seed": "evendar2006",
+  "kind": "title",
+  "query": "Action Elimination and Learning in Game Theory Even-Dar Mannor Mansour",
+  "found": false,
+  "route": "OpenAlex title search",
+  "similarity": 0.408,
+  "openalex_id": "https://openalex.org/W2787131394",
+  "title": "Deep Reinforcement Learning using Capsules in Advanced Game Environments",
+  "year": 2018,
+  "doi": "https://doi.org/10.48550/arxiv.1801.09597",
+  "cited_by_openalex": 25,
+  "authors": [
+   "Per\u2010Arne Andersen"
+  ],
+  "venue": "arXiv"
+ },
+ {
+  "seed": "gabillon2012",
+  "kind": "title",
+  "query": "Best Arm Identification: A Unified Approach to Fixed Budget and Fixed Confidence",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2103405567",
+  "title": "Best Arm Identification: A Unified Approach to Fixed Budget and Fixed Confidence",
+  "year": 2012,
+  "doi": null,
+  "cited_by_openalex": 345,
+  "authors": [
+   "Victor Gabillon",
+   "Mohammad Ghavamzadeh",
+   "Alessandro Lazaric",
+   "Alessandro Lazaric",
+   "Ro Lazaric"
+  ],
+  "venue": "neural information processing systems"
+ },
+ {
+  "seed": "poiani2022",
+  "kind": "title",
+  "query": "Multi-Fidelity Best-Arm Identification",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W7133245578",
+  "title": "Multi-Fidelity Best-Arm Identification",
+  "year": 2022,
+  "doi": "https://doi.org/10.52202/068431-1298",
+  "cited_by_openalex": 18,
+  "authors": [
+   "Riccardo Poiani",
+   "Alberto Maria Metelli",
+   "Marcello Restelli"
+  ],
+  "venue": "neural information processing systems"
+ },
+ {
+  "seed": "poiani2024",
+  "kind": "title",
+  "query": "multi-fidelity best arm identification Poiani",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 0.835,
+  "openalex_id": "https://openalex.org/W4415795564",
+  "title": "Optimal Multi-Fidelity Best-Arm Identification",
+  "year": 2024,
+  "doi": "https://doi.org/10.52202/079017-3874",
+  "cited_by_openalex": 11,
+  "authors": [
+   "Riccardo Poiani",
+   "R\u00e9my Degenne",
+   "Emilie Kaufmann",
+   "Alberto Maria Metelli",
+   "Marcello Restelli"
+  ],
+  "venue": "neural information processing systems"
+ },
+ {
+  "seed": "tang2018",
+  "kind": "title",
+  "query": "A quantum-inspired classical algorithm for recommendation systems",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2880299821",
+  "title": "A quantum-inspired classical algorithm for recommendation systems",
+  "year": 2019,
+  "doi": "https://doi.org/10.1145/3313276.3316310",
+  "cited_by_openalex": 775,
+  "authors": [
+   "Ewin Tang"
+  ],
+  "venue": "ACM Symposium on Theory of Computing (STOC)"
+ },
+ {
+  "seed": "cao2019",
+  "kind": "title",
+  "query": "Quantum Chemistry in the Age of Quantum Computing",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2906538035",
+  "title": "Quantum Chemistry in the Age of Quantum Computing",
+  "year": 2019,
+  "doi": "https://doi.org/10.1021/acs.chemrev.8b00803",
+  "cited_by_openalex": 2570,
+  "authors": [
+   "Yudong Cao",
+   "Jonathan Romero",
+   "Jonathan P. Olson",
+   "Matthias Degroote",
+   "Peter D. Johnson",
+   "M\u00e1ria Kieferov\u00e1",
+   "Ian D. Kivlichan",
+   "Tim Menke"
+  ],
+  "venue": "Chemical Reviews"
+ },
+ {
+  "seed": "vonburg2021",
+  "kind": "title",
+  "query": "Quantum Computing Enhanced Computational Catalysis",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W3045800111",
+  "title": "Quantum computing enhanced computational catalysis",
+  "year": 2021,
+  "doi": "https://doi.org/10.1103/physrevresearch.3.033055",
+  "cited_by_openalex": 430,
+  "authors": [
+   "Vera von Burg",
+   "Guang Hao Low",
+   "Thomas H\u00e4ner",
+   "Damian S. Steiger",
+   "Markus Reiher",
+   "Martin Roetteler",
+   "Matthias Troyer"
+  ],
+  "venue": "Physical Review Research"
+ },
+ {
+  "seed": "howquantum2020",
+  "kind": "arxiv",
+  "query": "2009.12472",
+  "found": true,
+  "route": "arXiv id_list 2009.12472",
+  "arxiv_id": "2009.12472",
+  "title": "How will quantum computers provide an industrially relevant computational advantage in quantum chemistry?",
+  "authors": [
+   "V. E. Elfving",
+   "B. W. Broer",
+   "M. Webber",
+   "J. Gavartin",
+   "M. D. Halls",
+   "K. P. Lorton",
+   "A. Bochevarov"
+  ],
+  "year": "2020",
+  "summary": "Numerous reports claim that quantum advantage, which should emerge as a direct consequence of the advent of quantum computers, will herald a new era of chemical research because it will enable scientists to perform the kinds of quantum chemical simulations that have not been possible before. Such simulations on quantum computers, promising a significantly greater accuracy and speed, are projected "
+ },
+ {
+  "seed": "low2019_qubitization",
+  "kind": "title",
+  "query": "Hamiltonian Simulation by Qubitization",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W2535738892",
+  "title": "Hamiltonian Simulation by Qubitization",
+  "year": 2019,
+  "doi": "https://doi.org/10.22331/q-2019-07-12-163",
+  "cited_by_openalex": 1877,
+  "authors": [
+   "Guang Hao Low",
+   "Isaac L. Chuang"
+  ],
+  "venue": "Quantum"
+ },
+ {
+  "seed": "iqpe_wang2023",
+  "kind": "arxiv",
+  "query": "2304.09827",
+  "found": true,
+  "route": "arXiv id_list 2304.09827",
+  "arxiv_id": "2304.09827",
+  "title": "Efficient ground-state energy estimation and certification on early fault-tolerant quantum computers",
+  "authors": [
+   "Guoming Wang",
+   "Daniel Stilck Fran\u00e7a",
+   "Gumaro Rendon",
+   "Peter D. Johnson"
+  ],
+  "year": "2023",
+  "summary": "A major thrust in quantum algorithm development over the past decade has been the search for the quantum algorithms that will deliver practical quantum advantage first. Today's quantum computers - and even early fault-tolerant quantum computers - are limited in the number of operations they can implement per circuit. We introduce quantum algorithms for ground-state energy estimation (GSEE) that ac"
+ },
+ {
+  "seed": "robust_rpe",
+  "kind": "arxiv",
+  "query": "2007.08697",
+  "found": true,
+  "route": "arXiv id_list 2007.08697",
+  "arxiv_id": "2007.08697",
+  "title": "Evaluating energy differences on a quantum computer with robust phase estimation",
+  "authors": [
+   "A. E. Russo",
+   "K. M. Rudinger",
+   "B. C. A. Morrison",
+   "A. D. Baczewski"
+  ],
+  "year": "2020",
+  "summary": "We adapt the robust phase estimation algorithm to the evaluation of energy differences between two eigenstates using a quantum computer. This approach does not require controlled unitaries between auxiliary and system registers or even a single auxiliary qubit. As a proof of concept, we calculate the energies of the ground state and low-lying electronic excitations of a hydrogen molecule in a mini"
+ },
+ {
+  "seed": "cerezo2022",
+  "kind": "title",
+  "query": "Challenges and opportunities in quantum machine learning",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4296126438",
+  "title": "Challenges and opportunities in quantum machine learning",
+  "year": 2022,
+  "doi": "https://doi.org/10.1038/s43588-022-00311-3",
+  "cited_by_openalex": 1299,
+  "authors": [
+   "Marco Cerezo",
+   "Guillaume Verdon",
+   "Hsin-Yuan Huang",
+   "Lukasz Edward Cincio",
+   "Patrick Joseph Coles"
+  ],
+  "venue": "Nature Computational Science"
+ },
+ {
+  "seed": "sqd_openalex_top",
+  "kind": "title",
+  "query": "Quantum-centric computation of molecular excited states with extended sample-based quantum diagonalization",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4407685928",
+  "title": "Quantum-centric computation of molecular excited states with extended sample-based quantum diagonalization",
+  "year": 2025,
+  "doi": "https://doi.org/10.1088/2058-9565/adb781",
+  "cited_by_openalex": 116,
+  "authors": [
+   "Stefano Barison",
+   "Javier Robledo Moreno",
+   "M\u00e1rio Motta"
+  ],
+  "venue": "Quantum Science and Technology"
+ },
+ {
+  "seed": "gundlach2025",
+  "kind": "title",
+  "query": "Quantum Advantage in Computational Chemistry",
+  "found": true,
+  "route": "OpenAlex title search",
+  "similarity": 1.0,
+  "openalex_id": "https://openalex.org/W4416875003",
+  "title": "Quantum Advantage in Computational Chemistry?",
+  "year": 2025,
+  "doi": "https://doi.org/10.1109/qce65121.2025.00249",
+  "cited_by_openalex": 9,
+  "authors": [
+   "Hans Gundlach",
+   "Keeper L. Sharkey",
+   "Jayson Lynch",
+   "Victoria Hazoglou",
+   "Kung-Chuan Hsu",
+   "Carl Dukatz",
+   "Eleanor Crane",
+   "Karin Walczyk"
+  ],
+  "venue": "IEEE International Conference on Quantum Computing and Engineering (QCE)"
+ }
+]
