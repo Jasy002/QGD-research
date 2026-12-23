@@ -206,6 +206,20 @@ certifiably-not-top-1 holds iff $\mathrm{hi}_0 < \mathrm{lo}_1$. Ambiguity is th
 of the two failures. Negating gives the settled form, with the stated tie asymmetry.
 \end{proof}
 
+\section{Extended screen: full-Hamiltonian floors and cost}
+
+For a quantum procedure that targets the full molecular Hamiltonian (no active-space
+truncation), the floor decomposes as
+$\bhat^{\mathrm{full}} = \bhat^{\mathrm{basis}} + \bhat^{\mathrm{stat}} + \bhat^{\mathrm{alg}}$
+(basis incompleteness, statistical/shot radius on the gap, and algorithmic truncation
+such as factorisation ranks). Definition~\ref{def:eligible} and Theorems~\ref{thm:band}--\ref{thm:floor}
+then apply verbatim with $\bhat$ replaced by $\bhat^{\mathrm{full}}_d$ per decision: eligibility
+requires $2\bhat^{\mathrm{full}}_d < m_d \le 2\bS_d$, and emptiness follows whenever
+$\hat b_d^{\mathrm{full}} \ge \bS_d$ throughout. Adding a cost gate --- classical exact cost
+infeasible at the required guarantee and quantum cost within budget --- gives the extended
+screen used for the candidate hunt in Chapter~\ref{ch:results}. No new proof is needed: the
+band argument is pointwise in the floor values.
+
 \section{Scope of the guarantees}
 
 The formal statements are deliberately one-sided in the algorithmic sense: SES supplies an

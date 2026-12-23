@@ -62,9 +62,12 @@ intervals?
 both error floors and sharpness counterexamples?
 \item[RQ3 (gated).] Only if RQ1 is positive \emph{and} quantum hardware resources exist: does
 quantum refinement beat SOTA classical at equal error or equal cost under full cost accounting?
+\item[RQ4 (regime).] In which data regime does a certified quantum--classical separation exist,
+and how does it scale? (Addressed by the candidate hunt and the quantum-data probe of
+Chapter~\ref{ch:results}.)
 \end{description}
 
-RQ3 is not attempted here: no quantum hardware resource is assumed, and the quantum-model answers
+RQ3 is not attempted here (and RQ4 is addressed only at probe scale): no quantum hardware resource is assumed, and the quantum-model answers
 in this work are exact classical solutions of active-space Hamiltonians --- that is, emulated ideal
 quantum phase estimation. RQ1 and RQ2 are the subjects of this dissertation.
 
@@ -90,6 +93,10 @@ The identification band is empty as well, so no per-decision loophole exists in 
 \item A \emph{reusable template}: the census scripts, frozen data manifest and the formal
 statement are structured so that any future proposal of a decision class where $\bhat < \bS$
 can be tested against the same screen (Chapter~\ref{ch:conclusion}).
+\item A \emph{located advantage regime}: a literature candidate hunt showing the extended
+eligibility inequality passes only for TM adiabatic spin gaps under a statistical-only floor
+(and fails the cost gate today), an ideal-sampling probe isolating the floor mechanism, and a
+quantum-data separation measurement (coherent vs measure-first scaling, Chapter~\ref{ch:results}).
 \end{enumerate}
 
 \section{Scope and honest framing}

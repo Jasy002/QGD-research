@@ -47,4 +47,17 @@ population, not distribution-free. The title uses ``calibrated'' in that empiric
 \item \textbf{Small molecules only.} Frozen-core cc-pVDZ FCI is affordable only for small
 systems, and the active spaces ($k_Q \le 16$) are modest by quantum-advantage standards. The
 negative result is about the floor ordering in this regime, not a theorem about all chemistry.
+\item \textbf{Hunt scope.} Candidate-hunt margins are taken from main texts;
+rows whose margins live only in supplements (Bellonzi cycle steps, von Burg
+intermediates, Fe$_4$S$_4$ coupling) are recorded as insufficient-data, not
+estimated. The SSE17 rows use a method floor (cov0.90 conformal quantile of
+published deviations) in place of per-decision published uncertainties, and
+experimental reference uncertainty (1--3~kcal/mol) is not folded into $\bS_d$.
+
+\item \textbf{Quantum-data probe scope.} The separation is measured for
+fidelity estimation with a local-Pauli measure-first baseline at $n\le12$ in
+statevector simulation. Global-Clifford shadows, other property families, and
+hardware noise change constants; the claim is the measured coherent-vs-single-copy
+scaling for this task family, not a universal lower bound.
+
 \end{enumerate}

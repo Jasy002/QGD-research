@@ -92,3 +92,33 @@ full corpus build in CI with only standard axioms.
 published under CC~BY~3.0 by its authors \citep{rado_sse17}. An archival DOI for the submission
 version is to be minted by the authors (Zenodo record prepared in \path{journal/CITATION.cff}).
 
+\chapter{Hunt Candidate Screen}
+\label{app:hunt}
+
+Extended-screen verdicts for the eleven literature candidates of
+Section~\ref{sec:hunt} (statistical-only floor 1.26, plus-basis floors 2.5/3.5;
+cost gate assessed separately in the text). Margin and $\bS$ in kcal/mol.
+
+\begin{longtable}{@{}p{0.7cm}p{5.2cm}p{1.5cm}p{1.3cm}p{2.0cm}p{2.0cm}p{2.0cm}@{}}
+\toprule
+ID & Problem & Margin & $\bS$ & Stat-only & +Basis 2.5 & +Basis 3.5 \\
+\midrule
+\endfirsthead
+\toprule
+ID & Problem & Margin & $\bS$ & Stat-only & +Basis 2.5 & +Basis 3.5 \\
+\midrule
+\endhead
+C1 & Cpd I doublet-quartet spin ordering & 0.02 & 0.3 & fail & fail & fail \\
+C2 & Cpd I sextet-quartet & 42.7 & 0.1 & fail & fail & fail \\
+C3 & SSE17 A1 Fe(acac2trien) spin gap & 3.0 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C4 & SSE17 A7 Co(ipimpy)2 spin gap & 3.0 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C5 & SSE17 A8 Ni(acac)(Cp*) spin gap & 3.2 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C6 & SSE17 A9 MnCp2 spin gap & 4.2 & 3.5 & PASS-INEQUALITY & fail & fail \\
+C7 & SSE17 A2 Fe(HB(pz)3)2 spin gap & 6.9 & 3.5 & PASS-INEQUALITY & PASS-INEQUALITY & fail \\
+C8 & Ti-metallocene T3-T4 selectivity & 16.7 & 1.0 & fail & fail & fail \\
+C9 & N2-fixation catalytic cycle Hamiltonians &  & 0.63 & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+C10 & Ru catalytic cycle intermediates &  & 0.63 & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+C11 & Fe4S4 CAS(54,36) frontier instance &  &  & INSUFFICIENT-DATA & INSUFFICIENT-DATA & INSUFFICIENT-DATA \\
+\bottomrule
+\end{longtable}
+

@@ -83,6 +83,22 @@ S2 superiority & Quantum beats SOTA at equal error/cost & Not attempted (S0/S1) 
 \end{tabular}
 \end{table}
 
+\section{Hunt and quantum-data protocols}
+
+Two exploratory protocols support Chapter~\ref{ch:discussion}. (i) \emph{Candidate hunt:}
+literature decision classes are admitted only with printed margins, classical bounds, and
+locators (section/table/page); no value is interpolated, and rows without printed margins
+are recorded as insufficient-data rather than estimated. Verdicts use the extended screen
+of Chapter~\ref{ch:theory} under floor scenarios (statistical-only at 1~mHa per energy,
+and plus-basis scenarios), with the cost gate stated separately. (ii) \emph{Quantum-data
+probe:} fidelity to a GHZ target is estimated for $n=4,6,8,10,12$ by (a) coherent swap-test
+counts (binomial, $\mathrm{Var}(\hat F)=(1-F^2)/N$) and (b) random local Pauli shadows whose
+single-shot second moment is computed exactly by setting enumeration over the Pauli
+decomposition of the GHZ projector (all $3^n$ settings for $n\le 8$; sampled settings
+otherwise), validated against grouped simulation at $n\le 6$ (agreement to $\sim$0.1\% in
+variance). Sample requirements use a common normal factor ($z=2.576$, $\varepsilon=0.05$)
+for comparability; they are variance-based estimates, not sequential stopping rules.
+
 \section{Reproducibility}
 \label{ch:repro}
 

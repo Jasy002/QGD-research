@@ -115,6 +115,59 @@ versus 6 of 20 in the pilot at coverage 0.90, with mean absolute difference in r
 pilot certification rested on a favourable model error. The picture is consistent throughout:
 the binding constraint is the active-space floor, not shot precision.
 
+\section{Literature candidate hunt}
+\label{sec:hunt}
+
+Applying the extended screen to eleven literature decision classes with printed
+margins and bounds (full table in Appendix~\ref{app:hunt}) gives: SSE17 adiabatic
+spin gaps A1/A7/A8/A9 (margins 3.0--4.2~kcal/mol, CCSD(T) cov0.90 floor
+$\bS=3.50$) pass the inequality only under the statistical-only floor
+($2\times1.26 < m \le 7.0$); A2 (margin 6.9) also passes with a plus-basis floor of
+2.5~kcal/mol; none pass at 3.5~kcal/mol or under today's cost gate
+(full-Hamiltonian QPE at TM-complex size is $10^{10}$--$10^{12}$-Toffoli class in
+the cited resource estimates). Cpd~I doublet--quartet (margin 0.02, DMRG
+extrapolation bound 0.3 from Table~V of Goings et al.) and Ti selectivity
+(sign agreed by all methods; SQD spread 6.35~kcal/mol vs TCC(T) 1.73 over
+20--30 orbitals, Table~A4 of Lin et al.) fail eligibility as sign decisions.
+Bellonzi/von~Burg/Fe$_4$S$_4$ rows are insufficient-data in main texts
+(per-step margins reside in supplements; hunt~v2 target).
+
+\section{Ideal-sampling probe (active-space regime)}
+\label{sec:sqdprobe}
+
+Emulating quantum determinant sampling from exact CASCI($k_Q$) probabilities on
+decisions D09/D10 (BH, AlH): deterministic top-200 subspaces plus
+Epstein--Nesbet PT2 recover the exact active-space gaps to within
+0.013~kcal/mol per state (shot-sampled 20,000-draw subspaces: within
+0.086~kcal/mol after PT2), yet gap errors against FCI remain
+$-4.93$/$-3.60$~kcal/mol against NEVPT2$_C$ errors of $+0.54$/$-0.45$ and
+CCSD(T) errors of $+0.14$/$-0.08$~kcal/mol. Within-active-space sampling and
+truncation are therefore not the binding terms; the outside-active-space
+correlation floor is, experimentally isolated.
+
+\section{Quantum-data separation}
+\label{sec:qdata}
+
+Estimating GHZ fidelity to $\pm0.05$ (99\% normal factor): coherent swap-test
+copies are $n$-independent (2,654 at $F=0$; 1 copy deterministically at
+$F=1$), while single-copy Pauli-shadow requirements grow from 10,037
+($n=4$) to 251,388 ($n=12$) for GHZ$-$ unknowns and 8,046 to 234,584 for
+$W$ unknowns --- ratios of 95$\times$ and 88$\times$ at $n=12$
+(Figure~\ref{fig:qdata}). Cirq swap-test validation: acceptance 1.000
+(theory 1.0) and 0.492 (theory 0.5) at $n=4$. In the quantum-native data
+regime a genuine, growing separation exists and is measurable at small
+scale; Section~\ref{sec:qdata} scope is the fidelity-estimation task family
+with a local-Pauli measure-first baseline.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig_quantumdata_scaling.png}
+\caption{Samples required to estimate GHZ fidelity to $\pm0.05$ (99\% normal
+factor) versus qubit number: coherent swap test (constant) against
+single-copy Pauli shadows for GHZ$-$ and $W$ unknowns (log scale).}
+\label{fig:qdata}
+\end{figure}
+
 \section{Summary of evidence}
 
 The census establishes, for this population: (i) an empty advantage-eligible set and an empty

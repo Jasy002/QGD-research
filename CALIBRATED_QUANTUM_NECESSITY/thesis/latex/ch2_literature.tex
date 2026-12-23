@@ -112,6 +112,23 @@ No algorithm-level lower bound is claimed. The claimed novelty is the SOTA-relat
 exact decision-relevance characterization, and the machine-checked formalization (supplementary) --- not a new
 bandit algorithm.
 
+\section{Learning from quantum data: where separation is proved}
+
+When the input to a learning task is itself a quantum state, coherent processing can be
+exponentially more sample-efficient than any single-copy measurement strategy. Classical
+shadows (Huang, Kueng and Preskill, 2020) predict many linear properties of a state from
+randomized single-copy measurements, with sample complexity governed by shadow norms that
+grow exponentially in the weight of global observables. Huang et al. (2022) demonstrated
+that entangling (coherent) measurements can exponentially enhance learning about quantum
+systems relative to local measurements, and Danaci et al. (2026) report the separation
+persisting at 30--40 noisy qubits for a quantum-data task, with data acquisition rather than
+classical computation as the bottleneck. These results concern quantum-native data; they do
+not transfer to classical molecular inputs, where the analogous classical learner receives
+measurement records of a classically simulable state at comparable cost. The distinction is
+the organising principle of the regime map in Chapter~\ref{ch:discussion}: the present
+dissertation measures the classical-data side directly (Chapters~\ref{ch:methodology}
+and~\ref{ch:results}) and probes the quantum-data side at small scale (Section~\ref{sec:qdata}).
+
 \section{Synthesis: why this research was necessary}
 
 Table~\ref{tab:matrix} classifies the closest works against five elements: a calibrated quantum
