@@ -86,3 +86,33 @@ same screen is empty. Scope limits: fidelity-to-target is one property
 family; shadows here are local-Pauli (global Clifford shadows would
 change constants, not the coherent-vs-single-copy distinction); n<=12
 statevector regime, extrapolation by variance scaling only.
+
+---
+
+# Molecular quantum-data probe (2026-12-23, `molecular_qdata_probe.py`)
+
+**Task.** Given copies of an unknown BH/AlH eigenstate (singlet ground vs
+lowest triplet m=0 state of the same CASCI Hamiltonian, identified by
+<S^2> = 0 vs 2), decide which it is: (a) coherent swap test vs the known
+singlet reference (7 copies for 1% error, orthogonal states), vs
+(b) classical determinant-basis sampling (Chernoff information between the
+determinant distributions).
+
+**Result: classical wins on this molecular task.** Singlet/triplet
+determinant distributions have *disjoint support* (BC = 0.0, BH and AlH):
+a single determinant sample can be conclusive (Chernoff C = 29.7 / 28.1,
+N_classical ≈ 0.2 samples vs 7 coherent, ratio 0.02). Even the hardest
+partner found among the 24 lowest sector eigenstates (BC = 0.38 / 0.32)
+needs <= 4.7 classical samples (C >= -log BC), still below the coherent 7.
+Ground-vs-A1-excited discrimination is likewise classically trivial
+(C = 2.5-3.0, N ≈ 1.5-3.0).
+
+**Interpretation.** Molecular eigenstates differ in determinant *support*
+(symmetry sectors, occupation patterns), which single-copy determinant
+sampling reads directly. Coherent advantage in the quantum-data regime
+(Route X above) requires tasks where determinant distributions are
+(near-)identical but phases/coherences differ — global properties such as
+fidelities, not eigenstate identity. Quantum molecular data alone does not
+create a separation; the task must hide its answer in coherences that
+single-copy measurements destroy. Amplitude-estimation precision scaling
+(1/epsilon coherent vs 1/epsilon^2 sampling) is the natural next probe.
