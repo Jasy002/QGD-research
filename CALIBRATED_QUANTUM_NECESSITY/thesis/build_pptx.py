@@ -220,13 +220,13 @@ slide("Limitations — stated plainly", [
     "No quantum hardware used or claimed — emulated ideal QPE only",
 ], "Pre-empt examiners; each limitation has a mitigation in report Ch.5/7.")
 
-slide("Where advantage can still exist", [
+slide("Hunting where advantage exists (screened 11 candidates)", [
     "Escape condition (proved): eligibility requires quantum floor < SOTA bound",
-    "Active-space QPE fails it ~3x — that regime is closed by this thesis",
-    "Full-Hamiltonian QPE: floor = basis + statistical only, no truncation term",
-    "Large active spaces beyond classical exact reach (SQD sampling + correction)",
-    "Quantum-data tasks are a different regime — delimited, not claimed here",
-], "Report Ch.7/8. The negative result is the pivot: it tells us where NOT to look, and the inequality tells us where to look.")
+    "SSE17 adiabatic spin gaps PASS the inequality at statistical floor only (1 mHa/energy)",
+    "Only A2 (margin 6.9) survives adding basis error; none survive full cost gate today",
+    "Cpd I (0.02 margin) and Ti selectivity (sign agreed) fail; Bellonzi/Ru/Fe4S4 need supplement data",
+    "Hunt v1: journal/hunt/HUNT.md — advantage region located mathematically, not yet practically",
+], "Extended SES screen over literature problem sets. PASS = 2*bQ < margin <= 2*bS; cost gate separate (FTQC-era Toffoli estimates).")
 slide("Next phase: beyond the active-space floor", [
     "Extended SES screen: full-Hamiltonian floor decomposition + cost inequality",
     "Literature/resource census (Bellonzi / von Burg / Goings problem sets)",

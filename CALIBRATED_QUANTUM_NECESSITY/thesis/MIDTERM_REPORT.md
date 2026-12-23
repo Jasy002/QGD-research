@@ -433,6 +433,20 @@ the inequality can hold:
   the extracted literature scope, or correction floor >= CASPT2 floor at equal
   active space, stops the line with a boundary publication.
 
+**Hunt v1 (2026-12-21, `../journal/hunt/HUNT.md` + `hunt_candidates.csv`).**
+Applying the extended screen to 11 literature decision classes with printed
+margins/bounds: SSE17 adiabatic spin gaps A1/A7/A8/A9 (margins 3.0-4.2,
+bS = CCSD(T) cov0.90 floor 3.50) pass the inequality only under a
+statistical-only full-QPE floor (2*1.26 < margin <= 7.0); A2 (margin 6.9)
+also passes with a +basis floor of 2.5; none pass once basis error reaches
+3.5 or the cost gate (full-Hamiltonian QPE at TM-complex size) is applied.
+Cpd I doublet-quartet (margin 0.02, DMRG Table V bound 0.3) and Ti
+selectivity (sign agreed by all methods; SQD spread 6.35 kcal/mol vs
+TCC(T) 1.73 over 20-30 orbitals) fail eligibility; Bellonzi/von Burg/Fe4S4
+rows are INSUFFICIENT-DATA in main texts (supplement extraction is hunt v2).
+The advantage region is therefore located mathematically (TM adiabatic spin
+gaps, basis-error-sensitive) but is not yet practical at any screened cost.
+
 Candidate classes where bhat < bSOTA is not ruled out a priori: large-active-space
 TM spin-state gaps past classical exact reach, catalytic-cycle intermediate
 orderings at full-Hamiltonian QPE scale, and frontier instances (Fe4S4-class)
