@@ -269,9 +269,9 @@ ground energy (minimized over a subspace) is bounded below by the global
 floor `μ` — subspace restriction can only raise the energy. -/
 theorem subspace_rayleigh_ge {E : Type*} [NormedAddCommGroup E]
     [InnerProductSpace ℝ E] {H : E →ₗ[ℝ] E} {μ : ℝ}
-    (hH : ∀ y : E, μ * inner y y ≤ inner y (H y)) {x : E} (hx : x ≠ 0) :
-    μ ≤ inner x (H x) / inner x x := by
-  have hpos : (0 : ℝ) < inner x x := inner_self_pos.mpr hx
+    (hH : ∀ y : E, μ * inner (𝕜 := ℝ) y y ≤ inner (𝕜 := ℝ) y (H y)) {x : E} (hx : x ≠ 0) :
+    μ ≤ inner (𝕜 := ℝ) x (H x) / inner (𝕜 := ℝ) x x := by
+  have hpos : (0 : ℝ) < inner (𝕜 := ℝ) x x := inner_self_pos.mpr hx
   exact (le_div_iff₀ hpos).mpr (by simpa using hH x)
 
 end DRQR
