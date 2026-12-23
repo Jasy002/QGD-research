@@ -1,0 +1,170 @@
+{
+ "eps": 0.05,
+ "z": 2.576,
+ "seed": 20261221,
+ "rows": [
+  {
+   "n_qubits": 4,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "shadow_single_shot_var": 2.9062499999999982,
+   "N_pauli_shadow": 7714.089599999994,
+   "ratio_shadow_over_coherent": 3272146604261373.5,
+   "empirical_shadow_mean": 1.0,
+   "empirical_shadow_var": 2.90625,
+   "var_analytic_vs_empirical_ratio": 0.9999999999999993
+  },
+  {
+   "n_qubits": 4,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 3.781249999999998,
+   "N_pauli_shadow": 10036.611199999994,
+   "ratio_shadow_over_coherent": 3.781249999999998,
+   "empirical_shadow_mean": 0.0,
+   "empirical_shadow_var": 3.78125,
+   "var_analytic_vs_empirical_ratio": 0.9999999999999994
+  },
+  {
+   "n_qubits": 4,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 3.0312499999999982,
+   "N_pauli_shadow": 8045.878399999995,
+   "ratio_shadow_over_coherent": 3.0312499999999982,
+   "empirical_shadow_mean": 0.010347222222222223,
+   "empirical_shadow_var": 3.0355613377700617,
+   "var_analytic_vs_empirical_ratio": 0.9985797230593171
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "shadow_single_shot_var": 7.570312499999997,
+   "N_pauli_shadow": 20093.95919999999,
+   "ratio_shadow_over_coherent": 8523414138519548.0,
+   "empirical_shadow_mean": 1.0,
+   "empirical_shadow_var": 7.5703125,
+   "var_analytic_vs_empirical_ratio": 0.9999999999999997
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 8.539062499999996,
+   "N_pauli_shadow": 22665.32239999999,
+   "ratio_shadow_over_coherent": 8.539062499999996,
+   "empirical_shadow_mean": 0.0,
+   "empirical_shadow_var": 8.5390625,
+   "var_analytic_vs_empirical_ratio": 0.9999999999999996
+  },
+  {
+   "n_qubits": 6,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 6.664062499999999,
+   "N_pauli_shadow": 17688.4904,
+   "ratio_shadow_over_coherent": 6.6640625,
+   "empirical_shadow_mean": 0.0014525462962962964,
+   "empirical_shadow_var": 6.670357952319906,
+   "var_analytic_vs_empirical_ratio": 0.9990562047247079
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "shadow_single_shot_var": 26.924056640624993,
+   "N_pauli_shadow": 71464.80355139998,
+   "ratio_shadow_over_coherent": 3.0313792863505212e+16
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 27.915446929931633,
+   "N_pauli_shadow": 74096.2611067656,
+   "ratio_shadow_over_coherent": 27.91544692993163
+  },
+  {
+   "n_qubits": 8,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 18.29214014434814,
+   "N_pauli_shadow": 48553.01782340076,
+   "ratio_shadow_over_coherent": 18.29214014434814
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "shadow_single_shot_var": 41.35445516967769,
+   "N_pauli_shadow": 109767.56044320925,
+   "ratio_shadow_over_coherent": 4.656097722306758e+16
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 42.35299101829524,
+   "N_pauli_shadow": 112417.98453096765,
+   "ratio_shadow_over_coherent": 42.35299101829524
+  },
+  {
+   "n_qubits": 10,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 28.772460022926325,
+   "N_pauli_shadow": 76371.03987243757,
+   "ratio_shadow_over_coherent": 28.77246002292632
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "GHZ+",
+   "F_exact": 0.9999999999999996,
+   "N_swap_coherent": 2.357501216465607e-12,
+   "shadow_single_shot_var": 93.71001506531222,
+   "N_pauli_shadow": 248735.4675720149,
+   "ratio_shadow_over_coherent": 1.0550809723225592e+17
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "GHZ-",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 94.70938153827174,
+   "N_pauli_shadow": 251388.09639460267,
+   "ratio_shadow_over_coherent": 94.70938153827174
+  },
+  {
+   "n_qubits": 12,
+   "unknown": "W",
+   "F_exact": 0.0,
+   "N_swap_coherent": 2654.3104,
+   "shadow_single_shot_var": 88.37865995019658,
+   "N_pauli_shadow": 234584.39624387023,
+   "ratio_shadow_over_coherent": 88.37865995019658
+  }
+ ],
+ "cirq_swap_validation": {
+  "GHZ+_vs_GHZ+": {
+   "p_accept_observed": 1.0,
+   "theory": 1.0
+  },
+  "GHZ+_vs_GHZ-": {
+   "p_accept_observed": 0.4915,
+   "theory": 0.5
+  }
+ }
+}

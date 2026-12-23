@@ -454,6 +454,15 @@ rows are INSUFFICIENT-DATA in main texts (supplement extraction is hunt v2).
 The advantage region is therefore located mathematically (TM adiabatic spin
 gaps, basis-error-sensitive) but is not yet practical at any screened cost.
 
+**Route X quantum-data probe (hunt2, 2026-12-23).** In the quantum-native
+data regime a genuine separation is measurable: estimating GHZ fidelity to
++/-0.05 needs a constant 2,654 coherent swap-test copies (n-independent;
+1 copy at F=1) versus Pauli-shadow samples growing from 10,037 (n=4) to
+251,388 (n=12) for GHZ- unknowns — a 95x ratio at n=12, Cirq-validated
+(swap acceptance 0.492 vs theory 0.5). Coherent advantage exists where the
+data itself is quantum; it does not transfer to classical molecular data
+with active-space floors (hunt1). See `../journal/hunt2/README.md`.
+
 Candidate classes where bhat < bSOTA is not ruled out a priori: large-active-space
 TM spin-state gaps past classical exact reach, catalytic-cycle intermediate
 orderings at full-Hamiltonian QPE scale, and frontier instances (Fe4S4-class)

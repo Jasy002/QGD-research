@@ -49,3 +49,40 @@ would need full-Hamiltonian QPE, not active-space sampling.
 
 **Lean companion.** `subspace_rayleigh_ge` (variational lower bound for
 subspace energies) added to `AdvantageEligibility.lean`; CI axiom-audited.
+
+---
+
+# Route X probe — quantum-data sample-complexity separation (2026-12-23)
+
+**Task.** Estimate fidelity F = |<GHZ_n|psi>|^2 to +/-0.05 (99% normal factor)
+for unknown psi in {GHZ+, GHZ-, W_n}, comparing (a) coherent swap test
+(quantum, copies processed coherently) vs (b) single-copy random-Pauli
+shadows (measure-first classical). Script: `quantum_data_probe.py`;
+data: `quantum_data_probe_results.json`. Simulator: Cirq statevector +
+NumPy exact Pauli-shadow second moments (setting enumeration; empirical
+grouped simulation at n<=6 agrees with analytic variance to ~0.1%).
+
+**Results (samples to +/-0.05):**
+
+| n | Coherent (F=0 cases) | Shadow GHZ- | Shadow W | Ratio (GHZ-) |
+|---|---|---|---|---|
+| 4 | 2,654 | 10,037 | 8,046 | 3.8x |
+| 6 | 2,654 | 22,665 | 17,688 | 8.5x |
+| 8 | 2,654 | 74,096 | 48,553 | 27.9x |
+| 10 | 2,654 | 112,418 | 76,371 | 42.4x |
+| 12 | 2,654 | 251,388 | 234,584 | 94.7x |
+
+For GHZ+ (F=1) the swap test is deterministic (1 shot); shadows need
+7.7k (n=4) to 249k (n=12) shots. Cirq swap-test validation at n=4:
+acceptance 1.000 (theory 1.0) for GHZ+/GHZ+, 0.492 (theory 0.5) for GHZ+/GHZ-.
+
+**Interpretation.** In the quantum-data regime a genuine, growing
+separation exists and is measurable at small n: coherent processing is
+n-independent while measure-first single-copy estimation degrades
+(~x25 variance from n=4 to 12, ~x1.5/qubit). This is the regime where
+quantum advantage is provable/demonstrable — unlike classical molecular
+data with active-space floors (hunt1/hunt2 SQD probe above), where the
+same screen is empty. Scope limits: fidelity-to-target is one property
+family; shadows here are local-Pauli (global Clifford shadows would
+change constants, not the coherent-vs-single-copy distinction); n<=12
+statevector regime, extrapolation by variance scaling only.
