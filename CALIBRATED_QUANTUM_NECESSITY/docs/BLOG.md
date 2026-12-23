@@ -152,6 +152,14 @@ We estimated the fidelity ("how close is this state to the target state?") two w
 And we validated it on an actual quantum-circuit simulator (Cirq): the swap test
 accepted identical states 100% of the time and orthogonal states 49.2% (theory: 50%).
 
+*Honesty footnote (the kind this research exists to enforce):* a smarter
+classical method — direct fidelity estimation, which importance-samples the
+measurements instead of choosing them uniformly — ties the coherent test on
+this known-target task. Our 95× is against the standard uniform-shadow
+protocol, stated precisely in the thesis. Beating *every* classical
+strategy requires learning tasks where the target isn't known in advance
+(the Danaci et al. setting); that's the next experiment, not a detail.
+
 **This is a real, measured quantum advantage — growing with system size — in the
 regime where the data is quantum.** It doesn't contradict the molecular negative
 result; it completes it. Advantage lives where classical measurement destroys the

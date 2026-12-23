@@ -461,7 +461,11 @@ data regime a genuine separation is measurable: estimating GHZ fidelity to
 251,388 (n=12) for GHZ- unknowns — a 95x ratio at n=12, Cirq-validated
 (swap acceptance 0.492 vs theory 0.5). Coherent advantage exists where the
 data itself is quantum; it does not transfer to classical molecular data
-with active-space floors (hunt1). See `../journal/hunt2/README.md`.
+with active-space floors (hunt1). Scope tightening (DFE comparison): for this
+known-target task, optimal direct fidelity estimation ties the coherent test
+exactly (Var = 1-F^2 both), so the 95x figure is scoped to the uniform-shadow
+baseline; separations against any measure-first strategy require
+unknown-state learning tasks (Danaci et al.). See `../journal/hunt2/README.md`.
 
 Candidate classes where bhat < bSOTA is not ruled out a priori: large-active-space
 TM spin-state gaps past classical exact reach, catalytic-cycle intermediate

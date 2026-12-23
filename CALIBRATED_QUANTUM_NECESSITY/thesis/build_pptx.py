@@ -225,7 +225,7 @@ slide("Hunting where advantage exists (screened 11 candidates)", [
     "SSE17 adiabatic spin gaps PASS the inequality at statistical floor only (1 mHa/energy)",
     "Only A2 (margin 6.9) survives adding basis error; none survive full cost gate today",
     "Cpd I (0.02 margin) and Ti selectivity (sign agreed) fail; Bellonzi/Ru/Fe4S4 need supplement data",
-    "Quantum-data regime measured: coherent 2,654 copies vs shadows 251k at n=12 (95x separation)",
+    "Quantum-data: coherent 2,654 vs uniform shadows 251k at n=12 (95x; optimal DFE ties coherent — scoped)"
 ], "Extended SES screen over literature problem sets. PASS = 2*bQ < margin <= 2*bS; cost gate separate (FTQC-era Toffoli estimates).")
 slide("Next phase: beyond the active-space floor", [
     "Extended SES screen: full-Hamiltonian floor decomposition + cost inequality",

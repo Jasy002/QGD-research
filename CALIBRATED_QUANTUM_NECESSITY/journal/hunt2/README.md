@@ -116,3 +116,21 @@ fidelities, not eigenstate identity. Quantum molecular data alone does not
 create a separation; the task must hide its answer in coherences that
 single-copy measurements destroy. Amplitude-estimation precision scaling
 (1/epsilon coherent vs 1/epsilon^2 sampling) is the natural next probe.
+
+---
+
+## Critical-baseline tightening (DFE comparison, 2026-12-23)
+
+`dfe_compare.py`: direct fidelity estimation (importance-sampled Pauli terms)
+is the optimal single-copy classical estimator for this known-target task.
+For the GHZ stabilizer projector, sum|c_P| = 1 exactly (2^n terms at
+2^-n), so Var_DFE = 1 - F^2 -- *identical* to the coherent swap test at
+every n (2,654 copies at F=0, both methods). The 95x separation above is
+therefore scoped: coherent vs **uniform** Pauli shadows (the standard
+shadow protocol), not vs optimal measure-first estimation for known-target
+fidelity. Separations against *any* measure-first strategy (Danaci et al.)
+require unknown-state learning tasks where no such decomposition is
+available a priori; that is the correct next probe design, and claiming
+more from the present task would be exactly the weak-baseline error this
+thesis exists to expose. Shadow variance scaling fit (probe data):
+log2 Var slope 0.58/qubit (GHZ-) and 0.59/qubit (W), i.e. ~x1.5 per qubit.
