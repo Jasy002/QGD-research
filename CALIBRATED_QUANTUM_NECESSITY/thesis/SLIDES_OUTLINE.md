@@ -17,7 +17,9 @@
 15. **Gates dashboard** — G0 provisional · G1 CI · G2 partial · S0 fires (negative) · S1 no resources ⇒ Aim 3 stopped
 16. **Contribution** — formal SOTA-relative boundary + calibrated census template; negative result is the result
 17. **Remaining work** — G0 full texts + Scholar search · mechanized verification green · census expansion rules · final manuscript (M1–M7 table)
-18. **Limitations & thanks** — curated population, same-basis truth (basis error excluded), small n; questions
+18. **Where advantage can still exist** — escape condition bhat < bSOTA; active-space regime closed; full-Hamiltonian QPE (no truncation floor); large active spaces beyond classical exact reach; quantum-data regime delimited
+19. **Next phase: beyond the active-space floor** — extended SES (floor decomposition + cost), literature/resource census, hybrid SQD-TCC vs CASPT2 calibration, hardware gate + kill criteria
+20. **Limitations & thanks** — curated population, same-basis truth (basis error excluded), small n; questions
 
 ## Backup slides
 - B1 Per-decision table (id, margin, floors, flags) — `census/results/per_decision_primary.csv`

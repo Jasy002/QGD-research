@@ -407,6 +407,38 @@ stdlib census).
 | M6 Eligibility outcome / resource note | Boundary result established; S1 note in §7 | One-page Aim-3 resource-requirement note as standalone artefact |
 | M7 Manuscript + package | This midterm report (draft) | Final-period: journal-format manuscript from this report, self-contained reproduction package, institute template applied |
 
+### 8.1 Next direction: beyond the active-space floor
+
+The negative Stage-1 result is a pivot, not an endpoint. Theorem 4 (Ch. 4) proves
+eligibility requires bhat < bSOTA; active-space QPE fails this inequality
+structurally, because its floor is the missing dynamic correlation that classical
+perturbation theory handles better. The formulated next direction searches where
+the inequality can hold:
+
+- **Extended SES screen (theory).** Decompose a full-Hamiltonian QPE floor as
+  b_QPE = b_basis + b_stat + b_alg (no truncation term) and add a cost inequality
+  (classical exact treatment infeasible; quantum cost competitive). The Stage-1
+  band/monotonicity/floor-ordering arguments carry over verbatim with the extended
+  floor definition.
+- **Literature/resource census.** Extract (margin, classical bound + cost,
+  quantum cost estimate) per problem from the Bellonzi/von Burg/Goings problem
+  sets and apply the extended screen; report candidate classes or confined
+  emptiness over that scope.
+- **Hybrid calibration.** On small TM selectivity/spin decisions where exact
+  active-space answers are classically computable, calibrate SQD-TCC-style
+  correction floors versus CASPT2 floors at equal active space (emulated; the
+  Lin et al. regime where CASCI is infeasible at production sizes).
+- **Gate.** Hardware demonstration only if a class passes the extended screen
+  and the hybrid calibration. Kill criteria, pre-registered: empty screen over
+  the extracted literature scope, or correction floor >= CASPT2 floor at equal
+  active space, stops the line with a boundary publication.
+
+Candidate classes where bhat < bSOTA is not ruled out a priori: large-active-space
+TM spin-state gaps past classical exact reach, catalytic-cycle intermediate
+orderings at full-Hamiltonian QPE scale, and frontier instances (Fe4S4-class)
+where classical cost is bond-dimension-bound. Quantum-data tasks (Danaci et al.)
+are a distinct regime and are not claimed here.
+
 **Facilities (§11):** Stage 1 needs only a modest machine (≤8 cores, ≤16 GB);
 all computation here reused frozen pilot outputs. No QPU/HPC is assumed or
 requested in Stage 1.

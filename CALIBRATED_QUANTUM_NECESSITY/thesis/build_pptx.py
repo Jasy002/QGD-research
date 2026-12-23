@@ -220,6 +220,21 @@ slide("Limitations — stated plainly", [
     "No quantum hardware used or claimed — emulated ideal QPE only",
 ], "Pre-empt examiners; each limitation has a mitigation in report Ch.5/7.")
 
+slide("Where advantage can still exist", [
+    "Escape condition (proved): eligibility requires quantum floor < SOTA bound",
+    "Active-space QPE fails it ~3x — that regime is closed by this thesis",
+    "Full-Hamiltonian QPE: floor = basis + statistical only, no truncation term",
+    "Large active spaces beyond classical exact reach (SQD sampling + correction)",
+    "Quantum-data tasks are a different regime — delimited, not claimed here",
+], "Report Ch.7/8. The negative result is the pivot: it tells us where NOT to look, and the inequality tells us where to look.")
+slide("Next phase: beyond the active-space floor", [
+    "Extended SES screen: full-Hamiltonian floor decomposition + cost inequality",
+    "Literature/resource census (Bellonzi / von Burg / Goings problem sets)",
+    "Hybrid calibration: SQD-TCC-style correction vs CASPT2 at equal active space",
+    "Gate: hardware demonstration only if a decision class passes screen + calibration",
+    "Kill criteria pre-registered: empty screen or correction floor >= CASPT2 floor stops the line",
+], "Proposed direction formulated in report Ch.8.1. Stage 1 needs no hardware.")
+
 s = slide("Thank you — questions welcome", [
     "Artefacts: PROTOCOL.md · census/ (data+scripts+results) · mechanized verification (CI)",
     "Branch: thesis/cqn-midterm (Jasy002/QGD-research)",
