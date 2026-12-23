@@ -47,6 +47,7 @@ Definitions: `AdvantageEligible`, `AdvantageSurely`, `AdvantagePossibly` (predic
 | Ladder nesting (P3, sequence form) + existential floor order | `advantage_eligibility_ladder_nesting`, `advantage_eligibility_ladder_nesting_le`, `advantage_exists_floor_order_of_nonempty` | pointwise ladder monotonicity |
 | SES stop-rule necessity (step 4 of proposal §6.4) | `ses_stop_requires_exceeding_floor`, `ses_stop_never_fires_at_floor` | `\|gh − gq\| ≤ w` (shot radius) |
 | SES↔DRQR reduction: pair decision = top-1 ambiguity on `Fin 2` box | `ses_pair_ambiguous_iff`, `ses_pair_not_ambiguous_iff` | box `B : Box 2`, `k = 1`, candidate `0` |
+| Variational bound for subspace (sampled) energies | `subspace_rayleigh_ge` | `μ` lower-bounds all Rayleigh quotients; `x ≠ 0` |
 | P1 bias floor (reused, not re-proved) | `QDB.sign_determined_iff` (`QDecisionBand.lean`), `level_cannot_resolve` (`FidelityLadder.lean`) | `0 ≤ b`; shots `s ≥ 0` resp. |
 | P4 conformal/Mondrian coverage (reused) | `DRQR.Ext.mondrian_marginal` (`ExtensionTheory.lean`); graph-max coverage in Stage 1 section above (`S1Theory.lean`) | exchangeability / group validity (A2/A4) |
 | P5 adaptive cost law + no constant factor (reused) | `DRQR.Stage5.drqrs_cost_whp`, `drqrs_cost_whp_single` (`Stage5Cost.lean`); B.7 unbounded ratio (`Stage5.lean`) | homogeneous ladder, good event, no knife-edge |

@@ -357,6 +357,13 @@ exactly by `census.py` assertions):
   eligible set, because Track-A margins have a gap between 1.13 and
   6.02 kcal/mol — the boundary conclusion is not a knife-edge artifact
   of the floor estimate.
+- **Ideal-sampling probe (exploratory, hunt2).** Emulating quantum determinant
+  sampling from exact CASCI(k_Q) probabilities on D09/D10 (BH, AlH): top-200
+  subspace + Epstein-Nesbet PT2 recovers exact CASCI gaps to <=0.013 kcal/mol
+  per state (shot-sampled 20k: <=0.086), yet gap errors vs FCI remain
+  -4.93/-3.60 kcal/mol against NEVPT2_C +0.54/-0.45 and CCSD(T) +0.14/-0.08.
+  Sampling within the active space is not the bottleneck; the outside-space
+  correlation floor is (`journal/hunt2/README.md`, `sqd_probe_results.json`).
 - **Band validity (empirical check of H1 assumptions).**
   `A*_lo ⊆ A* ⊆ A*_hi` verified per decision in all analyses.
 

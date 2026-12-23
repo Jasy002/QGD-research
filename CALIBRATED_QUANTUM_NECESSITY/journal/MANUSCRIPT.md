@@ -153,6 +153,14 @@ Full-sample conformal floors (kcal/mol; cov0.90 values reproduce the pilot's sto
 
 **Coverage (H2).** LOO quantum-floor coverage is 0.95 at cov0.95 (CP95 [0.75, 1.00]; the proposal's "lower bound ≥ 0.95" criterion is unattainable at n = 20 and is reported as such). Family transfer at cov0.90 is asymmetric: hydride→diatomic 1.000 (floor 6.65), diatomic→hydride 0.636 (floor 4.94); nested-resplit mean coverage 0.933. Mondrian per-superfamily coverage is 0.909 (hydride) and 1.000 (diatomic) at cov0.90, still with φ = 0. The floor is therefore empirically calibrated per population, not distribution-free.
 
+**Ideal-sampling probe (exploratory).** Emulating quantum determinant sampling
+from exact active-space probabilities on two census decisions (BH, AlH),
+top-200 subspace diagonalization plus Epstein-Nesbet PT2 correction recovers
+the exact active-space gaps to within 0.02 kcal/mol, while both remain
+3.6-4.9 kcal/mol from FCI against classical errors of 0.08-0.54 kcal/mol
+(`journal/hunt2/`). Sampling and subspace truncation are therefore not the
+binding terms; the outside-active-space floor is.
+
 **Secondary (SSE17).** Classical cov0.90 floors from published deviations: CCSD(T) 3.50, CASPT2 7.30 kcal/mol (max |deviation| for CCSD(T) also 3.50); margins 3.0–74.5 kcal/mol. No φ is computed (no quantum errors); the smallest-margin decisions are unresolved by every classical method, consistent with the pilot analysis.
 
 ## 7 Discussion

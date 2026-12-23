@@ -262,4 +262,16 @@ theorem ses_stop_never_fires_at_floor {gq gh bhat w : ℝ}
   have h1 := ses_stop_requires_exceeding_floor hgh hstop
   linarith
 
+/-- Variational bound for sampled/subspace diagonalization (SQD-style):
+if `μ` lower-bounds every Rayleigh quotient of `H`, then every nonzero
+vector's Rayleigh quotient is at least `μ`. In particular a subspace
+ground energy (minimized over a subspace) is bounded below by the global
+floor `μ` — subspace restriction can only raise the energy. -/
+theorem subspace_rayleigh_ge {E : Type*} [NormedAddCommGroup E]
+    [InnerProductSpace ℝ E] {H : E →ₗ[ℝ] E} {μ : ℝ}
+    (hH : ∀ y : E, μ * ⟪y, y⟫ ≤ ⟪y, H y⟫) {x : E} (hx : x ≠ 0) :
+    μ ≤ ⟪x, H x⟫ / ⟪x, x⟫ := by
+  have hpos : (0 : ℝ) < ⟪x, x⟫ := inner_self_pos.mpr hx
+  exact (le_div_iff₀ hpos).mpr (by simpa using hH x)
+
 end DRQR

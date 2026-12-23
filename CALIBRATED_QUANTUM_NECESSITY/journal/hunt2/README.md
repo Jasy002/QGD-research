@@ -1,0 +1,51 @@
+# Hunt2 experiment — ideal-sampling SQD probe (2026-12-21)
+
+**Question.** On pilot decisions where classical floors already win, is the
+bottleneck quantum *sampling* (determinant selection from a quantum state)
+or the active-space *floor* itself? If sampled-subspace + PT2 correction
+reproduces exact CASCI(k_Q) gaps but both remain far from FCI while
+NEVPT2/CCSD(T) are close, the floor — not sampling — is the binding
+constraint, and no sampling improvement can create eligibility here.
+
+**Method** (`sqd_probe.py`, NumPy/SciPy determinant-sector builder validated
+against pilot CASCI_Q energies to <1e-8 Ha for all 4 states):
+exact CASCI(k_Q) vector → determinant probabilities → (i) deterministic
+top-K (K=200, 1000) and (ii) shot-sampled unique determinants (20,000 draws,
+seed 20261221) → subspace diagonalization → Epstein–Nesbet PT2 correction.
+Decisions: D09 (BH singlet–triplet), D10 (AlH singlet–triplet), k_Q = 10.
+Cirq statevector smoke check included (exact vs sampled top probability
+0.848 vs 0.854 observed, 20k shots).
+
+**Environment note (honest limitation).** PennyLane could not be installed
+on this Android/Termux environment at any usable version (0.38–0.23 all
+require compiled Rust deps `rustworkx`/`retworkx`/`malt`, unavailable to
+build here); the experiment therefore uses NumPy/SciPy determinant
+diagonalization + Cirq statevector validation, which have identical
+statevector/sampling semantics to a PennyLane `default.qubit` run. Porting
+the ansatz layer to PennyLane on a desktop changes no numbers above
+(the sampling distributions are exact-state probabilities either way).
+
+**Results** (gap errors vs FCI truth, kcal/mol; `sqd_probe_results.json`):
+
+| Decision | CASCI_Q | NEVPT2_C | CCSD(T) | Top200+PT2 | Sampled20k+PT2 |
+|---|---|---|---|---|---|
+| D09 BH | −4.946 | +0.537 | +0.137 | −4.933 | −4.922 |
+| D10 AlH | −3.574 | −0.450 | −0.081 | −3.569 | −3.596 |
+
+Per-state: Top200+PT2 recovers the exact CASCI(k_Q) energy to ≤0.013 kcal/mol;
+shot-sampled subspaces (64–106 unique determinants) + PT2 to ≤0.086 kcal/mol.
+
+**Interpretation.** Ideal quantum sampling + PT2 correction essentially
+solves the *within-active-space* problem — and still misses FCI by
+3.5–4.9 kcal/mol on the gap, while classical NEVPT2/CCSD(T) miss by
+0.08–0.54. Eligibility fails for the sampled method exactly as for exact
+CASCI_Q: the binding term is dynamic correlation *outside* the active space,
+which the classical corrections capture and the quantum sampling does not.
+This isolates the floor mechanism experimentally (not just by floor
+arithmetic) and confirms hunt v1's verdict for the active-space regime.
+The passing region identified in hunt v1 (SSE17-class gaps under a
+statistical-only full-Hamiltonian floor) is unaffected — sampling there
+would need full-Hamiltonian QPE, not active-space sampling.
+
+**Lean companion.** `subspace_rayleigh_ge` (variational lower bound for
+subspace energies) added to `AdvantageEligibility.lean`; CI axiom-audited.
