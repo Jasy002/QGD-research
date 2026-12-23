@@ -12,6 +12,7 @@ thesis on branch `thesis/cqn-midterm`. Stage 1 = Aim 1 (Lean formal theory)
 | `INPUTS.md` | Step-0 author/institute fields (TBD placeholders — author to fill) |
 | `PROTOCOL.md` | Frozen census protocol (commit-timestamped before computation; deviations §9) |
 | `docs/G0_POSITIONING_DOSSIER.md` | Gate G0 literature dossier (PROVISIONAL) |
+| `docs/BLOG.md` | **Start here:** plain-language blog + physical interpretation, then guided path into thesis/paper |
 | `thesis/MIDTERM_REPORT.md` | Midterm report (main deliverable) |
 | `thesis/SLIDES_OUTLINE.md` | Presentation outline + backup/viva preparation |
 | `GATE_LOG.md` | Dated gate verdicts G0–S2 with evidence |
